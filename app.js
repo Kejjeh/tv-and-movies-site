@@ -29,6 +29,8 @@ let STATUS_AFFINITY = null;
 // Status editing (Supabase). RAW_TITLES is the shipped data.json titles;
 // DATA.titles = applyStatuses(RAW_TITLES, STATUS_MAP) so edits re-merge cleanly.
 let RAW_TITLES = [];
+// Which data.json RAW_TITLES came from — Clear checks it is still deployed.
+let DATA_STAMP = null;
 let STATUS_MAP = new Map();
 let loggedIn = false;
 // The durable outbox every rating goes through (web/write-queue.js).
@@ -67,6 +69,7 @@ const THEMES_INITIAL = 30;
 
 async function load() {
   const r = await fetch("data.json");
+  DATA_STAMP = window.StatusStore ? StatusStore.dataStamp(r) : null;
   DATA = await r.json();
   WEIGHTS = DATA.weights;
   ROLE_WEIGHTS = DATA.role_weights;
@@ -118,7 +121,9 @@ async function initStatuses() {
     // Re-merge + refresh the auth bar whenever login state changes
     // (e.g. when the magic-link redirect lands).
     sb.auth.onAuthStateChange(() => { refreshAuthUI(); reloadStatuses(); });
-    StatusEdit.mergeServerStatuses(STATUS_MAP, await StatusStore.loadStatuses(), []);
+    // RAW_TITLES lets the merge mark ratings removed since the last bake as
+    // cleared, so data.json's stale value doesn't come back on reload.
+    StatusEdit.mergeServerStatuses(STATUS_MAP, await StatusStore.loadStatuses(), [], RAW_TITLES);
     DATA.titles = StatusStore.applyStatuses(RAW_TITLES, STATUS_MAP);
   } catch (e) {
     console.warn("status load failed:", e);
@@ -131,7 +136,8 @@ async function reloadStatuses() {
     const server = await StatusStore.loadStatuses();
     // Merge in place — see StatusEdit.mergeServerStatuses. Rebinding STATUS_MAP
     // here orphaned any edit still in flight.
-    StatusEdit.mergeServerStatuses(STATUS_MAP, server, WRITES ? WRITES.state().pendingKeys : []);
+    StatusEdit.mergeServerStatuses(STATUS_MAP, server,
+      WRITES ? WRITES.state().pendingKeys : [], RAW_TITLES);
     DATA.titles = StatusStore.applyStatuses(RAW_TITLES, STATUS_MAP);
     render();
   } catch (_) {}
@@ -197,7 +203,29 @@ function markStatus(tmdbId, kind, status) {
   return StatusEdit.markStatus(statusEditDeps(), tmdbId, kind, status);
 }
 
+// Un-rate a title — same accountable path, deleting the row instead.
+function clearRating(tmdbId, kind) {
+  return StatusEdit.clearStatus({
+    ...statusEditDeps(),
+    pageIsCurrent: () => StatusStore.isDataCurrent(DATA_STAMP),
+  }, tmdbId, kind);
+}
+
+// Offer "Clear rating" only where deleting the row will really un-rate the
+// title (StatusStore.canClear: not a hand-curated seen.yaml title).
+function clearable(t) {
+  const key = StatusStore.statusKey(t.tmdb_id, t.kind);
+  const raw = RAW_TITLES.find(x => x.tmdb_id === t.tmdb_id && x.kind === t.kind);
+  return StatusStore.canClear(raw, STATUS_MAP, key);
+}
+
 function onStatusClick(e) {
+  const clearBtn = e.target.closest(".clear-rating-btn");
+  if (clearBtn) {
+    const wrap = clearBtn.closest(".status-actions");
+    clearRating(Number(wrap.dataset.tmdb), wrap.dataset.kind);
+    return;
+  }
   const btn = e.target.closest(".status-btn");
   if (!btn) return;
   const wrap = btn.closest(".status-actions");
@@ -491,6 +519,9 @@ function renderContinue() {
         `<span class="status-actions-label">Update:</span>` +
         STATUS_CHOICES.map(([s, label]) =>
           `<button class="status-btn status-${s}" data-status="${s}">${label}</button>`).join("") +
+        (window.StatusStore && clearable(t)
+          ? `<button class="clear-rating-btn" title="Remove this rating — the title goes back to unseen">clear rating</button>`
+          : "") +
         `</div></article>`;
     }).join("") +
     `</div>`;

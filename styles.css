@@ -569,3 +569,17 @@ main.confirm-layout { max-width: 900px; }
 .outbox[hidden] { display: none; }
 .outbox-pending { background: #2b3140; color: #c9d1e0; }
 .outbox-error   { background: #4a2328; color: #f2c7cc; }
+
+/* Un-rate control: deliberately quieter than the rate buttons, and set apart
+   from them, so it isn't hit by mistake while rating. */
+.clear-rating-btn {
+  margin-left: 0.5rem;
+  border: 1px dashed #555b6a;
+  background: transparent;
+  color: var(--text-dim, #9aa0a6);
+  border-radius: 999px;
+  padding: 0.2rem 0.7rem;
+  font-size: 0.78rem;
+  cursor: pointer;
+}
+.clear-rating-btn:hover { border-style: solid; border-color: #e0a96b; color: #e8c79a; }

@@ -15,6 +15,32 @@
     return `${tmdbId}|${kind}`;
   }
 
+  // Overlay value for "this title's site rating was removed". A frozen
+  // singleton, compared by identity: no server row can ever equal it.
+  const CLEARED = Object.freeze({ cleared: true });
+
+  /* Can this title's rating be removed from the site — and will removing it
+   * actually un-rate it?
+   *
+   * There has to be a live row to delete (a status-map entry that isn't
+   * already CLEARED). And the nightly bake has to honour the delete:
+   * unsee_removed() only resets titles that are seen in brain.db WITH a
+   * source. A hand-curated seen.yaml title (seen, source NULL in data.json)
+   * keeps its baked status no matter what happens in Supabase, so offering
+   * "Clear" there would promise something the bake never does. A title that
+   * is unseen in data.json, or absent from it, was rated since the last bake:
+   * deleting its row means sync never applies it.
+   *
+   * **Owner re-check pending (2026-11-27):** on-site ratings are sent with no
+   * source, so once baked they look hand-curated (seen, source NULL) and this
+   * hides Clear on them: 46 of 132 live rows today. Tracked in
+   * Kejjeh/tv-and-movies-brain#17. */
+  function canClear(rawTitle, statusMap, key) {
+    if (!statusMap.has(key) || statusMap.get(key) === CLEARED) return false;
+    if (!rawTitle || !rawTitle.seen) return true;
+    return rawTitle.source != null;
+  }
+
   // Merge stored statuses over the title list. A stored status marks the title
   // seen and derives `loved`. Returns a new array; inputs are not mutated.
   //
@@ -23,10 +49,15 @@
   // client-side instead of calibrating the taste profile until the next bake.
   // A plain-string value (the optimistic one-tap edit path) means an explicit
   // on-site rating: hand-curated by design, so source clears to null.
+  //
+  // CLEARED means the site rating was removed. data.json still says seen until
+  // the nightly bake, so the title is shown the way sync_statuses'
+  // unsee_removed() will leave it: an unseen candidate, status 'ok', no source.
   function applyStatuses(titles, statusMap) {
     return titles.map(t => {
       const v = statusMap.get(statusKey(t.tmdb_id, t.kind));
       if (v == null) return t;
+      if (v === CLEARED) return { ...t, seen: false, status: "ok", loved: false, source: null };
       const s = typeof v === "string" ? v : v.status;
       const source = typeof v === "string" ? null : (v.source != null ? v.source : null);
       return { ...t, seen: true, status: s, loved: s === "loved", source };
@@ -159,21 +190,45 @@
     return (data && data.user) || null;
   }
 
+  // ---- data.json freshness (browser only) ------------------------------
+  // The identity of a data.json response: ETag, else Last-Modified. null when
+  // the server sends neither, which makes the freshness check "can't tell".
+  function dataStamp(response) {
+    if (!response || !response.headers) return null;
+    return response.headers.get("ETag") || response.headers.get("Last-Modified") || null;
+  }
+
+  // Is the data.json this page loaded (`stamp`) still the deployed one?
+  // true / false, or null when it can't be told (offline, no header). A HEAD
+  // is never handled by the service worker, and no-store skips the HTTP cache.
+  async function isDataCurrent(stamp) {
+    if (!stamp) return null;
+    try {
+      const r = await fetch("data.json", { method: "HEAD", cache: "no-store" });
+      if (!r.ok) return null;
+      const now = dataStamp(r);
+      return now == null ? null : now === stamp;
+    } catch (_) {
+      return null;
+    }
+  }
+
   // The transport the durable outbox (write-queue.js) drives: one entry per
   // op name, each taking the flat args the queue persists. Keeping the
   // arg-shape mapping here means the outbox never learns Supabase's API.
   function writeTransport() {
     return {
       setStatus: a => setStatus(a.tmdbId, a.kind, a.status, a.source),
+      clearStatus: a => clearStatus(a.tmdbId, a.kind),
       queueAdd: a => queueAdd(a.tmdbId, a.kind, a.name),
       markSkipped: a => markSkipped(a.tmdbId, a.kind),
     };
   }
 
   const API = {
-    statusKey, applyStatuses, statusMapFromRows, writeTransport,
+    statusKey, CLEARED, canClear, applyStatuses, statusMapFromRows, writeTransport,
     init, loadStatuses, setStatus, clearStatus, queueAdd, triggerReconcile,
-    markSkipped, loadSkips,
+    markSkipped, loadSkips, dataStamp, isDataCurrent,
     signIn, signOut, currentUser,
   };
   global.StatusStore = API;

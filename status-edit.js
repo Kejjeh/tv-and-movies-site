@@ -62,32 +62,94 @@
     if (edits.get(key) === entry) edits.delete(key);
   }
 
+  /* The status store, for its CLEARED marker. A classic <script> in the
+   * browser (loaded before this file); a require under node. */
+  function store() {
+    if (global.StatusStore) return global.StatusStore;
+    return typeof require === "function" ? require("./status-store.js") : null;
+  }
+
+  /* What each kind of edit says when it doesn't land. A rating names the
+   * value; a clear has none to name. Kept as data so both edits run the
+   * one rollback path below rather than two copies of it drifting apart. */
+  function ratingWords(status) {
+    const what = `“${status}”`;
+    return {
+      readOnly: e => `${what} wasn't saved — ${e}.`,
+      deferred: `${what} isn't saved yet — it's kept, and goes out the next time you log in to this account.`,
+      stale: e => `Couldn't save ${what} — a newer rating is showing instead. ${e}`,
+      stalled: `${what} isn't saved yet — there's no connection. It's kept here and `
+        + `goes out by itself when you're back online, so there's no need to rate it again.`,
+      refused: e => `Couldn't save ${what} — the rating was undone. ${e}`,
+    };
+  }
+
+  const CLEAR_WORDS = {
+    readOnly: e => `The rating wasn't cleared — ${e}.`,
+    deferred: "Clearing the rating isn't saved yet — it's kept, and goes out the next time you log in to this account.",
+    stale: e => `Couldn't clear the rating — a newer rating is showing instead. ${e}`,
+    stalled: "Clearing the rating isn't saved yet — there's no connection. It's kept here and "
+      + "goes out by itself when you're back online, so there's no need to clear it again.",
+    refused: e => `Couldn't clear the rating — it was put back. ${e}`,
+  };
+
   /* deps:
    *   isLoggedIn()      -> boolean
-   *   statusMap         -> Map(statusKey -> status|{status,source})
+   *   statusMap         -> Map(statusKey -> status|{status,source}|CLEARED)
    *   statusKey(id,kind)-> string
    *   submit(ops)       -> Promise<{ok, error, permanent}>   (the write queue)
    *   repaint()         -> void   (re-merge + re-render)
    *   notify(message, kind) -> void
    */
-  async function markStatus(deps, tmdbId, kind, status) {
+  function markStatus(deps, tmdbId, kind, status) {
+    return edit(deps, deps.statusKey(tmdbId, kind), status,
+      { op: "setStatus", args: { tmdbId, kind, status } }, ratingWords(status));
+  }
+
+  /* Remove a site rating: delete its `statuses` row, and show the title the
+   * way the nightly bake will leave it (see StatusStore.CLEARED). Which titles
+   * may offer this is StatusStore.canClear's call; this only refuses the one
+   * case it can see — there being nothing here to delete. */
+  //
+  // deps.pageIsCurrent (optional) -> Promise<true|false|null>: is the
+  // data.json this page loaded still the deployed one? canClear judges from
+  // that data.json, so a tab left open across a bake can offer Clear on a
+  // rating the bake has since made permanent (seen, source NULL) — and the
+  // delete would be ignored. false refuses; null (couldn't tell — offline,
+  // no header) lets the clear through rather than blocking it on a guess.
+  async function clearStatus(deps, tmdbId, kind) {
+    const CLEARED = store().CLEARED;
+    const key = deps.statusKey(tmdbId, kind);
+    if (deps.isLoggedIn() && (!deps.statusMap.has(key) || deps.statusMap.get(key) === CLEARED)) {
+      return { ok: false, reason: "nothing" };
+    }
+    if (deps.isLoggedIn() && deps.pageIsCurrent) {
+      let current = null;
+      try { current = await deps.pageIsCurrent(); } catch (_) { current = null; }
+      if (current === false) {
+        deps.notify("This page is older than the latest update to your ratings — "
+          + "reload it, then clear the rating.", "error");
+        return { ok: false, reason: "stale-page" };
+      }
+    }
+    return edit(deps, key, CLEARED, { op: "clearStatus", args: { tmdbId, kind } }, CLEAR_WORDS);
+  }
+
+  async function edit(deps, key, value, write, words) {
     if (!deps.isLoggedIn()) {
       deps.notify("Log in (top right) to save your ratings.", "auth");
       return { ok: false, reason: "auth" };
     }
-    const key = deps.statusKey(tmdbId, kind);
     const map = deps.statusMap;
     // `has` before `get` (inside claim): a title with no stored status is not
     // the same as one stored as 'ok', and rolling the wrong one back would
     // invent a rating.
     const { edits, entry, version } = claim(map, key);
 
-    map.set(key, status);
+    map.set(key, value);
     deps.repaint();
 
-    const result = await deps.submit([
-      { op: "setStatus", key, args: { tmdbId, kind, status } },
-    ]);
+    const result = await deps.submit([{ op: write.op, key, args: write.args }]);
     const mine = entry.version === version;   // still the newest edit of this key?
 
     if (result.ok) {
@@ -96,7 +158,7 @@
       // visible value and what the server will hold, so claim neither.
       if (result.superseded) return { ok: true, superseded: true };
       if (mine) release(edits, key, entry);
-      else entry.base = status;    // landed, but a newer edit is still in flight
+      else entry.base = value;     // landed, but a newer edit is still in flight
       return { ok: true };
     }
 
@@ -104,13 +166,8 @@
       // This tab never owned the outbox, so the write was not merely delayed —
       // it was never taken at all. Put the map back and say where the edit can
       // be made, rather than reporting a save that is not queued anywhere.
-      if (mine) {
-        if (entry.base === MISSING) map.delete(key);
-        else map.set(key, entry.base);
-        release(edits, key, entry);
-        deps.repaint();
-      }
-      deps.notify(`“${status}” wasn't saved — ${errText(result.error)}.`, "error");
+      if (mine) restore(deps, map, key, edits, entry);
+      deps.notify(words.readOnly(errText(result.error)), "error");
       return { ok: false, reason: "write", readOnly: true, stale: !mine, error: result.error };
     }
 
@@ -118,43 +175,29 @@
       // Not a refusal: the session ended before this write could be sent, and
       // the outbox is holding it under the account that made it. Take the
       // optimistic value off screen — whoever is signed in now did not make
-      // this rating, and the overlay is about to be rebuilt for them — but say
+      // this edit, and the overlay is about to be rebuilt for them — but say
       // what is actually true. "Undone" here would be a lie that pushes the
-      // user to re-rate a title whose rating is already queued.
-      if (mine) {
-        if (entry.base === MISSING) map.delete(key);
-        else map.set(key, entry.base);
-        release(edits, key, entry);
-        deps.repaint();
-      }
-      deps.notify(
-        `“${status}” isn't saved yet — it's kept, and goes out the next time you log in to this account.`,
-        "error",
-      );
+      // user to redo an edit that is already queued.
+      if (mine) restore(deps, map, key, edits, entry);
+      deps.notify(words.deferred, "error");
       return { ok: false, reason: "write", deferred: true, stale: !mine, error: result.error };
     }
 
     if (!mine) {
-      // A newer rating is on screen and still being written. Undoing to this
+      // A newer edit is on screen and still being written. Undoing to this
       // edit's prior would throw that away, so report the loss and leave it.
-      deps.notify(
-        `Couldn't save “${status}” — a newer rating is showing instead. ${errText(result.error)}`,
-        "error",
-      );
+      deps.notify(words.stale(errText(result.error)), "error");
       return { ok: false, reason: "write", stale: true, error: result.error };
     }
 
-    if (entry.base === MISSING) map.delete(key);
-    else map.set(key, entry.base);
-    release(edits, key, entry);
-    deps.repaint();
+    restore(deps, map, key, edits, entry);
     /* "Undone" is only true when the server refused it.
      *
      * A write that merely ran out of retries — the connection dropped for the
      * few seconds the outbox was willing to wait — is still here: on disk, in
      * the queue, and sent by the outbox itself the moment the browser is back
      * online, at which point it reappears (see `onReplay`). Telling the user
-     * it was undone is how a rating gets made a second time, or given up on,
+     * it was undone is how an edit gets made a second time, or given up on,
      * when nothing was ever lost. It comes off screen either way, because
      * this page does not show a decision the server has not taken yet.
      *
@@ -162,18 +205,19 @@
      * is nothing holding it — the browser would not store it — so it has to
      * be made again, and the tail below says so. */
     if (!result.permanent && !result.lost) {
-      deps.notify(
-        `“${status}” isn't saved yet — there's no connection. It's kept here and `
-        + `goes out by itself when you're back online, so there's no need to rate it again.`,
-        "error",
-      );
+      deps.notify(words.stalled, "error");
       return { ok: false, reason: "write", stalled: true, error: result.error };
     }
-    deps.notify(
-      `Couldn't save “${status}” — the rating was undone. ${errText(result.error)}`,
-      "error",
-    );
+    deps.notify(words.refused(errText(result.error)), "error");
     return { ok: false, reason: "write", error: result.error };
+  }
+
+  // Put the key back to the last value known to be real, and repaint.
+  function restore(deps, map, key, edits, entry) {
+    if (entry.base === MISSING) map.delete(key);
+    else map.set(key, entry.base);
+    release(edits, key, entry);
+    deps.repaint();
   }
 
   function errText(err) {
@@ -195,12 +239,15 @@
   function applyReplay(statusMap, ops, err) {
     if (err || !ops) return false;
     const list = Array.isArray(ops) ? ops : [ops];
-    // The last setStatus is the one that decides the visible value; a group
-    // with none (a bare skip or queue-add) changes no rating on this page.
+    // The last setStatus / clearStatus is the one that decides the visible
+    // value; a group with neither (a bare skip or queue-add) changes no
+    // rating on this page.
     let landed = null;
-    for (const op of list) if (op && op.op === "setStatus" && op.args) landed = op;
+    for (const op of list) {
+      if (op && (op.op === "setStatus" || op.op === "clearStatus") && op.args) landed = op;
+    }
     if (!landed) return false;
-    statusMap.set(landed.key, landed.args.status);
+    statusMap.set(landed.key, landed.op === "clearStatus" ? store().CLEARED : landed.args.status);
     return true;
   }
 
@@ -218,19 +265,39 @@
    * Mutating in place, and holding keys the outbox still owes, fixes both.
    * Pure — no I/O, no DOM.
    */
-  function mergeServerStatuses(statusMap, serverMap, pendingKeys) {
+  function mergeServerStatuses(statusMap, serverMap, pendingKeys, rawTitles) {
     const owed = new Set(pendingKeys || []);
+    const ss = store();
+    const CLEARED = ss && ss.CLEARED;
     for (const key of [...statusMap.keys()]) {
-      if (!serverMap.has(key) && !owed.has(key)) statusMap.delete(key);
+      if (serverMap.has(key) || owed.has(key)) continue;
+      // A cleared title the server has no row for is the server AGREEING —
+      // dropping the marker would let data.json's stale rating back on screen.
+      if (statusMap.get(key) === CLEARED) continue;
+      statusMap.delete(key);
     }
     for (const [key, value] of serverMap) {
       if (owed.has(key) && statusMap.has(key)) continue;   // our write wins until it lands
       statusMap.set(key, value);
     }
+    /* Clears made before this page loaded (or in another tab). data.json
+     * says seen until the nightly bake, and the bake's unsee_removed() resets
+     * every title that is seen WITH a source but has no `statuses` row. Mark
+     * those CLEARED so the page shows now what brain.db will hold then.
+     * Same refusal as the nightly: an empty overlay is indistinguishable from
+     * broken RLS, so it derives nothing. */
+    if (rawTitles && CLEARED && serverMap.size > 0) {
+      for (const t of rawTitles) {
+        if (!t.seen || t.source == null) continue;
+        const key = ss.statusKey(t.tmdb_id, t.kind);
+        if (serverMap.has(key) || owed.has(key)) continue;
+        statusMap.set(key, CLEARED);
+      }
+    }
     return statusMap;
   }
 
-  const API = { markStatus, mergeServerStatuses, applyReplay };
+  const API = { markStatus, clearStatus, mergeServerStatuses, applyReplay };
   global.StatusEdit = API;
   if (typeof module !== "undefined" && module.exports) module.exports = API;
 })(typeof globalThis !== "undefined" ? globalThis : this);

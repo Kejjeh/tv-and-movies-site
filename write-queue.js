@@ -143,7 +143,15 @@
   // pointless: re-tapping "loved" then "liked" should send one status, not two
   // (and must not send them out of order). queueAdd is NOT here — it is the
   // ordering anchor its group's status depends on.
-  const LAST_WRITE_WINS = new Set(["setStatus", "markSkipped"]);
+  //
+  // Each op maps to the ROW it writes; ops that share a slot supersede each
+  // other. setStatus and clearStatus are one slot — both decide the same
+  // `statuses` row, so "loved, then clear" before either is sent is one
+  // delete, never an upsert racing a delete. markSkipped writes `not_seen`, a
+  // different row, so a skip never cancels a rating (or the reverse).
+  const LAST_WRITE_WINS = new Map([
+    ["setStatus", "status"], ["clearStatus", "status"], ["markSkipped", "skip"],
+  ]);
 
   const BUSY_MSG = "this account is already open in another tab — make changes there";
   const NO_LOCK_MSG = "this browser can't safely share unsaved changes between tabs";
@@ -234,7 +242,7 @@
   }
 
   /* opts:
-   *   transport   {setStatus, queueAdd, markSkipped} — async fn(args) per op
+   *   transport   {setStatus, clearStatus, queueAdd, markSkipped} — async fn(args) per op
    *   storage     {get(key), set(key, value)} — defaults to localStorage
    *   locks       a LockManager — defaults to navigator.locks; pass null to
    *               exercise the fail-closed path
@@ -706,11 +714,12 @@
     // Drop older queued writes the new one supersedes. The op currently being
     // sent is exempt — it may already be on the wire.
     function supersede(op) {
-      if (!LAST_WRITE_WINS.has(op.op)) return;
+      const slot = LAST_WRITE_WINS.get(op.op);
+      if (!slot) return;
       const kept = [];
       const dropped = [];
       for (const o of pending) {
-        if (o !== inflight && o.op === op.op && o.key === op.key) dropped.push(o);
+        if (o !== inflight && LAST_WRITE_WINS.get(o.op) === slot && o.key === op.key) dropped.push(o);
         else kept.push(o);
       }
       pending = kept;

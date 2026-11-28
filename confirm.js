@@ -75,6 +75,10 @@
          * title whose rating the server had rejected. */
         onReplay: (ops, err) => {
           if (err || !ops || !ops.length) return;
+          // The outbox is shared per account, so this tab can replay an
+          // un-rate made on another page. A clear is not a confirm decision:
+          // it must not take the title's card out of the deck.
+          if (ops.every(o => o.op === "clearStatus")) return;
           markHandled(ops[0].key);
           showTab(state.activeTab);
         },

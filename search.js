@@ -71,11 +71,16 @@
     return `<span class="s-badge s-${s}">${global.titleCase(s)}</span>`;
   }
 
-  function statusActions(t) {
+  // `clearable` adds the un-rate control — only where StatusStore.canClear
+  // says removing the row will actually un-rate the title.
+  function statusActions(t, clearable) {
     return `<div class="status-actions" data-tmdb="${t.tmdb_id}" data-kind="${global.escapeHtml(t.kind)}">` +
       `<span class="status-actions-label">Rate:</span>` +
       STATUS_CHOICES.map(([s, label]) =>
         `<button class="status-btn status-${s}" data-status="${s}">${label}</button>`).join("") +
+      (clearable
+        ? `<button class="clear-rating-btn" title="Remove this rating — the title goes back to unseen">Clear rating</button>`
+        : "") +
       `</div>`;
   }
 
@@ -89,7 +94,7 @@
       escPart(name.slice(i, i + q.length)) + "</mark>" + escPart(name.slice(i + q.length));
   }
 
-  function renderResults(container, results, query, active) {
+  function renderResults(container, results, query, active, clearable) {
     container.innerHTML = "";
     if (results.length === 0) {
       container.innerHTML = active
@@ -113,7 +118,7 @@
         `<h3>${highlight(t.name, query)}${fmtYear(t.year)}` +
         `<span class="kind">${global.titleCase(t.kind)}</span>${statusBadge(t)}</h3>` +
         `<div class="creds">${people}</div>` +
-        statusActions(t);
+        statusActions(t, !!(clearable && clearable(t)));
       container.appendChild(card);
     }
   }
@@ -232,8 +237,10 @@
       "filter-tone", "filter-theme", "filter-narrative", "filter-year-min", "filter-year-max",
       "filter-rating-min", "filter-rating-max", "filter-people"];
     let titles = [];
+    let dataStamp = null;   // which data.json this page judged canClear from
     try {
       const r = await fetch("data.json");
+      dataStamp = global.StatusStore ? StatusStore.dataStamp(r) : null;
       const data = await r.json();
       titles = data.titles || [];
       populateOptions(titles, data.narratives);
@@ -249,6 +256,7 @@
     // Status editing (Supabase) — RAW_TITLES is the shipped catalogue;
     // `titles` is RAW merged with your stored statuses.
     const RAW_TITLES = titles;
+    const RAW_BY_KEY = new Map(RAW_TITLES.map(t => [`${t.tmdb_id}|${t.kind}`, t]));
     let statusMap = new Map();
     let loggedIn = false;
     let writes = null;      // the durable outbox (web/write-queue.js)
@@ -258,7 +266,12 @@
       const results = searchCatalog(titles, filters);
       const active = filters.query.trim() || FILTER_IDS.some(id => document.getElementById(id).value);
       count.textContent = active ? `${results.length} result${results.length === 1 ? "" : "s"}` : "";
-      renderResults(out, results, filters.query, active);
+      renderResults(out, results, filters.query, active, t => {
+        const key = StatusStore.statusKey(t.tmdb_id, t.kind);
+        // Shown logged-out too, like the rate buttons: the edit core answers
+        // a logged-out tap with "Log in to save".
+        return StatusStore.canClear(RAW_BY_KEY.get(key), statusMap, key);
+      });
     };
 
     // Universe pagination state.
@@ -375,7 +388,9 @@
           },
         });
         sb.auth.onAuthStateChange(() => { refreshAuthUI(); reloadStatuses(); });
-        StatusEdit.mergeServerStatuses(statusMap, await StatusStore.loadStatuses(), []);
+        // RAW_TITLES lets the merge mark ratings removed since the last bake
+        // as cleared, so data.json's stale value doesn't come back on reload.
+        StatusEdit.mergeServerStatuses(statusMap, await StatusStore.loadStatuses(), [], RAW_TITLES);
         titles = StatusStore.applyStatuses(RAW_TITLES, statusMap);
         knownKeys.clear();
         for (const t of titles) knownKeys.add(`${t.tmdb_id}|${t.kind}`);
@@ -388,15 +403,15 @@
         // In place, holding keys the outbox still owes — see app.js's copy.
         StatusEdit.mergeServerStatuses(
           statusMap, await StatusStore.loadStatuses(),
-          writes ? writes.state().pendingKeys : []);
+          writes ? writes.state().pendingKeys : [], RAW_TITLES);
         titles = StatusStore.applyStatuses(RAW_TITLES, statusMap);
         run();
       } catch (_) {}
     }
 
     // Glue only — see app.js's copy and web/status-edit.js.
-    function markStatus(tmdbId, kind, status) {
-      return StatusEdit.markStatus({
+    function statusEditDeps() {
+      return {
         isLoggedIn: () => loggedIn,
         statusMap,
         statusKey: StatusStore.statusKey,
@@ -405,7 +420,20 @@
           : Promise.resolve({ ok: false, permanent: true, error: new Error("not connected") })),
         repaint: () => { titles = StatusStore.applyStatuses(RAW_TITLES, statusMap); run(); },
         notify: msg => alert(msg),
-      }, tmdbId, kind, status);
+      };
+    }
+
+    function markStatus(tmdbId, kind, status) {
+      return StatusEdit.markStatus(statusEditDeps(), tmdbId, kind, status);
+    }
+
+    // Un-rate: deletes the row through the outbox; the title reads as unseen
+    // at once and the nightly bake makes brain.db agree.
+    function clearRating(tmdbId, kind) {
+      return StatusEdit.clearStatus({
+        ...statusEditDeps(),
+        pageIsCurrent: () => StatusStore.isDataCurrent(dataStamp),
+      }, tmdbId, kind);
     }
 
     // "Add to brain" on a universe result. Through the outbox like every other
@@ -429,6 +457,12 @@
     }
 
     out.addEventListener("click", e => {
+      const clearBtn = e.target.closest(".clear-rating-btn");
+      if (clearBtn) {
+        const wrap = clearBtn.closest(".status-actions");
+        clearRating(Number(wrap.dataset.tmdb), wrap.dataset.kind);
+        return;
+      }
       const statusBtn = e.target.closest(".status-btn");
       if (statusBtn) {
         const wrap = statusBtn.closest(".status-actions");
