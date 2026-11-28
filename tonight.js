@@ -428,7 +428,10 @@
       transport: S.writeTransport(),
       onChange: s => global.renderOutbox($("outbox"), s, writes, labelFor),
     });
-    sb.auth.onAuthStateChange(async () => { await refreshAuth(); await reloadAll(); });
+    // Schedule, never await, inside this callback: supabase-js holds its auth
+    // lock while the callback runs, so an auth call awaited here waits on
+    // itself and the page hangs blank for a signed-in owner.
+    sb.auth.onAuthStateChange(() => { setTimeout(() => { refreshAuth().then(reloadAll); }, 0); });
     await refreshAuth();
     await reloadAll();
   }
