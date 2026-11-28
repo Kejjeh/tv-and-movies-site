@@ -31,10 +31,10 @@
    * is unseen in data.json, or absent from it, was rated since the last bake:
    * deleting its row means sync never applies it.
    *
-   * **Owner re-check pending (2026-11-27):** on-site ratings are sent with no
-   * source, so once baked they look hand-curated (seen, source NULL) and this
-   * hides Clear on them: 46 of 132 live rows today. Tracked in
-   * Kejjeh/tv-and-movies-brain#17. */
+   * On-site ratings are sent with source 'manual' (since 2026-11-28, #17
+   * option A), so they stay clearable after the bake. Ratings sent before that
+   * had no source; any not backfilled in Supabase still bake as seen + source
+   * NULL, and this hides Clear on them. Kejjeh/tv-and-movies-brain#17. */
   function canClear(rawTitle, statusMap, key) {
     if (!statusMap.has(key) || statusMap.get(key) === CLEARED) return false;
     if (!rawTitle || !rawTitle.seen) return true;

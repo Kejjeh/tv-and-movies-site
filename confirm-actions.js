@@ -39,7 +39,9 @@
     // Queue first (so ingest adds the row) THEN status (so sync marks it seen).
     const result = await deps.submit([
       { op: "queueAdd", key: k, args: { tmdbId: title.tmdbId, kind: title.kind, name: title.name } },
-      { op: "setStatus", key: k, args: { tmdbId: title.tmdbId, kind: title.kind, status: title.status } },
+      // source 'manual': without one the bake stores source NULL and a later
+      // Clear is never honoured (Kejjeh/tv-and-movies-brain#17, option A).
+      { op: "setStatus", key: k, args: { tmdbId: title.tmdbId, kind: title.kind, status: title.status, source: "manual" } },
     ]);
     if (result.ok) return { ok: true };
     return rollback(deps, k, `Couldn't save “${title.name}”`, result);

@@ -101,9 +101,16 @@
    *   repaint()         -> void   (re-merge + re-render)
    *   notify(message, kind) -> void
    */
+  // An on-site rating is sent with source 'manual' (the same tag the paste
+  // importer uses). Without a source it would bake as seen + source NULL, which
+  // the nightly reads as a hand-curated seen.yaml title and never un-sees — so
+  // a later Clear would be ignored (Kejjeh/tv-and-movies-brain#17, option A).
+  // 'manual' is taste-bearing (brain/rating_map.py), so nothing else changes.
+  const SITE_SOURCE = "manual";
+
   function markStatus(deps, tmdbId, kind, status) {
     return edit(deps, deps.statusKey(tmdbId, kind), status,
-      { op: "setStatus", args: { tmdbId, kind, status } }, ratingWords(status));
+      { op: "setStatus", args: { tmdbId, kind, status, source: SITE_SOURCE } }, ratingWords(status));
   }
 
   /* Remove a site rating: delete its `statuses` row, and show the title the
