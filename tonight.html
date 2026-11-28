@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <title>Tonight &mdash; TV &amp; Movies Brain</title>
+  <link rel="stylesheet" href="styles.css?v=26">
+  <link rel="stylesheet" href="tonight.css?v=26">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#12141c">
+  <link rel="apple-touch-icon" href="icon-192.png">
+</head>
+<body>
+  <header>
+    <div class="header-row">
+      <h1>TV &amp; Movies Brain</h1>
+      <nav>
+        <a href="tonight.html" class="active">Tonight</a>
+        <a href="index.html">Recommendations</a>
+        <a href="graph.html">Graph</a>
+        <a href="insights.html">Insights</a>
+        <a href="discovery.html">Discovery</a>
+        <a href="confirm.html">Confirm</a>
+        <a href="search.html">Search</a>
+      </nav>
+      <div id="auth" class="auth"></div>
+      <div id="outbox" class="outbox" hidden></div>
+    </div>
+    <p class="subtitle">Your shows like live TV: a few in rotation, an episode or two a week each.</p>
+  </header>
+
+  <main class="tonight">
+    <p id="t-status" class="t-status" hidden></p>
+    <section id="t-rate" hidden></section>
+    <section id="t-checkin"></section>
+    <section id="t-lineup" hidden></section>
+    <section id="t-suggest" hidden></section>
+    <section id="t-rotation"></section>
+  </main>
+
+  <script src="vendor/supabase-js-2.110.0.min.js"></script>
+  <script src="supabase-config.js?v=26"></script>
+  <script src="status-store.js?v=26"></script>
+  <script src="ui.js?v=26"></script>
+  <script src="rating-map.js?v=26"></script>
+  <script src="taste-profile.js?v=26"></script>
+  <script src="scorer.js?v=26"></script>
+  <script src="tmdb-config.js?v=26"></script>
+  <script src="trakt-config.js?v=26"></script>
+  <script src="tonight-core.js?v=26"></script>
+  <script src="tonight-sources.js?v=26"></script>
+  <script src="write-queue.js?v=26"></script>
+  <script src="tonight.js?v=26"></script>
+</body>
+</html>

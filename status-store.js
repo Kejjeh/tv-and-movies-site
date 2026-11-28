@@ -74,6 +74,59 @@
     return map;
   }
 
+  // ---- Tonight rows (supabase/tonight.sql) — pure; unit-tested ---------
+  // TonightCore speaks camelCase {tmdbId, season, episode, ...}; the tables
+  // speak snake_case. These are the only translation between the two.
+  const VERDICTS = ["hit", "fine", "meh"];
+  const epKey = (id, s, e) => `${id}|${s}|${e}`;   // === TonightCore.epKey
+
+  function rotationRow(e) {
+    return {
+      tmdb_id: e.tmdbId, name: e.name != null ? e.name : null, pace: e.pace || 2,
+      position: e.position || 0, paused: !!e.paused,
+      from_season: e.fromSeason != null ? e.fromSeason : null,
+      from_episode: e.fromEpisode != null ? e.fromEpisode : null,
+      updated_at: new Date().toISOString(),
+    };
+  }
+
+  function rotationFromRows(rows) {
+    return rows.map(r => ({
+      tmdbId: r.tmdb_id, name: r.name, pace: r.pace, position: r.position, paused: !!r.paused,
+      fromSeason: r.from_season != null ? r.from_season : null,
+      fromEpisode: r.from_episode != null ? r.from_episode : null,
+      addedAt: r.added_at,
+    })).sort((a, b) => (a.position - b.position) || (a.tmdbId - b.tmdbId));
+  }
+
+  function feedbackRow(a) {
+    if (!VERDICTS.includes(a.verdict)) throw new Error(`unknown verdict: ${a.verdict}`);
+    return { tmdb_id: a.tmdbId, season: a.season, episode: a.episode, verdict: a.verdict,
+             want_next: !!a.wantNext, rated_at: new Date().toISOString() };
+  }
+
+  function feedbackFromRows(rows) {
+    const m = new Map();
+    for (const r of rows) m.set(epKey(r.tmdb_id, r.season, r.episode), { verdict: r.verdict, wantNext: !!r.want_next });
+    return m;
+  }
+
+  // checkin null = the owner tapped "skip, just pick". Local hour and weekday
+  // are stored as the phone saw them: they are what phase 2 learns from.
+  function checkinRow({ id, at, checkin, shortOnly, lineup }) {
+    return {
+      id, at: at.toISOString(),
+      energy: checkin ? checkin.energy : null, want: checkin ? checkin.want : null,
+      skipped: !checkin, short_only: !!shortOnly,
+      local_hour: at.getHours(), local_dow: at.getDay(), lineup: lineup || null,
+    };
+  }
+
+  function watchesFromRows(rows) {
+    return rows.map(r => ({ tmdbId: r.tmdb_id, season: r.season, episode: r.episode,
+                            watchedAt: r.watched_at, source: "manual" }));
+  }
+
   // ---- Supabase I/O (browser only) ------------------------------------
   let client = null;
 
@@ -164,6 +217,27 @@
     if (error) throw error;
   }
 
+  // ---- Tonight I/O ------------------------------------------------------
+  // Owner-only tables read back [] when logged out (RLS), never an error.
+  async function loadRotation() { return rotationFromRows(await loadAllRows("tonight_rotation", "*")); }
+  async function loadFeedback() { return feedbackFromRows(await loadAllRows("episode_feedback", "*")); }
+  async function loadManualWatches() { return watchesFromRows(await loadAllRows("manual_watches", "*")); }
+
+  async function upsert(table, row) {
+    const { error } = await client.from(table).upsert(row);
+    if (error) throw error;
+  }
+  const setRotation = a => upsert("tonight_rotation", rotationRow(a));
+  async function removeRotation(a) {
+    const { error } = await client.from("tonight_rotation").delete().match({ tmdb_id: a.tmdbId });
+    if (error) throw error;
+  }
+  const rateEpisode = a => upsert("episode_feedback", feedbackRow(a));
+  // The outbox persists args as JSON, so `at` arrives as a string.
+  const logCheckin = a => upsert("tonight_checkins", checkinRow({ ...a, at: new Date(a.at) }));
+  const markWatched = a => upsert("manual_watches",
+    { tmdb_id: a.tmdbId, season: a.season, episode: a.episode, watched_at: a.watchedAt || new Date().toISOString() });
+
   // Fire the GitHub reconcile workflow via the "reconcile" Edge Function. The
   // user's session is passed automatically; the GitHub token stays server-side.
   async function triggerReconcile() {
@@ -222,6 +296,9 @@
       clearStatus: a => clearStatus(a.tmdbId, a.kind),
       queueAdd: a => queueAdd(a.tmdbId, a.kind, a.name),
       markSkipped: a => markSkipped(a.tmdbId, a.kind),
+      // Tonight (tonight.js). In the shared transport so any page's outbox can
+      // replay one left over from a Tonight session.
+      rateEpisode, setRotation, removeRotation, logCheckin, markWatched,
     };
   }
 
@@ -230,6 +307,11 @@
     init, loadStatuses, setStatus, clearStatus, queueAdd, triggerReconcile,
     markSkipped, loadSkips, dataStamp, isDataCurrent,
     signIn, signOut, currentUser,
+    // Tonight: reads and the pure row mappers. Its writes are deliberately NOT
+    // exported — they exist only inside writeTransport(), so the outbox is the
+    // one way a page can send them.
+    loadRotation, loadFeedback, loadManualWatches,
+    rotationRow, rotationFromRows, feedbackRow, feedbackFromRows, checkinRow, watchesFromRows,
   };
   global.StatusStore = API;
   if (typeof module !== "undefined" && module.exports) {

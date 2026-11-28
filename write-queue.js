@@ -151,6 +151,10 @@
   // different row, so a skip never cancels a rating (or the reverse).
   const LAST_WRITE_WINS = new Map([
     ["setStatus", "status"], ["clearStatus", "status"], ["markSkipped", "skip"],
+    // Tonight: re-tapping an episode's verdict, or re-editing a rotation entry
+    // (including removing it), is one row each. Check-ins and watches are
+    // never superseded: each is its own fact.
+    ["rateEpisode", "feedback"], ["setRotation", "rotation"], ["removeRotation", "rotation"],
   ]);
 
   const BUSY_MSG = "this account is already open in another tab — make changes there";

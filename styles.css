@@ -36,7 +36,7 @@ header {
 
 header h1 { margin: 0; font-size: 1.5rem; font-weight: 600; }
 
-nav { display: flex; gap: 1rem; font-size: 0.9rem; }
+nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; font-size: 0.9rem; }   /* 7 links: wrap on a phone */
 nav a {
   color: var(--text-dim);
   text-decoration: none;
