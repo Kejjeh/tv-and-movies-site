@@ -57,7 +57,10 @@
         matchedW += w * best;
       }
     }
-    const peopleOverlap = totalW > 0 ? Math.max(0, Math.min(1.0, matchedW / totalW)) : 0;
+    // Divided by the loved multiplier so 1.0 = every credit from a loved title
+    // (mirror of brain.scoring.loved_weighted_overlap; same op order for parity).
+    const peopleOverlap = totalW > 0
+      ? Math.max(0, Math.min(1.0, matchedW / totalW / statusMult.loved)) : 0;
 
     // tone / genre / narrative: preference affinity, not set-membership fraction.
     // All three default to [] — a web-ingested title can arrive without
@@ -110,8 +113,16 @@
     for (const p of cand.people) {
       const sources = personToSeen.get(p.id);
       if (!sources || sources.length === 0) continue;
+      // This person's actual share of the score — same arithmetic and order as
+      // brain.scoring._build_reasons: role x strongest multiplier / total / loved.
+      let best = 0;
+      for (const t of sources) {
+        const m = (statusMult[t.status || "ok"] != null) ? statusMult[t.status || "ok"] : 1.0;
+        if (Math.abs(m) > Math.abs(best)) best = m;
+      }
       const contrib = totalPeopleW > 0
-        ? roleWeight(roleWeights, p.role) / totalPeopleW * weights.people_overlap : 0;
+        ? roleWeight(roleWeights, p.role) * best / totalPeopleW / statusMult.loved
+          * weights.people_overlap : 0;
       // Annotate each shared title with the status that drives its pull.
       const names = sources
         .map(t => (t.status && t.status !== "ok") ? `${t.name} (${t.status})` : t.name)

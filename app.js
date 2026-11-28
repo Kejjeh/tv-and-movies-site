@@ -426,7 +426,7 @@ function buildAntiReasons(rec) {
 
   if (b.people_overlap === 0) {
     reasons.push(`(-${WEIGHTS.people_overlap.toFixed(3)}) No shared cast or crew with your seen set`);
-  } else if (b.people_overlap < 0.15) {
+  } else if (b.people_overlap < 0.0375) {   // 0.15 before the cast score was ÷4 (loved multiplier)
     const miss = WEIGHTS.people_overlap * (1 - b.people_overlap);
     reasons.push(`(-${miss.toFixed(3)}) Barely any cast/crew overlap with your seen set`);
   }
