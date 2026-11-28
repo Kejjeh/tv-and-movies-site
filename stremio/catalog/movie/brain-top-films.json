@@ -1,6 +1,393 @@
 {
  "metas": [
   {
+   "id": "tt3498820",
+   "type": "movie",
+   "name": "Captain America: Civil War",
+   "poster": "https://images.metahub.space/poster/medium/tt3498820/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt1408101",
+   "type": "movie",
+   "name": "Star Trek Into Darkness",
+   "poster": "https://images.metahub.space/poster/medium/tt1408101/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt1757678",
+   "type": "movie",
+   "name": "Avatar: Fire and Ash",
+   "poster": "https://images.metahub.space/poster/medium/tt1757678/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "7.2",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt1791528",
+   "type": "movie",
+   "name": "Inherent Vice",
+   "poster": "https://images.metahub.space/poster/medium/tt1791528/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "6.6",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Mystery"
+   ]
+  },
+  {
+   "id": "tt0448134",
+   "type": "movie",
+   "name": "Sunshine",
+   "poster": "https://images.metahub.space/poster/medium/tt0448134/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.2",
+   "genres": [
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt30840798",
+   "type": "movie",
+   "name": "The Phoenician Scheme",
+   "poster": "https://images.metahub.space/poster/medium/tt30840798/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "6.6",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt0796366",
+   "type": "movie",
+   "name": "Star Trek",
+   "poster": "https://images.metahub.space/poster/medium/tt0796366/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt1877832",
+   "type": "movie",
+   "name": "X-Men: Days of Future Past",
+   "poster": "https://images.metahub.space/poster/medium/tt1877832/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt1843866",
+   "type": "movie",
+   "name": "Captain America: The Winter Soldier",
+   "poster": "https://images.metahub.space/poster/medium/tt1843866/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt0116629",
+   "type": "movie",
+   "name": "Independence Day",
+   "poster": "https://images.metahub.space/poster/medium/tt0116629/img",
+   "posterShape": "poster",
+   "releaseInfo": "1996",
+   "imdbRating": "7.0",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt6334354",
+   "type": "movie",
+   "name": "The Suicide Squad",
+   "poster": "https://images.metahub.space/poster/medium/tt6334354/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "7.2",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt1872181",
+   "type": "movie",
+   "name": "The Amazing Spider-Man 2",
+   "poster": "https://images.metahub.space/poster/medium/tt1872181/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "6.6",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt0362270",
+   "type": "movie",
+   "name": "The Life Aquatic with Steve Zissou",
+   "poster": "https://images.metahub.space/poster/medium/tt0362270/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "7.2",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt2660888",
+   "type": "movie",
+   "name": "Star Trek Beyond",
+   "poster": "https://images.metahub.space/poster/medium/tt2660888/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.0",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt2381249",
+   "type": "movie",
+   "name": "Mission: Impossible - Rogue Nation",
+   "poster": "https://images.metahub.space/poster/medium/tt2381249/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.4",
+   "genres": [
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt4912910",
+   "type": "movie",
+   "name": "Mission: Impossible - Fallout",
+   "poster": "https://images.metahub.space/poster/medium/tt4912910/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt3778644",
+   "type": "movie",
+   "name": "Solo: A Star Wars Story",
+   "poster": "https://images.metahub.space/poster/medium/tt3778644/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "6.9",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt2042568",
+   "type": "movie",
+   "name": "Inside Llewyn Davis",
+   "poster": "https://images.metahub.space/poster/medium/tt2042568/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "7.4",
+   "genres": [
+    "Drama",
+    "Music"
+   ]
+  },
+  {
+   "id": "tt1250777",
+   "type": "movie",
+   "name": "Kick-Ass",
+   "poster": "https://images.metahub.space/poster/medium/tt1250777/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action",
+    "Crime"
+   ]
+  },
+  {
+   "id": "tt10872600",
+   "type": "movie",
+   "name": "Spider-Man: No Way Home",
+   "poster": "https://images.metahub.space/poster/medium/tt10872600/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt3501632",
+   "type": "movie",
+   "name": "Thor: Ragnarok",
+   "poster": "https://images.metahub.space/poster/medium/tt3501632/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt1229238",
+   "type": "movie",
+   "name": "Mission: Impossible - Ghost Protocol",
+   "poster": "https://images.metahub.space/poster/medium/tt1229238/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "7.4",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt1981115",
+   "type": "movie",
+   "name": "Thor: The Dark World",
+   "poster": "https://images.metahub.space/poster/medium/tt1981115/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "6.7",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt2015381",
+   "type": "movie",
+   "name": "Guardians of the Galaxy",
+   "poster": "https://images.metahub.space/poster/medium/tt2015381/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt0437086",
+   "type": "movie",
+   "name": "Alita: Battle Angel",
+   "poster": "https://images.metahub.space/poster/medium/tt0437086/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.3",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt28014327",
+   "type": "movie",
+   "name": "Mayday",
+   "poster": "https://images.metahub.space/poster/medium/tt28014327/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "6.8",
+   "genres": [
+    "Action",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt22084616",
+   "type": "movie",
+   "name": "Spider-Man: Brand New Day",
+   "poster": "https://images.metahub.space/poster/medium/tt22084616/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt5950044",
+   "type": "movie",
+   "name": "Superman",
+   "poster": "https://images.metahub.space/poster/medium/tt5950044/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "7.0",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
    "id": "tt5052474",
    "type": "movie",
    "name": "Sicario: Day of the Soldado",
@@ -11,6 +398,230 @@
     "Action",
     "Crime",
     "Thriller"
+   ]
+  },
+  {
+   "id": "tt6791350",
+   "type": "movie",
+   "name": "Guardians of the Galaxy Vol. 3",
+   "poster": "https://images.metahub.space/poster/medium/tt6791350/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt0317919",
+   "type": "movie",
+   "name": "Mission: Impossible III",
+   "poster": "https://images.metahub.space/poster/medium/tt0317919/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "6.9",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt1825683",
+   "type": "movie",
+   "name": "Black Panther",
+   "poster": "https://images.metahub.space/poster/medium/tt1825683/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "7.3",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt2199571",
+   "type": "movie",
+   "name": "Run All Night",
+   "poster": "https://images.metahub.space/poster/medium/tt2199571/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "6.6",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt0399201",
+   "type": "movie",
+   "name": "The Island",
+   "poster": "https://images.metahub.space/poster/medium/tt0399201/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "6.8",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt13521006",
+   "type": "movie",
+   "name": "Beau Is Afraid",
+   "poster": "https://images.metahub.space/poster/medium/tt13521006/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "6.6",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt0452623",
+   "type": "movie",
+   "name": "Gone Baby Gone",
+   "poster": "https://images.metahub.space/poster/medium/tt0452623/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ]
+  },
+  {
+   "id": "tt12263384",
+   "type": "movie",
+   "name": "Extraction 2",
+   "poster": "https://images.metahub.space/poster/medium/tt12263384/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.0",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt3896198",
+   "type": "movie",
+   "name": "Guardians of the Galaxy Vol. 2",
+   "poster": "https://images.metahub.space/poster/medium/tt3896198/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt0363547",
+   "type": "movie",
+   "name": "Dawn of the Dead",
+   "poster": "https://images.metahub.space/poster/medium/tt0363547/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "7.2",
+   "genres": [
+    "Action",
+    "Horror"
+   ]
+  },
+  {
+   "id": "tt2713180",
+   "type": "movie",
+   "name": "Fury",
+   "poster": "https://images.metahub.space/poster/medium/tt2713180/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action",
+    "Drama",
+    "War"
+   ]
+  },
+  {
+   "id": "tt5776858",
+   "type": "movie",
+   "name": "Phantom Thread",
+   "poster": "https://images.metahub.space/poster/medium/tt5776858/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.4",
+   "genres": [
+    "Drama",
+    "Romance"
+   ]
+  },
+  {
+   "id": "tt0963178",
+   "type": "movie",
+   "name": "The International",
+   "poster": "https://images.metahub.space/poster/medium/tt0963178/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "6.5",
+   "genres": [
+    "Action",
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt0119396",
+   "type": "movie",
+   "name": "Jackie Brown",
+   "poster": "https://images.metahub.space/poster/medium/tt0119396/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "7.5",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt0475394",
+   "type": "movie",
+   "name": "Smokin' Aces",
+   "poster": "https://images.metahub.space/poster/medium/tt0475394/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "6.6",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt20969586",
+   "type": "movie",
+   "name": "Thunderbolts*",
+   "poster": "https://images.metahub.space/poster/medium/tt20969586/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "7.1",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
    ]
   },
   {
@@ -27,6 +638,323 @@
    ]
   },
   {
+   "id": "tt0186151",
+   "type": "movie",
+   "name": "Frequency",
+   "poster": "https://images.metahub.space/poster/medium/tt0186151/img",
+   "posterShape": "poster",
+   "releaseInfo": "2000",
+   "imdbRating": "7.4",
+   "genres": [
+    "Crime",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt1637688",
+   "type": "movie",
+   "name": "In Time",
+   "poster": "https://images.metahub.space/poster/medium/tt1637688/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "6.7",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt0438488",
+   "type": "movie",
+   "name": "Terminator Salvation",
+   "poster": "https://images.metahub.space/poster/medium/tt0438488/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "6.5",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt1179933",
+   "type": "movie",
+   "name": "10 Cloverfield Lane",
+   "poster": "https://images.metahub.space/poster/medium/tt1179933/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.2",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt1037705",
+   "type": "movie",
+   "name": "The Book of Eli",
+   "poster": "https://images.metahub.space/poster/medium/tt1037705/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "6.8",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt0473075",
+   "type": "movie",
+   "name": "Prince of Persia: The Sands of Time",
+   "poster": "https://images.metahub.space/poster/medium/tt0473075/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "6.5",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt1019452",
+   "type": "movie",
+   "name": "A Serious Man",
+   "poster": "https://images.metahub.space/poster/medium/tt1019452/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "7.0",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0117060",
+   "type": "movie",
+   "name": "Mission: Impossible",
+   "poster": "https://images.metahub.space/poster/medium/tt0117060/img",
+   "posterShape": "poster",
+   "releaseInfo": "1996",
+   "imdbRating": "7.2",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt29567915",
+   "type": "movie",
+   "name": "Nuremberg",
+   "poster": "https://images.metahub.space/poster/medium/tt29567915/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "7.3",
+   "genres": [
+    "Drama",
+    "History"
+   ]
+  },
+  {
+   "id": "tt27165187",
+   "type": "movie",
+   "name": "The End of Oak Street",
+   "poster": "https://images.metahub.space/poster/medium/tt27165187/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "6.5",
+   "genres": [
+    "Mystery",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt1650554",
+   "type": "movie",
+   "name": "Kick-Ass 2",
+   "poster": "https://images.metahub.space/poster/medium/tt1650554/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "6.5",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Crime"
+   ]
+  },
+  {
+   "id": "tt0899043",
+   "type": "movie",
+   "name": "The Amateur",
+   "poster": "https://images.metahub.space/poster/medium/tt0899043/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "6.5",
+   "genres": [
+    "Action",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt0252480",
+   "type": "movie",
+   "name": "The Grey Zone",
+   "poster": "https://images.metahub.space/poster/medium/tt0252480/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "7.0",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ]
+  },
+  {
+   "id": "tt14257582",
+   "type": "movie",
+   "name": "Wolfs",
+   "poster": "https://images.metahub.space/poster/medium/tt14257582/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "6.5",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ]
+  },
+  {
+   "id": "tt0375912",
+   "type": "movie",
+   "name": "Layer Cake",
+   "poster": "https://images.metahub.space/poster/medium/tt0375912/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "7.2",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt0095705",
+   "type": "movie",
+   "name": "The Naked Gun: From the Files of Police Squad!",
+   "poster": "https://images.metahub.space/poster/medium/tt0095705/img",
+   "posterShape": "poster",
+   "releaseInfo": "1988",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ]
+  },
+  {
+   "id": "tt2404463",
+   "type": "movie",
+   "name": "The Heat",
+   "poster": "https://images.metahub.space/poster/medium/tt2404463/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "6.6",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ]
+  },
+  {
+   "id": "tt0379786",
+   "type": "movie",
+   "name": "Serenity",
+   "poster": "https://images.metahub.space/poster/medium/tt0379786/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt0453467",
+   "type": "movie",
+   "name": "Déjà Vu",
+   "poster": "https://images.metahub.space/poster/medium/tt0453467/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "7.1",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt1136617",
+   "type": "movie",
+   "name": "The Killer",
+   "poster": "https://images.metahub.space/poster/medium/tt1136617/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "6.7",
+   "genres": [
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt10676052",
+   "type": "movie",
+   "name": "The Fantastic 4: First Steps",
+   "poster": "https://images.metahub.space/poster/medium/tt10676052/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "6.8",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt0387808",
+   "type": "movie",
+   "name": "Idiocracy",
+   "poster": "https://images.metahub.space/poster/medium/tt0387808/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "6.5",
+   "genres": [
+    "Comedy",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt0439572",
+   "type": "movie",
+   "name": "The Flash",
+   "poster": "https://images.metahub.space/poster/medium/tt0439572/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "6.6",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
    "id": "tt0088680",
    "type": "movie",
    "name": "After Hours",
@@ -37,6 +965,148 @@
    "genres": [
     "Comedy",
     "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt3631112",
+   "type": "movie",
+   "name": "The Girl on the Train",
+   "poster": "https://images.metahub.space/poster/medium/tt3631112/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "6.5",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt0365907",
+   "type": "movie",
+   "name": "A Walk Among the Tombstones",
+   "poster": "https://images.metahub.space/poster/medium/tt0365907/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "6.5",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt1568338",
+   "type": "movie",
+   "name": "Man on a Ledge",
+   "poster": "https://images.metahub.space/poster/medium/tt1568338/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "6.6",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt7939766",
+   "type": "movie",
+   "name": "I'm Thinking of Ending Things",
+   "poster": "https://images.metahub.space/poster/medium/tt7939766/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "6.5",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt2166834",
+   "type": "movie",
+   "name": "Batman: The Dark Knight Returns, Part 2",
+   "poster": "https://images.metahub.space/poster/medium/tt2166834/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action",
+    "Animation",
+    "Mystery",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt1212450",
+   "type": "movie",
+   "name": "Lawless",
+   "poster": "https://images.metahub.space/poster/medium/tt1212450/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "7.2",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Western"
+   ]
+  },
+  {
+   "id": "tt6499752",
+   "type": "movie",
+   "name": "Upgrade",
+   "poster": "https://images.metahub.space/poster/medium/tt6499752/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt0100935",
+   "type": "movie",
+   "name": "Wild at Heart",
+   "poster": "https://images.metahub.space/poster/medium/tt0100935/img",
+   "posterShape": "poster",
+   "releaseInfo": "1990",
+   "imdbRating": "7.2",
+   "genres": [
+    "Crime",
+    "Romance",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt3986820",
+   "type": "movie",
+   "name": "The Endless",
+   "poster": "https://images.metahub.space/poster/medium/tt3986820/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "6.5",
+   "genres": [
+    "Horror",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt1924429",
+   "type": "movie",
+   "name": "Trance",
+   "poster": "https://images.metahub.space/poster/medium/tt1924429/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "6.9",
+   "genres": [
+    "Crime",
+    "Mystery",
     "Thriller"
    ]
   },
@@ -55,6 +1125,47 @@
    ]
   },
   {
+   "id": "tt0463854",
+   "type": "movie",
+   "name": "28 Weeks Later",
+   "poster": "https://images.metahub.space/poster/medium/tt0463854/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "6.8",
+   "genres": [
+    "Horror",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt3104988",
+   "type": "movie",
+   "name": "Crazy Rich Asians",
+   "poster": "https://images.metahub.space/poster/medium/tt3104988/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "6.9",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ]
+  },
+  {
+   "id": "tt0266915",
+   "type": "movie",
+   "name": "Rush Hour 2",
+   "poster": "https://images.metahub.space/poster/medium/tt0266915/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "6.7",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ]
+  },
+  {
    "id": "tt0408306",
    "type": "movie",
    "name": "Munich",
@@ -67,6 +1178,48 @@
     "Drama",
     "History",
     "Thriller"
+   ]
+  },
+  {
+   "id": "tt10545296",
+   "type": "movie",
+   "name": "The Hunger Games: The Ballad of Songbirds & Snakes",
+   "poster": "https://images.metahub.space/poster/medium/tt10545296/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "6.6",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt1823672",
+   "type": "movie",
+   "name": "Chappie",
+   "poster": "https://images.metahub.space/poster/medium/tt1823672/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "6.8",
+   "genres": [
+    "Action",
+    "Crime",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt0082198",
+   "type": "movie",
+   "name": "Conan the Barbarian",
+   "poster": "https://images.metahub.space/poster/medium/tt0082198/img",
+   "posterShape": "poster",
+   "releaseInfo": "1982",
+   "imdbRating": "6.9",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
    ]
   },
   {
@@ -84,6 +1237,104 @@
    ]
   },
   {
+   "id": "tt1536537",
+   "type": "movie",
+   "name": "What Happened to Monday",
+   "poster": "https://images.metahub.space/poster/medium/tt1536537/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "6.8",
+   "genres": [
+    "Action",
+    "Mystery",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt1104001",
+   "type": "movie",
+   "name": "TRON: Legacy",
+   "poster": "https://images.metahub.space/poster/medium/tt1104001/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "6.8",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt1059786",
+   "type": "movie",
+   "name": "Eagle Eye",
+   "poster": "https://images.metahub.space/poster/medium/tt1059786/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "6.6",
+   "genres": [
+    "Action",
+    "Mystery",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt1272878",
+   "type": "movie",
+   "name": "2 Guns",
+   "poster": "https://images.metahub.space/poster/medium/tt1272878/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "6.7",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ]
+  },
+  {
+   "id": "tt11561116",
+   "type": "movie",
+   "name": "The Whisper Man",
+   "poster": "https://images.metahub.space/poster/medium/tt11561116/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt0259711",
+   "type": "movie",
+   "name": "Vanilla Sky",
+   "poster": "https://images.metahub.space/poster/medium/tt0259711/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "6.9",
+   "genres": [
+    "Mystery",
+    "Romance",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt3420504",
+   "type": "movie",
+   "name": "Finch",
+   "poster": "https://images.metahub.space/poster/medium/tt3420504/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "6.9",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Science Fiction"
+   ]
+  },
+  {
    "id": "tt0090756",
    "type": "movie",
    "name": "Blue Velvet",
@@ -98,168 +1349,47 @@
    ]
   },
   {
-   "id": "tt0118929",
+   "id": "tt0121804",
    "type": "movie",
-   "name": "Dark City",
-   "poster": "https://images.metahub.space/poster/medium/tt0118929/img",
+   "name": "Babylon 5: Thirdspace",
+   "poster": "https://images.metahub.space/poster/medium/tt0121804/img",
    "posterShape": "poster",
    "releaseInfo": "1998",
-   "imdbRating": "7.6",
+   "imdbRating": "6.8",
    "genres": [
-    "Mystery",
+    "Action",
+    "Adventure",
     "Science Fiction"
    ]
   },
   {
-   "id": "tt0116922",
+   "id": "tt0460829",
    "type": "movie",
-   "name": "Lost Highway",
-   "poster": "https://images.metahub.space/poster/medium/tt0116922/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Thriller"
-   ]
-  },
-  {
-   "id": "tt0851578",
-   "type": "movie",
-   "name": "Paprika",
-   "poster": "https://images.metahub.space/poster/medium/tt0851578/img",
+   "name": "Inland Empire",
+   "poster": "https://images.metahub.space/poster/medium/tt0460829/img",
    "posterShape": "poster",
    "releaseInfo": "2006",
-   "imdbRating": "7.7",
-   "genres": [
-    "Animation",
-    "Science Fiction",
-    "Thriller"
-   ]
-  },
-  {
-   "id": "tt0113568",
-   "type": "movie",
-   "name": "Ghost in the Shell",
-   "poster": "https://images.metahub.space/poster/medium/tt0113568/img",
-   "posterShape": "poster",
-   "releaseInfo": "1995",
-   "imdbRating": "7.9",
-   "genres": [
-    "Action",
-    "Animation",
-    "Science Fiction"
-   ]
-  },
-  {
-   "id": "tt0074119",
-   "type": "movie",
-   "name": "All the President's Men",
-   "poster": "https://images.metahub.space/poster/medium/tt0074119/img",
-   "posterShape": "poster",
-   "releaseInfo": "1976",
-   "imdbRating": "7.9",
+   "imdbRating": "6.8",
    "genres": [
     "Drama",
+    "Fantasy",
+    "Horror",
     "Mystery",
     "Thriller"
    ]
   },
   {
-   "id": "tt0125659",
+   "id": "tt1091191",
    "type": "movie",
-   "name": "Open Your Eyes",
-   "poster": "https://images.metahub.space/poster/medium/tt0125659/img",
+   "name": "Lone Survivor",
+   "poster": "https://images.metahub.space/poster/medium/tt1091191/img",
    "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "7.7",
-   "genres": [
-    "Drama",
-    "Science Fiction",
-    "Thriller"
-   ]
-  },
-  {
-   "id": "tt0452039",
-   "type": "movie",
-   "name": "Mind Game",
-   "poster": "https://images.metahub.space/poster/medium/tt0452039/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "7.7",
-   "genres": [
-    "Adventure",
-    "Animation",
-    "Comedy",
-    "Drama",
-    "Fantasy",
-    "Romance"
-   ]
-  },
-  {
-   "id": "tt0156887",
-   "type": "movie",
-   "name": "Perfect Blue",
-   "poster": "https://images.metahub.space/poster/medium/tt0156887/img",
-   "posterShape": "poster",
-   "releaseInfo": "1998",
-   "imdbRating": "8.0",
-   "genres": [
-    "Animation",
-    "Thriller"
-   ]
-  },
-  {
-   "id": "tt2792270",
-   "type": "movie",
-   "name": "TNA Final Resolution 2012",
-   "poster": "https://images.metahub.space/poster/medium/tt2792270/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
+   "releaseInfo": "2013",
+   "imdbRating": "7.5",
    "genres": [
     "Action",
-    "Drama"
-   ]
-  },
-  {
-   "id": "tt0094625",
-   "type": "movie",
-   "name": "Akira",
-   "poster": "https://images.metahub.space/poster/medium/tt0094625/img",
-   "posterShape": "poster",
-   "releaseInfo": "1988",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action",
-    "Animation",
-    "Science Fiction"
-   ]
-  },
-  {
-   "id": "tt0388473",
-   "type": "movie",
-   "name": "Tokyo Godfathers",
-   "poster": "https://images.metahub.space/poster/medium/tt0388473/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "7.8",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Drama"
-   ]
-  },
-  {
-   "id": "tt0071615",
-   "type": "movie",
-   "name": "The Holy Mountain",
-   "poster": "https://images.metahub.space/poster/medium/tt0071615/img",
-   "posterShape": "poster",
-   "releaseInfo": "1973",
-   "imdbRating": "7.7",
-   "genres": [
-    "Drama"
+    "Drama",
+    "War"
    ]
   }
  ]
