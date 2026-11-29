@@ -263,22 +263,6 @@
    "runtime": "Miniseries, 4 episodes"
   },
   {
-   "id": "tt13016388",
-   "type": "series",
-   "name": "3 Body Problem",
-   "poster": "https://images.metahub.space/poster/medium/tt13016388/img",
-   "posterShape": "poster",
-   "releaseInfo": "2024",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares David Benioff (creator) with It's Always Sunny in Philadelphia (loved), Game of Thrones (loved).\nShares D. B. Weiss (creator) with It's Always Sunny in Philadelphia (loved), Game of Thrones (loved).\nStreaming on Netflix.",
-   "runtime": "2 seasons, 14 episodes"
-  },
-  {
    "id": "tt2592094",
    "type": "series",
    "name": "Believe",
@@ -1000,22 +984,6 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
-   "id": "tt0314979",
-   "type": "series",
-   "name": "Battlestar Galactica",
-   "poster": "https://images.metahub.space/poster/medium/tt0314979/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Michael Rymer (director) with FlashForward, The Man in the High Castle (loved), Battlestar Galactica…\nShares Edward James Olmos (actor) with Battlestar Galactica, Blade Runner (loved).\nStreaming on Paramount+.",
-   "runtime": "Miniseries, 2 episodes"
-  },
-  {
    "id": "tt2618986",
    "type": "series",
    "name": "Wayward Pines",
@@ -1141,21 +1109,6 @@
    ],
    "description": "Tone match: antihero.\nNarrative match: corporate-hellscape, failed-fathers, obsession-that-consumes (+2 more).\nStreaming on Prime Video, Hulu.",
    "runtime": "5 seasons, 59 episodes"
-  },
-  {
-   "id": "tt5057054",
-   "type": "series",
-   "name": "Tom Clancy's Jack Ryan",
-   "poster": "https://images.metahub.space/poster/medium/tt5057054/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action & Adventure",
-    "Drama"
-   ],
-   "description": "Shares Graham Roland (creator) with Fringe, Prison Break (loved), Lost (started).\nShares Graham Roland (writer) with Fringe, Prison Break (loved), Lost (started).\nStreaming on Prime Video.",
-   "runtime": "4 seasons, 30 episodes"
   },
   {
    "id": "tt0162065",
@@ -1555,6 +1508,53 @@
    ],
    "description": "Shares Alan Ball (creator) with American Beauty (loved).\nShares Alan Ball (writer) with American Beauty (loved).\nStreaming on Hulu, HBO Max.",
    "runtime": "7 seasons, 80 episodes"
+  },
+  {
+   "id": "tt0185906",
+   "type": "series",
+   "name": "Band of Brothers",
+   "poster": "https://images.metahub.space/poster/medium/tt0185906/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "9.4",
+   "genres": [
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Shares Tom Hanks (writer) with Charlie Wilson's War (loved), Saving Private Ryan (loved), Asteroid City (loved)…\nShares Graham Yost (writer) with The Americans, Slow Horses, Silo (loved).\nStreaming on HBO Max, Philo.",
+   "runtime": "Miniseries, 10 episodes"
+  },
+  {
+   "id": "tt7949218",
+   "type": "series",
+   "name": "See",
+   "poster": "https://images.metahub.space/poster/medium/tt7949218/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: dystopian.\nNarrative match: regular-people-stepping-up, world-as-character.\nStreaming on Apple TV.",
+   "runtime": "3 seasons, 24 episodes"
+  },
+  {
+   "id": "tt8362852",
+   "type": "series",
+   "name": "Swamp Thing",
+   "poster": "https://images.metahub.space/poster/medium/tt8362852/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.3",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Mark Verheiden (creator) with Battlestar Galactica, Heroes (loved).\nShares Mark Verheiden (writer) with Battlestar Galactica, Heroes (loved).",
+   "runtime": "1 season, 10 episodes"
   }
  ]
 }

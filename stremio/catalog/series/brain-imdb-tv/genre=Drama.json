@@ -682,22 +682,6 @@
    "runtime": "7 seasons, 92 episodes"
   },
   {
-   "id": "tt0314979",
-   "type": "series",
-   "name": "Battlestar Galactica",
-   "poster": "https://images.metahub.space/poster/medium/tt0314979/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Michael Rymer (director) with FlashForward, The Man in the High Castle (loved), Battlestar Galactica…\nShares Edward James Olmos (actor) with Battlestar Galactica, Blade Runner (loved).\nStreaming on Paramount+.",
-   "runtime": "Miniseries, 2 episodes"
-  },
-  {
    "id": "tt2306299",
    "type": "series",
    "name": "Vikings",
@@ -963,22 +947,6 @@
    ],
    "description": "Shares Eric Overmyer (creator) with The Man in the High Castle (loved), The Wire (loved), Bosch.\nShares Titus Welliver (writer) with Bosch, The Town (loved).\nStreaming on Prime Video.",
    "runtime": "3 seasons, 30 episodes"
-  },
-  {
-   "id": "tt1474684",
-   "type": "series",
-   "name": "Luther",
-   "poster": "https://images.metahub.space/poster/medium/tt1474684/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Shares Brian Kirk (director) with Game of Thrones (loved), Citadel (liked).\nShares Stefan Schwartz (director) with The Americans, The Boys, House (loved).\nStreaming on Hulu, HBO Max, Philo, AMC+, Britbox, Acorn TV, BritBox, AcornTV, Spectrum On Demand, WETA+.",
-   "runtime": "5 seasons, 20 episodes"
   },
   {
    "id": "tt2937900",
@@ -1557,6 +1525,37 @@
    ],
    "description": "Tone match: paranoid.\nNarrative match: complicity-by-inaction, moral-injury, radicalization-arc (+1 more).\nStreaming on Netflix.",
    "runtime": "5 seasons, 59 episodes"
+  },
+  {
+   "id": "tt0187636",
+   "type": "series",
+   "name": "Farscape",
+   "poster": "https://images.metahub.space/poster/medium/tt0187636/img",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: dystopian.\nNarrative match: found-family, underdog-network.\nStreaming on Prime Video, fuboTV, Peacock, Peacock Premium+, Shout! Factory.",
+   "runtime": "4 seasons, 88 episodes"
+  },
+  {
+   "id": "tt6611916",
+   "type": "series",
+   "name": "Kingdom",
+   "poster": "https://images.metahub.space/poster/medium/tt6611916/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Shares Bae Doona (actor) with Sense8.\nShared genres: Drama, Mystery.\nStreaming on Netflix.",
+   "runtime": "2 seasons, 12 episodes"
   }
  ]
 }

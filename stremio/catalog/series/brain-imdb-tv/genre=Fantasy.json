@@ -1,22 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt0417299",
-   "type": "series",
-   "name": "Avatar: The Last Airbender",
-   "poster": "https://images.metahub.space/poster/medium/tt0417299/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "9.3",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares May Chan (writer) with The Legend of Vox Machina (loved).\nShares Joaquim Dos Santos (director) with Project Hail Mary (loved), Spider-Man: Across the Spider-Verse (loved).\nStreaming on Netflix, Paramount+.",
-   "runtime": "3 seasons, 61 episodes"
-  },
-  {
    "id": "tt1355642",
    "type": "series",
    "name": "Fullmetal Alchemist: Brotherhood",
@@ -266,22 +250,6 @@
    "runtime": "6 seasons, 202 episodes"
   },
   {
-   "id": "tt0314979",
-   "type": "series",
-   "name": "Battlestar Galactica",
-   "poster": "https://images.metahub.space/poster/medium/tt0314979/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Michael Rymer (director) with FlashForward, The Man in the High Castle (loved), Battlestar Galactica…\nShares Edward James Olmos (actor) with Battlestar Galactica, Blade Runner (loved).\nStreaming on Paramount+.",
-   "runtime": "Miniseries, 2 episodes"
-  },
-  {
    "id": "tt7908628",
    "type": "series",
    "name": "What We Do in the Shadows",
@@ -430,22 +398,6 @@
    ],
    "description": "Shares Masanori Miyake (producer) with Solo Leveling (loved).\nShares Ken Takahashi (director) with JUJUTSU KAISEN.\nStreaming on Netflix, Prime Video, Hulu, Crunchyroll.",
    "runtime": "5 seasons, 63 episodes"
-  },
-  {
-   "id": "tt12074628",
-   "type": "series",
-   "name": "Smiling Friends",
-   "poster": "https://images.metahub.space/poster/medium/tt12074628/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "8.5",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Ollie Green (producer) with Rick and Morty.\nShares Kelly Crews (producer) with Rick and Morty, Common Side Effects, President Curtis (started).\nStreaming on HBO Max, Adult Swim.",
-   "runtime": "3 seasons, 27 episodes"
   },
   {
    "id": "tt5994364",
@@ -1629,6 +1581,54 @@
    ],
    "description": "Shares Manny Coto (writer) with The Outer Limits, 24 (loved).\nShares Kristen Reidel (writer) with 12 Monkeys (loved).\nStreaming on Prime Video, Disney+, Hulu, fuboTV, FXNow.",
    "runtime": "13 seasons, 145 episodes"
+  },
+  {
+   "id": "tt1830617",
+   "type": "series",
+   "name": "Grimm",
+   "poster": "https://images.metahub.space/poster/medium/tt1830617/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Naren Shankar (writer) with The Expanse (loved), For All Mankind, The Outer Limits.\nShares Alan DiFiore (writer) with The Expanse (loved).\nStreaming on Prime Video, Peacock, Peacock Premium+.",
+   "runtime": "6 seasons, 122 episodes"
+  },
+  {
+   "id": "tt4122068",
+   "type": "series",
+   "name": "Humans",
+   "poster": "https://images.metahub.space/poster/medium/tt4122068/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: cerebral, dystopian.\nNarrative match: body-as-prison, forbidden-knowledge.\nStreaming on Prime Video, Peacock.",
+   "runtime": "3 seasons, 24 episodes"
+  },
+  {
+   "id": "tt1199099",
+   "type": "series",
+   "name": "Merlin",
+   "poster": "https://images.metahub.space/poster/medium/tt1199099/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Howard Overman (writer) with Future Man (loved).\nShares James Hawes (director) with Slow Horses, Black Mirror, Lanterns (loved).\nStreaming on Prime Video, Britbox.",
+   "runtime": "5 seasons, 65 episodes"
   }
  ]
 }

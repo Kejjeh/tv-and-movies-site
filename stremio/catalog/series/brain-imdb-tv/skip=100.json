@@ -1,69 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt0061287",
-   "type": "series",
-   "name": "The Prisoner",
-   "poster": "https://images.metahub.space/poster/medium/tt0061287/img",
-   "posterShape": "poster",
-   "releaseInfo": "1967",
-   "imdbRating": "8.5",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: cerebral, surreal.\nNarrative match: puzzle-box, simulation, time-as-prison.\nStreaming on Prime Video, fuboTV, Night Flight+, Shout! Factory.",
-   "runtime": "1 season, 17 episodes"
-  },
-  {
-   "id": "tt0088509",
-   "type": "series",
-   "name": "Dragon Ball",
-   "poster": "https://images.metahub.space/poster/medium/tt0088509/img",
-   "posterShape": "poster",
-   "releaseInfo": "1986",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Toshiki Inoue (writer) with Death Note.\nShared genres: Action & Adventure, Animation, Sci-Fi & Fantasy.\nStreaming on Hulu, Crunchyroll.",
-   "runtime": "1 season, 153 episodes"
-  },
-  {
-   "id": "tt2401256",
-   "type": "series",
-   "name": "The Night Of",
-   "poster": "https://images.metahub.space/poster/medium/tt2401256/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Shares Steven Zaillian (creator) with Moneyball (loved), The Irishman, American Gangster (loved)…\nShares Richard Price (creator) with The Wire (loved).\nStreaming on HBO Max, Pure Flix.",
-   "runtime": "Miniseries, 8 episodes"
-  },
-  {
-   "id": "tt2017109",
-   "type": "series",
-   "name": "Banshee",
-   "poster": "https://images.metahub.space/poster/medium/tt2017109/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nNarrative match: failed-fathers, man-against-the-world, masculinity-in-crisis (+5 more).\nStreaming on Spectrum On Demand, HBO Max.",
-   "runtime": "4 seasons, 38 episodes"
-  },
-  {
    "id": "tt0925266",
    "type": "series",
    "name": "Pushing Daisies",
@@ -139,22 +76,6 @@
    ],
    "description": "Shares David Cross (creator) with Eternal Sunshine of the Spotless Mind (loved), President Curtis (started).\nShares David Cross (writer) with Eternal Sunshine of the Spotless Mind (loved), President Curtis (started).\nStreaming on HBO Max.",
    "runtime": "4 seasons, 30 episodes"
-  },
-  {
-   "id": "tt1474684",
-   "type": "series",
-   "name": "Luther",
-   "poster": "https://images.metahub.space/poster/medium/tt1474684/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Shares Brian Kirk (director) with Game of Thrones (loved), Citadel (liked).\nShares Stefan Schwartz (director) with The Americans, The Boys, House (loved).\nStreaming on Hulu, HBO Max, Philo, AMC+, Britbox, Acorn TV, BritBox, AcornTV, Spectrum On Demand, WETA+.",
-   "runtime": "5 seasons, 20 episodes"
   },
   {
    "id": "tt1734135",
@@ -1321,22 +1242,6 @@
    "runtime": "4 seasons, 38 episodes"
   },
   {
-   "id": "tt0934814",
-   "type": "series",
-   "name": "Chuck",
-   "poster": "https://images.metahub.space/poster/medium/tt0934814/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "8.2",
-   "genres": [
-    "Action & Adventure",
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Shares Nicholas Wootton (writer) with Prison Break (loved).\nShares Anne Cofell Saunders (writer) with Battlestar Galactica, The Boys, 24 (loved).",
-   "runtime": "5 seasons, 91 episodes"
-  },
-  {
    "id": "tt0379632",
    "type": "series",
    "name": "Hustle",
@@ -1460,20 +1365,6 @@
    "runtime": "4 seasons, 32 episodes"
   },
   {
-   "id": "tt0212671",
-   "type": "series",
-   "name": "Malcolm in the Middle",
-   "poster": "https://images.metahub.space/poster/medium/tt0212671/img",
-   "posterShape": "poster",
-   "releaseInfo": "2000",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Shares Arlene Sanford (director) with The West Wing (loved).\nShares Bryan Cranston (director) with Breaking Bad, The Studio (loved), Asteroid City (loved), Drive (loved).\nStreaming on Disney+, Hulu.",
-   "runtime": "7 seasons, 151 episodes"
-  },
-  {
    "id": "tt9458304",
    "type": "series",
    "name": "Dororo",
@@ -1569,6 +1460,116 @@
    ],
    "description": "Tone match: animation-dark.\nNarrative match: found-family, perfect-crime-undone, underdog-network.",
    "runtime": "1 season, 13 episodes"
+  },
+  {
+   "id": "tt1561755",
+   "type": "series",
+   "name": "Bob's Burgers",
+   "poster": "https://images.metahub.space/poster/medium/tt1561755/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "8.2",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Shares Anthony Chun (director) with Rick and Morty, Solar Opposites (loved)…\nShares John Rice (director) with Rick and Morty.\nStreaming on Hulu, fuboTV, YouTube TV, FXNow, Adult Swim, FOX One.",
+   "runtime": "16 seasons, 313 episodes"
+  },
+  {
+   "id": "tt14664414",
+   "type": "series",
+   "name": "Young Royals",
+   "poster": "https://images.metahub.space/poster/medium/tt14664414/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.2",
+   "genres": [
+    "Drama",
+    "Soap"
+   ],
+   "description": "Shares Edvin Ryding (actor) with 28 Years Later (loved).\nShared genres: Drama.\nStreaming on Netflix.",
+   "runtime": "3 seasons, 18 episodes"
+  },
+  {
+   "id": "tt0108906",
+   "type": "series",
+   "name": "The Kingdom",
+   "poster": "https://images.metahub.space/poster/medium/tt0108906/img",
+   "posterShape": "poster",
+   "releaseInfo": "1994",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Tone match: surreal.\nNarrative match: dread-without-horror, gaslit-reality, puzzle-box (+3 more).\nStreaming on MUBI.",
+   "runtime": "3 seasons, 13 episodes"
+  },
+  {
+   "id": "tt3358020",
+   "type": "series",
+   "name": "Parasyte -the maxim-",
+   "poster": "https://images.metahub.space/poster/medium/tt3358020/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: animation-dark, dystopian.\nNarrative match: body-as-prison, forbidden-knowledge, nature-reasserts-itself.\nStreaming on HiDive, Hidive.",
+   "runtime": "1 season, 24 episodes"
+  },
+  {
+   "id": "tt0197159",
+   "type": "series",
+   "name": "Home Movies",
+   "poster": "https://images.metahub.space/poster/medium/tt0197159/img",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "imdbRating": "8.2",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Shared genres: Animation, Comedy.\nStreaming on HBO Max, YouTube TV, Adult Swim.",
+   "runtime": "4 seasons, 52 episodes"
+  },
+  {
+   "id": "tt5626028",
+   "type": "series",
+   "name": "My Hero Academia",
+   "poster": "https://images.metahub.space/poster/medium/tt5626028/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Hiroyuki Fujita (producer) with Attack on Titan.\nShares Yosuke Imai (producer) with Attack on Titan.\nStreaming on Netflix, Hulu, Crunchyroll, Rakuten Viki, Tencent Video.",
+   "runtime": "8 seasons, 170 episodes"
+  },
+  {
+   "id": "tt7441658",
+   "type": "series",
+   "name": "Black Clover",
+   "poster": "https://images.metahub.space/poster/medium/tt7441658/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Hironori Tanaka (director) with JUJUTSU KAISEN.\nShares Naoki Matsuura (director) with Attack on Titan.",
+   "runtime": "2 seasons, 196 episodes"
   }
  ]
 }

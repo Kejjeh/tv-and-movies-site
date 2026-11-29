@@ -1,37 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt0448134",
-   "type": "movie",
-   "name": "Sunshine",
-   "poster": "https://images.metahub.space/poster/medium/tt0448134/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "7.2",
-   "genres": [
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Shares Alex Garland (writer) with Devs, Annihilation, Ex Machina, Civil War (loved), Warfare (loved)…\nShares Danny Boyle (director) with 28 Years Later (loved), 28 Days Later (loved).\nStreaming on Prime Video.",
-   "runtime": "108 min"
-  },
-  {
-   "id": "tt30840798",
-   "type": "movie",
-   "name": "The Phoenician Scheme",
-   "poster": "https://images.metahub.space/poster/medium/tt30840798/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "6.6",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Thriller"
-   ],
-   "description": "Shares Wes Anderson (writer) with The Grand Budapest Hotel (loved), The French Dispatch of the Liberty…\nShares Roman Coppola (writer) with The French Dispatch of the Liberty, Kansas Evening Sun (loved), Asteroid City (loved).\nStreaming on Peacock, Peacock Premium+.",
-   "runtime": "102 min"
-  },
-  {
    "id": "tt0090605",
    "type": "movie",
    "name": "Aliens",
@@ -304,22 +273,6 @@
    "runtime": "118 min"
   },
   {
-   "id": "tt0117060",
-   "type": "movie",
-   "name": "Mission: Impossible",
-   "poster": "https://images.metahub.space/poster/medium/tt0117060/img",
-   "posterShape": "poster",
-   "releaseInfo": "1996",
-   "imdbRating": "7.2",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Thriller"
-   ],
-   "description": "Shares David Koepp (writer) with War of the Worlds (loved).\nShares Steven Zaillian (writer) with Moneyball (loved), The Irishman, American Gangster (loved)…\nStreaming on Paramount+.",
-   "runtime": "111 min"
-  },
-  {
    "id": "tt27165187",
    "type": "movie",
    "name": "The End of Oak Street",
@@ -348,21 +301,6 @@
    ],
    "description": "Shares Brad Pitt (producer) with Outer Range, Se7en (loved), Inglourious Basterds (loved)…\nShares David Ayer (director) with End of Watch (loved), Training Day (loved), Suicide Squad (loved).",
    "runtime": "102 min"
-  },
-  {
-   "id": "tt0899043",
-   "type": "movie",
-   "name": "The Amateur",
-   "poster": "https://images.metahub.space/poster/medium/tt0899043/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "6.5",
-   "genres": [
-    "Action",
-    "Thriller"
-   ],
-   "description": "Shares Ken Nolan (writer) with Black Hawk Down (loved).\nShares Joel B. Michaels (producer) with Stargate (loved).\nStreaming on HBO Max.",
-   "runtime": "123 min"
   },
   {
    "id": "tt0375912",
@@ -620,22 +558,6 @@
    ],
    "description": "Tone match: paranoid.\nNarrative match: complicity-by-inaction, conspiracy-destroys-you, moral-injury (+1 more).",
    "runtime": "164 min"
-  },
-  {
-   "id": "tt0102926",
-   "type": "movie",
-   "name": "The Silence of the Lambs",
-   "poster": "https://images.metahub.space/poster/medium/tt0102926/img",
-   "posterShape": "poster",
-   "releaseInfo": "1991",
-   "imdbRating": "8.6",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Shares Jonathan Demme (director) with Adaptation. (loved).\nShares Ron Bozman (producer) with Succession (loved).\nStreaming on fuboTV, MGM+, Philo.",
-   "runtime": "119 min"
   },
   {
    "id": "tt5362988",
@@ -1602,6 +1524,83 @@
    ],
    "description": "Tone match: cerebral, surreal.\nShares Penélope Cruz (actor) with Ferrari (loved), The Invite (liked).\nStreaming on Prime Video, HBO Max, Criterion Channel, Lionsgate+, BFI Player.",
    "runtime": "117 min"
+  },
+  {
+   "id": "tt0106469",
+   "type": "movie",
+   "name": "Bound by Honor",
+   "poster": "https://images.metahub.space/poster/medium/tt0106469/img",
+   "posterShape": "poster",
+   "releaseInfo": "1993",
+   "imdbRating": "7.9",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shares Benjamin Bratt (actor) with Doctor Strange (loved).\nShared genres: Crime, Drama, Thriller.",
+   "runtime": "190 min"
+  },
+  {
+   "id": "tt10208198",
+   "type": "movie",
+   "name": "The Gangster, the Cop, the Devil",
+   "poster": "https://images.metahub.space/poster/medium/tt10208198/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "description": "Shares Don Lee (actor) with Eternals (liked).\nShared genres: Action, Crime, Thriller.\nStreaming on Prime Video, Peacock, Rakuten Viki, Hi-YAH, Peacock Premium+.",
+   "runtime": "110 min"
+  },
+  {
+   "id": "tt0054215",
+   "type": "movie",
+   "name": "Psycho",
+   "poster": "https://images.metahub.space/poster/medium/tt0054215/img",
+   "posterShape": "poster",
+   "releaseInfo": "1960",
+   "imdbRating": "8.5",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Shares Joseph Stefano (writer) with The Outer Limits.\nShared genres: Horror, Mystery, Thriller.\nStreaming on Netflix.",
+   "runtime": "109 min"
+  },
+  {
+   "id": "tt0053125",
+   "type": "movie",
+   "name": "North by Northwest",
+   "poster": "https://images.metahub.space/poster/medium/tt0053125/img",
+   "posterShape": "poster",
+   "releaseInfo": "1959",
+   "genres": [
+    "Adventure",
+    "Thriller"
+   ],
+   "description": "Shared genres: Adventure, Thriller.\nStreaming on YouTube TV.",
+   "runtime": "137 min"
+  },
+  {
+   "id": "tt0089869",
+   "type": "movie",
+   "name": "The Quiet Earth",
+   "poster": "https://images.metahub.space/poster/medium/tt0089869/img",
+   "posterShape": "poster",
+   "releaseInfo": "1985",
+   "imdbRating": "6.7",
+   "genres": [
+    "Drama",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Tone match: dystopian, surreal.\nShares Lee Tamahori (director) with The Sopranos (started), Billions (liked).\nStreaming on Prime Video, JustWatch TV+, MUBI, Midnight Pulp, Cineverse.",
+   "runtime": "91 min"
   }
  ]
 }

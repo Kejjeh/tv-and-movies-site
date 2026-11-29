@@ -295,21 +295,6 @@
    "runtime": "Miniseries, 5 episodes"
   },
   {
-   "id": "tt0121955",
-   "type": "series",
-   "name": "South Park",
-   "poster": "https://images.metahub.space/poster/medium/tt0121955/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "8.7",
-   "genres": [
-    "Animation",
-    "Comedy"
-   ],
-   "description": "Shares Dani Michaeli (writer) with SpongeBob SquarePants (loved).\nShares Kyle McCulloch (writer) with SpongeBob SquarePants (loved).\nStreaming on fuboTV, Paramount+, Philo.",
-   "runtime": "29 seasons, 337 episodes"
-  },
-  {
    "id": "tt0852863",
    "type": "series",
    "name": "Phineas and Ferb",
@@ -943,22 +928,6 @@
    "runtime": "3 seasons, 37 episodes"
   },
   {
-   "id": "tt0417299",
-   "type": "series",
-   "name": "Avatar: The Last Airbender",
-   "poster": "https://images.metahub.space/poster/medium/tt0417299/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "9.3",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares May Chan (writer) with The Legend of Vox Machina (loved).\nShares Joaquim Dos Santos (director) with Project Hail Mary (loved), Spider-Man: Across the Spider-Verse (loved).\nStreaming on Netflix, Paramount+.",
-   "runtime": "3 seasons, 61 episodes"
-  },
-  {
    "id": "tt10233448",
    "type": "series",
    "name": "Vinland Saga",
@@ -1103,23 +1072,6 @@
    ],
    "description": "Shares Mae Catt (writer) with The Legend of Vox Machina (loved).\nShares Jay Oliva (director) with Man of Steel (liked), Ant-Man (liked), Deadpool (loved).\nStreaming on HBO Max.",
    "runtime": "4 seasons, 98 episodes"
-  },
-  {
-   "id": "tt5363918",
-   "type": "series",
-   "name": "Disenchantment",
-   "poster": "https://images.metahub.space/poster/medium/tt5363918/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "7.2",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Bill Oakley (writer) with Portlandia (loved).\nShares Ed Tadem (director) with Pantheon (loved), The Mighty Nein.\nStreaming on Netflix.",
-   "runtime": "3 seasons, 50 episodes"
   },
   {
    "id": "tt1528406",
@@ -1634,6 +1586,55 @@
    ],
    "description": "Shares Masanori Miyake (producer) with Solo Leveling (loved).\nShares Ken Takahashi (director) with JUJUTSU KAISEN.\nStreaming on Netflix, Prime Video, Hulu, Crunchyroll.",
    "runtime": "5 seasons, 63 episodes"
+  },
+  {
+   "id": "tt0366005",
+   "type": "series",
+   "name": "Danny Phantom",
+   "poster": "https://images.metahub.space/poster/medium/tt0366005/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "7.2",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Ron Perlman (actor) with The Capture, Pacific Rim (loved), Drive (loved), Don't Look Up (loved).\nShares Grey DeLisle (actor) with INVINCIBLE, The Legend of Vox Machina (loved), Sausage Party: Foodtopia (liked).\nStreaming on Paramount+.",
+   "runtime": "3 seasons, 49 episodes"
+  },
+  {
+   "id": "tt9529546",
+   "type": "series",
+   "name": "The Rising of the Shield Hero",
+   "poster": "https://images.metahub.space/poster/medium/tt9529546/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Asa Suehira (producer) with Solo Leveling (loved).\nShares Koji Furukawa (director) with Solo Leveling (loved).\nStreaming on Netflix, Hulu, Crunchyroll.",
+   "runtime": "5 seasons, 62 episodes"
+  },
+  {
+   "id": "tt0297494",
+   "type": "series",
+   "name": "Aqua Teen Hunger Force",
+   "poster": "https://images.metahub.space/poster/medium/tt0297494/img",
+   "posterShape": "poster",
+   "releaseInfo": "2000",
+   "imdbRating": "7.7",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Shared genres: Animation, Comedy.\nStreaming on HBO Max, Adult Swim.",
+   "runtime": "12 seasons, 144 episodes"
   }
  ]
 }

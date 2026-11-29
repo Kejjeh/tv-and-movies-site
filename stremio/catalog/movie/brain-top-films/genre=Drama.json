@@ -126,22 +126,6 @@
    "runtime": "113 min"
   },
   {
-   "id": "tt2713180",
-   "type": "movie",
-   "name": "Fury",
-   "poster": "https://images.metahub.space/poster/medium/tt2713180/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "7.6",
-   "genres": [
-    "Action",
-    "Drama",
-    "War"
-   ],
-   "description": "Shares David Ayer (writer) with End of Watch (loved), Training Day (loved), Suicide Squad (loved).\nShares Brad Pitt (producer) with Outer Range, Se7en (loved), Inglourious Basterds (loved)…\nStreaming on Netflix.",
-   "runtime": "135 min"
-  },
-  {
    "id": "tt5776858",
    "type": "movie",
    "name": "Phantom Thread",
@@ -402,21 +386,6 @@
    "runtime": "114 min"
   },
   {
-   "id": "tt0120382",
-   "type": "movie",
-   "name": "The Truman Show",
-   "poster": "https://images.metahub.space/poster/medium/tt0120382/img",
-   "posterShape": "poster",
-   "releaseInfo": "1998",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Shares Andrew Niccol (writer) with Gattaca (loved).\nShares Scott Rudin (producer) with Devs, Annihilation, Ex Machina, There Will Be Blood, No Country for Old Men…",
-   "runtime": "103 min"
-  },
-  {
    "id": "tt7939766",
    "type": "movie",
    "name": "I'm Thinking of Ending Things",
@@ -523,22 +492,6 @@
    ],
    "description": "Shares Stanley Kubrick (writer) with 2001: A Space Odyssey (loved)…\nShares Stanley Kubrick (director) with 2001: A Space Odyssey (loved)…\nStreaming on Criterion Channel.",
    "runtime": "188 min"
-  },
-  {
-   "id": "tt0102926",
-   "type": "movie",
-   "name": "The Silence of the Lambs",
-   "poster": "https://images.metahub.space/poster/medium/tt0102926/img",
-   "posterShape": "poster",
-   "releaseInfo": "1991",
-   "imdbRating": "8.6",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Shares Jonathan Demme (director) with Adaptation. (loved).\nShares Ron Bozman (producer) with Succession (loved).\nStreaming on fuboTV, MGM+, Philo.",
-   "runtime": "119 min"
   },
   {
    "id": "tt0332280",
@@ -940,22 +893,6 @@
    "runtime": "110 min"
   },
   {
-   "id": "tt31973693",
-   "type": "movie",
-   "name": "The Roses",
-   "poster": "https://images.metahub.space/poster/medium/tt31973693/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "6.6",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance"
-   ],
-   "description": "Shares Olivia Colman (producer) with The Night Manager, The Lobster (loved), Peep Show (loved), Fleabag (started).\nShares Benedict Cumberbatch (producer) with Tinker Tailor Soldier Spy (loved), 1917 (loved), Avengers: Endgame (loved)…\nStreaming on HBO Max.",
-   "runtime": "105 min"
-  },
-  {
    "id": "tt0116922",
    "type": "movie",
    "name": "Lost Highway",
@@ -1155,21 +1092,6 @@
    ],
    "description": "Shares David L. Bushell (producer) with Eternal Sunshine of the Spotless Mind (loved).\nShares Robbie Brenner (producer) with Barbie (loved).\nStreaming on Netflix.",
    "runtime": "117 min"
-  },
-  {
-   "id": "tt1182345",
-   "type": "movie",
-   "name": "Moon",
-   "poster": "https://images.metahub.space/poster/medium/tt1182345/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "7.8",
-   "genres": [
-    "Drama",
-    "Science Fiction"
-   ],
-   "description": "Shares Duncan Jones (writer) with Source Code (loved).\nShares Duncan Jones (director) with Source Code (loved).\nStreaming on fuboTV.",
-   "runtime": "97 min"
   },
   {
    "id": "tt4846340",
@@ -1416,21 +1338,6 @@
    "runtime": "109 min"
   },
   {
-   "id": "tt0078788",
-   "type": "movie",
-   "name": "Apocalypse Now",
-   "poster": "https://images.metahub.space/poster/medium/tt0078788/img",
-   "posterShape": "poster",
-   "releaseInfo": "1979",
-   "imdbRating": "8.4",
-   "genres": [
-    "Drama",
-    "War"
-   ],
-   "description": "Shares Harrison Ford (actor) with Shrinking (loved), Blade Runner 2049, Blade Runner (loved), Cowboys & Aliens (loved).\nShares Laurence Fishburne (actor) with The Matrix (loved), The Matrix Reloaded (loved), The Matrix Revolutions (loved)…\nStreaming on Paramount+, Lionsgate+, Howdy.",
-   "runtime": "147 min"
-  },
-  {
    "id": "tt2096673",
    "type": "movie",
    "name": "Inside Out",
@@ -1539,6 +1446,98 @@
    ],
    "description": "Shares Al Pacino (actor) with Heat (loved), The Irishman.\nShares F. Murray Abraham (actor) with Homeland, The Grand Budapest Hotel (loved), Moon Knight (loved).\nStreaming on Netflix.",
    "runtime": "170 min"
+  },
+  {
+   "id": "tt8385474",
+   "type": "movie",
+   "name": "A Dog's Journey",
+   "poster": "https://images.metahub.space/poster/medium/tt8385474/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.5",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Family"
+   ],
+   "description": "Shares Gavin Polone (producer) with Zombieland (loved).\nShares Dennis Quaid (actor) with Movie 43 (loved).",
+   "runtime": "109 min"
+  },
+  {
+   "id": "tt1255953",
+   "type": "movie",
+   "name": "Incendies",
+   "poster": "https://images.metahub.space/poster/medium/tt1255953/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "War"
+   ],
+   "description": "Shares Denis Villeneuve (writer) with Arrival, Blade Runner 2049, Sicario (loved), Dune (loved)…\nShares Denis Villeneuve (director) with Arrival, Blade Runner 2049, Sicario (loved), Dune (loved)…",
+   "runtime": "131 min"
+  },
+  {
+   "id": "tt0077416",
+   "type": "movie",
+   "name": "The Deer Hunter",
+   "poster": "https://images.metahub.space/poster/medium/tt0077416/img",
+   "posterShape": "poster",
+   "releaseInfo": "1978",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Shares Michael Deeley (producer) with Blade Runner (loved).\nShares Robert De Niro (actor) with GoodFellas (loved), Casino (loved), Heat (loved), The Irishman, Joker (loved).\nStreaming on Netflix.",
+   "runtime": "183 min"
+  },
+  {
+   "id": "tt1217070",
+   "type": "movie",
+   "name": "Triage",
+   "poster": "https://images.metahub.space/poster/medium/tt1217070/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "6.5",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Shares Colin Farrell (producer) with True Detective (loved), Minority Report (loved), The Lobster (loved)…\nShares Kelly Reilly (actor) with Sherlock Holmes (loved), Sherlock Holmes: A Game of Shadows (loved), Flight (loved).",
+   "runtime": "99 min"
+  },
+  {
+   "id": "tt0405094",
+   "type": "movie",
+   "name": "The Lives of Others",
+   "poster": "https://images.metahub.space/poster/medium/tt0405094/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shares Max Wiedemann (producer) with Dark (loved).\nShares Quirin Berg (producer) with Dark (loved).",
+   "runtime": "137 min"
+  },
+  {
+   "id": "tt1675434",
+   "type": "movie",
+   "name": "The Intouchables",
+   "poster": "https://images.metahub.space/poster/medium/tt1675434/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Nicolas Duval Adassovsky (producer) with The Death of Stalin (loved).\nShares Laurent Zeitoun (producer) with The Death of Stalin (loved).\nStreaming on Lionsgate+.",
+   "runtime": "113 min"
   }
  ]
 }

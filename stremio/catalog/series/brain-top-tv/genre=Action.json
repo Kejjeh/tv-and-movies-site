@@ -447,22 +447,6 @@
    "runtime": "2 seasons, 8 episodes"
   },
   {
-   "id": "tt0314979",
-   "type": "series",
-   "name": "Battlestar Galactica",
-   "poster": "https://images.metahub.space/poster/medium/tt0314979/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Michael Rymer (director) with FlashForward, The Man in the High Castle (loved), Battlestar Galactica…\nShares Edward James Olmos (actor) with Battlestar Galactica, Blade Runner (loved).\nStreaming on Paramount+.",
-   "runtime": "Miniseries, 2 episodes"
-  },
-  {
    "id": "tt13622776",
    "type": "series",
    "name": "Ahsoka",
@@ -494,21 +478,6 @@
    ],
    "description": "Shares Joe Pokaski (creator) with Monarch: Legacy of Monsters, Heroes (loved).\nShares Joe Pokaski (writer) with Monarch: Legacy of Monsters, Heroes (loved).",
    "runtime": "2 seasons, 20 episodes"
-  },
-  {
-   "id": "tt5057054",
-   "type": "series",
-   "name": "Tom Clancy's Jack Ryan",
-   "poster": "https://images.metahub.space/poster/medium/tt5057054/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action & Adventure",
-    "Drama"
-   ],
-   "description": "Shares Graham Roland (creator) with Fringe, Prison Break (loved), Lost (started).\nShares Graham Roland (writer) with Fringe, Prison Break (loved), Lost (started).\nStreaming on Prime Video.",
-   "runtime": "4 seasons, 30 episodes"
   },
   {
    "id": "tt0488352",
@@ -797,22 +766,6 @@
    "runtime": "2 seasons, 40 episodes"
   },
   {
-   "id": "tt6111130",
-   "type": "series",
-   "name": "S.W.A.T.",
-   "poster": "https://images.metahub.space/poster/medium/tt6111130/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "7.2",
-   "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Shares Shawn Ryan (creator) with The Night Agent (loved).\nShares Shawn Ryan (writer) with The Night Agent (loved).\nStreaming on Netflix, Prime Video, fuboTV, Philo, YouTube TV, Starz.",
-   "runtime": "8 seasons, 163 episodes"
-  },
-  {
    "id": "tt18923754",
    "type": "series",
    "name": "Daredevil: Born Again",
@@ -1051,22 +1004,6 @@
    ],
    "description": "Shares Sam Raimi (creator) with Doctor Strange in the Multiverse of Madness (loved).\nShares Tom Spezialy (creator) with The Leftovers (loved), Watchmen.\nStreaming on Philo, Starz, Spectrum On Demand, MovieSphere+.",
    "runtime": "3 seasons, 30 episodes"
-  },
-  {
-   "id": "tt0934814",
-   "type": "series",
-   "name": "Chuck",
-   "poster": "https://images.metahub.space/poster/medium/tt0934814/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "8.2",
-   "genres": [
-    "Action & Adventure",
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Shares Nicholas Wootton (writer) with Prison Break (loved).\nShares Anne Cofell Saunders (writer) with Battlestar Galactica, The Boys, 24 (loved).",
-   "runtime": "5 seasons, 91 episodes"
   },
   {
    "id": "tt9900092",
@@ -1600,6 +1537,72 @@
    ],
    "description": "Shares Howard Overman (writer) with Future Man (loved).\nShares James Hawes (director) with Slow Horses, Black Mirror, Lanterns (loved).\nStreaming on Prime Video, Britbox.",
    "runtime": "5 seasons, 65 episodes"
+  },
+  {
+   "id": "tt0844653",
+   "type": "series",
+   "name": "Legend of the Seeker",
+   "poster": "https://images.metahub.space/poster/medium/tt0844653/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Sam Raimi (creator) with Doctor Strange in the Multiverse of Madness (loved).\nShares Michael Sussman (writer) with 12 Monkeys (loved).\nStreaming on Prime Video.",
+   "runtime": "2 seasons, 44 episodes"
+  },
+  {
+   "id": "tt1695360",
+   "type": "series",
+   "name": "The Legend of Korra",
+   "poster": "https://images.metahub.space/poster/medium/tt1695360/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Joaquim Dos Santos (director) with Project Hail Mary (loved), Spider-Man: Across the Spider-Verse (loved).\nShares Joaquim Dos Santos (producer) with Project Hail Mary (loved), Spider-Man: Across the Spider-Verse (loved).\nStreaming on Paramount+.",
+   "runtime": "4 seasons, 52 episodes"
+  },
+  {
+   "id": "tt6473344",
+   "type": "series",
+   "name": "SEAL Team",
+   "poster": "https://images.metahub.space/poster/medium/tt6473344/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Shares Duppy Demetrius (writer) with 24 (loved).\nShares John Dahl (director) with Battlestar Galactica, For All Mankind, The Americans, Homeland, Breaking Bad…\nStreaming on Netflix, Paramount+, Wonder Project.",
+   "runtime": "7 seasons, 112 episodes"
+  },
+  {
+   "id": "tt2758770",
+   "type": "series",
+   "name": "Star vs. the Forces of Evil",
+   "poster": "https://images.metahub.space/poster/medium/tt2758770/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Zeus Cervas (writer) with SpongeBob SquarePants (loved).\nShares Todd Casey (writer) with The Legend of Vox Machina (loved).\nStreaming on Disney+.",
+   "runtime": "4 seasons, 140 episodes"
   }
  ]
 }

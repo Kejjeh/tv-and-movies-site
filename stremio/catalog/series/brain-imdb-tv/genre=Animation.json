@@ -1,22 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt0417299",
-   "type": "series",
-   "name": "Avatar: The Last Airbender",
-   "poster": "https://images.metahub.space/poster/medium/tt0417299/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "9.3",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares May Chan (writer) with The Legend of Vox Machina (loved).\nShares Joaquim Dos Santos (director) with Project Hail Mary (loved), Spider-Man: Across the Spider-Verse (loved).\nStreaming on Netflix, Paramount+.",
-   "runtime": "3 seasons, 61 episodes"
-  },
-  {
    "id": "tt1355642",
    "type": "series",
    "name": "Fullmetal Alchemist: Brotherhood",
@@ -199,21 +183,6 @@
    ],
    "description": "Tone match: animation-dark.\nNarrative match: moral-injury, obsession-that-consumes, world-as-character.\nStreaming on Netflix.",
    "runtime": "2 seasons, 14 episodes"
-  },
-  {
-   "id": "tt0121955",
-   "type": "series",
-   "name": "South Park",
-   "poster": "https://images.metahub.space/poster/medium/tt0121955/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "8.7",
-   "genres": [
-    "Animation",
-    "Comedy"
-   ],
-   "description": "Shares Dani Michaeli (writer) with SpongeBob SquarePants (loved).\nShares Kyle McCulloch (writer) with SpongeBob SquarePants (loved).\nStreaming on fuboTV, Paramount+, Philo.",
-   "runtime": "29 seasons, 337 episodes"
   },
   {
    "id": "tt1305826",
@@ -526,22 +495,6 @@
    ],
    "description": "Shares Masanori Miyake (producer) with Solo Leveling (loved).\nShares Ken Takahashi (director) with JUJUTSU KAISEN.\nStreaming on Netflix, Prime Video, Hulu, Crunchyroll.",
    "runtime": "5 seasons, 63 episodes"
-  },
-  {
-   "id": "tt12074628",
-   "type": "series",
-   "name": "Smiling Friends",
-   "poster": "https://images.metahub.space/poster/medium/tt12074628/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "8.5",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Ollie Green (producer) with Rick and Morty.\nShares Kelly Crews (producer) with Rick and Morty, Common Side Effects, President Curtis (started).\nStreaming on HBO Max, Adult Swim.",
-   "runtime": "3 seasons, 27 episodes"
   },
   {
    "id": "tt0421357",
@@ -1642,6 +1595,53 @@
    ],
    "description": "Shares Manabu Tamura (producer) with Death Note.\nShares Keisuke Onishi (director) with Attack on Titan.",
    "runtime": "1 season, 13 episodes"
+  },
+  {
+   "id": "tt5370118",
+   "type": "series",
+   "name": "KONOSUBA - God's blessing on this wonderful world!",
+   "poster": "https://images.metahub.space/poster/medium/tt5370118/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shared genres: Action & Adventure, Animation, Comedy, Sci-Fi & Fantasy.\nStreaming on Crunchyroll.",
+   "runtime": "4 seasons, 31 episodes"
+  },
+  {
+   "id": "tt10231312",
+   "type": "series",
+   "name": "Inside Job",
+   "poster": "https://images.metahub.space/poster/medium/tt10231312/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "7.7",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Shares Alex Hirsch (writer) with Spider-Man: Into the Spider-Verse (loved).\nShares Alex Hirsch (producer) with Spider-Man: Into the Spider-Verse (loved).\nStreaming on Netflix.",
+   "runtime": "1 season, 18 episodes"
+  },
+  {
+   "id": "tt0437745",
+   "type": "series",
+   "name": "Robot Chicken",
+   "poster": "https://images.metahub.space/poster/medium/tt0437745/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "7.7",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Shares Geoff Johns (writer) with Black Adam, Suicide Squad (loved).\nShares Zeb Wells (writer) with Deadpool & Wolverine (loved).\nStreaming on HBO Max, Adult Swim.",
+   "runtime": "11 seasons, 218 episodes"
   }
  ]
 }

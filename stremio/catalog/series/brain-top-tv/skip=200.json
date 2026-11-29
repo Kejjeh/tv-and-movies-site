@@ -1,114 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt2071645",
-   "type": "series",
-   "name": "The Following",
-   "poster": "https://images.metahub.space/poster/medium/tt2071645/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "7.4",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Shares Adam Armus (writer) with Heroes (loved).\nShares Nora Kay Foster (writer) with Heroes (loved).\nStreaming on Netflix, Prime Video, Howdy.",
-   "runtime": "3 seasons, 45 episodes"
-  },
-  {
-   "id": "tt4635282",
-   "type": "series",
-   "name": "The OA",
-   "poster": "https://images.metahub.space/poster/medium/tt4635282/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "7.8",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: cerebral, surreal.\nNarrative match: ego-dissolution, gaslit-reality, only-sane-person (+3 more).\nStreaming on Netflix.",
-   "runtime": "2 seasons, 16 episodes"
-  },
-  {
-   "id": "tt9184820",
-   "type": "series",
-   "name": "Star Trek: Lower Decks",
-   "poster": "https://images.metahub.space/poster/medium/tt9184820/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "7.8",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Mike McMahan (creator) with Rick and Morty, Solar Opposites (loved).\nShares Grace Parra Janney (writer) with Solar Opposites (loved).\nStreaming on Paramount+.",
-   "runtime": "5 seasons, 50 episodes"
-  },
-  {
-   "id": "tt1219024",
-   "type": "series",
-   "name": "Castle",
-   "poster": "https://images.metahub.space/poster/medium/tt1219024/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Shares Helen Shaver (director) with Westworld (loved), Travelers, The Outer Limits, Person of Interest (loved).\nShares Thomas J. Wright (director) with The Wire (loved).\nStreaming on Prime Video, Hulu, Philo.",
-   "runtime": "8 seasons, 173 episodes"
-  },
-  {
-   "id": "tt11691774",
-   "type": "series",
-   "name": "Only Murders in the Building",
-   "poster": "https://images.metahub.space/poster/medium/tt11691774/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.0",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Mystery"
-   ],
-   "description": "Shares J. J. Philbin (writer) with Heroes (loved).\nShares Ben Smith (writer) with Barry (loved).\nStreaming on Disney+, Hulu.",
-   "runtime": "6 seasons, 60 episodes"
-  },
-  {
-   "id": "tt0934814",
-   "type": "series",
-   "name": "Chuck",
-   "poster": "https://images.metahub.space/poster/medium/tt0934814/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "8.2",
-   "genres": [
-    "Action & Adventure",
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Shares Nicholas Wootton (writer) with Prison Break (loved).\nShares Anne Cofell Saunders (writer) with Battlestar Galactica, The Boys, 24 (loved).",
-   "runtime": "5 seasons, 91 episodes"
-  },
-  {
-   "id": "tt3655448",
-   "type": "series",
-   "name": "The Young Pope",
-   "poster": "https://images.metahub.space/poster/medium/tt3655448/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Tone match: surreal.\nNarrative match: civilization-is-a-story, empires-decline, power-demands-cruelty.\nStreaming on HBO Max.",
-   "runtime": "Miniseries, 10 episodes"
-  },
-  {
    "id": "tt9900092",
    "type": "series",
    "name": "Motherland: Fort Salem",
@@ -765,6 +657,110 @@
    ],
    "description": "Shares Dominic West (actor) with The Wire (loved).\nShares Pip Torrens (actor) with Preacher (loved).\nStreaming on HBO Max.",
    "runtime": "2 seasons, 8 episodes"
+  },
+  {
+   "id": "tt0203259",
+   "type": "series",
+   "name": "Law & Order: Special Victims Unit",
+   "poster": "https://images.metahub.space/poster/medium/tt0203259/img",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Shares Chris Brancato (writer) with Narcos, Narcos: Mexico, The Outer Limits, Hannibal (loved).\nShares Patrick Harbinson (writer) with Homeland, Person of Interest (loved), 24 (loved).\nStreaming on Hulu, fuboTV, Peacock, YouTube TV, NBC, USA Network, Peacock Premium+.",
+   "runtime": "28 seasons, 602 episodes"
+  },
+  {
+   "id": "tt0081871",
+   "type": "series",
+   "name": "The Greatest American Hero",
+   "poster": "https://images.metahub.space/poster/medium/tt0081871/img",
+   "posterShape": "poster",
+   "releaseInfo": "1981",
+   "imdbRating": "7.3",
+   "genres": [
+    "Action & Adventure",
+    "Comedy",
+    "Crime"
+   ],
+   "description": "Shares Stephen J. Cannell (creator) with 21 Jump Street (loved), 22 Jump Street (loved).\nShares Stephen J. Cannell (writer) with 21 Jump Street (loved), 22 Jump Street (loved).\nStreaming on Prime Video, fuboTV, Peacock, Peacock Premium+, Shout! Factory.",
+   "runtime": "3 seasons, 43 episodes"
+  },
+  {
+   "id": "tt2788780",
+   "type": "series",
+   "name": "Undateable",
+   "poster": "https://images.metahub.space/poster/medium/tt2788780/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "7.3",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Shares Adam Sztykiel (creator) with Bad Monkey (loved), Black Adam.\nShared genres: Comedy.\nStreaming on Howdy.",
+   "runtime": "3 seasons, 34 episodes"
+  },
+  {
+   "id": "tt2805096",
+   "type": "series",
+   "name": "Chicago P.D.",
+   "poster": "https://images.metahub.space/poster/medium/tt2805096/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Matt Olmstead (creator) with Prison Break (loved).\nShares David Hoselton (writer) with House (loved).\nStreaming on Prime Video, fuboTV, Peacock, YouTube TV, NBC, USA Network, Peacock Premium+.",
+   "runtime": "14 seasons, 274 episodes"
+  },
+  {
+   "id": "tt5464086",
+   "type": "series",
+   "name": "Midnight, Texas",
+   "poster": "https://images.metahub.space/poster/medium/tt5464086/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.3",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Nick Gomez (director) with FlashForward, The Expanse (loved), The Sopranos (started), House (loved).\nShares Greg Beeman (director) with Heroes (loved).\nStreaming on Philo, AMC+, Spectrum On Demand.",
+   "runtime": "2 seasons, 19 episodes"
+  },
+  {
+   "id": "tt0413573",
+   "type": "series",
+   "name": "Grey's Anatomy",
+   "poster": "https://images.metahub.space/poster/medium/tt0413573/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Shares Alex Manugian (writer) with Coherence (loved).\nShares Debora Cahn (writer) with The Diplomat, Homeland, The West Wing (loved).\nStreaming on Netflix, Hulu, fuboTV, YouTube TV.",
+   "runtime": "23 seasons, 467 episodes"
+  },
+  {
+   "id": "tt11337908",
+   "type": "series",
+   "name": "Maid",
+   "poster": "https://images.metahub.space/poster/medium/tt11337908/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Shares Helen Shaver (director) with Westworld (loved), Travelers, The Outer Limits, Person of Interest (loved).\nShares John Wells (director) with The West Wing (loved).\nStreaming on Netflix.",
+   "runtime": "Miniseries, 10 episodes"
   }
  ]
 }

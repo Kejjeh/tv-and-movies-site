@@ -30,22 +30,6 @@
    "runtime": "Miniseries, 11 episodes"
   },
   {
-   "id": "tt0417299",
-   "type": "series",
-   "name": "Avatar: The Last Airbender",
-   "poster": "https://images.metahub.space/poster/medium/tt0417299/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "9.3",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares May Chan (writer) with The Legend of Vox Machina (loved).\nShares Joaquim Dos Santos (director) with Project Hail Mary (loved), Spider-Man: Across the Spider-Verse (loved).\nStreaming on Netflix, Paramount+.",
-   "runtime": "3 seasons, 61 episodes"
-  },
-  {
    "id": "tt2395695",
    "type": "series",
    "name": "Cosmos",
@@ -519,21 +503,6 @@
    ],
    "description": "Shares Kevin Falls (writer) with The West Wing (loved).\nShares Joe Lawson (writer) with BoJack Horseman (loved).\nStreaming on Hulu, fuboTV, Paramount+, YouTube TV, NBC.",
    "runtime": "6 seasons, 105 episodes"
-  },
-  {
-   "id": "tt0121955",
-   "type": "series",
-   "name": "South Park",
-   "poster": "https://images.metahub.space/poster/medium/tt0121955/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "8.7",
-   "genres": [
-    "Animation",
-    "Comedy"
-   ],
-   "description": "Shares Dani Michaeli (writer) with SpongeBob SquarePants (loved).\nShares Kyle McCulloch (writer) with SpongeBob SquarePants (loved).\nStreaming on fuboTV, Paramount+, Philo.",
-   "runtime": "29 seasons, 337 episodes"
   },
   {
    "id": "tt2303687",
@@ -1140,22 +1109,6 @@
    "runtime": "7 seasons, 92 episodes"
   },
   {
-   "id": "tt0314979",
-   "type": "series",
-   "name": "Battlestar Galactica",
-   "poster": "https://images.metahub.space/poster/medium/tt0314979/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Michael Rymer (director) with FlashForward, The Man in the High Castle (loved), Battlestar Galactica…\nShares Edward James Olmos (actor) with Battlestar Galactica, Blade Runner (loved).\nStreaming on Paramount+.",
-   "runtime": "Miniseries, 2 episodes"
-  },
-  {
    "id": "tt1439629",
    "type": "series",
    "name": "Community",
@@ -1481,22 +1434,6 @@
    "runtime": "5 seasons, 63 episodes"
   },
   {
-   "id": "tt12074628",
-   "type": "series",
-   "name": "Smiling Friends",
-   "poster": "https://images.metahub.space/poster/medium/tt12074628/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "8.5",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Ollie Green (producer) with Rick and Morty.\nShares Kelly Crews (producer) with Rick and Morty, Common Side Effects, President Curtis (started).\nStreaming on HBO Max, Adult Swim.",
-   "runtime": "3 seasons, 27 episodes"
-  },
-  {
    "id": "tt20869502",
    "type": "series",
    "name": "Extraordinary Attorney Woo",
@@ -1541,6 +1478,69 @@
    ],
    "description": "Shares Toshiki Inoue (writer) with Death Note.\nShares Seiji Mizushima (director) with Neon Genesis Evangelion.",
    "runtime": "1 season, 51 episodes"
+  },
+  {
+   "id": "tt0061287",
+   "type": "series",
+   "name": "The Prisoner",
+   "poster": "https://images.metahub.space/poster/medium/tt0061287/img",
+   "posterShape": "poster",
+   "releaseInfo": "1967",
+   "imdbRating": "8.5",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: cerebral, surreal.\nNarrative match: puzzle-box, simulation, time-as-prison.\nStreaming on Prime Video, fuboTV, Night Flight+, Shout! Factory.",
+   "runtime": "1 season, 17 episodes"
+  },
+  {
+   "id": "tt0088509",
+   "type": "series",
+   "name": "Dragon Ball",
+   "poster": "https://images.metahub.space/poster/medium/tt0088509/img",
+   "posterShape": "poster",
+   "releaseInfo": "1986",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Toshiki Inoue (writer) with Death Note.\nShared genres: Action & Adventure, Animation, Sci-Fi & Fantasy.\nStreaming on Hulu, Crunchyroll.",
+   "runtime": "1 season, 153 episodes"
+  },
+  {
+   "id": "tt2401256",
+   "type": "series",
+   "name": "The Night Of",
+   "poster": "https://images.metahub.space/poster/medium/tt2401256/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Shares Steven Zaillian (creator) with Moneyball (loved), The Irishman, American Gangster (loved)…\nShares Richard Price (creator) with The Wire (loved).\nStreaming on HBO Max, Pure Flix.",
+   "runtime": "Miniseries, 8 episodes"
+  },
+  {
+   "id": "tt2017109",
+   "type": "series",
+   "name": "Banshee",
+   "poster": "https://images.metahub.space/poster/medium/tt2017109/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nNarrative match: failed-fathers, man-against-the-world, masculinity-in-crisis (+5 more).\nStreaming on Spectrum On Demand, HBO Max.",
+   "runtime": "4 seasons, 38 episodes"
   }
  ]
 }

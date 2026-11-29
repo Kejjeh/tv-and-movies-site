@@ -379,22 +379,6 @@
    "runtime": "3 seasons, 30 episodes"
   },
   {
-   "id": "tt1474684",
-   "type": "series",
-   "name": "Luther",
-   "poster": "https://images.metahub.space/poster/medium/tt1474684/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Shares Brian Kirk (director) with Game of Thrones (loved), Citadel (liked).\nShares Stefan Schwartz (director) with The Americans, The Boys, House (loved).\nStreaming on Hulu, HBO Max, Philo, AMC+, Britbox, Acorn TV, BritBox, AcornTV, Spectrum On Demand, WETA+.",
-   "runtime": "5 seasons, 20 episodes"
-  },
-  {
    "id": "tt2467372",
    "type": "series",
    "name": "Brooklyn Nine-Nine",
@@ -825,23 +809,6 @@
    ],
    "description": "Shares Vincent D'Onofrio (producer) with Full Metal Jacket (loved).\nShares Kevin Feige (producer) with Iron Man (loved), Iron Man 2 (loved), The Avengers (loved)…\nStreaming on Disney+.",
    "runtime": "2 seasons, 17 episodes"
-  },
-  {
-   "id": "tt0312172",
-   "type": "series",
-   "name": "Monk",
-   "poster": "https://images.metahub.space/poster/medium/tt0312172/img",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "imdbRating": "8.1",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Shares Josh Siegal (writer) with The Good Place (loved).\nShares Dylan Morgan (writer) with The Good Place (loved).\nStreaming on Prime Video, Philo.",
-   "runtime": "8 seasons, 124 episodes"
   },
   {
    "id": "tt0452046",
@@ -1578,6 +1545,37 @@
    ],
    "description": "Shared genres: Crime, Drama.\nStreaming on Netflix.",
    "runtime": "3 seasons, 183 episodes"
+  },
+  {
+   "id": "tt6809396",
+   "type": "series",
+   "name": "Surviving Escobar - Alias JJ",
+   "poster": "https://images.metahub.space/poster/medium/tt6809396/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.8",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shared genres: Crime, Drama.",
+   "runtime": "1 season, 69 episodes"
+  },
+  {
+   "id": "tt2304589",
+   "type": "series",
+   "name": "Defending Jacob",
+   "poster": "https://images.metahub.space/poster/medium/tt2304589/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "7.7",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Shares Mark Bomback (creator) with Dawn of the Planet of the Apes (loved).\nShares Mark Bomback (writer) with Dawn of the Planet of the Apes (loved).\nStreaming on Apple TV.",
+   "runtime": "Miniseries, 8 episodes"
   }
  ]
 }

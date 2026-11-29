@@ -202,22 +202,6 @@
    "runtime": "125 min"
   },
   {
-   "id": "tt0102926",
-   "type": "movie",
-   "name": "The Silence of the Lambs",
-   "poster": "https://images.metahub.space/poster/medium/tt0102926/img",
-   "posterShape": "poster",
-   "releaseInfo": "1991",
-   "imdbRating": "8.6",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Shares Jonathan Demme (director) with Adaptation. (loved).\nShares Ron Bozman (producer) with Succession (loved).\nStreaming on fuboTV, MGM+, Philo.",
-   "runtime": "119 min"
-  },
-  {
    "id": "tt0073486",
    "type": "movie",
    "name": "One Flew Over the Cuckoo's Nest",
@@ -590,21 +574,6 @@
    "runtime": "88 min"
   },
   {
-   "id": "tt0078788",
-   "type": "movie",
-   "name": "Apocalypse Now",
-   "poster": "https://images.metahub.space/poster/medium/tt0078788/img",
-   "posterShape": "poster",
-   "releaseInfo": "1979",
-   "imdbRating": "8.4",
-   "genres": [
-    "Drama",
-    "War"
-   ],
-   "description": "Shares Harrison Ford (actor) with Shrinking (loved), Blade Runner 2049, Blade Runner (loved), Cowboys & Aliens (loved).\nShares Laurence Fishburne (actor) with The Matrix (loved), The Matrix Reloaded (loved), The Matrix Revolutions (loved)…\nStreaming on Paramount+, Lionsgate+, Howdy.",
-   "runtime": "147 min"
-  },
-  {
    "id": "tt0910970",
    "type": "movie",
    "name": "WALL·E",
@@ -934,20 +903,6 @@
    "runtime": "100 min"
   },
   {
-   "id": "tt0180093",
-   "type": "movie",
-   "name": "Requiem for a Dream",
-   "poster": "https://images.metahub.space/poster/medium/tt0180093/img",
-   "posterShape": "poster",
-   "releaseInfo": "2000",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Shares Christopher McDonald (actor) with The Iron Giant (loved).\nShares Jared Leto (actor) with Blade Runner 2049, Fight Club, Mr. Nobody (loved), American Psycho (loved)…\nStreaming on Peacock, Sundance Now, Lionsgate+, Peacock Premium+.",
-   "runtime": "102 min"
-  },
-  {
    "id": "tt2106476",
    "type": "movie",
    "name": "The Hunt",
@@ -1174,21 +1129,6 @@
    ],
    "description": "Shares Quentin Tarantino (writer) with Inglourious Basterds (loved), Once Upon a Time... in Hollywood (loved)…\nShares Quentin Tarantino (director) with Inglourious Basterds (loved), Once Upon a Time... in Hollywood (loved)…\nStreaming on fuboTV, YouTube TV, MovieSphere+.",
    "runtime": "111 min"
-  },
-  {
-   "id": "tt0120382",
-   "type": "movie",
-   "name": "The Truman Show",
-   "poster": "https://images.metahub.space/poster/medium/tt0120382/img",
-   "posterShape": "poster",
-   "releaseInfo": "1998",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Shares Andrew Niccol (writer) with Gattaca (loved).\nShares Scott Rudin (producer) with Devs, Annihilation, Ex Machina, There Will Be Blood, No Country for Old Men…",
-   "runtime": "103 min"
   },
   {
    "id": "tt0080678",
@@ -1539,6 +1479,68 @@
    ],
    "description": "Shares Martin McDonagh (writer) with In Bruges (loved), The Banshees of Inisherin (loved).\nShares Graham Broadbent (producer) with In Bruges (loved), The Banshees of Inisherin (loved).\nStreaming on HBO Max, Cinemax.",
    "runtime": "115 min"
+  },
+  {
+   "id": "tt1950186",
+   "type": "movie",
+   "name": "Ford v Ferrari",
+   "poster": "https://images.metahub.space/poster/medium/tt1950186/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Drama",
+    "History"
+   ],
+   "description": "Shares Jez Butterworth (writer) with MobLand, Edge of Tomorrow (loved), Spectre (loved), The Agency (loved).\nShares John-Henry Butterworth (writer) with Edge of Tomorrow (loved), The Agency (loved).\nStreaming on fuboTV, YouTube TV, FXNow.",
+   "runtime": "153 min"
+  },
+  {
+   "id": "tt0120735",
+   "type": "movie",
+   "name": "Lock, Stock and Two Smoking Barrels",
+   "poster": "https://images.metahub.space/poster/medium/tt0120735/img",
+   "posterShape": "poster",
+   "releaseInfo": "1998",
+   "imdbRating": "8.1",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ],
+   "description": "Shares Guy Ritchie (writer) with MobLand, Snatch (loved), Sherlock Holmes (loved)…\nShares Guy Ritchie (director) with MobLand, Snatch (loved), Sherlock Holmes (loved)…",
+   "runtime": "105 min"
+  },
+  {
+   "id": "tt0072684",
+   "type": "movie",
+   "name": "Barry Lyndon",
+   "poster": "https://images.metahub.space/poster/medium/tt0072684/img",
+   "posterShape": "poster",
+   "releaseInfo": "1975",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Shares Stanley Kubrick (writer) with 2001: A Space Odyssey (loved)…\nShares Stanley Kubrick (director) with 2001: A Space Odyssey (loved)…\nStreaming on Criterion Channel.",
+   "runtime": "188 min"
+  },
+  {
+   "id": "tt2119532",
+   "type": "movie",
+   "name": "Hacksaw Ridge",
+   "poster": "https://images.metahub.space/poster/medium/tt2119532/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shares Lawrence Bender (producer) with Inglourious Basterds (loved), Pulp Fiction, Reservoir Dogs (loved).\nShares Brian Oliver (producer) with Legend (loved).\nStreaming on Peacock, Philo, AMC+, Angel Studios, Lionsgate+, Peacock Premium+.",
+   "runtime": "139 min"
   }
  ]
 }

@@ -1,22 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt0417299",
-   "type": "series",
-   "name": "Avatar: The Last Airbender",
-   "poster": "https://images.metahub.space/poster/medium/tt0417299/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "9.3",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares May Chan (writer) with The Legend of Vox Machina (loved).\nShares Joaquim Dos Santos (director) with Project Hail Mary (loved), Spider-Man: Across the Spider-Verse (loved).\nStreaming on Netflix, Paramount+.",
-   "runtime": "3 seasons, 61 episodes"
-  },
-  {
    "id": "tt5622316",
    "type": "series",
    "name": "The Chosen",
@@ -376,22 +360,6 @@
    ],
    "description": "Shares Toru Hamasaki (director) with Solo Leveling (loved).\nShares Daisuke Hirakawa (actor) with Solo Leveling (loved).\nStreaming on Netflix, Prime Video, Hulu, Crunchyroll.",
    "runtime": "6 seasons, 202 episodes"
-  },
-  {
-   "id": "tt0314979",
-   "type": "series",
-   "name": "Battlestar Galactica",
-   "poster": "https://images.metahub.space/poster/medium/tt0314979/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Michael Rymer (director) with FlashForward, The Man in the High Castle (loved), Battlestar Galactica…\nShares Edward James Olmos (actor) with Battlestar Galactica, Blade Runner (loved).\nStreaming on Paramount+.",
-   "runtime": "Miniseries, 2 episodes"
   },
   {
    "id": "tt2306299",
@@ -1014,22 +982,6 @@
    "runtime": "3 seasons, 36 episodes"
   },
   {
-   "id": "tt0934814",
-   "type": "series",
-   "name": "Chuck",
-   "poster": "https://images.metahub.space/poster/medium/tt0934814/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "8.2",
-   "genres": [
-    "Action & Adventure",
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Shares Nicholas Wootton (writer) with Prison Break (loved).\nShares Anne Cofell Saunders (writer) with Battlestar Galactica, The Boys, 24 (loved).",
-   "runtime": "5 seasons, 91 episodes"
-  },
-  {
    "id": "tt9458304",
    "type": "series",
    "name": "Dororo",
@@ -1369,21 +1321,6 @@
    "runtime": "1 season, 8 episodes"
   },
   {
-   "id": "tt5057054",
-   "type": "series",
-   "name": "Tom Clancy's Jack Ryan",
-   "poster": "https://images.metahub.space/poster/medium/tt5057054/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action & Adventure",
-    "Drama"
-   ],
-   "description": "Shares Graham Roland (creator) with Fringe, Prison Break (loved), Lost (started).\nShares Graham Roland (writer) with Fringe, Prison Break (loved), Lost (started).\nStreaming on Prime Video.",
-   "runtime": "4 seasons, 30 episodes"
-  },
-  {
    "id": "tt7661390",
    "type": "series",
    "name": "Gangs of London",
@@ -1628,6 +1565,70 @@
    ],
    "description": "Shared genres: Action & Adventure, Animation, Sci-Fi & Fantasy.\nStreaming on Hulu.",
    "runtime": "4 seasons, 130 episodes"
+  },
+  {
+   "id": "tt26545355",
+   "type": "series",
+   "name": "Creature Commandos",
+   "poster": "https://images.metahub.space/poster/medium/tt26545355/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares James Gunn (creator) with Peacemaker, Movie 43 (loved), Avengers: Endgame (loved)…\nShares James Gunn (writer) with Peacemaker, Movie 43 (loved), Avengers: Endgame (loved)…\nStreaming on HBO Max.",
+   "runtime": "2 seasons, 8 episodes"
+  },
+  {
+   "id": "tt5180504",
+   "type": "series",
+   "name": "The Witcher",
+   "poster": "https://images.metahub.space/poster/medium/tt5180504/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Lauren Schmidt Hissrich (creator) with The West Wing (loved).\nShares Lauren Schmidt Hissrich (writer) with The West Wing (loved).\nStreaming on Netflix.",
+   "runtime": "4 seasons, 32 episodes"
+  },
+  {
+   "id": "tt1312171",
+   "type": "series",
+   "name": "The Umbrella Academy",
+   "poster": "https://images.metahub.space/poster/medium/tt1312171/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Steve Blackman (creator) with Legion (loved), Altered Carbon, Fargo (started).\nShares Jeremy Slater (writer) with Moon Knight (loved).\nStreaming on Netflix.",
+   "runtime": "4 seasons, 36 episodes"
+  },
+  {
+   "id": "tt5164196",
+   "type": "series",
+   "name": "Lethal Weapon",
+   "poster": "https://images.metahub.space/poster/medium/tt5164196/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action & Adventure",
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Shane Black (writer) with The Nice Guys (loved).\nShares Carlos Jacott (writer) with Being John Malkovich (loved).\nStreaming on Prime Video.",
+   "runtime": "3 seasons, 55 episodes"
   }
  ]
 }

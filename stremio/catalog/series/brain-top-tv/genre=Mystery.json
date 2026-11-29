@@ -49,22 +49,6 @@
    "runtime": "Miniseries, 8 episodes"
   },
   {
-   "id": "tt13016388",
-   "type": "series",
-   "name": "3 Body Problem",
-   "poster": "https://images.metahub.space/poster/medium/tt13016388/img",
-   "posterShape": "poster",
-   "releaseInfo": "2024",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares David Benioff (creator) with It's Always Sunny in Philadelphia (loved), Game of Thrones (loved).\nShares D. B. Weiss (creator) with It's Always Sunny in Philadelphia (loved), Game of Thrones (loved).\nStreaming on Netflix.",
-   "runtime": "2 seasons, 14 episodes"
-  },
-  {
    "id": "tt1839683",
    "type": "series",
    "name": "Awake",
@@ -482,22 +466,6 @@
    "runtime": "1 season, 10 episodes"
   },
   {
-   "id": "tt1474684",
-   "type": "series",
-   "name": "Luther",
-   "poster": "https://images.metahub.space/poster/medium/tt1474684/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Shares Brian Kirk (director) with Game of Thrones (loved), Citadel (liked).\nShares Stefan Schwartz (director) with The Americans, The Boys, House (loved).\nStreaming on Hulu, HBO Max, Philo, AMC+, Britbox, Acorn TV, BritBox, AcornTV, Spectrum On Demand, WETA+.",
-   "runtime": "5 seasons, 20 episodes"
-  },
-  {
    "id": "tt19244304",
    "type": "series",
    "name": "IT: Welcome to Derry",
@@ -702,23 +670,6 @@
    ],
    "description": "Shares Erik Oleson (writer) with The Man in the High Castle (loved), Carnival Row.\nShares Nick Gomez (director) with FlashForward, The Expanse (loved), The Sopranos (started), House (loved).",
    "runtime": "1 season, 13 episodes"
-  },
-  {
-   "id": "tt0312172",
-   "type": "series",
-   "name": "Monk",
-   "poster": "https://images.metahub.space/poster/medium/tt0312172/img",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "imdbRating": "8.1",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Shares Josh Siegal (writer) with The Good Place (loved).\nShares Dylan Morgan (writer) with The Good Place (loved).\nStreaming on Prime Video, Philo.",
-   "runtime": "8 seasons, 124 episodes"
   },
   {
    "id": "tt0452046",
@@ -1121,22 +1072,6 @@
    "runtime": "15 seasons, 327 episodes"
   },
   {
-   "id": "tt0410975",
-   "type": "series",
-   "name": "Desperate Housewives",
-   "poster": "https://images.metahub.space/poster/medium/tt0410975/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "7.7",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Shares Chris Black (writer) with Severance (loved), Monarch: Legacy of Monsters, INVINCIBLE.\nShares Tom Spezialy (writer) with The Leftovers (loved), Watchmen.\nStreaming on Prime Video, Hulu.",
-   "runtime": "8 seasons, 177 episodes"
-  },
-  {
    "id": "tt2632424",
    "type": "series",
    "name": "The Originals",
@@ -1342,21 +1277,6 @@
    ],
    "description": "Shares Zack Estrin (writer) with Prison Break (loved).\nShares Alison Schapker (writer) with Westworld (loved), Fringe, Altered Carbon, Lost (started).\nStreaming on Prime Video, Hulu, Peacock, YouTube TV, TNT, Peacock Premium+.",
    "runtime": "8 seasons, 178 episodes"
-  },
-  {
-   "id": "tt32559610",
-   "type": "series",
-   "name": "Countdown",
-   "poster": "https://images.metahub.space/poster/medium/tt32559610/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "6.8",
-   "genres": [
-    "Crime",
-    "Mystery"
-   ],
-   "description": "Shares Eric Stoltz (director) with Pulp Fiction, The Butterfly Effect (loved).\nShares Nina Lopez-Corrado (director) with The Last of Us, Mayor of Kingstown (loved)…\nStreaming on Prime Video.",
-   "runtime": "1 season, 13 episodes"
   },
   {
    "id": "tt7131720",
@@ -1605,6 +1525,91 @@
    ],
    "description": "Tone match: animation-dark.\nNarrative match: emotionally-brutal-comedy, nihilist-comedy.\nStreaming on Crunchyroll.",
    "runtime": "1 season, 13 episodes"
+  },
+  {
+   "id": "tt5189554",
+   "type": "series",
+   "name": "Soy Luna",
+   "poster": "https://images.metahub.space/poster/medium/tt5189554/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "6.7",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Mystery",
+    "Soap"
+   ],
+   "description": "Shared genres: Comedy, Family, Mystery.\nStreaming on Disney+.",
+   "runtime": "3 seasons, 220 episodes"
+  },
+  {
+   "id": "tt0434706",
+   "type": "series",
+   "name": "Monster",
+   "poster": "https://images.metahub.space/poster/medium/tt0434706/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.7",
+   "genres": [
+    "Animation",
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Tone match: animation-dark, cerebral.\nNarrative match: obsession-that-consumes, past-wont-stay-buried, puzzle-box (+1 more).\nStreaming on Netflix.",
+   "runtime": "1 season, 74 episodes"
+  },
+  {
+   "id": "tt1334722",
+   "type": "series",
+   "name": "Baccano!",
+   "poster": "https://images.metahub.space/poster/medium/tt1334722/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Crime",
+    "Mystery"
+   ],
+   "description": "Tone match: animation-dark.\nNarrative match: found-family, perfect-crime-undone, underdog-network.",
+   "runtime": "1 season, 13 episodes"
+  },
+  {
+   "id": "tt7134908",
+   "type": "series",
+   "name": "Elite",
+   "poster": "https://images.metahub.space/poster/medium/tt7134908/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "7.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Shares Esther Morales (writer) with Money Heist (loved).\nShared genres: Crime, Drama, Mystery.\nStreaming on Netflix.",
+   "runtime": "8 seasons, 64 episodes"
+  },
+  {
+   "id": "tt0397150",
+   "type": "series",
+   "name": "Garth Marenghi's Darkplace",
+   "poster": "https://images.metahub.space/poster/medium/tt0397150/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Comedy",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: surreal.\nNarrative match: nihilist-comedy.\nStreaming on Prime Video.",
+   "runtime": "1 season, 6 episodes"
   }
  ]
 }

@@ -92,22 +92,6 @@
    "runtime": "189 min"
   },
   {
-   "id": "tt0102926",
-   "type": "movie",
-   "name": "The Silence of the Lambs",
-   "poster": "https://images.metahub.space/poster/medium/tt0102926/img",
-   "posterShape": "poster",
-   "releaseInfo": "1991",
-   "imdbRating": "8.6",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Shares Jonathan Demme (director) with Adaptation. (loved).\nShares Ron Bozman (producer) with Succession (loved).\nStreaming on fuboTV, MGM+, Philo.",
-   "runtime": "119 min"
-  },
-  {
    "id": "tt0073486",
    "type": "movie",
    "name": "One Flew Over the Cuckoo's Nest",
@@ -384,21 +368,6 @@
    "runtime": "88 min"
   },
   {
-   "id": "tt0078788",
-   "type": "movie",
-   "name": "Apocalypse Now",
-   "poster": "https://images.metahub.space/poster/medium/tt0078788/img",
-   "posterShape": "poster",
-   "releaseInfo": "1979",
-   "imdbRating": "8.4",
-   "genres": [
-    "Drama",
-    "War"
-   ],
-   "description": "Shares Harrison Ford (actor) with Shrinking (loved), Blade Runner 2049, Blade Runner (loved), Cowboys & Aliens (loved).\nShares Laurence Fishburne (actor) with The Matrix (loved), The Matrix Reloaded (loved), The Matrix Revolutions (loved)…\nStreaming on Paramount+, Lionsgate+, Howdy.",
-   "runtime": "147 min"
-  },
-  {
    "id": "tt0405094",
    "type": "movie",
    "name": "The Lives of Others",
@@ -585,20 +554,6 @@
    "runtime": "139 min"
   },
   {
-   "id": "tt0180093",
-   "type": "movie",
-   "name": "Requiem for a Dream",
-   "poster": "https://images.metahub.space/poster/medium/tt0180093/img",
-   "posterShape": "poster",
-   "releaseInfo": "2000",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Shares Christopher McDonald (actor) with The Iron Giant (loved).\nShares Jared Leto (actor) with Blade Runner 2049, Fight Club, Mr. Nobody (loved), American Psycho (loved)…\nStreaming on Peacock, Sundance Now, Lionsgate+, Peacock Premium+.",
-   "runtime": "102 min"
-  },
-  {
    "id": "tt2106476",
    "type": "movie",
    "name": "The Hunt",
@@ -734,21 +689,6 @@
    ],
    "description": "Shares Christopher McQuarrie (writer) with Edge of Tomorrow (loved), The Usual Suspects (loved), Reacher (liked).\nShares Ehren Kruger (writer) with F1 (loved).\nStreaming on Netflix, Paramount+, YouTube TV.",
    "runtime": "131 min"
-  },
-  {
-   "id": "tt0120382",
-   "type": "movie",
-   "name": "The Truman Show",
-   "poster": "https://images.metahub.space/poster/medium/tt0120382/img",
-   "posterShape": "poster",
-   "releaseInfo": "1998",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Shares Andrew Niccol (writer) with Gattaca (loved).\nShares Scott Rudin (producer) with Devs, Annihilation, Ex Machina, There Will Be Blood, No Country for Old Men…",
-   "runtime": "103 min"
   },
   {
    "id": "tt0080678",
@@ -1531,6 +1471,66 @@
    ],
    "description": "Shared genres: Drama, Romance.\nStreaming on HBO Max.",
    "runtime": "121 min"
+  },
+  {
+   "id": "tt0079944",
+   "type": "movie",
+   "name": "Stalker",
+   "poster": "https://images.metahub.space/poster/medium/tt0079944/img",
+   "posterShape": "poster",
+   "releaseInfo": "1979",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Shared genres: Drama, Science Fiction.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "162 min"
+  },
+  {
+   "id": "tt0053779",
+   "type": "movie",
+   "name": "La Dolce Vita",
+   "poster": "https://images.metahub.space/poster/medium/tt0053779/img",
+   "posterShape": "poster",
+   "releaseInfo": "1960",
+   "imdbRating": "8.0",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shared genres: Comedy, Drama.",
+   "runtime": "174 min"
+  },
+  {
+   "id": "tt2576852",
+   "type": "movie",
+   "name": "The Tale of The Princess Kaguya",
+   "poster": "https://images.metahub.space/poster/medium/tt2576852/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.0",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Fantasy"
+   ],
+   "description": "Shared genres: Animation, Drama, Fantasy.\nStreaming on HBO Max.",
+   "runtime": "137 min"
+  },
+  {
+   "id": "tt0056801",
+   "type": "movie",
+   "name": "8½",
+   "poster": "https://images.metahub.space/poster/medium/tt0056801/img",
+   "posterShape": "poster",
+   "releaseInfo": "1963",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Shared genres: Drama.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "139 min"
   }
  ]
 }
