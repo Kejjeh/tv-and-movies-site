@@ -1,0 +1,612 @@
+{
+ "metas": [
+  {
+   "id": "tt1950186",
+   "type": "movie",
+   "name": "Ford v Ferrari",
+   "poster": "https://images.metahub.space/poster/medium/tt1950186/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Drama",
+    "History"
+   ],
+   "description": "Shares Jez Butterworth (writer) with MobLand, Edge of Tomorrow (loved), Spectre (loved), The Agency (loved).\nShares John-Henry Butterworth (writer) with Edge of Tomorrow (loved), The Agency (loved).\nStreaming on fuboTV, YouTube TV, FXNow.",
+   "runtime": "153 min"
+  },
+  {
+   "id": "tt29567915",
+   "type": "movie",
+   "name": "Nuremberg",
+   "poster": "https://images.metahub.space/poster/medium/tt29567915/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "7.3",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Shares James Vanderbilt (writer) with Altered Carbon, Zodiac (loved), The Night Agent (loved).\nShares James Vanderbilt (director) with Altered Carbon, Zodiac (loved), The Night Agent (loved).\nStreaming on Netflix.",
+   "runtime": "149 min"
+  },
+  {
+   "id": "tt2024544",
+   "type": "movie",
+   "name": "12 Years a Slave",
+   "poster": "https://images.metahub.space/poster/medium/tt2024544/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Shares Brad Pitt (producer) with Outer Range, Se7en (loved), Inglourious Basterds (loved)…\nShares Arnon Milchan (producer) with The Lighthouse, Gone Girl (loved), Heat (loved), Fight Club…",
+   "runtime": "134 min"
+  },
+  {
+   "id": "tt0252480",
+   "type": "movie",
+   "name": "The Grey Zone",
+   "poster": "https://images.metahub.space/poster/medium/tt0252480/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "7.0",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shares Tim Blake Nelson (writer) with Watchmen, O Brother, Where Art Thou? (loved), Minority Report (loved)…\nShares Harvey Keitel (producer) with Pulp Fiction, Reservoir Dogs (loved), The Irishman…\nStreaming on Prime Video, fuboTV, Howdy.",
+   "runtime": "108 min"
+  },
+  {
+   "id": "tt0081398",
+   "type": "movie",
+   "name": "Raging Bull",
+   "poster": "https://images.metahub.space/poster/medium/tt0081398/img",
+   "posterShape": "poster",
+   "releaseInfo": "1980",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Shares Robert De Niro (writer) with GoodFellas (loved), Casino (loved), Heat (loved), The Irishman, Joker (loved).\nShares Martin Scorsese (writer) with Uncut Gems, GoodFellas (loved), Casino (loved), The Departed (loved)…\nStreaming on fuboTV, MGM+, Philo.",
+   "runtime": "129 min"
+  },
+  {
+   "id": "tt0408306",
+   "type": "movie",
+   "name": "Munich",
+   "poster": "https://images.metahub.space/poster/medium/tt0408306/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Drama",
+    "History",
+    "Thriller"
+   ],
+   "description": "Tone match: paranoid.\nNarrative match: complicity-by-inaction, conspiracy-destroys-you, moral-injury (+1 more).",
+   "runtime": "164 min"
+  },
+  {
+   "id": "tt0072684",
+   "type": "movie",
+   "name": "Barry Lyndon",
+   "poster": "https://images.metahub.space/poster/medium/tt0072684/img",
+   "posterShape": "poster",
+   "releaseInfo": "1975",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Shares Stanley Kubrick (writer) with 2001: A Space Odyssey (loved)…\nShares Stanley Kubrick (director) with 2001: A Space Odyssey (loved)…\nStreaming on Criterion Channel.",
+   "runtime": "188 min"
+  },
+  {
+   "id": "tt2119532",
+   "type": "movie",
+   "name": "Hacksaw Ridge",
+   "poster": "https://images.metahub.space/poster/medium/tt2119532/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shares Lawrence Bender (producer) with Inglourious Basterds (loved), Pulp Fiction, Reservoir Dogs (loved).\nShares Brian Oliver (producer) with Legend (loved).\nStreaming on Peacock, Philo, AMC+, Angel Studios, Lionsgate+, Peacock Premium+.",
+   "runtime": "139 min"
+  },
+  {
+   "id": "tt0080678",
+   "type": "movie",
+   "name": "The Elephant Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0080678/img",
+   "posterShape": "poster",
+   "releaseInfo": "1980",
+   "imdbRating": "8.2",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Shares David Lynch (writer) with Dune (loved).\nShares David Lynch (director) with Dune (loved).\nStreaming on Criterion Channel.",
+   "runtime": "124 min"
+  },
+  {
+   "id": "tt2084970",
+   "type": "movie",
+   "name": "The Imitation Game",
+   "poster": "https://images.metahub.space/poster/medium/tt2084970/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "History",
+    "Thriller",
+    "War"
+   ],
+   "description": "Shares Morten Tyldum (director) with Counterpart (loved), Silo (loved).\nShares Mark Strong (actor) with The Mighty Nein, Tinker Tailor Soldier Spy (loved), 1917 (loved)…\nStreaming on Lionsgate+, Howdy.",
+   "runtime": "113 min"
+  },
+  {
+   "id": "tt8368512",
+   "type": "movie",
+   "name": "The Courier",
+   "poster": "https://images.metahub.space/poster/medium/tt8368512/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "7.2",
+   "genres": [
+    "Drama",
+    "History",
+    "Thriller"
+   ],
+   "description": "Shares Benedict Cumberbatch (producer) with Tinker Tailor Soldier Spy (loved), 1917 (loved), Avengers: Endgame (loved)…\nShares Ben Browning (producer) with Conclave (loved), The Invite (liked).\nStreaming on Lionsgate+, Starz, Howdy.",
+   "runtime": "112 min"
+  },
+  {
+   "id": "tt3513548",
+   "type": "movie",
+   "name": "Richard Jewell",
+   "poster": "https://images.metahub.space/poster/medium/tt3513548/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Shares Billy Ray (writer) with Animals (loved).\nShares Leonardo DiCaprio (producer) with Inception (loved), Once Upon a Time... in Hollywood (loved)…\nStreaming on Netflix.",
+   "runtime": "131 min"
+  },
+  {
+   "id": "tt32547691",
+   "type": "movie",
+   "name": "Pressure",
+   "poster": "https://images.metahub.space/poster/medium/tt32547691/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "7.3",
+   "genres": [
+    "History",
+    "Thriller",
+    "War"
+   ],
+   "description": "Shares Tim Bevan (producer) with Tinker Tailor Soldier Spy (loved), O Brother, Where Art Thou? (loved)…\nShares Eric Fellner (producer) with Tinker Tailor Soldier Spy (loved), O Brother, Where Art Thou? (loved)…",
+   "runtime": "101 min"
+  },
+  {
+   "id": "tt0266425",
+   "type": "movie",
+   "name": "Conspiracy",
+   "poster": "https://images.metahub.space/poster/medium/tt0266425/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "History",
+    "TV Movie",
+    "War"
+   ],
+   "description": "Shares Frank Doelger (producer) with Game of Thrones (loved).\nShares Stanley Tucci (actor) with Citadel (liked), Conclave (loved), The Hunger Games: Mockingjay - Part 2 (liked).\nStreaming on HBO Max.",
+   "runtime": "96 min"
+  },
+  {
+   "id": "tt0790636",
+   "type": "movie",
+   "name": "Dallas Buyers Club",
+   "poster": "https://images.metahub.space/poster/medium/tt0790636/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Shares David L. Bushell (producer) with Eternal Sunshine of the Spotless Mind (loved).\nShares Robbie Brenner (producer) with Barbie (loved).\nStreaming on Netflix.",
+   "runtime": "117 min"
+  },
+  {
+   "id": "tt4846340",
+   "type": "movie",
+   "name": "Hidden Figures",
+   "poster": "https://images.metahub.space/poster/medium/tt4846340/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Shares Jenno Topping (producer) with Dawn of the Planet of the Apes (loved), Backrooms (loved), Man on Fire (liked).\nShares Kevin Halloran (producer) with Animals (loved).\nStreaming on HBO Max, Cinemax.",
+   "runtime": "127 min"
+  },
+  {
+   "id": "tt7533152",
+   "type": "movie",
+   "name": "The Boy Who Harnessed the Wind",
+   "poster": "https://images.metahub.space/poster/medium/tt7533152/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Shares Chiwetel Ejiofor (writer) with Children of Men (loved), The Martian (loved), American Gangster (loved)…\nShares Chiwetel Ejiofor (director) with Children of Men (loved), The Martian (loved), American Gangster (loved)…\nStreaming on Netflix.",
+   "runtime": "113 min"
+  },
+  {
+   "id": "tt6966692",
+   "type": "movie",
+   "name": "Green Book",
+   "poster": "https://images.metahub.space/poster/medium/tt6966692/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "History"
+   ],
+   "description": "Shares Peter Farrelly (writer) with Movie 43 (loved).\nShares Peter Farrelly (director) with Movie 43 (loved).\nStreaming on Netflix.",
+   "runtime": "130 min"
+  },
+  {
+   "id": "tt5116302",
+   "type": "movie",
+   "name": "Togo",
+   "poster": "https://images.metahub.space/poster/medium/tt5116302/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.9",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "History"
+   ],
+   "description": "Shares Willem Dafoe (actor) with The Lighthouse, The Grand Budapest Hotel (loved)…\nShares Julianne Nicholson (actor) with Paradise, Dream Scenario (loved).\nStreaming on Wonder Project.",
+   "runtime": "113 min"
+  },
+  {
+   "id": "tt1566501",
+   "type": "movie",
+   "name": "For Greater Glory: The True Story of Cristiada",
+   "poster": "https://images.metahub.space/poster/medium/tt1566501/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "6.6",
+   "genres": [
+    "Action",
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shares Oscar Isaac (actor) with BEEF, Annihilation, Ex Machina, Dune (loved), The Bourne Legacy (loved)…\nShares Eva Longoria (actor) with John Wick (loved).\nStreaming on Prime Video, Paramount+.",
+   "runtime": "145 min"
+  },
+  {
+   "id": "tt0086879",
+   "type": "movie",
+   "name": "Amadeus",
+   "poster": "https://images.metahub.space/poster/medium/tt0086879/img",
+   "posterShape": "poster",
+   "releaseInfo": "1984",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "History",
+    "Music"
+   ],
+   "description": "Shares Michael Hausman (producer) with Eternal Sunshine of the Spotless Mind (loved).\nShares F. Murray Abraham (actor) with Homeland, The Grand Budapest Hotel (loved), Moon Knight (loved).",
+   "runtime": "160 min"
+  },
+  {
+   "id": "tt1515208",
+   "type": "movie",
+   "name": "Walking with the Enemy",
+   "poster": "https://images.metahub.space/poster/medium/tt1515208/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "6.5",
+   "genres": [
+    "Action",
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shares Ben Kingsley (actor) with Shutter Island (loved), Schindler's List (loved).\nShares Burn Gorman (actor) with Pacific Rim (loved).",
+   "runtime": "124 min"
+  },
+  {
+   "id": "tt6878038",
+   "type": "movie",
+   "name": "A Taxi Driver",
+   "poster": "https://images.metahub.space/poster/medium/tt6878038/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action",
+    "Drama",
+    "History"
+   ],
+   "description": "Shares Thomas Kretschmann (actor) with Downfall (loved).\nShares Song Kang-ho (actor) with Snowpiercer, Parasite (loved).\nStreaming on Prime Video.",
+   "runtime": "138 min"
+  },
+  {
+   "id": "tt21800162",
+   "type": "movie",
+   "name": "There's Still Tomorrow",
+   "poster": "https://images.metahub.space/poster/medium/tt21800162/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.7",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "History"
+   ],
+   "description": "Shares Mario Gianani (producer) with Conclave (loved).\nShares Lorenzo Gangarossa (producer) with Conclave (loved).",
+   "runtime": "118 min"
+  },
+  {
+   "id": "tt0056172",
+   "type": "movie",
+   "name": "Lawrence of Arabia",
+   "poster": "https://images.metahub.space/poster/medium/tt0056172/img",
+   "posterShape": "poster",
+   "releaseInfo": "1962",
+   "imdbRating": "8.3",
+   "genres": [
+    "Adventure",
+    "History",
+    "War"
+   ],
+   "description": "Shares José Ferrer (actor) with Dune (loved).\nShared genres: Adventure, History, War.\nStreaming on Netflix, Sony Pictures Core.",
+   "runtime": "228 min"
+  },
+  {
+   "id": "tt19869662",
+   "type": "movie",
+   "name": "Irena's Vow",
+   "poster": "https://images.metahub.space/poster/medium/tt19869662/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "6.9",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shares Jeff Sackman (producer) with American Psycho (loved).\nShared genres: Drama, History, War.\nStreaming on Netflix, Paramount+.",
+   "runtime": "121 min"
+  },
+  {
+   "id": "tt0082096",
+   "type": "movie",
+   "name": "Das Boot",
+   "poster": "https://images.metahub.space/poster/medium/tt0082096/img",
+   "posterShape": "poster",
+   "releaseInfo": "1981",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shares Edward R. Pressman (producer) with American Psycho (loved), Thank You for Smoking (loved).\nShared genres: Drama, History, War.\nStreaming on fuboTV.",
+   "runtime": "150 min"
+  },
+  {
+   "id": "tt0112573",
+   "type": "movie",
+   "name": "Braveheart",
+   "poster": "https://images.metahub.space/poster/medium/tt0112573/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "genres": [
+    "Action",
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shares Brendan Gleeson (actor) with Edge of Tomorrow (loved), 28 Days Later (loved), In Bruges (loved)…\nShared genres: Action, Drama, History, War.\nStreaming on Paramount+.",
+   "runtime": "178 min"
+  },
+  {
+   "id": "tt14961016",
+   "type": "movie",
+   "name": "I'm Still Here",
+   "poster": "https://images.metahub.space/poster/medium/tt14961016/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Shares Rodrigo Teixeira (producer) with The Lighthouse, Ad Astra.\nShares Lourenço Sant'Anna (producer) with The Lighthouse, Ad Astra.\nStreaming on Hulu.",
+   "runtime": "138 min"
+  },
+  {
+   "id": "tt3262342",
+   "type": "movie",
+   "name": "Loving Vincent",
+   "poster": "https://images.metahub.space/poster/medium/tt3262342/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.8",
+   "genres": [
+    "Animation",
+    "Drama",
+    "History",
+    "Mystery"
+   ],
+   "description": "Shares Jerome Flynn (actor) with John Wick: Chapter 3 - Parabellum (loved).\nShares Helen McCrory (actor) with Peaky Blinders.\nStreaming on Netflix.",
+   "runtime": "95 min"
+  },
+  {
+   "id": "tt0052618",
+   "type": "movie",
+   "name": "Ben-Hur",
+   "poster": "https://images.metahub.space/poster/medium/tt0052618/img",
+   "posterShape": "poster",
+   "releaseInfo": "1959",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "History"
+   ],
+   "description": "Shared genres: Action, Adventure, Drama, History.",
+   "runtime": "212 min"
+  },
+  {
+   "id": "tt0091251",
+   "type": "movie",
+   "name": "Come and See",
+   "poster": "https://images.metahub.space/poster/medium/tt0091251/img",
+   "posterShape": "poster",
+   "releaseInfo": "1985",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama",
+    "History",
+    "Horror",
+    "War"
+   ],
+   "description": "Shared genres: Drama, History, Horror, War.\nStreaming on Criterion Channel.",
+   "runtime": "142 min"
+  },
+  {
+   "id": "tt0056058",
+   "type": "movie",
+   "name": "Harakiri",
+   "poster": "https://images.metahub.space/poster/medium/tt0056058/img",
+   "posterShape": "poster",
+   "releaseInfo": "1962",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action",
+    "Drama",
+    "History"
+   ],
+   "description": "Shared genres: Action, Drama, History.\nStreaming on Criterion Channel.",
+   "runtime": "135 min"
+  },
+  {
+   "id": "tt0089881",
+   "type": "movie",
+   "name": "Ran",
+   "poster": "https://images.metahub.space/poster/medium/tt0089881/img",
+   "posterShape": "poster",
+   "releaseInfo": "1985",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action",
+    "Drama",
+    "History"
+   ],
+   "description": "Shared genres: Action, Drama, History.\nStreaming on Lionsgate+, BFI Player.",
+   "runtime": "160 min"
+  },
+  {
+   "id": "tt0055031",
+   "type": "movie",
+   "name": "Judgment at Nuremberg",
+   "poster": "https://images.metahub.space/poster/medium/tt0055031/img",
+   "posterShape": "poster",
+   "releaseInfo": "1961",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Shared genres: Drama, History.\nStreaming on fuboTV, MGM+, Philo.",
+   "runtime": "191 min"
+  },
+  {
+   "id": "tt0072443",
+   "type": "movie",
+   "name": "Mirror",
+   "poster": "https://images.metahub.space/poster/medium/tt0072443/img",
+   "posterShape": "poster",
+   "releaseInfo": "1975",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Shared genres: Drama, History.\nStreaming on Criterion Channel.",
+   "runtime": "107 min"
+  },
+  {
+   "id": "tt16277242",
+   "type": "movie",
+   "name": "Society of the Snow",
+   "poster": "https://images.metahub.space/poster/medium/tt16277242/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Shared genres: Drama, History.\nStreaming on Netflix.",
+   "runtime": "143 min"
+  },
+  {
+   "id": "tt0019254",
+   "type": "movie",
+   "name": "The Passion of Joan of Arc",
+   "poster": "https://images.metahub.space/poster/medium/tt0019254/img",
+   "posterShape": "poster",
+   "releaseInfo": "1928",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Shared genres: Drama, History.\nStreaming on HBO Max, Criterion Channel, FlixFling, France Channel.",
+   "runtime": "81 min"
+  },
+  {
+   "id": "tt0050613",
+   "type": "movie",
+   "name": "Throne of Blood",
+   "poster": "https://images.metahub.space/poster/medium/tt0050613/img",
+   "posterShape": "poster",
+   "releaseInfo": "1957",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Shared genres: Drama, History.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "108 min"
+  }
+ ]
+}

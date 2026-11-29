@@ -1,0 +1,413 @@
+{
+ "metas": [
+  {
+   "id": "tt0979432",
+   "type": "series",
+   "name": "Boardwalk Empire",
+   "poster": "https://images.metahub.space/poster/medium/tt0979432/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nNarrative match: civilization-is-a-story, empires-decline, failed-fathers (+3 more).\nStreaming on HBO Max.",
+   "runtime": "5 seasons, 56 episodes"
+  },
+  {
+   "id": "tt15435876",
+   "type": "series",
+   "name": "The Penguin",
+   "poster": "https://images.metahub.space/poster/medium/tt15435876/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero, paranoid.\nShares Nick Towne (writer) with Preacher (loved).\nStreaming on HBO Max, Spectrum On Demand.",
+   "runtime": "Miniseries, 8 episodes"
+  },
+  {
+   "id": "tt0348914",
+   "type": "series",
+   "name": "Deadwood",
+   "poster": "https://images.metahub.space/poster/medium/tt0348914/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Western"
+   ],
+   "description": "Tone match: antihero.\nNarrative match: civilization-is-a-story, empires-decline, past-wont-stay-buried (+2 more).\nStreaming on HBO Max.",
+   "runtime": "3 seasons, 36 episodes"
+  },
+  {
+   "id": "tt1489428",
+   "type": "series",
+   "name": "Justified",
+   "poster": "https://images.metahub.space/poster/medium/tt1489428/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nNarrative match: empires-decline, failed-fathers, man-against-the-world (+6 more).\nStreaming on Hulu.",
+   "runtime": "6 seasons, 78 episodes"
+  },
+  {
+   "id": "tt4998350",
+   "type": "series",
+   "name": "The Deuce",
+   "poster": "https://images.metahub.space/poster/medium/tt4998350/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nNarrative match: empires-decline, masculinity-in-crisis, power-demands-cruelty (+2 more).\nStreaming on HBO Max.",
+   "runtime": "3 seasons, 25 episodes"
+  },
+  {
+   "id": "tt2017109",
+   "type": "series",
+   "name": "Banshee",
+   "poster": "https://images.metahub.space/poster/medium/tt2017109/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nNarrative match: failed-fathers, man-against-the-world, masculinity-in-crisis (+5 more).\nStreaming on Spectrum On Demand, HBO Max.",
+   "runtime": "4 seasons, 38 episodes"
+  },
+  {
+   "id": "tt2980696",
+   "type": "series",
+   "name": "Quarry",
+   "poster": "https://images.metahub.space/poster/medium/tt2980696/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nNarrative match: man-against-the-world, masculinity-in-crisis, moral-injury (+4 more).\nStreaming on Cinemax, Spectrum On Demand.",
+   "runtime": "1 season, 8 episodes"
+  },
+  {
+   "id": "tt1255913",
+   "type": "series",
+   "name": "Bored to Death",
+   "poster": "https://images.metahub.space/poster/medium/tt1255913/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Tone match: antihero, surreal.\nNarrative match: emotionally-brutal-comedy, masculinity-in-crisis, nihilist-comedy (+1 more).\nStreaming on HBO Max.",
+   "runtime": "3 seasons, 24 episodes"
+  },
+  {
+   "id": "tt2183404",
+   "type": "series",
+   "name": "Rectify",
+   "poster": "https://images.metahub.space/poster/medium/tt2183404/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.3",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nNarrative match: failed-fathers, masculinity-in-crisis, moral-injury (+4 more).\nStreaming on Netflix, Philo, AMC+, Spectrum On Demand.",
+   "runtime": "4 seasons, 30 episodes"
+  },
+  {
+   "id": "tt0914387",
+   "type": "series",
+   "name": "Damages",
+   "poster": "https://images.metahub.space/poster/medium/tt0914387/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Tone match: antihero.\nNarrative match: corporate-hellscape, failed-fathers, obsession-that-consumes (+2 more).\nStreaming on Prime Video, Hulu.",
+   "runtime": "5 seasons, 59 episodes"
+  },
+  {
+   "id": "tt8634332",
+   "type": "series",
+   "name": "The Righteous Gemstones",
+   "poster": "https://images.metahub.space/poster/medium/tt8634332/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.1",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Tone match: antihero, surreal.\nNarrative match: emotionally-brutal-comedy, found-family, masculinity-in-crisis (+2 more).\nStreaming on HBO Max.",
+   "runtime": "4 seasons, 36 episodes"
+  },
+  {
+   "id": "tt0248654",
+   "type": "series",
+   "name": "Six Feet Under",
+   "poster": "https://images.metahub.space/poster/medium/tt0248654/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "8.7",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nNarrative match: emotionally-brutal-comedy, failed-fathers, found-family (+1 more).\nStreaming on HBO Max.",
+   "runtime": "5 seasons, 63 episodes"
+  },
+  {
+   "id": "tt0286486",
+   "type": "series",
+   "name": "The Shield",
+   "poster": "https://images.metahub.space/poster/medium/tt0286486/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "8.7",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nNarrative match: failed-fathers, masculinity-in-crisis, power-demands-cruelty.\nStreaming on Prime Video, Hulu.",
+   "runtime": "7 seasons, 88 episodes"
+  },
+  {
+   "id": "tt11815682",
+   "type": "series",
+   "name": "Hacks",
+   "poster": "https://images.metahub.space/poster/medium/tt11815682/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nShares Jen Statsky (creator) with The Good Place (loved).\nStreaming on HBO Max.",
+   "runtime": "5 seasons, 47 episodes"
+  },
+  {
+   "id": "tt3647998",
+   "type": "series",
+   "name": "Taboo",
+   "poster": "https://images.metahub.space/poster/medium/tt3647998/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Tone match: antihero, paranoid.\nNarrative match: failed-fathers, man-against-the-world, masculinity-in-crisis (+4 more).\nStreaming on fuboTV, Peacock, Peacock Premium+.",
+   "runtime": "1 season, 8 episodes"
+  },
+  {
+   "id": "tt31806037",
+   "type": "series",
+   "name": "Adolescence",
+   "poster": "https://images.metahub.space/poster/medium/tt31806037/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero, paranoid.\nShares Stephen Graham (creator) with The Irishman, Snatch (loved).\nStreaming on Netflix.",
+   "runtime": "Miniseries, 4 episodes"
+  },
+  {
+   "id": "tt2887954",
+   "type": "series",
+   "name": "Tokyo Vice",
+   "poster": "https://images.metahub.space/poster/medium/tt2887954/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nNarrative match: empires-decline, failed-fathers, man-against-the-world (+8 more).\nStreaming on HBO Max.",
+   "runtime": "2 seasons, 18 episodes"
+  },
+  {
+   "id": "tt2375692",
+   "type": "series",
+   "name": "Black Sails",
+   "poster": "https://images.metahub.space/poster/medium/tt2375692/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action & Adventure",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nNarrative match: civilization-is-a-story, empires-decline, failed-fathers (+4 more).\nStreaming on Philo, Starz, Spectrum On Demand.",
+   "runtime": "4 seasons, 38 episodes"
+  },
+  {
+   "id": "tt13623608",
+   "type": "series",
+   "name": "The Curse",
+   "poster": "https://images.metahub.space/poster/medium/tt13623608/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.1",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Tone match: antihero, surreal.\nShares Benny Safdie (creator) with Uncut Gems, Oppenheimer (loved).\nStreaming on fuboTV, Paramount+, Spectrum On Demand.",
+   "runtime": "1 season, 10 episodes"
+  },
+  {
+   "id": "tt2937900",
+   "type": "series",
+   "name": "The Knick",
+   "poster": "https://images.metahub.space/poster/medium/tt2937900/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nNarrative match: body-as-prison, corporate-hellscape, empires-decline (+4 more).\nStreaming on HBO Max, Cinemax, Spectrum On Demand.",
+   "runtime": "2 seasons, 20 episodes"
+  },
+  {
+   "id": "tt0384766",
+   "type": "series",
+   "name": "Rome",
+   "poster": "https://images.metahub.space/poster/medium/tt0384766/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "8.7",
+   "genres": [
+    "Action & Adventure",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nNarrative match: civilization-is-a-story, empires-decline, power-demands-cruelty (+1 more).\nStreaming on HBO Max.",
+   "runtime": "2 seasons, 22 episodes"
+  },
+  {
+   "id": "tt13623580",
+   "type": "series",
+   "name": "Reservation Dogs",
+   "poster": "https://images.metahub.space/poster/medium/tt13623580/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.3",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Tone match: antihero, surreal.\nShares Taika Waititi (creator) with The Mandalorian, Jojo Rabbit (loved).\nStreaming on Hulu.",
+   "runtime": "3 seasons, 28 episodes"
+  },
+  {
+   "id": "tt5460226",
+   "type": "series",
+   "name": "Search Party",
+   "poster": "https://images.metahub.space/poster/medium/tt5460226/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero, surreal.\nNarrative match: emotionally-brutal-comedy, masculinity-in-crisis, nihilist-comedy (+3 more).\nStreaming on Netflix.",
+   "runtime": "5 seasons, 50 episodes"
+  },
+  {
+   "id": "tt11204260",
+   "type": "series",
+   "name": "I May Destroy You",
+   "poster": "https://images.metahub.space/poster/medium/tt11204260/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Tone match: antihero, surreal.\nShares Philip Clarke (producer) with Peep Show (loved).\nStreaming on HBO Max, Spectrum On Demand.",
+   "runtime": "Miniseries, 12 episodes"
+  },
+  {
+   "id": "tt8398600",
+   "type": "series",
+   "name": "After Life",
+   "poster": "https://images.metahub.space/poster/medium/tt8398600/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.4",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Tone match: antihero, surreal.\nShares Tony Way (actor) with Edge of Tomorrow (loved).\nStreaming on Netflix.",
+   "runtime": "3 seasons, 18 episodes"
+  },
+  {
+   "id": "tt2049116",
+   "type": "series",
+   "name": "Gomorrah",
+   "poster": "https://images.metahub.space/poster/medium/tt2049116/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nNarrative match: empires-decline, moral-injury, power-demands-cruelty (+2 more).\nStreaming on HBO Max.",
+   "runtime": "5 seasons, 58 episodes"
+  },
+  {
+   "id": "tt7472896",
+   "type": "series",
+   "name": "Mr Inbetween",
+   "poster": "https://images.metahub.space/poster/medium/tt7472896/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.7",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero, surreal.\nNarrative match: emotionally-brutal-comedy, man-against-the-world, masculinity-in-crisis (+5 more).\nStreaming on Hulu.",
+   "runtime": "3 seasons, 26 episodes"
+  }
+ ]
+}

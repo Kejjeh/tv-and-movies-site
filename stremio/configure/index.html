@@ -21,7 +21,7 @@
 <body>
 <main>
   <h1>TV &amp; Movies Brain</h1>
-  <p class="muted">Add-on version 1.4.0. The titles in each row refresh every night on their own.</p>
+  <p class="muted">Add-on version 1.5.0. The titles in each row refresh every night on their own.</p>
 
   <a class="btn" href="stremio://kejjeh.github.io/tv-and-movies-site/stremio/manifest.json">Update add-on in Stremio</a>
   <p class="muted">Use this after a new row is added. Stremio opens the add-on; press <b>Install</b>.
@@ -29,13 +29,15 @@
   If Stremio says it&rsquo;s already installed, you&rsquo;re up to date.</p>
 
   <ul id="rows">
-      <li data-type="series" data-id="brain-top-tv" data-paged="1"><span>Top TV for you</span><span class="n"></span></li>
-      <li data-type="movie" data-id="brain-top-films" data-paged="1"><span>Top films for you</span><span class="n"></span></li>
-      <li data-type="series" data-id="brain-imdb-tv" data-paged="1"><span>Highest rated TV you haven&#x27;t seen</span><span class="n"></span></li>
-      <li data-type="movie" data-id="brain-imdb-films" data-paged="1"><span>Highest rated films you haven&#x27;t seen</span><span class="n"></span></li>
-      <li data-type="movie" data-id="brain-quick-films" data-paged="0"><span>Quick watch: films up to 100 min</span><span class="n"></span></li>
-      <li data-type="series" data-id="brain-quick-tv" data-paged="0"><span>Quick watch: short series</span><span class="n"></span></li>
-      <li data-type="series" data-id="brain-rotation" data-paged="0"><span>In rotation</span><span class="n"></span></li>
+      <li data-type="series" data-id="brain-top-tv" data-paged="1" data-required="0"><span>Top TV for you</span><span class="n"></span></li>
+      <li data-type="movie" data-id="brain-top-films" data-paged="1" data-required="0"><span>Top films for you</span><span class="n"></span></li>
+      <li data-type="series" data-id="brain-imdb-tv" data-paged="1" data-required="0"><span>Highest rated TV you haven&#x27;t seen</span><span class="n"></span></li>
+      <li data-type="movie" data-id="brain-imdb-films" data-paged="1" data-required="0"><span>Highest rated films you haven&#x27;t seen</span><span class="n"></span></li>
+      <li data-type="movie" data-id="brain-quick-films" data-paged="0" data-required="0"><span>Quick watch: films up to 100 min</span><span class="n"></span></li>
+      <li data-type="series" data-id="brain-quick-tv" data-paged="0" data-required="0"><span>Quick watch: short series</span><span class="n"></span></li>
+      <li data-type="series" data-id="brain-mood-tv" data-paged="0" data-required="1"><span>TV by mood</span><span class="n"></span></li>
+      <li data-type="movie" data-id="brain-mood-films" data-paged="0" data-required="1"><span>Films by mood</span><span class="n"></span></li>
+      <li data-type="series" data-id="brain-rotation" data-paged="0" data-required="0"><span>In rotation</span><span class="n"></span></li>
   </ul>
   <p class="muted" id="published"></p>
 
@@ -55,6 +57,10 @@
     }
   }
   for (const li of document.querySelectorAll("#rows li")) {
+    if (li.dataset.required === "1") {
+      li.querySelector(".n").textContent = "pick a mood in Discover";
+      continue;
+    }
     try {
       const n = await count(li.dataset.type, li.dataset.id, li.dataset.paged);
       li.querySelector(".n").textContent = n === null ? "" : `${n} title${n === 1 ? "" : "s"}`;

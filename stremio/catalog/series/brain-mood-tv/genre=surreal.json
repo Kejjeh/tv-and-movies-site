@@ -1,0 +1,540 @@
+{
+ "metas": [
+  {
+   "id": "tt5580146",
+   "type": "series",
+   "name": "Maniac",
+   "poster": "https://images.metahub.space/poster/medium/tt5580146/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: cerebral, surreal.\nNarrative match: body-as-prison, ego-dissolution, gaslit-reality (+4 more).\nStreaming on Netflix.",
+   "runtime": "Miniseries, 10 episodes"
+  },
+  {
+   "id": "tt8101850",
+   "type": "series",
+   "name": "Undone",
+   "poster": "https://images.metahub.space/poster/medium/tt8101850/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.2",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: cerebral, surreal.\nNarrative match: body-as-prison, ego-dissolution, gaslit-reality (+4 more).\nStreaming on Prime Video.",
+   "runtime": "2 seasons, 16 episodes"
+  },
+  {
+   "id": "tt0925266",
+   "type": "series",
+   "name": "Pushing Daisies",
+   "poster": "https://images.metahub.space/poster/medium/tt0925266/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: surreal.\nNarrative match: emotionally-brutal-comedy, found-family, love-as-only-weapon.",
+   "runtime": "2 seasons, 22 episodes"
+  },
+  {
+   "id": "tt6128254",
+   "type": "series",
+   "name": "Lodge 49",
+   "poster": "https://images.metahub.space/poster/medium/tt6128254/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Tone match: surreal.\nNarrative match: dread-without-horror, emotionally-brutal-comedy, masculinity-in-crisis (+3 more).\nStreaming on Philo, AMC+, Spectrum On Demand, Doki.",
+   "runtime": "2 seasons, 20 episodes"
+  },
+  {
+   "id": "tt0348913",
+   "type": "series",
+   "name": "Dead Like Me",
+   "poster": "https://images.metahub.space/poster/medium/tt0348913/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "8.1",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: surreal.\nNarrative match: emotionally-brutal-comedy, found-family, nihilist-comedy.\nStreaming on Prime Video.",
+   "runtime": "2 seasons, 29 episodes"
+  },
+  {
+   "id": "tt1255913",
+   "type": "series",
+   "name": "Bored to Death",
+   "poster": "https://images.metahub.space/poster/medium/tt1255913/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Tone match: antihero, surreal.\nNarrative match: emotionally-brutal-comedy, masculinity-in-crisis, nihilist-comedy (+1 more).\nStreaming on HBO Max.",
+   "runtime": "3 seasons, 24 episodes"
+  },
+  {
+   "id": "tt3230780",
+   "type": "series",
+   "name": "The Returned",
+   "poster": "https://images.metahub.space/poster/medium/tt3230780/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.0",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: cerebral, surreal.\nShares Regina Corrado (writer) with Mayor of Kingstown (loved).",
+   "runtime": "1 season, 10 episodes"
+  },
+  {
+   "id": "tt8634332",
+   "type": "series",
+   "name": "The Righteous Gemstones",
+   "poster": "https://images.metahub.space/poster/medium/tt8634332/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.1",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Tone match: antihero, surreal.\nNarrative match: emotionally-brutal-comedy, found-family, masculinity-in-crisis (+2 more).\nStreaming on HBO Max.",
+   "runtime": "4 seasons, 36 episodes"
+  },
+  {
+   "id": "tt0319969",
+   "type": "series",
+   "name": "Carnivàle",
+   "poster": "https://images.metahub.space/poster/medium/tt0319969/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "8.2",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: dystopian, surreal.\nNarrative match: dread-without-horror, found-family, return-of-the-repressed (+1 more).\nStreaming on HBO Max.",
+   "runtime": "2 seasons, 24 episodes"
+  },
+  {
+   "id": "tt0361256",
+   "type": "series",
+   "name": "Wonderfalls",
+   "poster": "https://images.metahub.space/poster/medium/tt0361256/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.3",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: surreal.\nNarrative match: found-family, only-sane-person.",
+   "runtime": "1 season, 13 episodes"
+  },
+  {
+   "id": "tt13623608",
+   "type": "series",
+   "name": "The Curse",
+   "poster": "https://images.metahub.space/poster/medium/tt13623608/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.1",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Tone match: antihero, surreal.\nShares Benny Safdie (creator) with Uncut Gems, Oppenheimer (loved).\nStreaming on fuboTV, Paramount+, Spectrum On Demand.",
+   "runtime": "1 season, 10 episodes"
+  },
+  {
+   "id": "tt0098936",
+   "type": "series",
+   "name": "Twin Peaks",
+   "poster": "https://images.metahub.space/poster/medium/tt0098936/img",
+   "posterShape": "poster",
+   "releaseInfo": "1990",
+   "imdbRating": "8.7",
+   "genres": [
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Tone match: surreal.\nNarrative match: dread-without-horror, found-family, gaslit-reality (+5 more).\nStreaming on Paramount+, MUBI.",
+   "runtime": "3 seasons, 48 episodes"
+  },
+  {
+   "id": "tt8912384",
+   "type": "series",
+   "name": "Perpetual Grace LTD",
+   "poster": "https://images.metahub.space/poster/medium/tt8912384/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: surreal.\nNarrative match: nihilist-comedy.",
+   "runtime": "1 season, 10 episodes"
+  },
+  {
+   "id": "tt4635282",
+   "type": "series",
+   "name": "The OA",
+   "poster": "https://images.metahub.space/poster/medium/tt4635282/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: cerebral, surreal.\nNarrative match: ego-dissolution, gaslit-reality, only-sane-person (+3 more).\nStreaming on Netflix.",
+   "runtime": "2 seasons, 16 episodes"
+  },
+  {
+   "id": "tt3655448",
+   "type": "series",
+   "name": "The Young Pope",
+   "poster": "https://images.metahub.space/poster/medium/tt3655448/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Tone match: surreal.\nNarrative match: civilization-is-a-story, empires-decline, power-demands-cruelty.\nStreaming on HBO Max.",
+   "runtime": "Miniseries, 10 episodes"
+  },
+  {
+   "id": "tt2548418",
+   "type": "series",
+   "name": "Jonathan Strange & Mr Norrell",
+   "poster": "https://images.metahub.space/poster/medium/tt2548418/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: dystopian, surreal.\nNarrative match: civilization-is-a-story.\nStreaming on Prime Video.",
+   "runtime": "Miniseries, 7 episodes"
+  },
+  {
+   "id": "tt11639414",
+   "type": "series",
+   "name": "The Midnight Gospel",
+   "poster": "https://images.metahub.space/poster/medium/tt11639414/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.2",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: animation-dark, surreal.\nNarrative match: emotionally-brutal-comedy, nihilist-comedy.\nStreaming on Netflix.",
+   "runtime": "1 season, 8 episodes"
+  },
+  {
+   "id": "tt13623580",
+   "type": "series",
+   "name": "Reservation Dogs",
+   "poster": "https://images.metahub.space/poster/medium/tt13623580/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.3",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Tone match: antihero, surreal.\nShares Taika Waititi (creator) with The Mandalorian, Jojo Rabbit (loved).\nStreaming on Hulu.",
+   "runtime": "3 seasons, 28 episodes"
+  },
+  {
+   "id": "tt0096708",
+   "type": "series",
+   "name": "Tales from the Crypt",
+   "poster": "https://images.metahub.space/poster/medium/tt0096708/img",
+   "posterShape": "poster",
+   "releaseInfo": "1989",
+   "imdbRating": "8.0",
+   "genres": [
+    "Comedy",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: surreal.\nShares Walter Hill (writer) with Prometheus (loved), Alien (loved).\nStreaming on Philo, AMC+, Shudder, Spectrum On Demand.",
+   "runtime": "7 seasons, 81 episodes"
+  },
+  {
+   "id": "tt5460226",
+   "type": "series",
+   "name": "Search Party",
+   "poster": "https://images.metahub.space/poster/medium/tt5460226/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero, surreal.\nNarrative match: emotionally-brutal-comedy, masculinity-in-crisis, nihilist-comedy (+3 more).\nStreaming on Netflix.",
+   "runtime": "5 seasons, 50 episodes"
+  },
+  {
+   "id": "tt11204260",
+   "type": "series",
+   "name": "I May Destroy You",
+   "poster": "https://images.metahub.space/poster/medium/tt11204260/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Tone match: antihero, surreal.\nShares Philip Clarke (producer) with Peep Show (loved).\nStreaming on HBO Max, Spectrum On Demand.",
+   "runtime": "Miniseries, 12 episodes"
+  },
+  {
+   "id": "tt7157248",
+   "type": "series",
+   "name": "The New Pope",
+   "poster": "https://images.metahub.space/poster/medium/tt7157248/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Tone match: surreal.\nNarrative match: civilization-is-a-story, empires-decline, power-demands-cruelty.\nStreaming on HBO Max.",
+   "runtime": "Miniseries, 9 episodes"
+  },
+  {
+   "id": "tt7520794",
+   "type": "series",
+   "name": "Russian Doll",
+   "poster": "https://images.metahub.space/poster/medium/tt7520794/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.7",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Tone match: cerebral, surreal.\nNarrative match: ego-dissolution, gaslit-reality, memory-as-weapon (+4 more).\nStreaming on Netflix.",
+   "runtime": "2 seasons, 15 episodes"
+  },
+  {
+   "id": "tt2452242",
+   "type": "series",
+   "name": "HAPPY!",
+   "poster": "https://images.metahub.space/poster/medium/tt2452242/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action & Adventure",
+    "Comedy",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: surreal.\nNarrative match: nihilist-comedy, perfect-crime-undone, time-as-prison.\nStreaming on Yipee Kids TV.",
+   "runtime": "2 seasons, 18 episodes"
+  },
+  {
+   "id": "tt1703925",
+   "type": "series",
+   "name": "Wilfred",
+   "poster": "https://images.metahub.space/poster/medium/tt1703925/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Tone match: surreal.\nNarrative match: emotionally-brutal-comedy, masculinity-in-crisis, nihilist-comedy (+1 more).",
+   "runtime": "4 seasons, 49 episodes"
+  },
+  {
+   "id": "tt2674806",
+   "type": "series",
+   "name": "Inside No. 9",
+   "poster": "https://images.metahub.space/poster/medium/tt2674806/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: surreal.\nNarrative match: dread-without-horror, emotionally-brutal-comedy, nihilist-comedy (+1 more).",
+   "runtime": "9 seasons, 53 episodes"
+  },
+  {
+   "id": "tt8398600",
+   "type": "series",
+   "name": "After Life",
+   "poster": "https://images.metahub.space/poster/medium/tt8398600/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.4",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Tone match: antihero, surreal.\nShares Tony Way (actor) with Edge of Tomorrow (loved).\nStreaming on Netflix.",
+   "runtime": "3 seasons, 18 episodes"
+  },
+  {
+   "id": "tt5897304",
+   "type": "series",
+   "name": "Mob Psycho 100",
+   "poster": "https://images.metahub.space/poster/medium/tt5897304/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: animation-dark, surreal.\nShares Akio Otsuka (actor) with Lazarus, Solo Leveling (loved), Howl's Moving Castle (loved).\nStreaming on Netflix, Hulu, Crunchyroll.",
+   "runtime": "3 seasons, 37 episodes"
+  },
+  {
+   "id": "tt0397150",
+   "type": "series",
+   "name": "Garth Marenghi's Darkplace",
+   "poster": "https://images.metahub.space/poster/medium/tt0397150/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Comedy",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: surreal.\nNarrative match: nihilist-comedy.\nStreaming on Prime Video.",
+   "runtime": "1 season, 6 episodes"
+  },
+  {
+   "id": "tt0108906",
+   "type": "series",
+   "name": "The Kingdom",
+   "poster": "https://images.metahub.space/poster/medium/tt0108906/img",
+   "posterShape": "poster",
+   "releaseInfo": "1994",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Tone match: surreal.\nNarrative match: dread-without-horror, gaslit-reality, puzzle-box (+3 more).\nStreaming on MUBI.",
+   "runtime": "3 seasons, 13 episodes"
+  },
+  {
+   "id": "tt7472896",
+   "type": "series",
+   "name": "Mr Inbetween",
+   "poster": "https://images.metahub.space/poster/medium/tt7472896/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.7",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero, surreal.\nNarrative match: emotionally-brutal-comedy, man-against-the-world, masculinity-in-crisis (+5 more).\nStreaming on Hulu.",
+   "runtime": "3 seasons, 26 episodes"
+  },
+  {
+   "id": "tt0433722",
+   "type": "series",
+   "name": "Paranoia Agent",
+   "poster": "https://images.metahub.space/poster/medium/tt0433722/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.0",
+   "genres": [
+    "Animation",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: animation-dark, surreal.\nNarrative match: dread-without-horror, ego-dissolution, gaslit-reality (+3 more).\nStreaming on Crunchyroll.",
+   "runtime": "1 season, 13 episodes"
+  },
+  {
+   "id": "tt0061287",
+   "type": "series",
+   "name": "The Prisoner",
+   "poster": "https://images.metahub.space/poster/medium/tt0061287/img",
+   "posterShape": "poster",
+   "releaseInfo": "1967",
+   "imdbRating": "8.5",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: cerebral, surreal.\nNarrative match: puzzle-box, simulation, time-as-prison.\nStreaming on Prime Video, fuboTV, Night Flight+, Shout! Factory.",
+   "runtime": "1 season, 17 episodes"
+  },
+  {
+   "id": "tt0500092",
+   "type": "series",
+   "name": "Serial Experiments Lain",
+   "poster": "https://images.metahub.space/poster/medium/tt0500092/img",
+   "posterShape": "poster",
+   "releaseInfo": "1998",
+   "imdbRating": "8.0",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: animation-dark, surreal.\nNarrative match: dread-without-horror, ego-dissolution, forbidden-knowledge (+4 more).",
+   "runtime": "1 season, 13 episodes"
+  }
+ ]
+}

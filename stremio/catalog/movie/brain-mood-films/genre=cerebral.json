@@ -1,0 +1,316 @@
+{
+ "metas": [
+  {
+   "id": "tt3986820",
+   "type": "movie",
+   "name": "The Endless",
+   "poster": "https://images.metahub.space/poster/medium/tt3986820/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "6.5",
+   "genres": [
+    "Horror",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Tone match: cerebral, surreal.\nShares Justin Benson (writer) with Loki (loved), Moon Knight (loved).\nStreaming on Prime Video, Peacock, AMC+, Fandor, Shudder, Screambox, Peacock Premium+, Midnight Pulp, Bloodstream, Cineverse.",
+   "runtime": "111 min"
+  },
+  {
+   "id": "tt2194499",
+   "type": "movie",
+   "name": "About Time",
+   "poster": "https://images.metahub.space/poster/medium/tt2194499/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Tone match: cerebral.\nShares Tim Bevan (producer) with Tinker Tailor Soldier Spy (loved), O Brother, Where Art Thou? (loved)…\nStreaming on Netflix.",
+   "runtime": "123 min"
+  },
+  {
+   "id": "tt0259711",
+   "type": "movie",
+   "name": "Vanilla Sky",
+   "poster": "https://images.metahub.space/poster/medium/tt0259711/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "6.9",
+   "genres": [
+    "Mystery",
+    "Romance",
+    "Science Fiction"
+   ],
+   "description": "Tone match: cerebral, surreal.\nShares Tom Cruise (producer) with Edge of Tomorrow (loved), Minority Report (loved), Magnolia (loved)…\nStreaming on fuboTV, Paramount+.",
+   "runtime": "136 min"
+  },
+  {
+   "id": "tt0114558",
+   "type": "movie",
+   "name": "Strange Days",
+   "poster": "https://images.metahub.space/poster/medium/tt0114558/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "7.2",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Tone match: cerebral, dystopian, paranoid.\nShares James Cameron (writer) with The Terminator (loved), Terminator 2: Judgment Day (loved), Avatar (loved)…\nStreaming on Prime Video, Disney+, Hulu.",
+   "runtime": "145 min"
+  },
+  {
+   "id": "tt0118929",
+   "type": "movie",
+   "name": "Dark City",
+   "poster": "https://images.metahub.space/poster/medium/tt0118929/img",
+   "posterShape": "poster",
+   "releaseInfo": "1998",
+   "imdbRating": "7.6",
+   "genres": [
+    "Mystery",
+    "Science Fiction"
+   ],
+   "description": "Tone match: cerebral, dystopian, surreal.\nShares David S. Goyer (writer) with FlashForward, Foundation, Murderbot, The Sandman, The Dark Knight (loved)…",
+   "runtime": "101 min"
+  },
+  {
+   "id": "tt0120907",
+   "type": "movie",
+   "name": "eXistenZ",
+   "poster": "https://images.metahub.space/poster/medium/tt0120907/img",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "imdbRating": "6.8",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Tone match: cerebral, surreal.\nShares Ian Holm (actor) with Alien (loved).\nStreaming on Howdy.",
+   "runtime": "97 min"
+  },
+  {
+   "id": "tt0452694",
+   "type": "movie",
+   "name": "The Time Traveler's Wife",
+   "poster": "https://images.metahub.space/poster/medium/tt0452694/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "7.1",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Tone match: cerebral, surreal.\nShares Jeremy Simser (writer) with Doctor Strange in the Multiverse of Madness (loved).\nStreaming on Paramount+.",
+   "runtime": "107 min"
+  },
+  {
+   "id": "tt0405296",
+   "type": "movie",
+   "name": "A Scanner Darkly",
+   "poster": "https://images.metahub.space/poster/medium/tt0405296/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "7.0",
+   "genres": [
+    "Animation",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Tone match: cerebral, dystopian, surreal.\nShares George Clooney (producer) with Michael Clayton (loved), O Brother, Where Art Thou? (loved)…",
+   "runtime": "100 min"
+  },
+  {
+   "id": "tt0070909",
+   "type": "movie",
+   "name": "Westworld",
+   "poster": "https://images.metahub.space/poster/medium/tt0070909/img",
+   "posterShape": "poster",
+   "releaseInfo": "1973",
+   "imdbRating": "6.9",
+   "genres": [
+    "Adventure",
+    "Science Fiction",
+    "Western"
+   ],
+   "description": "Tone match: cerebral, dystopian.\nNarrative match: body-as-prison, civilization-is-a-story, forbidden-knowledge (+6 more).",
+   "runtime": "89 min"
+  },
+  {
+   "id": "tt0074812",
+   "type": "movie",
+   "name": "Logan's Run",
+   "poster": "https://images.metahub.space/poster/medium/tt0074812/img",
+   "posterShape": "poster",
+   "releaseInfo": "1976",
+   "imdbRating": "6.8",
+   "genres": [
+    "Action",
+    "Science Fiction"
+   ],
+   "description": "Tone match: cerebral, dystopian.\nShares Richard Jordan (actor) with Dune (loved).\nStreaming on YouTube TV.",
+   "runtime": "118 min"
+  },
+  {
+   "id": "tt1187064",
+   "type": "movie",
+   "name": "Triangle",
+   "poster": "https://images.metahub.space/poster/medium/tt1187064/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "6.9",
+   "genres": [
+    "Horror"
+   ],
+   "description": "Tone match: cerebral, surreal.\nShares Angella McPherson (director) with Predestination (loved).\nStreaming on Prime Video, fuboTV, Peacock, Philo, Peacock Premium+.",
+   "runtime": "99 min"
+  },
+  {
+   "id": "tt2669336",
+   "type": "movie",
+   "name": "Time Lapse",
+   "poster": "https://images.metahub.space/poster/medium/tt2669336/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "6.5",
+   "genres": [
+    "Mystery",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Tone match: cerebral, paranoid.\nShares Jason Spisak (actor) with Arcane (loved).\nStreaming on XLTV.",
+   "runtime": "104 min"
+  },
+  {
+   "id": "tt2884206",
+   "type": "movie",
+   "name": "I Origins",
+   "poster": "https://images.metahub.space/poster/medium/tt2884206/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "7.3",
+   "genres": [
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Tone match: cerebral, surreal.\nShares Cara Seymour (actor) with Adaptation. (loved).",
+   "runtime": "106 min"
+  },
+  {
+   "id": "tt0067756",
+   "type": "movie",
+   "name": "Silent Running",
+   "poster": "https://images.metahub.space/poster/medium/tt0067756/img",
+   "posterShape": "poster",
+   "releaseInfo": "1972",
+   "imdbRating": "6.6",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Tone match: cerebral, dystopian.\nShares Bruce Dern (actor) with Once Upon a Time... in Hollywood (loved), The Hateful Eight (loved).",
+   "runtime": "89 min"
+  },
+  {
+   "id": "tt0113568",
+   "type": "movie",
+   "name": "Ghost in the Shell",
+   "poster": "https://images.metahub.space/poster/medium/tt0113568/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action",
+    "Animation",
+    "Science Fiction"
+   ],
+   "description": "Tone match: animation-dark, cerebral.\nNarrative match: body-as-prison, forbidden-knowledge, man-against-the-world (+1 more).\nStreaming on MovieSphere+.",
+   "runtime": "83 min"
+  },
+  {
+   "id": "tt0125659",
+   "type": "movie",
+   "name": "Open Your Eyes",
+   "poster": "https://images.metahub.space/poster/medium/tt0125659/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Tone match: cerebral, surreal.\nShares Penélope Cruz (actor) with Ferrari (loved), The Invite (liked).\nStreaming on Prime Video, HBO Max, Criterion Channel, Lionsgate+, BFI Player.",
+   "runtime": "117 min"
+  },
+  {
+   "id": "tt0066769",
+   "type": "movie",
+   "name": "The Andromeda Strain",
+   "poster": "https://images.metahub.space/poster/medium/tt0066769/img",
+   "posterShape": "poster",
+   "releaseInfo": "1971",
+   "imdbRating": "7.2",
+   "genres": [
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Tone match: cerebral, paranoid.\nShared genres: Science Fiction, Thriller.",
+   "runtime": "131 min"
+  },
+  {
+   "id": "tt0480669",
+   "type": "movie",
+   "name": "Timecrimes",
+   "poster": "https://images.metahub.space/poster/medium/tt0480669/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.1",
+   "genres": [
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Tone match: cerebral, surreal.\nShared genres: Science Fiction, Thriller.\nStreaming on Magnolia Selects, Monsters and Nightmares.",
+   "runtime": "93 min"
+  },
+  {
+   "id": "tt2792270",
+   "type": "movie",
+   "name": "TNA Final Resolution 2012",
+   "poster": "https://images.metahub.space/poster/medium/tt2792270/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "genres": [
+    "Action",
+    "Drama"
+   ],
+   "description": "Tone match: cerebral, surreal.\nShared genres: Action, Drama.",
+   "runtime": "170 min"
+  },
+  {
+   "id": "tt0094625",
+   "type": "movie",
+   "name": "Akira",
+   "poster": "https://images.metahub.space/poster/medium/tt0094625/img",
+   "posterShape": "poster",
+   "releaseInfo": "1988",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Animation",
+    "Science Fiction"
+   ],
+   "description": "Tone match: animation-dark, cerebral, dystopian.\nShared genres: Action, Animation, Science Fiction.\nStreaming on Crunchyroll.",
+   "runtime": "124 min"
+  }
+ ]
+}

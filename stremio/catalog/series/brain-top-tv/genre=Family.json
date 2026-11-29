@@ -1,0 +1,701 @@
+{
+ "metas": [
+  {
+   "id": "tt1734135",
+   "type": "series",
+   "name": "Trollhunters: Tales of Arcadia",
+   "poster": "https://images.metahub.space/poster/medium/tt1734135/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Guillermo del Toro (creator) with Pacific Rim (loved).\nShares Guillermo del Toro (writer) with Pacific Rim (loved).\nStreaming on Netflix.",
+   "runtime": "3 seasons, 52 episodes"
+  },
+  {
+   "id": "tt1865718",
+   "type": "series",
+   "name": "Gravity Falls",
+   "poster": "https://images.metahub.space/poster/medium/tt1865718/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.9",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Mystery"
+   ],
+   "description": "Shares Alex Hirsch (creator) with Spider-Man: Into the Spider-Verse (loved).\nShares David Slack (writer) with Person of Interest (loved).\nStreaming on Disney+.",
+   "runtime": "2 seasons, 40 episodes"
+  },
+  {
+   "id": "tt10436228",
+   "type": "series",
+   "name": "Jurassic World Camp Cretaceous",
+   "poster": "https://images.metahub.space/poster/medium/tt10436228/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Family",
+    "Kids"
+   ],
+   "description": "Shares Steven Spielberg (producer) with Minority Report (loved), Saving Private Ryan (loved)…\nShares Sean Giambrone (actor) with Solar Opposites (loved).\nStreaming on Netflix.",
+   "runtime": "5 seasons, 49 episodes"
+  },
+  {
+   "id": "tt5421602",
+   "type": "series",
+   "name": "Anne with an E",
+   "poster": "https://images.metahub.space/poster/medium/tt5421602/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama",
+    "Family"
+   ],
+   "description": "Shares Jane Maggs (writer) with The Man Who Fell to Earth (loved).\nShares Helen Shaver (director) with Westworld (loved), Travelers, The Outer Limits, Person of Interest (loved).\nStreaming on Netflix.",
+   "runtime": "3 seasons, 27 episodes"
+  },
+  {
+   "id": "tt9018736",
+   "type": "series",
+   "name": "Avatar: The Last Airbender",
+   "poster": "https://images.metahub.space/poster/medium/tt9018736/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "7.1",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Albert Kim (creator) with Pantheon (loved).\nShares Albert Kim (writer) with Pantheon (loved).\nStreaming on Netflix.",
+   "runtime": "2 seasons, 15 episodes"
+  },
+  {
+   "id": "tt0852863",
+   "type": "series",
+   "name": "Phineas and Ferb",
+   "poster": "https://images.metahub.space/poster/medium/tt0852863/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "8.1",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Dan Povenmire (creator) with SpongeBob SquarePants (loved).\nShares Mike Bell (writer) with SpongeBob SquarePants (loved).\nStreaming on Disney+, fuboTV, YouTube TV, DisneyNOW.",
+   "runtime": "6 seasons, 263 episodes"
+  },
+  {
+   "id": "tt1131746",
+   "type": "series",
+   "name": "Big Time Rush",
+   "poster": "https://images.metahub.space/poster/medium/tt1131746/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "6.6",
+   "genres": [
+    "Comedy",
+    "Kids"
+   ],
+   "description": "Shares Fred Savage (director) with It's Always Sunny in Philadelphia (loved).\nShares Joe Menendez (director) with 12 Monkeys (loved).",
+   "runtime": "4 seasons, 70 episodes"
+  },
+  {
+   "id": "tt0094582",
+   "type": "series",
+   "name": "The Wonder Years",
+   "poster": "https://images.metahub.space/poster/medium/tt0094582/img",
+   "posterShape": "poster",
+   "releaseInfo": "1988",
+   "imdbRating": "8.3",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+   ],
+   "description": "Shares Arlene Sanford (director) with The West Wing (loved).\nShares Thomas Schlamme (director) with The Americans, Snowfall, House of Cards (loved), The West Wing (loved).\nStreaming on Hulu.",
+   "runtime": "6 seasons, 115 episodes"
+  },
+  {
+   "id": "tt6226232",
+   "type": "series",
+   "name": "Young Sheldon",
+   "poster": "https://images.metahub.space/poster/medium/tt6226232/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+   ],
+   "description": "Shares Jon Favreau (director) with The Mandalorian, The Wolf of Wall Street (loved), Iron Man (loved)…\nShares Jon Favreau (producer) with The Mandalorian, The Wolf of Wall Street (loved), Iron Man (loved)…\nStreaming on Netflix, HBO Max, YouTube TV, TBS.",
+   "runtime": "7 seasons, 141 episodes"
+  },
+  {
+   "id": "tt0292800",
+   "type": "series",
+   "name": "The Grim Adventures of Billy and Mandy",
+   "poster": "https://images.metahub.space/poster/medium/tt0292800/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "7.6",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Kids"
+   ],
+   "description": "Shares C.H. Greenblatt (writer) with SpongeBob SquarePants (loved).\nShares Chris Headrick (writer) with SpongeBob SquarePants (loved).",
+   "runtime": "7 seasons, 184 episodes"
+  },
+  {
+   "id": "tt0165598",
+   "type": "series",
+   "name": "That '70s Show",
+   "poster": "https://images.metahub.space/poster/medium/tt0165598/img",
+   "posterShape": "poster",
+   "releaseInfo": "1998",
+   "imdbRating": "8.1",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+   ],
+   "description": "Shares Matt Witten (writer) with House (loved).\nShares Kurtwood Smith (actor) with Patriot, RoboCop (loved).\nStreaming on Peacock, Peacock Premium+.",
+   "runtime": "8 seasons, 200 episodes"
+  },
+  {
+   "id": "tt0115200",
+   "type": "series",
+   "name": "Hey Arnold!",
+   "poster": "https://images.metahub.space/poster/medium/tt0115200/img",
+   "posterShape": "poster",
+   "releaseInfo": "1996",
+   "imdbRating": "7.6",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Drama",
+    "Family"
+   ],
+   "description": "Shares Derek Drymon (director) with SpongeBob SquarePants (loved).\nShares Chris Headrick (director) with SpongeBob SquarePants (loved).\nStreaming on Paramount+.",
+   "runtime": "5 seasons, 186 episodes"
+  },
+  {
+   "id": "tt0103584",
+   "type": "series",
+   "name": "X-Men",
+   "poster": "https://images.metahub.space/poster/medium/tt0103584/img",
+   "posterShape": "poster",
+   "releaseInfo": "1992",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Kids",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Eric Lewald (creator) with X-Men '97 (loved).\nShares Eric Lewald (writer) with X-Men '97 (loved).\nStreaming on Disney+.",
+   "runtime": "5 seasons, 76 episodes"
+  },
+  {
+   "id": "tt2758770",
+   "type": "series",
+   "name": "Star vs. the Forces of Evil",
+   "poster": "https://images.metahub.space/poster/medium/tt2758770/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Zeus Cervas (writer) with SpongeBob SquarePants (loved).\nShares Todd Casey (writer) with The Legend of Vox Machina (loved).\nStreaming on Disney+.",
+   "runtime": "4 seasons, 140 episodes"
+  },
+  {
+   "id": "tt0405576",
+   "type": "series",
+   "name": "Ned's Declassified School Survival Guide",
+   "poster": "https://images.metahub.space/poster/medium/tt0405576/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "7.4",
+   "genres": [
+    "Comedy",
+    "Kids"
+   ],
+   "description": "Shares Fred Savage (director) with It's Always Sunny in Philadelphia (loved).\nShares Joe Menendez (director) with 12 Monkeys (loved).\nStreaming on Paramount+.",
+   "runtime": "3 seasons, 55 episodes"
+  },
+  {
+   "id": "tt0106080",
+   "type": "series",
+   "name": "The Nanny",
+   "poster": "https://images.metahub.space/poster/medium/tt0106080/img",
+   "posterShape": "poster",
+   "releaseInfo": "1993",
+   "imdbRating": "7.2",
+   "genres": [
+    "Comedy",
+    "Family"
+   ],
+   "description": "Shares Bill Lawrence (writer) with Shrinking (loved), Ted Lasso (loved), Bad Monkey (loved).\nShares Daniel Davis (actor) with The Prestige (loved).\nStreaming on Prime Video, Hulu.",
+   "runtime": "6 seasons, 144 episodes"
+  },
+  {
+   "id": "tt0098800",
+   "type": "series",
+   "name": "The Fresh Prince of Bel-Air",
+   "poster": "https://images.metahub.space/poster/medium/tt0098800/img",
+   "posterShape": "poster",
+   "releaseInfo": "1990",
+   "imdbRating": "7.9",
+   "genres": [
+    "Comedy",
+    "Family"
+   ],
+   "description": "Shares Will Smith (writer) with Suicide Squad (loved).\nShares Matt Tarses (writer) with Bad Monkey (loved).\nStreaming on Hulu.",
+   "runtime": "6 seasons, 148 episodes"
+  },
+  {
+   "id": "tt3718778",
+   "type": "series",
+   "name": "Over the Garden Wall",
+   "poster": "https://images.metahub.space/poster/medium/tt3718778/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.7",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Vi-Dieu Nguyen (writer) with Spider-Man: Into the Spider-Verse (loved).\nShares Nate Cash (director) with SpongeBob SquarePants (loved).\nStreaming on Prime Video, Hulu.",
+   "runtime": "Miniseries, 10 episodes"
+  },
+  {
+   "id": "tt8050756",
+   "type": "series",
+   "name": "The Owl House",
+   "poster": "https://images.metahub.space/poster/medium/tt8050756/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Charley Feldman (writer) with X-Men '97 (loved).\nShares Grey DeLisle (actor) with INVINCIBLE, The Legend of Vox Machina (loved), Sausage Party: Foodtopia (liked).\nStreaming on Disney+.",
+   "runtime": "3 seasons, 43 episodes"
+  },
+  {
+   "id": "tt6922826",
+   "type": "series",
+   "name": "Once",
+   "poster": "https://images.metahub.space/poster/medium/tt6922826/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Soap"
+   ],
+   "description": "Shared genres: Comedy, Family.\nStreaming on Disney+.",
+   "runtime": "3 seasons, 220 episodes"
+  },
+  {
+   "id": "tt0469247",
+   "type": "series",
+   "name": "Vecinos",
+   "poster": "https://images.metahub.space/poster/medium/tt0469247/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "7.2",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Kids"
+   ],
+   "description": "Shared genres: Comedy, Family.\nStreaming on YouTube TV, ViX.",
+   "runtime": "21 seasons, 338 episodes"
+  },
+  {
+   "id": "tt1604099",
+   "type": "series",
+   "name": "Victorious",
+   "poster": "https://images.metahub.space/poster/medium/tt1604099/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "7.0",
+   "genres": [
+    "Comedy",
+    "Kids"
+   ],
+   "description": "Shares Avan Jogia (actor) with Backrooms (loved).\nShared genres: Comedy.\nStreaming on Netflix, Paramount+.",
+   "runtime": "4 seasons, 57 episodes"
+  },
+  {
+   "id": "tt1660055",
+   "type": "series",
+   "name": "Scooby-Doo! Mystery Incorporated",
+   "poster": "https://images.metahub.space/poster/medium/tt1660055/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.2",
+   "genres": [
+    "Animation",
+    "Family",
+    "Kids",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Grey DeLisle (actor) with INVINCIBLE, The Legend of Vox Machina (loved), Sausage Party: Foodtopia (liked).\nShares Gary Cole (actor) with Pineapple Express (loved).\nStreaming on Netflix.",
+   "runtime": "2 seasons, 52 episodes"
+  },
+  {
+   "id": "tt0101081",
+   "type": "series",
+   "name": "Dinosaurs",
+   "poster": "https://images.metahub.space/poster/medium/tt0101081/img",
+   "posterShape": "poster",
+   "releaseInfo": "1991",
+   "imdbRating": "7.5",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Jane Espenson (writer) with Battlestar Galactica, Fallout, Foundation, Game of Thrones (loved)…\nShares Reza Badiyi (director) with Buffy the Vampire Slayer.\nStreaming on Disney+.",
+   "runtime": "4 seasons, 65 episodes"
+  },
+  {
+   "id": "tt0115341",
+   "type": "series",
+   "name": "Sabrina, the Teenage Witch",
+   "poster": "https://images.metahub.space/poster/medium/tt0115341/img",
+   "posterShape": "poster",
+   "releaseInfo": "1996",
+   "imdbRating": "6.7",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Henry Winkler (director) with Barry (loved).\nShares David Grossman (director) with 12 Monkeys (loved), The Expanse (loved), Buffy the Vampire Slayer, Lost (started).\nStreaming on Hulu, Paramount+.",
+   "runtime": "7 seasons, 163 episodes"
+  },
+  {
+   "id": "tt5189554",
+   "type": "series",
+   "name": "Soy Luna",
+   "poster": "https://images.metahub.space/poster/medium/tt5189554/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "6.7",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Mystery",
+    "Soap"
+   ],
+   "description": "Shared genres: Comedy, Family, Mystery.\nStreaming on Disney+.",
+   "runtime": "3 seasons, 220 episodes"
+  },
+  {
+   "id": "tt0229889",
+   "type": "series",
+   "name": "El Chavo del Ocho",
+   "poster": "https://images.metahub.space/poster/medium/tt0229889/img",
+   "posterShape": "poster",
+   "releaseInfo": "1973",
+   "imdbRating": "8.7",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+   ],
+   "description": "Shared genres: Comedy, Drama, Family.\nStreaming on ViX.",
+   "runtime": "7 seasons, 314 episodes"
+  },
+  {
+   "id": "tt3825904",
+   "type": "series",
+   "name": "Mi corazón es tuyo",
+   "poster": "https://images.metahub.space/poster/medium/tt3825904/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "7.9",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family",
+    "Soap"
+   ],
+   "description": "Shared genres: Comedy, Drama, Family.\nStreaming on ViX.",
+   "runtime": "2 seasons, 177 episodes"
+  },
+  {
+   "id": "tt0071007",
+   "type": "series",
+   "name": "Little House on the Prairie",
+   "poster": "https://images.metahub.space/poster/medium/tt0071007/img",
+   "posterShape": "poster",
+   "releaseInfo": "1974",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Family",
+    "Western"
+   ],
+   "description": "Shares Lawrence Konner (writer) with The Sopranos (started).\nShared genres: Drama, Family, Western.\nStreaming on Prime Video, Peacock, Philo, Peacock Premium+.",
+   "runtime": "9 seasons, 200 episodes"
+  },
+  {
+   "id": "tt0760437",
+   "type": "series",
+   "name": "Ben 10",
+   "poster": "https://images.metahub.space/poster/medium/tt0760437/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Kids",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Tara Strong (actor) with Loki (loved).\nShares Dee Bradley Baker (actor) with Peacemaker, SpongeBob SquarePants (loved).\nStreaming on YouTube TV.",
+   "runtime": "4 seasons, 52 episodes"
+  },
+  {
+   "id": "tt0130417",
+   "type": "series",
+   "name": "The Tom and Jerry Show",
+   "poster": "https://images.metahub.space/poster/medium/tt0130417/img",
+   "posterShape": "poster",
+   "releaseInfo": "1975",
+   "imdbRating": "7.8",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Kids"
+   ],
+   "description": "Shared genres: Animation, Comedy, Family.",
+   "runtime": "1 season, 48 episodes"
+  },
+  {
+   "id": "tt0220880",
+   "type": "series",
+   "name": "Courage the Cowardly Dog",
+   "poster": "https://images.metahub.space/poster/medium/tt0220880/img",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "imdbRating": "8.3",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Kids",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Stephen Root (actor) with Barry (loved), No Country for Old Men, Get Out (loved), Widow's Bay (loved).\nShared genres: Animation, Comedy, Family, Sci-Fi & Fantasy.",
+   "runtime": "4 seasons, 102 episodes"
+  },
+  {
+   "id": "tt0090390",
+   "type": "series",
+   "name": "ALF",
+   "poster": "https://images.metahub.space/poster/medium/tt0090390/img",
+   "posterShape": "poster",
+   "releaseInfo": "1986",
+   "imdbRating": "7.4",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shared genres: Comedy, Family, Sci-Fi & Fantasy.\nStreaming on Prime Video, fuboTV, Peacock, Peacock Premium+, Shout! Factory.",
+   "runtime": "4 seasons, 101 episodes"
+  },
+  {
+   "id": "tt3596174",
+   "type": "series",
+   "name": "Henry Danger",
+   "poster": "https://images.metahub.space/poster/medium/tt3596174/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "6.5",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Kids",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shared genres: Comedy, Family, Sci-Fi & Fantasy.\nStreaming on Netflix, Paramount+, Philo, YouTube TV.",
+   "runtime": "5 seasons, 121 episodes"
+  },
+  {
+   "id": "tt5622316",
+   "type": "series",
+   "name": "The Chosen",
+   "poster": "https://images.metahub.space/poster/medium/tt5622316/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "9.1",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Family"
+   ],
+   "description": "Shared genres: Action & Adventure, Drama, Family.\nStreaming on Prime Video, fuboTV, Pure Flix.",
+   "runtime": "7 seasons, 47 episodes"
+  },
+  {
+   "id": "tt0799922",
+   "type": "series",
+   "name": "Wizards of Waverly Place",
+   "poster": "https://images.metahub.space/poster/medium/tt0799922/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.0",
+   "genres": [
+    "Comedy",
+    "Kids",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Fred Savage (director) with It's Always Sunny in Philadelphia (loved).\nShared genres: Comedy, Sci-Fi & Fantasy.\nStreaming on Disney+.",
+   "runtime": "4 seasons, 106 episodes"
+  },
+  {
+   "id": "tt1942683",
+   "type": "series",
+   "name": "The Amazing World of Gumball",
+   "poster": "https://images.metahub.space/poster/medium/tt1942683/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "8.4",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shared genres: Animation, Comedy, Family, Sci-Fi & Fantasy.\nStreaming on Hulu.",
+   "runtime": "6 seasons, 240 episodes"
+  },
+  {
+   "id": "tt4839610",
+   "type": "series",
+   "name": "We Bare Bears",
+   "poster": "https://images.metahub.space/poster/medium/tt4839610/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.8",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Kids"
+   ],
+   "description": "Shares Duncan Joiner (actor) with Tales from the Loop.\nShared genres: Animation, Comedy.\nStreaming on Hulu.",
+   "runtime": "4 seasons, 138 episodes"
+  },
+  {
+   "id": "tt3061046",
+   "type": "series",
+   "name": "Steven Universe",
+   "poster": "https://images.metahub.space/poster/medium/tt3061046/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Shelby Rabara (actor) with Goliath (started).\nShared genres: Action & Adventure, Animation, Comedy, Family, Sci-Fi & Fantasy.\nStreaming on Hulu, Philo, YouTube TV.",
+   "runtime": "5 seasons, 154 episodes"
+  },
+  {
+   "id": "tt0103369",
+   "type": "series",
+   "name": "Sailor Moon",
+   "poster": "https://images.metahub.space/poster/medium/tt0103369/img",
+   "posterShape": "poster",
+   "releaseInfo": "1992",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Kids",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Ryota Yamaguchi (writer) with Cowboy Bebop (started).\nShares Kotono Mitsuishi (actor) with Neon Genesis Evangelion.\nStreaming on Hulu.",
+   "runtime": "5 seasons, 200 episodes"
+  },
+  {
+   "id": "tt2580046",
+   "type": "series",
+   "name": "Miraculous: Tales of Ladybug & Cat Noir",
+   "poster": "https://images.metahub.space/poster/medium/tt2580046/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Kids"
+   ],
+   "description": "Shares Christelle Abgrall (director) with Arcane (loved).\nShared genres: Action & Adventure, Animation.\nStreaming on Netflix, Disney+, fuboTV, YouTube TV, DisneyNOW.",
+   "runtime": "7 seasons, 181 episodes"
+  },
+  {
+   "id": "tt0088631",
+   "type": "series",
+   "name": "ThunderCats",
+   "poster": "https://images.metahub.space/poster/medium/tt0088631/img",
+   "posterShape": "poster",
+   "releaseInfo": "1985",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Kids",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shared genres: Action & Adventure, Animation, Sci-Fi & Fantasy.\nStreaming on Hulu.",
+   "runtime": "4 seasons, 130 episodes"
+  }
+ ]
+}
