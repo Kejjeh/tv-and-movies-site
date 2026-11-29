@@ -521,8 +521,13 @@ const ANATOMY = [
   ["tone_match", "tone"], ["people_overlap", "people"], ["narrative_match", "story"],
   ["genre_fit", "genre"], ["mood_match", "mood"],
 ];
+// With no mood picked the scorer gives every title a neutral 0.5 on mood:
+// the owner chose (2026-11-29) not to show that as if it matched a mood, so
+// the mood slice appears only once a mood chip is on. The number still
+// includes it — scoring is unchanged.
 function anatomyParts(rec) {
   return ANATOMY
+    .filter(([k]) => k !== "mood_match" || state.mood.size > 0)
     .map(([k, label]) => ({ label, v: Math.max(0, (WEIGHTS[k] || 0) * (rec.breakdown[k] || 0)) }))
     .filter(p => p.v >= 0.0005);
 }
@@ -687,7 +692,7 @@ function render() {
     const shownReasons = reasonsList.slice(0, REASONS_SHOWN);
     const moreReasons = reasonsList.slice(REASONS_SHOWN, 6);
     const parts = anatomyParts(rec);
-    const match = `<span class="match" title="score ${rec.score.toFixed(3)}">${Math.round(rec.score * 100)}<small>match</small></span>`;
+    const match = `<span class="match" title="score ${rec.score.toFixed(3)}">${Math.round(rec.score * 100)} <small>score</small></span>`;
     card.innerHTML = `
       ${posterSlot(t, hero)}
       <div class="rec-body">
