@@ -1,0 +1,1353 @@
+{
+ "metas": [
+  {
+   "id": "tt1520211",
+   "type": "series",
+   "name": "The Walking Dead",
+   "poster": "https://images.metahub.space/poster/medium/tt1520211/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt24053860",
+   "type": "series",
+   "name": "The Day of the Jackal",
+   "poster": "https://images.metahub.space/poster/medium/tt24053860/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Mystery"
+   ]
+  },
+  {
+   "id": "tt31806037",
+   "type": "series",
+   "name": "Adolescence",
+   "poster": "https://images.metahub.space/poster/medium/tt31806037/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt2887954",
+   "type": "series",
+   "name": "Tokyo Vice",
+   "poster": "https://images.metahub.space/poster/medium/tt2887954/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0312172",
+   "type": "series",
+   "name": "Monk",
+   "poster": "https://images.metahub.space/poster/medium/tt0312172/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "8.1",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama",
+    "Mystery"
+   ]
+  },
+  {
+   "id": "tt0452046",
+   "type": "series",
+   "name": "Criminal Minds",
+   "poster": "https://images.metahub.space/poster/medium/tt0452046/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ]
+  },
+  {
+   "id": "tt0830361",
+   "type": "series",
+   "name": "The Lost Room",
+   "poster": "https://images.metahub.space/poster/medium/tt0830361/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "8.1",
+   "genres": [
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt3281796",
+   "type": "series",
+   "name": "Power",
+   "poster": "https://images.metahub.space/poster/medium/tt3281796/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt10050772",
+   "type": "series",
+   "name": "I Think You Should Leave with Tim Robinson",
+   "poster": "https://images.metahub.space/poster/medium/tt10050772/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.1",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt1554369",
+   "type": "series",
+   "name": "The Booth at the End",
+   "poster": "https://images.metahub.space/poster/medium/tt1554369/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt11204260",
+   "type": "series",
+   "name": "I May Destroy You",
+   "poster": "https://images.metahub.space/poster/medium/tt11204260/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt2452242",
+   "type": "series",
+   "name": "HAPPY!",
+   "poster": "https://images.metahub.space/poster/medium/tt2452242/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action & Adventure",
+    "Comedy",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt0865409",
+   "type": "series",
+   "name": "Frisky Dingo",
+   "poster": "https://images.metahub.space/poster/medium/tt0865409/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "8.1",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt8332438",
+   "type": "series",
+   "name": "ZeroZeroZero",
+   "poster": "https://images.metahub.space/poster/medium/tt8332438/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0374455",
+   "type": "series",
+   "name": "Stargate Atlantis",
+   "poster": "https://images.metahub.space/poster/medium/tt0374455/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt11761194",
+   "type": "series",
+   "name": "Power Book IV: Force",
+   "poster": "https://images.metahub.space/poster/medium/tt11761194/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt2379308",
+   "type": "series",
+   "name": "Psycho-Pass",
+   "poster": "https://images.metahub.space/poster/medium/tt2379308/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Crime",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt26737616",
+   "type": "series",
+   "name": "PLUTO",
+   "poster": "https://images.metahub.space/poster/medium/tt26737616/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "8.1",
+   "genres": [
+    "Animation",
+    "Crime",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt0816398",
+   "type": "series",
+   "name": "Planetes",
+   "poster": "https://images.metahub.space/poster/medium/tt0816398/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "8.1",
+   "genres": [
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt5011816",
+   "type": "series",
+   "name": "Sneaky Pete",
+   "poster": "https://images.metahub.space/poster/medium/tt5011816/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.0",
+   "genres": [
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0948538",
+   "type": "series",
+   "name": "Journeyman",
+   "poster": "https://images.metahub.space/poster/medium/tt0948538/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt0460690",
+   "type": "series",
+   "name": "The Unit",
+   "poster": "https://images.metahub.space/poster/medium/tt0460690/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action & Adventure",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt2980696",
+   "type": "series",
+   "name": "Quarry",
+   "poster": "https://images.metahub.space/poster/medium/tt2980696/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt6586318",
+   "type": "series",
+   "name": "Patrick Melrose",
+   "poster": "https://images.metahub.space/poster/medium/tt6586318/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt6474236",
+   "type": "series",
+   "name": "The Looming Tower",
+   "poster": "https://images.metahub.space/poster/medium/tt6474236/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "War & Politics"
+   ]
+  },
+  {
+   "id": "tt2649356",
+   "type": "series",
+   "name": "Sharp Objects",
+   "poster": "https://images.metahub.space/poster/medium/tt2649356/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.0",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ]
+  },
+  {
+   "id": "tt7016936",
+   "type": "series",
+   "name": "Killing Eve",
+   "poster": "https://images.metahub.space/poster/medium/tt7016936/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.0",
+   "genres": [
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt11691774",
+   "type": "series",
+   "name": "Only Murders in the Building",
+   "poster": "https://images.metahub.space/poster/medium/tt11691774/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.0",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Mystery"
+   ]
+  },
+  {
+   "id": "tt2548418",
+   "type": "series",
+   "name": "Jonathan Strange & Mr Norrell",
+   "poster": "https://images.metahub.space/poster/medium/tt2548418/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt13444408",
+   "type": "series",
+   "name": "Kin",
+   "poster": "https://images.metahub.space/poster/medium/tt13444408/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.0",
+   "genres": [
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt4855114",
+   "type": "series",
+   "name": "Good Behavior",
+   "poster": "https://images.metahub.space/poster/medium/tt4855114/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.0",
+   "genres": [
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt1064899",
+   "type": "series",
+   "name": "Queen of the South",
+   "poster": "https://images.metahub.space/poster/medium/tt1064899/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.0",
+   "genres": [
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0096708",
+   "type": "series",
+   "name": "Tales from the Crypt",
+   "poster": "https://images.metahub.space/poster/medium/tt0096708/img",
+   "posterShape": "poster",
+   "releaseInfo": "1989",
+   "imdbRating": "8.0",
+   "genres": [
+    "Comedy",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt7157248",
+   "type": "series",
+   "name": "The New Pope",
+   "poster": "https://images.metahub.space/poster/medium/tt7157248/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt6257970",
+   "type": "series",
+   "name": "The End of the F***ing World",
+   "poster": "https://images.metahub.space/poster/medium/tt6257970/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "8.0",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt4326894",
+   "type": "series",
+   "name": "F is for Family",
+   "poster": "https://images.metahub.space/poster/medium/tt4326894/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.0",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt43717420",
+   "type": "series",
+   "name": "The Vampire Lestat",
+   "poster": "https://images.metahub.space/poster/medium/tt43717420/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt7661390",
+   "type": "series",
+   "name": "Gangs of London",
+   "poster": "https://images.metahub.space/poster/medium/tt7661390/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0433722",
+   "type": "series",
+   "name": "Paranoia Agent",
+   "poster": "https://images.metahub.space/poster/medium/tt0433722/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.0",
+   "genres": [
+    "Animation",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt0500092",
+   "type": "series",
+   "name": "Serial Experiments Lain",
+   "poster": "https://images.metahub.space/poster/medium/tt0500092/img",
+   "posterShape": "poster",
+   "releaseInfo": "1998",
+   "imdbRating": "8.0",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt1389371",
+   "type": "series",
+   "name": "Rubicon",
+   "poster": "https://images.metahub.space/poster/medium/tt1389371/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "7.9",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ]
+  },
+  {
+   "id": "tt0273028",
+   "type": "series",
+   "name": "Undeclared",
+   "poster": "https://images.metahub.space/poster/medium/tt0273028/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "7.9",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt0162065",
+   "type": "series",
+   "name": "Angel",
+   "poster": "https://images.metahub.space/poster/medium/tt0162065/img",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt0108757",
+   "type": "series",
+   "name": "ER",
+   "poster": "https://images.metahub.space/poster/medium/tt0108757/img",
+   "posterShape": "poster",
+   "releaseInfo": "1994",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0844441",
+   "type": "series",
+   "name": "True Blood",
+   "poster": "https://images.metahub.space/poster/medium/tt0844441/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt0439100",
+   "type": "series",
+   "name": "Weeds",
+   "poster": "https://images.metahub.space/poster/medium/tt0439100/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "7.9",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt11743610",
+   "type": "series",
+   "name": "The Terminal List",
+   "poster": "https://images.metahub.space/poster/medium/tt11743610/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action & Adventure",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt3865236",
+   "type": "series",
+   "name": "Into the Badlands",
+   "poster": "https://images.metahub.space/poster/medium/tt3865236/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt0805663",
+   "type": "series",
+   "name": "Jericho",
+   "poster": "https://images.metahub.space/poster/medium/tt0805663/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Mystery",
+    "Western"
+   ]
+  },
+  {
+   "id": "tt5722190",
+   "type": "series",
+   "name": "Brockmire",
+   "poster": "https://images.metahub.space/poster/medium/tt5722190/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.9",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt3021686",
+   "type": "series",
+   "name": "The Honourable Woman",
+   "poster": "https://images.metahub.space/poster/medium/tt3021686/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "7.9",
+   "genres": [
+    "Crime",
+    "Drama",
+    "War & Politics"
+   ]
+  },
+  {
+   "id": "tt1830617",
+   "type": "series",
+   "name": "Grimm",
+   "poster": "https://images.metahub.space/poster/medium/tt1830617/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt1701920",
+   "type": "series",
+   "name": "The Shadow Line",
+   "poster": "https://images.metahub.space/poster/medium/tt1701920/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "7.9",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ]
+  },
+  {
+   "id": "tt4122068",
+   "type": "series",
+   "name": "Humans",
+   "poster": "https://images.metahub.space/poster/medium/tt4122068/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt4276618",
+   "type": "series",
+   "name": "Strike",
+   "poster": "https://images.metahub.space/poster/medium/tt4276618/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.9",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ]
+  },
+  {
+   "id": "tt1621748",
+   "type": "series",
+   "name": "Ugly Americans",
+   "poster": "https://images.metahub.space/poster/medium/tt1621748/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "7.9",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt0791205",
+   "type": "series",
+   "name": "Ergo Proxy",
+   "poster": "https://images.metahub.space/poster/medium/tt0791205/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "7.9",
+   "genres": [
+    "Animation",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt23112594",
+   "type": "series",
+   "name": "VisionQuest",
+   "poster": "https://images.metahub.space/poster/medium/tt23112594/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt1839683",
+   "type": "series",
+   "name": "Awake",
+   "poster": "https://images.metahub.space/poster/medium/tt1839683/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt2357547",
+   "type": "series",
+   "name": "Marvel's Jessica Jones",
+   "poster": "https://images.metahub.space/poster/medium/tt2357547/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt26545355",
+   "type": "series",
+   "name": "Creature Commandos",
+   "poster": "https://images.metahub.space/poster/medium/tt26545355/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt1255913",
+   "type": "series",
+   "name": "Bored to Death",
+   "poster": "https://images.metahub.space/poster/medium/tt1255913/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama",
+    "Mystery"
+   ]
+  },
+  {
+   "id": "tt5580540",
+   "type": "series",
+   "name": "Santa Clarita Diet",
+   "poster": "https://images.metahub.space/poster/medium/tt5580540/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Mystery"
+   ]
+  },
+  {
+   "id": "tt5180504",
+   "type": "series",
+   "name": "The Witcher",
+   "poster": "https://images.metahub.space/poster/medium/tt5180504/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt8001106",
+   "type": "series",
+   "name": "Giri/Haji",
+   "poster": "https://images.metahub.space/poster/medium/tt8001106/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.8",
+   "genres": [
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt10062292",
+   "type": "series",
+   "name": "Never Have I Ever",
+   "poster": "https://images.metahub.space/poster/medium/tt10062292/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt31438328",
+   "type": "series",
+   "name": "This City Is Ours",
+   "poster": "https://images.metahub.space/poster/medium/tt31438328/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "7.8",
+   "genres": [
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt1312171",
+   "type": "series",
+   "name": "The Umbrella Academy",
+   "poster": "https://images.metahub.space/poster/medium/tt1312171/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt5164196",
+   "type": "series",
+   "name": "Lethal Weapon",
+   "poster": "https://images.metahub.space/poster/medium/tt5164196/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action & Adventure",
+    "Comedy",
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt3749900",
+   "type": "series",
+   "name": "Gotham",
+   "poster": "https://images.metahub.space/poster/medium/tt3749900/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "7.8",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt4635282",
+   "type": "series",
+   "name": "The OA",
+   "poster": "https://images.metahub.space/poster/medium/tt4635282/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt9184820",
+   "type": "series",
+   "name": "Star Trek: Lower Decks",
+   "poster": "https://images.metahub.space/poster/medium/tt9184820/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "7.8",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt7161312",
+   "type": "series",
+   "name": "Informer",
+   "poster": "https://images.metahub.space/poster/medium/tt7161312/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "7.8",
+   "genres": [
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt6048596",
+   "type": "series",
+   "name": "The Sinner",
+   "poster": "https://images.metahub.space/poster/medium/tt6048596/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.8",
+   "genres": [
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0088513",
+   "type": "series",
+   "name": "The Equalizer",
+   "poster": "https://images.metahub.space/poster/medium/tt0088513/img",
+   "posterShape": "poster",
+   "releaseInfo": "1985",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt1703925",
+   "type": "series",
+   "name": "Wilfred",
+   "poster": "https://images.metahub.space/poster/medium/tt1703925/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Mystery"
+   ]
+  },
+  {
+   "id": "tt33265765",
+   "type": "series",
+   "name": "Legends",
+   "poster": "https://images.metahub.space/poster/medium/tt33265765/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt11540908",
+   "type": "series",
+   "name": "Carrie",
+   "poster": "https://images.metahub.space/poster/medium/tt11540908/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt11192306",
+   "type": "series",
+   "name": "Superman & Lois",
+   "poster": "https://images.metahub.space/poster/medium/tt11192306/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt10795658",
+   "type": "series",
+   "name": "Alice in Borderland",
+   "poster": "https://images.metahub.space/poster/medium/tt10795658/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Mystery"
+   ]
+  },
+  {
+   "id": "tt1592154",
+   "type": "series",
+   "name": "Nikita",
+   "poster": "https://images.metahub.space/poster/medium/tt1592154/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action & Adventure",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt1135300",
+   "type": "series",
+   "name": "Dollhouse",
+   "poster": "https://images.metahub.space/poster/medium/tt1135300/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt0488352",
+   "type": "series",
+   "name": "The Company",
+   "poster": "https://images.metahub.space/poster/medium/tt0488352/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action & Adventure",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt9327706",
+   "type": "series",
+   "name": "Calls",
+   "poster": "https://images.metahub.space/poster/medium/tt9327706/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt12809988",
+   "type": "series",
+   "name": "Sweet Tooth",
+   "poster": "https://images.metahub.space/poster/medium/tt12809988/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt0912343",
+   "type": "series",
+   "name": "Tim and Eric Awesome Show, Great Job!",
+   "poster": "https://images.metahub.space/poster/medium/tt0912343/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.7",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt0410975",
+   "type": "series",
+   "name": "Desperate Housewives",
+   "poster": "https://images.metahub.space/poster/medium/tt0410975/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "7.7",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Mystery"
+   ]
+  },
+  {
+   "id": "tt11646832",
+   "type": "series",
+   "name": "The Outlaws",
+   "poster": "https://images.metahub.space/poster/medium/tt11646832/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "7.7",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt6510950",
+   "type": "series",
+   "name": "Condor",
+   "poster": "https://images.metahub.space/poster/medium/tt6510950/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "7.7",
+   "genres": [
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt5607976",
+   "type": "series",
+   "name": "His Dark Materials",
+   "poster": "https://images.metahub.space/poster/medium/tt5607976/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt0437745",
+   "type": "series",
+   "name": "Robot Chicken",
+   "poster": "https://images.metahub.space/poster/medium/tt0437745/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "7.7",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt7520794",
+   "type": "series",
+   "name": "Russian Doll",
+   "poster": "https://images.metahub.space/poster/medium/tt7520794/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.7",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0485301",
+   "type": "series",
+   "name": "Torchwood",
+   "poster": "https://images.metahub.space/poster/medium/tt0485301/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt1652216",
+   "type": "series",
+   "name": "DCI Banks",
+   "poster": "https://images.metahub.space/poster/medium/tt1652216/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "7.7",
+   "genres": [
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt8416494",
+   "type": "series",
+   "name": "Doom Patrol",
+   "poster": "https://images.metahub.space/poster/medium/tt8416494/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt3159736",
+   "type": "series",
+   "name": "The Game",
+   "poster": "https://images.metahub.space/poster/medium/tt3159736/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "7.7",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama",
+    "War & Politics"
+   ]
+  },
+  {
+   "id": "tt3288518",
+   "type": "series",
+   "name": "Younger",
+   "poster": "https://images.metahub.space/poster/medium/tt3288518/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.7",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt14069590",
+   "type": "series",
+   "name": "DOTA: Dragon's Blood",
+   "poster": "https://images.metahub.space/poster/medium/tt14069590/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt8332130",
+   "type": "series",
+   "name": "Beforeigners",
+   "poster": "https://images.metahub.space/poster/medium/tt8332130/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt0297494",
+   "type": "series",
+   "name": "Aqua Teen Hunger Force",
+   "poster": "https://images.metahub.space/poster/medium/tt0297494/img",
+   "posterShape": "poster",
+   "releaseInfo": "2000",
+   "imdbRating": "7.7",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ]
+  }
+ ]
+}

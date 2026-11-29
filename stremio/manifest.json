@@ -1,6 +1,6 @@
 {
  "id": "io.github.kejjeh.tv-and-movies-brain",
- "version": "1.1.0",
+ "version": "1.2.0",
  "name": "TV & Movies Brain",
  "description": "Picks ranked by your TV & Movies Brain taste model, refreshed nightly. Catalogs only; streams come from your other add-ons.",
  "logo": "https://kejjeh.github.io/tv-and-movies-site/icon-512.png",
@@ -32,6 +32,32 @@
    "type": "movie",
    "id": "brain-top-films",
    "name": "Top films for you",
+   "extra": [
+    {
+     "name": "skip"
+    }
+   ],
+   "extraSupported": [
+    "skip"
+   ]
+  },
+  {
+   "type": "series",
+   "id": "brain-imdb-tv",
+   "name": "Highest rated TV you haven't seen",
+   "extra": [
+    {
+     "name": "skip"
+    }
+   ],
+   "extraSupported": [
+    "skip"
+   ]
+  },
+  {
+   "type": "movie",
+   "id": "brain-imdb-films",
+   "name": "Highest rated films you haven't seen",
    "extra": [
     {
      "name": "skip"
