@@ -2,10 +2,10 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
   <title>Search &mdash; TV &amp; Movies Brain</title>
-  <link rel="stylesheet" href="styles.css?v=30">
+  <link rel="stylesheet" href="styles.css?v=32">
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#12141c">
   <link rel="apple-touch-icon" href="icon-192.png">
@@ -14,14 +14,15 @@
   <header>
     <div class="header-row">
       <h1>TV &amp; Movies Brain</h1>
-      <nav>
+      <nav class="site-nav" aria-label="Pages">
         <a href="tonight.html">Tonight</a>
-        <a href="index.html">Recommendations</a>
-        <a href="graph.html">Graph</a>
-        <a href="insights.html">Insights</a>
-        <a href="discovery.html">Discovery</a>
+        <a href="index.html"><span class="nav-long">Recommendations</span><span class="nav-short">For you</span></a>
+        <a href="graph.html" class="nav-extra">Graph</a>
+        <a href="insights.html" class="nav-extra">Insights</a>
+        <a href="discovery.html" class="nav-extra">Discovery</a>
         <a href="confirm.html">Confirm</a>
-        <a href="search.html" class="active">Search</a>
+        <a href="search.html" class="active" aria-current="page">Search</a>
+        <button type="button" class="nav-more" aria-expanded="false">More</button>
       </nav>
       <div id="auth" class="auth"></div>
       <div id="outbox" class="outbox" hidden></div>
@@ -31,7 +32,8 @@
 
   <main class="search-layout">
     <aside id="search-filters">
-      <h2>Filters</h2>
+      <details class="filters" open>
+      <summary class="filters-summary">Filters <span class="filters-active" id="filters-active"></span></summary>
       <p class="universe-note">Universe honours <strong>Kind, Year, Genre, Theme, IMDb rating, Sort</strong> (Theme works when browsing — pick a Kind, no text). Tone / narrative / status / role / people are your own tags, so they're hidden here.</p>
 
       <div class="f-group">
@@ -109,6 +111,7 @@
       </div>
 
       <button id="filter-reset" class="auth-btn">Reset filters</button>
+      </details>
     </aside>
 
     <section id="search-main">
@@ -123,14 +126,14 @@
   </main>
 
   <script src="vendor/supabase-js-2.110.0.min.js"></script>
-  <script src="supabase-config.js?v=30"></script>
-  <script src="status-store.js?v=30"></script>
-  <script src="ui.js?v=30"></script>
-  <script src="tmdb-config.js?v=30"></script>
-  <script src="tmdb-search.js?v=30"></script>
-  <script src="write-queue.js?v=30"></script>
-  <script src="status-edit.js?v=30"></script>
-  <script src="posters.js?v=30"></script>
-  <script src="search.js?v=30"></script>
+  <script src="supabase-config.js?v=32"></script>
+  <script src="status-store.js?v=32"></script>
+  <script src="ui.js?v=32"></script>
+  <script src="tmdb-config.js?v=32"></script>
+  <script src="tmdb-search.js?v=32"></script>
+  <script src="write-queue.js?v=32"></script>
+  <script src="status-edit.js?v=32"></script>
+  <script src="posters.js?v=32"></script>
+  <script src="search.js?v=32"></script>
 </body>
 </html>

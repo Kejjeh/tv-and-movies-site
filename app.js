@@ -511,6 +511,26 @@ function mountPosters(root) {
   else if (window.Posters) Posters.mountPosters(root, null);
 }
 
+const REASONS_SHOWN = 3;
+const wideScreen = () => !(window.matchMedia && window.matchMedia("(max-width: 760px)").matches);
+
+// "Filters · tv · 7.5+ · 2 moods" on the filter panel's summary, so a
+// phone (where the panel starts closed) still shows what's applied.
+function renderFiltersActive() {
+  const el = document.getElementById("filters-active");
+  if (!el) return;
+  const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
+  const parts = [];
+  if (state.kind !== "all") parts.push(state.kind);
+  parts.push(`IMDb ${state.minRating}+`);
+  if (state.mode === "anti") parts.push("blind spots");
+  if (state.lane !== null) parts.push("1 lane");
+  if (state.mood.size) parts.push(plural(state.mood.size, "mood"));
+  if (state.themes.size) parts.push(plural(state.themes.size, "theme"));
+  if (state.narratives.size) parts.push(plural(state.narratives.size, "narrative"));
+  el.textContent = "· " + parts.join(" · ");
+}
+
 function renderContinue() {
   const el = document.getElementById("continue");
   if (!el || !DATA) return;
@@ -542,6 +562,7 @@ function renderContinue() {
 
 function render() {
   if (!DATA) return;
+  renderFiltersActive();
   renderContinue();
   const seen = DATA.titles.filter(t => t.seen);
   let cands = DATA.titles.filter(t => !t.seen);
@@ -616,11 +637,22 @@ function render() {
           return `<span class="rec-narrative${active}" title="${escapeHtml(n.description || '')}">${escapeHtml(n.label)}</span>`;
         }).join("")}
       </div>`;
+    // Progressive disclosure: the card leads with the top reasons (people
+    // stop reading after about three, Kouki et al. 2019); the score
+    // breakdown, tags and the rest sit behind "Why this pick", open by
+    // default on a wide screen.
+    const shownReasons = reasonsList.slice(0, REASONS_SHOWN);
+    const moreReasons = reasonsList.slice(REASONS_SHOWN, 6);
     card.innerHTML = `
       ${posterSlot(rec.title)}
       <h3><span class="rank">${i + 1}.</span>${escapeHtml(rec.title.name)}${year}${kindBadge}${statusBadge}${antiBadge}</h3>
       <div class="meta">${imdb}score ${rec.score.toFixed(3)}</div>
       <div class="bar"><div class="bar-fill" style="width:${(rec.score * 100).toFixed(1)}%"></div></div>
+      <ul class="reasons">
+        ${shownReasons.map(r => `<li>${escapeHtml(r)}</li>`).join("")}
+      </ul>
+      <details class="rec-more"${wideScreen() ? " open" : ""}>
+      <summary>Why this pick${moreReasons.length ? ` · ${moreReasons.length} more reason${moreReasons.length === 1 ? "" : "s"}` : ""}</summary>
       <div class="breakdown">
         tone ${rec.breakdown.tone_match.toFixed(2)} ·
         people ${rec.breakdown.people_overlap.toFixed(2)} ·
@@ -630,9 +662,10 @@ function render() {
       </div>
       ${narrHtml}
       ${themesHtml}
-      <ul class="reasons">
-        ${reasonsList.slice(0, 6).map(r => `<li>${escapeHtml(r)}</li>`).join("")}
-      </ul>
+      ${moreReasons.length ? `<ul class="reasons reasons-more">
+        ${moreReasons.map(r => `<li>${escapeHtml(r)}</li>`).join("")}
+      </ul>` : ""}
+      </details>
       <div class="status-actions" data-tmdb="${rec.title.tmdb_id}" data-kind="${rec.title.kind}">
         <span class="status-actions-label">I've seen this:</span>
         ${STATUS_CHOICES.map(([s, label]) =>

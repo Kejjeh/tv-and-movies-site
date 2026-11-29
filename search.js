@@ -110,7 +110,7 @@
     if (results.length === 0) {
       container.innerHTML = active
         ? '<p class="search-hint">No titles match these filters.</p>'
-        : '<p class="search-hint">Search your catalogue by title or by anyone in the credits — or pick filters on the left.</p>';
+        : '<p class="search-hint">Search your catalogue by title or by anyone in the credits — or pick some filters.</p>';
       return;
     }
     const fmtYear = global.formatYear || (y => (y ? ` (${y})` : ""));
@@ -509,6 +509,23 @@
       el.addEventListener("input", run);
       el.addEventListener("change", run);
     });
+    // "Filters · 2 on" on the (phone-collapsed) filter panel's summary, so
+    // active filters show without opening it.
+    const filtersBadge = () => {
+      const el = document.getElementById("filters-active");
+      if (!el) return;
+      const on = FILTER_IDS.filter(id => {
+        const f = document.getElementById(id);
+        return f.multiple ? f.selectedOptions.length > 0 : f.value !== "";
+      }).length;
+      el.textContent = on ? `· ${on} on` : "";
+    };
+    FILTER_IDS.forEach(id => {
+      document.getElementById(id).addEventListener("change", filtersBadge);
+      document.getElementById(id).addEventListener("input", filtersBadge);
+    });
+    document.getElementById("filter-reset").addEventListener("click", () => setTimeout(filtersBadge, 0));
+    filtersBadge();
     // Sort is universe-only; not in FILTER_IDS so it doesn't trip the catalogue
     // "active" check.
     document.getElementById("filter-sort").addEventListener("change", run);

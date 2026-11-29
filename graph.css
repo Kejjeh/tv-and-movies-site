@@ -6,15 +6,18 @@
   gap: 1rem;
   flex-wrap: wrap;
 }
-.graph-page nav { display: flex; gap: 1rem; font-size: 0.9rem; }
-.graph-page nav a {
-  color: var(--text-dim);
-  text-decoration: none;
-  padding: 0.25rem 0;
-  border-bottom: 2px solid transparent;
+/* Desktop only: on a phone the nav is styles.css's bottom tab bar. */
+@media (min-width: 761px) {
+  .graph-page nav { display: flex; gap: 1rem; font-size: 0.9rem; }
+  .graph-page nav a {
+    color: var(--text-dim);
+    text-decoration: none;
+    padding: 0.25rem 0;
+    border-bottom: 2px solid transparent;
+  }
+  .graph-page nav a.active { color: var(--accent); border-bottom-color: var(--accent); }
+  .graph-page nav a:hover { color: var(--text); }
 }
-.graph-page nav a.active { color: var(--accent); border-bottom-color: var(--accent); }
-.graph-page nav a:hover { color: var(--text); }
 
 #graph-shell {
   display: grid;

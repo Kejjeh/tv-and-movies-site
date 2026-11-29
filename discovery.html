@@ -2,11 +2,11 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Discovery · TV &amp; Movies Brain</title>
-  <link rel="stylesheet" href="styles.css?v=30">
-  <link rel="stylesheet" href="graph.css?v=30">
-  <link rel="stylesheet" href="discovery.css?v=30">
+  <link rel="stylesheet" href="styles.css?v=32">
+  <link rel="stylesheet" href="graph.css?v=32">
+  <link rel="stylesheet" href="discovery.css?v=32">
   <script src="vendor/vis-network-9.1.10.min.js"></script>
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#12141c">
@@ -16,14 +16,15 @@
   <header>
     <div class="header-row">
       <h1>TV &amp; Movies Brain</h1>
-      <nav>
+      <nav class="site-nav" aria-label="Pages">
         <a href="tonight.html">Tonight</a>
-        <a href="index.html">Recommendations</a>
-        <a href="graph.html">Graph</a>
-        <a href="insights.html">Insights</a>
-        <a href="discovery.html" class="active">Discovery</a>
+        <a href="index.html"><span class="nav-long">Recommendations</span><span class="nav-short">For you</span></a>
+        <a href="graph.html" class="nav-extra">Graph</a>
+        <a href="insights.html" class="nav-extra">Insights</a>
+        <a href="discovery.html" class="nav-extra active" aria-current="page">Discovery</a>
         <a href="confirm.html">Confirm</a>
         <a href="search.html">Search</a>
+        <button type="button" class="nav-more" aria-expanded="false">More</button>
       </nav>
     </div>
     <p class="subtitle" id="subtitle">
@@ -76,7 +77,7 @@
     </main>
   </div>
 
-  <script src="ui.js?v=30"></script>
-  <script src="discovery.js?v=30"></script>
+  <script src="ui.js?v=32"></script>
+  <script src="discovery.js?v=32"></script>
 </body>
 </html>

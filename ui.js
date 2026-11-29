@@ -220,6 +220,36 @@
   global.renderOutbox = renderOutbox;
   global.UI = UI;
 
+  // Phone layout (styles.css, max-width 760px): the nav is a bottom tab bar
+  // whose "More" button shows the three desktop-leaning pages, and the
+  // filter panels start closed so results come first. Desktop keeps both
+  // open. Browser only.
+  const PHONE = "(max-width: 760px)";
+  function initPhoneLayout(doc) {
+    const nav = doc.querySelector(".site-nav");
+    const more = nav && nav.querySelector(".nav-more");
+    if (more) {
+      const set = open => { nav.classList.toggle("open", open); more.setAttribute("aria-expanded", String(open)); };
+      more.addEventListener("click", () => set(!nav.classList.contains("open")));
+      doc.addEventListener("keydown", e => { if (e.key === "Escape") set(false); });
+      doc.addEventListener("click", e => { if (!nav.contains(e.target)) set(false); });
+    }
+    if (global.matchMedia) {
+      const phone = global.matchMedia(PHONE);
+      if (phone.matches) for (const d of doc.querySelectorAll("details.filters")) d.open = false;
+      // Rotating to landscape or widening the window: filters back open.
+      const onChange = e => { if (!e.matches) for (const d of doc.querySelectorAll("details.filters")) d.open = true; };
+      if (phone.addEventListener) phone.addEventListener("change", onChange);
+    }
+  }
+  if (global.document && global.addEventListener) {
+    if (global.document.readyState === "loading") {
+      global.document.addEventListener("DOMContentLoaded", () => initPhoneLayout(global.document));
+    } else {
+      initPhoneLayout(global.document);
+    }
+  }
+
   // Register the service worker (installable PWA + offline shell). Browser
   // only, best-effort — never blocks or throws into page code.
   if (global.document && global.navigator && "serviceWorker" in global.navigator) {

@@ -2,10 +2,10 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Insights &middot; TV &amp; Movies Brain</title>
-  <link rel="stylesheet" href="styles.css?v=30">
-  <link rel="stylesheet" href="insights.css?v=30">
+  <link rel="stylesheet" href="styles.css?v=32">
+  <link rel="stylesheet" href="insights.css?v=32">
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#12141c">
   <link rel="apple-touch-icon" href="icon-192.png">
@@ -14,14 +14,15 @@
   <header>
     <div class="header-row">
       <h1>TV &amp; Movies Brain</h1>
-      <nav>
+      <nav class="site-nav" aria-label="Pages">
         <a href="tonight.html">Tonight</a>
-        <a href="index.html">Recommendations</a>
-        <a href="graph.html">Graph</a>
-        <a href="insights.html" class="active">Insights</a>
-        <a href="discovery.html">Discovery</a>
+        <a href="index.html"><span class="nav-long">Recommendations</span><span class="nav-short">For you</span></a>
+        <a href="graph.html" class="nav-extra">Graph</a>
+        <a href="insights.html" class="nav-extra active" aria-current="page">Insights</a>
+        <a href="discovery.html" class="nav-extra">Discovery</a>
         <a href="confirm.html">Confirm</a>
         <a href="search.html">Search</a>
+        <button type="button" class="nav-more" aria-expanded="false">More</button>
       </nav>
     </div>
     <p class="subtitle" id="subtitle">Loading&hellip;</p>
@@ -87,9 +88,9 @@
     </section>
   </main>
 
-  <script src="ui.js?v=30"></script>
-  <script src="rating-map.js?v=30"></script>
-  <script src="taste-profile.js?v=30"></script>
-  <script src="insights.js?v=30"></script>
+  <script src="ui.js?v=32"></script>
+  <script src="rating-map.js?v=32"></script>
+  <script src="taste-profile.js?v=32"></script>
+  <script src="insights.js?v=32"></script>
 </body>
 </html>
