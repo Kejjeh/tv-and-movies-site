@@ -503,8 +503,9 @@ function bindControls() {
 // bump it (loved/ok/abandoned) — doing so re-renders and drops it from here.
 // A small poster for a card (seeing it is how you remember a title);
 // empty when posters.js isn't loaded.
-function posterSlot(t) {
-  return window.Posters ? Posters.slotHtml(t.tmdb_id, t.kind, { extraClass: "card-poster" }) : "";
+function posterSlot(t, large) {
+  return window.Posters
+    ? Posters.slotHtml(t.tmdb_id, t.kind, { extraClass: "card-poster", name: t.name, large: !!large }) : "";
 }
 function mountPosters(root) {
   if (POSTERS) POSTERS.mount(root);
@@ -512,6 +513,36 @@ function mountPosters(root) {
 }
 
 const REASONS_SHOWN = 3;
+
+/* Score anatomy: the score bar cut into what each dimension actually added
+   (weight x that dimension's 0..1 value, the same sum scorer.js computes), so
+   a card shows why it ranked without being opened. Presentation only. */
+const ANATOMY = [
+  ["tone_match", "tone"], ["people_overlap", "people"], ["narrative_match", "story"],
+  ["genre_fit", "genre"], ["mood_match", "mood"],
+];
+function anatomyParts(rec) {
+  return ANATOMY
+    .map(([k, label]) => ({ label, v: Math.max(0, (WEIGHTS[k] || 0) * (rec.breakdown[k] || 0)) }))
+    .filter(p => p.v >= 0.0005);
+}
+function anatomyHtml(parts) {
+  const said = parts.map(p => `${p.label} ${p.v.toFixed(2)}`).join(", ");
+  return `<div class="anatomy" role="img" aria-label="Score breakdown: ${said || "nothing scored"}">` +
+    parts.map(p => `<span class="seg seg-${p.label}" style="width:${(p.v * 100).toFixed(1)}%"></span>`).join("") +
+    `</div>`;
+}
+function legendHtml(parts) {
+  return parts.map(p =>
+    `<span class="leg"><span class="seg seg-${p.label}"></span>${p.label} +${p.v.toFixed(2)}</span>`).join("");
+}
+// "(+0.300) Tone match: paranoid" -> the text, with its share set apart.
+function reasonLi(r) {
+  const m = /^\(([+-]\d[\d.]*)\)\s*(.*)$/.exec(r);
+  return m
+    ? `<li><span title="${escapeHtml(m[2])}">${escapeHtml(m[2])}</span><span class="r-val">${m[1]}</span></li>`
+    : `<li><span title="${escapeHtml(r)}">${escapeHtml(r)}</span></li>`;
+}
 const wideScreen = () => !(window.matchMedia && window.matchMedia("(max-width: 760px)").matches);
 
 // "Filters · tv · 7.5+ · 2 moods" on the filter panel's summary, so a
@@ -546,7 +577,7 @@ function renderContinue() {
       const year = t.year ? ` (${t.year})` : "";
       const kindBadge = t.kind === "movie" ? '<span class="kind">movie</span>' : "";
       return `<article class="continue-card">` + posterSlot(t) +
-        `<h4>${escapeHtml(t.name)}${year}${kindBadge}</h4>` +
+        `<div class="continue-body"><h4>${escapeHtml(t.name)}${year}${kindBadge}</h4>` +
         `<div class="status-actions" data-tmdb="${t.tmdb_id}" data-kind="${escapeHtml(t.kind)}">` +
         `<span class="status-actions-label">Update:</span>` +
         STATUS_CHOICES.map(([s, label]) =>
@@ -554,7 +585,7 @@ function renderContinue() {
         (window.StatusStore && clearable(t)
           ? `<button class="clear-rating-btn" title="Remove this rating — the title goes back to unseen">clear rating</button>`
           : "") +
-        `</div></article>`;
+        `</div></div></article>`;
     }).join("") +
     `</div>`;
   mountPosters(el);
@@ -607,27 +638,32 @@ function render() {
   const isAnti = state.mode === "anti";
   top.forEach((rec, i) => {
     const card = document.createElement("article");
-    card.className = isAnti ? "rec anti" : "rec";
-    const year = rec.title.year ? ` (${rec.title.year})` : "";
-    const imdb = rec.title.imdb_rating
-      ? `<span class="imdb">IMDb ${rec.title.imdb_rating}</span> · `
-      : "";
-    const kindBadge = rec.title.kind === "movie" ? '<span class="kind">movie</span>' : "";
-    const statusBadge = rec.title.status && rec.title.status !== "ok"
-      ? `<span class="status-badge status-${rec.title.status}">${rec.title.status}</span>`
+    // The top pick gets the hero treatment; blind spots are never a hero.
+    const hero = i === 0 && !isAnti;
+    card.className = "rec" + (isAnti ? " anti" : "") + (hero ? " rec-hero" : "");
+    const t = rec.title;
+    const statusBadge = t.status && t.status !== "ok"
+      ? `<span class="status-badge status-${t.status}">${t.status}</span>`
       : "";
     const antiBadge = isAnti ? '<span class="anti-badge">blind spot</span>' : "";
+    const meta = [
+      t.year ? String(t.year) : "",
+      t.kind === "movie" ? "Film" : "TV",
+      escapeHtml((t.genres || []).slice(0, 3).join(", ")),
+      t.imdb_rating ? `<span class="imdb">IMDb ${t.imdb_rating}</span>` : "",
+      `score ${rec.score.toFixed(3)}`,
+    ].filter(Boolean).join(" \u00b7 ");
     const reasonsList = isAnti ? buildAntiReasons(rec) : rec.reasons;
-    const themes = (rec.title.themes || []);
+    const themes = (t.themes || []);
     const themesHtml = themes.length === 0 ? "" : `
       <div class="rec-themes">
-        ${themes.map(t => {
-          const active = state.themes.has(t) ? " active" : "";
-          return `<span class="rec-theme${active}">${escapeHtml(t)}</span>`;
+        ${themes.map(th => {
+          const active = state.themes.has(th) ? " active" : "";
+          return `<span class="rec-theme${active}">${escapeHtml(th)}</span>`;
         }).join("")}
       </div>`;
     // Narratives — look up labels in DATA.narratives
-    const narrIds = rec.title.narratives || [];
+    const narrIds = t.narratives || [];
     const narrLookup = new Map((DATA.narratives || []).map(n => [n.id, n]));
     const narrEntries = narrIds.map(id => narrLookup.get(id)).filter(Boolean);
     const narrHtml = narrEntries.length === 0 ? "" : `
@@ -638,38 +674,40 @@ function render() {
         }).join("")}
       </div>`;
     // Progressive disclosure: the card leads with the top reasons (people
-    // stop reading after about three, Kouki et al. 2019); the score
-    // breakdown, tags and the rest sit behind "Why this pick", open by
-    // default on a wide screen.
+    // stop reading after about three, Kouki et al. 2019); the per-dimension
+    // legend, tags and the rest sit behind "Why this pick", open by default
+    // only on the hero on a wide screen.
     const shownReasons = reasonsList.slice(0, REASONS_SHOWN);
     const moreReasons = reasonsList.slice(REASONS_SHOWN, 6);
+    const parts = anatomyParts(rec);
+    const match = `<span class="match" title="score ${rec.score.toFixed(3)}">${Math.round(rec.score * 100)}<small>match</small></span>`;
     card.innerHTML = `
-      ${posterSlot(rec.title)}
-      <h3><span class="rank">${i + 1}.</span>${escapeHtml(rec.title.name)}${year}${kindBadge}${statusBadge}${antiBadge}</h3>
-      <div class="meta">${imdb}score ${rec.score.toFixed(3)}</div>
-      <div class="bar"><div class="bar-fill" style="width:${(rec.score * 100).toFixed(1)}%"></div></div>
-      <ul class="reasons">
-        ${shownReasons.map(r => `<li>${escapeHtml(r)}</li>`).join("")}
-      </ul>
-      <details class="rec-more"${wideScreen() ? " open" : ""}>
-      <summary>Why this pick${moreReasons.length ? ` · ${moreReasons.length} more reason${moreReasons.length === 1 ? "" : "s"}` : ""}</summary>
-      <div class="breakdown">
-        tone ${rec.breakdown.tone_match.toFixed(2)} ·
-        people ${rec.breakdown.people_overlap.toFixed(2)} ·
-        narrative ${rec.breakdown.narrative_match.toFixed(2)} ·
-        genre ${rec.breakdown.genre_fit.toFixed(2)} ·
-        mood ${rec.breakdown.mood_match.toFixed(2)}
+      ${posterSlot(t, hero)}
+      <div class="rec-body">
+      <div class="rec-top">
+        <span class="rank">${hero ? "Number one for you" : `No. ${i + 1}`}</span>
+        ${hero ? "" : match}
       </div>
+      <h3>${escapeHtml(t.name)}${statusBadge}${antiBadge}</h3>
+      <div class="meta">${meta}</div>
+      <div class="rec-score">${hero ? match : ""}${anatomyHtml(parts)}</div>
+      <ul class="reasons">
+        ${shownReasons.map(reasonLi).join("")}
+      </ul>
+      <details class="rec-more"${hero && wideScreen() ? " open" : ""}>
+      <summary>Why this pick${moreReasons.length ? ` \u00b7 ${moreReasons.length} more reason${moreReasons.length === 1 ? "" : "s"}` : ""}</summary>
+      <div class="breakdown">${legendHtml(parts)}</div>
       ${narrHtml}
       ${themesHtml}
       ${moreReasons.length ? `<ul class="reasons reasons-more">
-        ${moreReasons.map(r => `<li>${escapeHtml(r)}</li>`).join("")}
+        ${moreReasons.map(reasonLi).join("")}
       </ul>` : ""}
       </details>
-      <div class="status-actions" data-tmdb="${rec.title.tmdb_id}" data-kind="${rec.title.kind}">
+      <div class="status-actions" data-tmdb="${t.tmdb_id}" data-kind="${t.kind}">
         <span class="status-actions-label">I've seen this:</span>
-        ${STATUS_CHOICES.map(([s, label]) =>
-          `<button class="status-btn status-${s}" data-status="${s}">${label}</button>`).join("")}
+        ${STATUS_CHOICES.map(([st, label]) =>
+          `<button class="status-btn status-${st}" data-status="${st}">${label}</button>`).join("")}
+      </div>
       </div>
     `;
     container.appendChild(card);

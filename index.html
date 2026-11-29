@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>TV &amp; Movies Brain</title>
-  <link rel="stylesheet" href="styles.css?v=32">
+  <link rel="stylesheet" href="styles.css?v=33">
   <link rel="manifest" href="manifest.json">
-  <meta name="theme-color" content="#12141c">
+  <meta name="theme-color" content="#0a0a0c">
   <link rel="apple-touch-icon" href="icon-192.png">
 </head>
 <body>
@@ -28,38 +28,41 @@
     </div>
     <p class="subtitle" id="subtitle">Loading data&hellip;</p>
   </header>
-  <main>
-    <aside id="controls">
-      <details class="filters" open>
-      <summary class="filters-summary">Filters <span class="filters-active" id="filters-active"></span></summary>
-      <h2>Lane</h2>
-      <div id="lane-chips"></div>
-
-      <h2>Mood</h2>
+  <main class="home">
+    <section class="moodbar" aria-label="Quick filters">
+      <span class="moodbar-label">In the mood for</span>
       <div id="mood-chips"></div>
-
-      <h2>Themes <span class="hint" id="theme-toggle">show all</span></h2>
-      <div id="theme-chips"></div>
-
-      <h2>Narratives</h2>
-      <div id="narrative-chips"></div>
-
-      <h2>Min IMDb rating: <span id="rating-val">7.5</span></h2>
-      <input type="range" id="rating" min="0" max="10" step="0.1" value="7.5">
-
-      <h2>Mode</h2>
-      <div id="mode-chips"></div>
-
-      <h2>Top N: <span id="topn-val">10</span></h2>
-      <input type="range" id="topn" min="1" max="25" step="1" value="10">
-
-      <h2>Kind</h2>
-      <div id="kind-chips">
-        <button class="chip active" data-kind="all">all</button>
-        <button class="chip" data-kind="tv">tv</button>
-        <button class="chip" data-kind="movie">movie</button>
+      <div id="kind-chips" role="group" aria-label="Kind">
+        <button class="chip active" data-kind="all">All</button>
+        <button class="chip" data-kind="tv">TV</button>
+        <button class="chip" data-kind="movie">Film</button>
       </div>
-
+    </section>
+    <aside id="controls">
+      <details class="filters filters-more">
+      <summary class="filters-summary">More filters <span class="filters-active" id="filters-active"></span></summary>
+      <div class="filters-grid">
+        <div class="f-block">
+          <h2>Min IMDb rating: <span id="rating-val">7.5</span></h2>
+          <input type="range" id="rating" min="0" max="10" step="0.1" value="7.5">
+          <h2>Top N: <span id="topn-val">10</span></h2>
+          <input type="range" id="topn" min="1" max="25" step="1" value="10">
+          <h2>Mode</h2>
+          <div id="mode-chips"></div>
+        </div>
+        <div class="f-block">
+          <h2>Lane</h2>
+          <div id="lane-chips"></div>
+        </div>
+        <div class="f-block">
+          <h2>Narratives</h2>
+          <div id="narrative-chips"></div>
+        </div>
+        <div class="f-block f-wide">
+          <h2>Themes <span class="hint" id="theme-toggle">show all</span></h2>
+          <div id="theme-chips"></div>
+        </div>
+      </div>
       <p class="updated" id="updated"></p>
       </details>
     </aside>
@@ -69,16 +72,16 @@
     </div>
   </main>
   <script src="vendor/supabase-js-2.110.0.min.js"></script>
-  <script src="supabase-config.js?v=32"></script>
-  <script src="status-store.js?v=32"></script>
-  <script src="ui.js?v=32"></script>
-  <script src="rating-map.js?v=32"></script>
-  <script src="taste-profile.js?v=32"></script>
-  <script src="scorer.js?v=32"></script>
-  <script src="write-queue.js?v=32"></script>
-  <script src="status-edit.js?v=32"></script>
-  <script src="tmdb-config.js?v=32"></script>
-  <script src="posters.js?v=32"></script>
-  <script src="app.js?v=32"></script>
+  <script src="supabase-config.js?v=33"></script>
+  <script src="status-store.js?v=33"></script>
+  <script src="ui.js?v=33"></script>
+  <script src="rating-map.js?v=33"></script>
+  <script src="taste-profile.js?v=33"></script>
+  <script src="scorer.js?v=33"></script>
+  <script src="write-queue.js?v=33"></script>
+  <script src="status-edit.js?v=33"></script>
+  <script src="tmdb-config.js?v=33"></script>
+  <script src="posters.js?v=33"></script>
+  <script src="app.js?v=33"></script>
 </body>
 </html>

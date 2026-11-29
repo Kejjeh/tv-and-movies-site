@@ -223,8 +223,10 @@
   // Phone layout (styles.css, max-width 760px): the nav is a bottom tab bar
   // whose "More" button shows the three desktop-leaning pages, and the
   // filter panels start closed so results come first. Desktop keeps both
-  // open. Browser only.
+  // open. The home page's "More filters" panel (.filters-more) is left alone:
+  // it is closed at every width until asked for. Browser only.
   const PHONE = "(max-width: 760px)";
+  const PANELS = "details.filters:not(.filters-more)";
   function initPhoneLayout(doc) {
     const nav = doc.querySelector(".site-nav");
     const more = nav && nav.querySelector(".nav-more");
@@ -236,9 +238,9 @@
     }
     if (global.matchMedia) {
       const phone = global.matchMedia(PHONE);
-      if (phone.matches) for (const d of doc.querySelectorAll("details.filters")) d.open = false;
+      if (phone.matches) for (const d of doc.querySelectorAll(PANELS)) d.open = false;
       // Rotating to landscape or widening the window: filters back open.
-      const onChange = e => { if (!e.matches) for (const d of doc.querySelectorAll("details.filters")) d.open = true; };
+      const onChange = e => { if (!e.matches) for (const d of doc.querySelectorAll(PANELS)) d.open = true; };
       if (phone.addEventListener) phone.addEventListener("change", onChange);
     }
   }

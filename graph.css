@@ -1,23 +1,12 @@
 .graph-page header { padding: 1rem 1.5rem 0.75rem; }
 .graph-page .header-row {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
   gap: 1rem;
   flex-wrap: wrap;
 }
-/* Desktop only: on a phone the nav is styles.css's bottom tab bar. */
-@media (min-width: 761px) {
-  .graph-page nav { display: flex; gap: 1rem; font-size: 0.9rem; }
-  .graph-page nav a {
-    color: var(--text-dim);
-    text-decoration: none;
-    padding: 0.25rem 0;
-    border-bottom: 2px solid transparent;
-  }
-  .graph-page nav a.active { color: var(--accent); border-bottom-color: var(--accent); }
-  .graph-page nav a:hover { color: var(--text); }
-}
+/* The nav is styles.css's, the same on every page. */
 
 #graph-shell {
   display: grid;

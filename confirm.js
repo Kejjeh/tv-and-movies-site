@@ -492,7 +492,7 @@
     card.className = "search-result confirm-card";
     card.dataset.name = c.name;
     card.innerHTML =
-      (window.Posters ? window.Posters.slotHtml(c.tmdb_id, c.kind, { extraClass: "confirm-poster" }) : "") +
+      (window.Posters ? window.Posters.slotHtml(c.tmdb_id, c.kind, { extraClass: "confirm-poster", name: c.name }) : "") +
       `<div class="confirm-body">` +
       `<h3>${escapeHtml(c.name)}${fmtYear(c.year)}<span class="kind">${escapeHtml(window.titleCase(c.kind))}</span></h3>` +
       (c.sub ? `<div class="confirm-sub">${escapeHtml(c.sub)}</div>` : "") +

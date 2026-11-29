@@ -97,8 +97,8 @@
   // Posters (web/posters.js): set once data.json loads. Universe hits carry
   // TMDb's own poster_path, so they need no lookup.
   let posterPage = null;
-  function posterSlot(tmdbId, kind, src) {
-    return global.Posters ? global.Posters.slotHtml(tmdbId, kind, { extraClass: "card-poster", src }) : "";
+  function posterSlot(tmdbId, kind, src, name) {
+    return global.Posters ? global.Posters.slotHtml(tmdbId, kind, { extraClass: "card-poster", src, name }) : "";
   }
   function mountPosters(root) {
     if (posterPage) posterPage.mount(root);
@@ -125,7 +125,7 @@
         }).join("");
       const card = document.createElement("article");
       card.className = "search-result";
-      card.innerHTML = posterSlot(t.tmdb_id, t.kind) +
+      card.innerHTML = posterSlot(t.tmdb_id, t.kind, undefined, t.name) +
         `<h3>${highlight(t.name, query)}${fmtYear(t.year)}` +
         `<span class="kind">${global.titleCase(t.kind)}</span>${statusBadge(t)}</h3>` +
         `<div class="creds">${people}</div>` +
@@ -227,7 +227,7 @@
       const card = document.createElement("article");
       card.className = "search-result";
       const known = global.Posters ? global.Posters.tmdbPoster(r.posterPath) : null;
-      card.innerHTML = posterSlot(r.tmdb_id, r.kind, known) +
+      card.innerHTML = posterSlot(r.tmdb_id, r.kind, known, r.name) +
         `<h3>${global.escapeHtml(r.name)}${fmtYear(r.year)}` +
         `<span class="kind">${global.titleCase(r.kind)}</span>${badge}</h3>${via}${overview}${add}`;
       container.appendChild(card);

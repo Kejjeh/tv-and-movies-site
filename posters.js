@@ -29,6 +29,44 @@
     return posterPath ? `https://image.tmdb.org/t/p/w185${posterPath}` : null;
   }
 
+  /* ---- Letter art: the drawn stand-in for a poster ----
+     A big initial on one of six flat colours, chosen by the title's name so a
+     title always gets the same one. It sits under the real image (so it is
+     also the loading state and the no-poster fallback), and the "Letters"
+     poster style shows it instead of the image. CSS draws it from
+     data-initial / data-hue (styles.css). */
+  const ART_HUES = 6;
+  function posterArt(name) {
+    const s = String(name == null ? "" : name).trim().replace(/^(the|a|an)\s+/i, "");
+    const m = s.match(/[\p{L}\p{N}]/u);
+    if (!m) return null;
+    let h = 0;
+    for (const ch of s) h = (h * 31 + ch.codePointAt(0)) >>> 0;
+    return { initial: m[0].toUpperCase(), hue: h % ART_HUES };
+  }
+
+  // A bigger rendition of a poster URL this module produced (the home hero).
+  function largePoster(url) {
+    return String(url || "")
+      .replace("images.metahub.space/poster/small/", "images.metahub.space/poster/medium/")
+      .replace("image.tmdb.org/t/p/w185/", "image.tmdb.org/t/p/w500/");
+  }
+
+  /* ---- Poster style: "real" images or "letter" art, remembered per browser. */
+  const STYLE_KEY = "posterStyle:v1";
+  const STYLES = ["real", "letter"];
+  function readStyle(storage) {
+    try {
+      const v = storage ? storage.getItem(STYLE_KEY) : null;
+      return STYLES.includes(v) ? v : "real";
+    } catch (_) { return "real"; }
+  }
+  function writeStyle(storage, style) {
+    const v = STYLES.includes(style) ? style : "real";
+    try { if (storage) storage.setItem(STYLE_KEY, v); } catch (_) { /* private mode */ }
+    return v;
+  }
+
   function createPosterResolver(opts) {
     const fetchFn = opts.fetch;
     const apiKey = opts.apiKey || "";
@@ -108,7 +146,10 @@
     const k = KINDS.has(kind) ? kind : "";
     const cls = "poster-slot" + (o.extraClass ? " " + escAttr(o.extraClass) : "");
     const src = o.src ? ` data-src="${escAttr(o.src)}"` : "";
-    return `<div class="${cls}" data-tmdb="${id}" data-kind="${k}"${src}>` +
+    const a = o.name ? posterArt(o.name) : null;
+    const art = a ? ` data-initial="${escAttr(a.initial)}" data-hue="${a.hue}"` : "";
+    const size = o.large ? ' data-size="large"' : "";
+    return `<div class="${cls}" data-tmdb="${id}" data-kind="${k}"${src}${art}${size}>` +
       `<img alt="" decoding="async" referrerpolicy="no-referrer"></div>`;
   }
 
@@ -119,20 +160,24 @@
     const observer = (opts && opts.observer) || null;
     function load(slot) {
       const img = slot.querySelector("img");
-      const hide = () => { slot.hidden = true; };
+      // No image to show: a slot with letter art keeps it, any other hides.
+      const hide = () => { if (slot.dataset.initial) slot.dataset.art = "1"; else slot.hidden = true; };
       const known = slot.dataset.src;
       const p = known ? Promise.resolve(known)
         : resolver.resolve(Number(slot.dataset.tmdb), slot.dataset.kind);
       p.then(url => {
         if (!url || !img) return hide();
         img.onerror = hide;
-        img.src = url;
+        img.src = slot.dataset.size === "large" ? largePoster(url) : url;
       }, hide);
     }
     if (root) {
       for (const slot of root.querySelectorAll(".poster-slot:not([data-mounted])")) {
         slot.dataset.mounted = "1";
-        if (!resolver && !slot.dataset.src) { slot.hidden = true; continue; }
+        if (!resolver && !slot.dataset.src) {
+          if (slot.dataset.initial) slot.dataset.art = "1"; else slot.hidden = true;
+          continue;
+        }
         if (observer) observer.observe(slot); else load(slot);
       }
     }
@@ -174,7 +219,42 @@
     };
   }
 
-  const api = { createPosterResolver, metahubPoster, tmdbPoster, slotHtml, mountPosters, imdbIndex, forPage };
+  /* The header's Posters / Letters switch. Only pages that load this file get
+     one. The choice is an attribute on <html>; CSS does the rest, so flipping
+     it needs no re-render. */
+  function initStyleToggle(doc, storage) {
+    const root = doc.documentElement;
+    root.dataset.posters = readStyle(storage);
+    const row = doc.querySelector(".header-row");
+    if (!row || row.querySelector(".poster-toggle")) return;
+    const box = doc.createElement("div");
+    box.className = "poster-toggle";
+    box.setAttribute("role", "group");
+    box.setAttribute("aria-label", "Poster style");
+    box.innerHTML = '<button type="button" data-style="real">Posters</button>' +
+      '<button type="button" data-style="letter">Letters</button>';
+    const paint = () => {
+      for (const b of box.querySelectorAll("button")) {
+        b.setAttribute("aria-pressed", String(b.dataset.style === root.dataset.posters));
+      }
+    };
+    box.addEventListener("click", e => {
+      const b = e.target.closest && e.target.closest("button[data-style]");
+      if (!b) return;
+      root.dataset.posters = writeStyle(storage, b.dataset.style);
+      paint();
+    });
+    paint();
+    row.insertBefore(box, row.querySelector("#auth"));
+  }
+  if (global.document && global.document.querySelector) {
+    let storage = null;
+    try { storage = global.localStorage; } catch (_) { /* blocked */ }
+    initStyleToggle(global.document, storage);
+  }
+
+  const api = { createPosterResolver, metahubPoster, tmdbPoster, slotHtml, mountPosters, imdbIndex, forPage,
+                posterArt, largePoster, readStyle, writeStyle };
   global.Posters = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;
 })(typeof window !== "undefined" ? window : globalThis);
