@@ -962,3 +962,17 @@ main.confirm-layout { display: block; }
 .t-card .card-poster { float: left; margin: 0 0.9rem 0.5rem 0; width: 78px; }
 .t-chips .chip.active { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
 .t-badge { background: var(--surface-3); }
+
+/* ===== Review fixes for the cinema redesign (2026-11) ===== */
+/* Selected chips differ by more than colour: a ring and bold text. */
+.chip.active, .moodbar #kind-chips .chip.active {
+  font-weight: 700; box-shadow: inset 0 0 0 2px var(--text);
+}
+/* Nothing under 12px. */
+#lane-chips .lane-size, #theme-chips .theme-size, #narrative-chips .narrative-size,
+.rec-themes .rec-theme { font-size: max(0.75rem, 12px); }
+/* The search page's faint hint was 4.17:1; full dim text passes. */
+.f-hint { opacity: 1; color: var(--text-dim); }
+@media (pointer: coarse) {
+  #search-filters input, #search { min-height: 44px; }
+}

@@ -158,7 +158,12 @@
   // callback calls the returned load(slot).
   function mountPosters(root, resolver, opts) {
     const observer = (opts && opts.observer) || null;
+    // Letters mode: a slot that can show letter art downloads nothing until
+    // the page switches back and calls load(slot) again.
+    const deferred = (opts && opts.deferred) || (() => false);
     function load(slot) {
+      if (slot.dataset.initial && deferred()) { slot.dataset.deferred = "1"; return; }
+      delete slot.dataset.deferred;
       const img = slot.querySelector("img");
       // No image to show: a slot with letter art keeps it, any other hides.
       const hide = () => { if (slot.dataset.initial) slot.dataset.art = "1"; else slot.hidden = true; };
@@ -204,6 +209,14 @@
       imdbFor: (id, kind) => imdb.get(`${id}|${kind}`) || null,
     });
     let loader = null, observer = null;
+    const lettersOn = () => !!(global.document && global.document.documentElement.dataset.posters === "letter");
+    // Back to Posters: load the slots Letters mode held back.
+    if (global.document) {
+      global.document.addEventListener("posters:style", () => {
+        if (lettersOn() || !loader) return;
+        for (const slot of global.document.querySelectorAll(".poster-slot[data-deferred]")) loader.load(slot);
+      });
+    }
     if ("IntersectionObserver" in global) {
       observer = new global.IntersectionObserver(entries => {
         for (const e of entries) {
@@ -215,7 +228,10 @@
     }
     return {
       resolver,
-      mount(root) { loader = mountPosters(root, resolver, { observer }); return loader; },
+      mount(root) {
+        loader = mountPosters(root, resolver, { observer, deferred: lettersOn });
+        return loader;
+      },
     };
   }
 
@@ -243,6 +259,7 @@
       if (!b) return;
       root.dataset.posters = writeStyle(storage, b.dataset.style);
       paint();
+      doc.dispatchEvent(new (global.CustomEvent || Event)("posters:style"));
     });
     paint();
     row.insertBefore(box, row.querySelector("#auth"));

@@ -552,11 +552,10 @@ function renderFiltersActive() {
   if (!el) return;
   const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
   const parts = [];
-  if (state.kind !== "all") parts.push(state.kind);
+  // Kind and mood chips sit above the panel, always visible: not repeated.
   parts.push(`IMDb ${state.minRating}+`);
   if (state.mode === "anti") parts.push("blind spots");
   if (state.lane !== null) parts.push("1 lane");
-  if (state.mood.size) parts.push(plural(state.mood.size, "mood"));
   if (state.themes.size) parts.push(plural(state.themes.size, "theme"));
   if (state.narratives.size) parts.push(plural(state.narratives.size, "narrative"));
   el.textContent = "· " + parts.join(" · ");
@@ -591,8 +590,16 @@ function renderContinue() {
   mountPosters(el);
 }
 
+// Filter chips are toggle buttons: tell screen readers which are on
+// (WCAG 4.1.2), not only the colour. Every chip click ends in render().
+function syncPressed() {
+  document.querySelectorAll("#controls .chip, .moodbar .chip").forEach(b =>
+    b.setAttribute("aria-pressed", String(b.classList.contains("active"))));
+}
+
 function render() {
   if (!DATA) return;
+  syncPressed();
   renderFiltersActive();
   renderContinue();
   const seen = DATA.titles.filter(t => t.seen);

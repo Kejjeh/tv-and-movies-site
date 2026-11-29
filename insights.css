@@ -304,3 +304,7 @@
   border-radius: 4px;
   padding: 0.05rem 0.35rem;
 }
+
+/* Nothing under 12px (review fix, 2026-11). */
+.role-badge, .title-chip, .auteur-narr-label, .narr-chip, .missing-meta,
+.missing-meta .imdb-y, .toggle-missing { font-size: max(0.75rem, 12px); }

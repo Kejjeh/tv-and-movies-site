@@ -194,3 +194,6 @@
 .node-tip .tip-value {
   color: var(--text);
 }
+
+/* Nothing under 12px (review fix, 2026-11). */
+.stats { font-size: max(0.75rem, 12px); }
