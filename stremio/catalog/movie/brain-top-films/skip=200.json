@@ -1,29 +1,686 @@
 {
  "metas": [
   {
-   "id": "tt0037055",
+   "id": "tt1182345",
    "type": "movie",
-   "name": "The Mask of Dimitrios",
-   "poster": "https://images.metahub.space/poster/medium/tt0037055/img",
+   "name": "Moon",
+   "poster": "https://images.metahub.space/poster/medium/tt1182345/img",
    "posterShape": "poster",
-   "releaseInfo": "1944",
-   "imdbRating": "7.2",
+   "releaseInfo": "2009",
+   "imdbRating": "7.8",
    "genres": [
-    "Crime",
     "Drama",
-    "Mystery"
+    "Science Fiction"
    ]
   },
   {
-   "id": "tt0071615",
+   "id": "tt27613895",
    "type": "movie",
-   "name": "The Holy Mountain",
-   "poster": "https://images.metahub.space/poster/medium/tt0071615/img",
+   "name": "GOAT",
+   "poster": "https://images.metahub.space/poster/medium/tt27613895/img",
    "posterShape": "poster",
-   "releaseInfo": "1973",
-   "imdbRating": "7.7",
+   "releaseInfo": "2026",
+   "imdbRating": "6.6",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt4846340",
+   "type": "movie",
+   "name": "Hidden Figures",
+   "poster": "https://images.metahub.space/poster/medium/tt4846340/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "History"
+   ]
+  },
+  {
+   "id": "tt0086034",
+   "type": "movie",
+   "name": "Octopussy",
+   "poster": "https://images.metahub.space/poster/medium/tt0086034/img",
+   "posterShape": "poster",
+   "releaseInfo": "1983",
+   "imdbRating": "6.5",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt0050825",
+   "type": "movie",
+   "name": "Paths of Glory",
+   "poster": "https://images.metahub.space/poster/medium/tt0050825/img",
+   "posterShape": "poster",
+   "releaseInfo": "1957",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "War"
+   ]
+  },
+  {
+   "id": "tt2543472",
+   "type": "movie",
+   "name": "Wonder",
+   "poster": "https://images.metahub.space/poster/medium/tt2543472/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt7533152",
+   "type": "movie",
+   "name": "The Boy Who Harnessed the Wind",
+   "poster": "https://images.metahub.space/poster/medium/tt7533152/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "genres": [
+    "Drama",
+    "History"
+   ]
+  },
+  {
+   "id": "tt4481414",
+   "type": "movie",
+   "name": "Gifted",
+   "poster": "https://images.metahub.space/poster/medium/tt4481414/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0468492",
+   "type": "movie",
+   "name": "The Host",
+   "poster": "https://images.metahub.space/poster/medium/tt0468492/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "7.1",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt0198781",
+   "type": "movie",
+   "name": "Monsters, Inc.",
+   "poster": "https://images.metahub.space/poster/medium/tt0198781/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt3741834",
+   "type": "movie",
+   "name": "Lion",
+   "poster": "https://images.metahub.space/poster/medium/tt3741834/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.0",
    "genres": [
     "Drama"
+   ]
+  },
+  {
+   "id": "tt6966692",
+   "type": "movie",
+   "name": "Green Book",
+   "poster": "https://images.metahub.space/poster/medium/tt6966692/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "History"
+   ]
+  },
+  {
+   "id": "tt32820897",
+   "type": "movie",
+   "name": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+   "poster": "https://images.metahub.space/poster/medium/tt32820897/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action",
+    "Animation",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt0114709",
+   "type": "movie",
+   "name": "Toy Story",
+   "poster": "https://images.metahub.space/poster/medium/tt0114709/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "8.3",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt0405296",
+   "type": "movie",
+   "name": "A Scanner Darkly",
+   "poster": "https://images.metahub.space/poster/medium/tt0405296/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "7.0",
+   "genres": [
+    "Animation",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt1049413",
+   "type": "movie",
+   "name": "Up",
+   "poster": "https://images.metahub.space/poster/medium/tt1049413/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt3915174",
+   "type": "movie",
+   "name": "Puss in Boots: The Last Wish",
+   "poster": "https://images.metahub.space/poster/medium/tt3915174/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "7.9",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt1341338",
+   "type": "movie",
+   "name": "Good Luck, Have Fun, Don't Die",
+   "poster": "https://images.metahub.space/poster/medium/tt1341338/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "7.0",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt1615147",
+   "type": "movie",
+   "name": "Margin Call",
+   "poster": "https://images.metahub.space/poster/medium/tt1615147/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "7.1",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt0122690",
+   "type": "movie",
+   "name": "Ronin",
+   "poster": "https://images.metahub.space/poster/medium/tt0122690/img",
+   "posterShape": "poster",
+   "releaseInfo": "1998",
+   "imdbRating": "7.2",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt6473066",
+   "type": "movie",
+   "name": "Clouds",
+   "poster": "https://images.metahub.space/poster/medium/tt6473066/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Music"
+   ]
+  },
+  {
+   "id": "tt1933667",
+   "type": "movie",
+   "name": "The Wizard of Lies",
+   "poster": "https://images.metahub.space/poster/medium/tt1933667/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "6.8",
+   "genres": [
+    "Crime",
+    "Drama",
+    "TV Movie"
+   ]
+  },
+  {
+   "id": "tt18259538",
+   "type": "movie",
+   "name": "Avatar Aang: The Last Airbender",
+   "poster": "https://images.metahub.space/poster/medium/tt18259538/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt1028532",
+   "type": "movie",
+   "name": "Hachi: A Dog's Tale",
+   "poster": "https://images.metahub.space/poster/medium/tt1028532/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt0169858",
+   "type": "movie",
+   "name": "Neon Genesis Evangelion: The End of Evangelion",
+   "poster": "https://images.metahub.space/poster/medium/tt0169858/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Animation",
+    "Drama",
+    "Fantasy",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt11112140",
+   "type": "movie",
+   "name": "How to Train Your Dragon: Homecoming",
+   "poster": "https://images.metahub.space/poster/medium/tt11112140/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.3",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt1454029",
+   "type": "movie",
+   "name": "The Help",
+   "poster": "https://images.metahub.space/poster/medium/tt1454029/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0121766",
+   "type": "movie",
+   "name": "Star Wars: Episode III - Revenge of the Sith",
+   "poster": "https://images.metahub.space/poster/medium/tt0121766/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt0057115",
+   "type": "movie",
+   "name": "The Great Escape",
+   "poster": "https://images.metahub.space/poster/medium/tt0057115/img",
+   "posterShape": "poster",
+   "releaseInfo": "1963",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "War"
+   ]
+  },
+  {
+   "id": "tt1833116",
+   "type": "movie",
+   "name": "The Informer",
+   "poster": "https://images.metahub.space/poster/medium/tt1833116/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "6.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt0078788",
+   "type": "movie",
+   "name": "Apocalypse Now",
+   "poster": "https://images.metahub.space/poster/medium/tt0078788/img",
+   "posterShape": "poster",
+   "releaseInfo": "1979",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "War"
+   ]
+  },
+  {
+   "id": "tt0099800",
+   "type": "movie",
+   "name": "House Party",
+   "poster": "https://images.metahub.space/poster/medium/tt0099800/img",
+   "posterShape": "poster",
+   "releaseInfo": "1990",
+   "imdbRating": "6.5",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt0910970",
+   "type": "movie",
+   "name": "WALL·E",
+   "poster": "https://images.metahub.space/poster/medium/tt0910970/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "8.4",
+   "genres": [
+    "Animation",
+    "Family",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt0097576",
+   "type": "movie",
+   "name": "Indiana Jones and the Last Crusade",
+   "poster": "https://images.metahub.space/poster/medium/tt0097576/img",
+   "posterShape": "poster",
+   "releaseInfo": "1989",
+   "genres": [
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt0082971",
+   "type": "movie",
+   "name": "Raiders of the Lost Ark",
+   "poster": "https://images.metahub.space/poster/medium/tt0082971/img",
+   "posterShape": "poster",
+   "releaseInfo": "1981",
+   "genres": [
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt0070909",
+   "type": "movie",
+   "name": "Westworld",
+   "poster": "https://images.metahub.space/poster/medium/tt0070909/img",
+   "posterShape": "poster",
+   "releaseInfo": "1973",
+   "imdbRating": "6.9",
+   "genres": [
+    "Adventure",
+    "Science Fiction",
+    "Western"
+   ]
+  },
+  {
+   "id": "tt26443616",
+   "type": "movie",
+   "name": "Hoppers",
+   "poster": "https://images.metahub.space/poster/medium/tt26443616/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "7.2",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt2096673",
+   "type": "movie",
+   "name": "Inside Out",
+   "poster": "https://images.metahub.space/poster/medium/tt2096673/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Drama",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt14331144",
+   "type": "movie",
+   "name": "Jujutsu Kaisen 0",
+   "poster": "https://images.metahub.space/poster/medium/tt14331144/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Animation",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt10172266",
+   "type": "movie",
+   "name": "Red, White & Royal Blue",
+   "poster": "https://images.metahub.space/poster/medium/tt10172266/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ]
+  },
+  {
+   "id": "tt1305806",
+   "type": "movie",
+   "name": "The Secret in Their Eyes",
+   "poster": "https://images.metahub.space/poster/medium/tt1305806/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "8.2",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt0073486",
+   "type": "movie",
+   "name": "One Flew Over the Cuckoo's Nest",
+   "poster": "https://images.metahub.space/poster/medium/tt0073486/img",
+   "posterShape": "poster",
+   "releaseInfo": "1975",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt5164432",
+   "type": "movie",
+   "name": "Love, Simon",
+   "poster": "https://images.metahub.space/poster/medium/tt5164432/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ]
+  },
+  {
+   "id": "tt0353969",
+   "type": "movie",
+   "name": "Memories of Murder",
+   "poster": "https://images.metahub.space/poster/medium/tt0353969/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt5116302",
+   "type": "movie",
+   "name": "Togo",
+   "poster": "https://images.metahub.space/poster/medium/tt5116302/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.9",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "History"
+   ]
+  },
+  {
+   "id": "tt0086250",
+   "type": "movie",
+   "name": "Scarface",
+   "poster": "https://images.metahub.space/poster/medium/tt0086250/img",
+   "posterShape": "poster",
+   "releaseInfo": "1983",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt8385474",
+   "type": "movie",
+   "name": "A Dog's Journey",
+   "poster": "https://images.metahub.space/poster/medium/tt8385474/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.5",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt0106697",
+   "type": "movie",
+   "name": "Demolition Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0106697/img",
+   "posterShape": "poster",
+   "releaseInfo": "1993",
+   "imdbRating": "6.7",
+   "genres": [
+    "Action",
+    "Crime",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt0076759",
+   "type": "movie",
+   "name": "Star Wars",
+   "poster": "https://images.metahub.space/poster/medium/tt0076759/img",
+   "posterShape": "poster",
+   "releaseInfo": "1977",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt0070328",
+   "type": "movie",
+   "name": "Live and Let Die",
+   "poster": "https://images.metahub.space/poster/medium/tt0070328/img",
+   "posterShape": "poster",
+   "releaseInfo": "1973",
+   "imdbRating": "6.7",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Thriller"
    ]
   }
  ]
