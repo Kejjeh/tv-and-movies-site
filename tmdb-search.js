@@ -44,6 +44,7 @@
           direct: !via,
           voteAverage: (o.vote_average != null) ? o.vote_average : null,
           genreIds: o.genre_ids || [],
+          posterPath: o.poster_path || null,
         };
         byKey.set(key, entry);
         out.push(entry);

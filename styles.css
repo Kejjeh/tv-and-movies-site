@@ -534,6 +534,18 @@ main.confirm-layout { max-width: 900px; }
 .confirm-poster img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .confirm-poster img:not([src]) { visibility: hidden; }
 @media (max-width: 480px) { .confirm-poster { width: 72px; } }
+/* The same poster on the home, search and Tonight cards: floated right so
+   the card's text and buttons stay where they were. */
+.card-poster {
+  float: right; width: 80px; aspect-ratio: 2 / 3; margin: 0 0 0.5rem 0.8rem;
+  border-radius: 6px; overflow: hidden; background: #20242c;
+}
+.card-poster[hidden] { display: none; }
+.card-poster img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.card-poster img:not([src]) { visibility: hidden; }
+.continue-card .card-poster { width: 56px; }
+.rec, .continue-card, .search-result:not(.confirm-card), .t-card { display: flow-root; }
+@media (max-width: 480px) { .card-poster { width: 64px; } }
 .confirm-sub { color: var(--text-dim); font-size: 0.82rem; margin: 0.15rem 0 0.55rem; }
 .status-btn.skip-btn {
   margin-left: 0.4rem; border-color: #555b6a; color: var(--text-dim);

@@ -21,6 +21,7 @@ const STATUS_AFFINITY_FALLBACK = {
 };
 
 let DATA = null;
+let POSTERS = null;   // web/posters.js page glue, set once data.json loads
 let WEIGHTS = null;
 let ROLE_WEIGHTS = null;
 let STATUS_MULTIPLIER = null;
@@ -76,6 +77,7 @@ async function load() {
   STATUS_MULTIPLIER = DATA.status_multipliers || STATUS_MULTIPLIER_FALLBACK;
   STATUS_AFFINITY = DATA.status_affinity || STATUS_AFFINITY_FALLBACK;
   RAW_TITLES = DATA.titles;
+  POSTERS = window.Posters ? Posters.forPage(DATA.titles) : null;
   await initStatuses();   // merge stored statuses over the shipped titles
   buildLaneChips();
   buildMoodChips();
@@ -499,6 +501,16 @@ function bindControls() {
 // something you're mid-way through is very often the real "what tonight"
 // answer, so surface it above the recommendations. The status buttons let you
 // bump it (loved/ok/abandoned) — doing so re-renders and drops it from here.
+// A small poster for a card (seeing it is how you remember a title);
+// empty when posters.js isn't loaded.
+function posterSlot(t) {
+  return window.Posters ? Posters.slotHtml(t.tmdb_id, t.kind, { extraClass: "card-poster" }) : "";
+}
+function mountPosters(root) {
+  if (POSTERS) POSTERS.mount(root);
+  else if (window.Posters) Posters.mountPosters(root, null);
+}
+
 function renderContinue() {
   const el = document.getElementById("continue");
   if (!el || !DATA) return;
@@ -513,7 +525,7 @@ function renderContinue() {
     started.map(t => {
       const year = t.year ? ` (${t.year})` : "";
       const kindBadge = t.kind === "movie" ? '<span class="kind">movie</span>' : "";
-      return `<article class="continue-card">` +
+      return `<article class="continue-card">` + posterSlot(t) +
         `<h4>${escapeHtml(t.name)}${year}${kindBadge}</h4>` +
         `<div class="status-actions" data-tmdb="${t.tmdb_id}" data-kind="${escapeHtml(t.kind)}">` +
         `<span class="status-actions-label">Update:</span>` +
@@ -525,6 +537,7 @@ function renderContinue() {
         `</div></article>`;
     }).join("") +
     `</div>`;
+  mountPosters(el);
 }
 
 function render() {
@@ -604,6 +617,7 @@ function render() {
         }).join("")}
       </div>`;
     card.innerHTML = `
+      ${posterSlot(rec.title)}
       <h3><span class="rank">${i + 1}.</span>${escapeHtml(rec.title.name)}${year}${kindBadge}${statusBadge}${antiBadge}</h3>
       <div class="meta">${imdb}score ${rec.score.toFixed(3)}</div>
       <div class="bar"><div class="bar-fill" style="width:${(rec.score * 100).toFixed(1)}%"></div></div>
@@ -627,6 +641,7 @@ function render() {
     `;
     container.appendChild(card);
   });
+  mountPosters(container);
 }
 
 /* escapeHtml is provided by ui.js (loaded first). */

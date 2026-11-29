@@ -19,6 +19,13 @@
                  ["laugh", "😂 Laugh"], ["escape", "✨ Escape"]];
 
   let DATA = null, BY_KEY = new Map();
+  let POSTERS = null;   // web/posters.js page glue
+  const posterSlot = (id, kind) => global.Posters
+    ? global.Posters.slotHtml(id, kind, { extraClass: "card-poster" }) : "";
+  function mountPosters(root) {
+    if (POSTERS) POSTERS.mount(root);
+    else if (global.Posters) global.Posters.mountPosters(root, null);
+  }
   let writes = null, user = null;
   const st = {
     rotation: [], feedback: new Map(), manual: [],
@@ -85,6 +92,7 @@
     const r = await fetch("data.json");
     DATA = await r.json();
     BY_KEY = new Map(DATA.titles.map(t => [`${t.tmdb_id}|${t.kind}`, t]));
+    POSTERS = global.Posters ? global.Posters.forPage(DATA.titles) : null;
     // The brain's own ranking, as on the home page: films for the film card,
     // shows for "fill a free slot".
     const params = { weights: DATA.weights, role_weights: DATA.role_weights,
@@ -220,6 +228,7 @@
     el.hidden = false;
     const cardHtml = L.cards.map((c, i) => `
       <article class="t-card${i === 0 ? " t-top" : ""}">
+        ${posterSlot(c.tmdbId, "tv")}
         <h3>${esc(c.name)}${c.double ? ' <span class="t-badge">double</span>' : ""}</h3>
         <div class="t-ep">${epLabel(c.next)}${c.next.name ? ` · “${esc(c.next.name)}”` : ""}${c.next.runtime ? ` · ${c.next.runtime} min` : ""}</div>
         <ul class="t-reasons">${c.reasons.map(r => `<li>${esc(r)}</li>`).join("")}</ul>
@@ -229,6 +238,7 @@
     const f = L.film;
     const filmBrain = f ? BY_KEY.get(`${f.tmdbId}|movie`) : null;
     const film = f ? `<article class="t-card t-film">
+        ${posterSlot(f.tmdbId, "movie")}
         <h3>🎬 ${esc(f.name)}${filmBrain && filmBrain.year ? ` (${filmBrain.year})` : ""}</h3>
         <div class="t-ep">Film night instead?${filmBrain && filmBrain.imdb_rating ? ` · IMDb ${filmBrain.imdb_rating}` : ""}</div>
       </article>` : "";
@@ -240,6 +250,7 @@
     const order = cardHtml.slice();
     if (film) order.splice(f.promoted ? Math.min(1, order.length) : order.length, 0, film);
     el.innerHTML = `<h2>Tonight's lineup</h2>` + order.join("") + empty;
+    mountPosters(el);
   }
 
   function renderSuggestions(sugs) {

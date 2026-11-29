@@ -92,7 +92,89 @@
     return { resolve };
   }
 
-  const api = { createPosterResolver, metahubPoster, tmdbPoster };
+  /* ---- Slots: one poster box, the same on every page that lists titles ----
+     A page writes slotHtml() into its card, then calls mountPosters(root)
+     after rendering. Each slot is filled once (a re-render's second call
+     skips it); a slot with a known URL (data-src, e.g. a TMDb search hit's
+     poster_path) needs no lookup; no poster, a failed lookup or a broken
+     image hides the slot, and the card reads as before. */
+
+  const escAttr = s => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;")
+    .replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+  function slotHtml(tmdbId, kind, opts) {
+    const o = opts || {};
+    const id = Number(tmdbId) || 0;
+    const k = KINDS.has(kind) ? kind : "";
+    const cls = "poster-slot" + (o.extraClass ? " " + escAttr(o.extraClass) : "");
+    const src = o.src ? ` data-src="${escAttr(o.src)}"` : "";
+    return `<div class="${cls}" data-tmdb="${id}" data-kind="${k}"${src}>` +
+      `<img alt="" decoding="async" referrerpolicy="no-referrer"></div>`;
+  }
+
+  // opts.observer: an IntersectionObserver-like {observe, unobserve}. Pages
+  // pass one so a long list loads posters as they near the screen; its
+  // callback calls the returned load(slot).
+  function mountPosters(root, resolver, opts) {
+    const observer = (opts && opts.observer) || null;
+    function load(slot) {
+      const img = slot.querySelector("img");
+      const hide = () => { slot.hidden = true; };
+      const known = slot.dataset.src;
+      const p = known ? Promise.resolve(known)
+        : resolver.resolve(Number(slot.dataset.tmdb), slot.dataset.kind);
+      p.then(url => {
+        if (!url || !img) return hide();
+        img.onerror = hide;
+        img.src = url;
+      }, hide);
+    }
+    if (root) {
+      for (const slot of root.querySelectorAll(".poster-slot:not([data-mounted])")) {
+        slot.dataset.mounted = "1";
+        if (!resolver && !slot.dataset.src) { slot.hidden = true; continue; }
+        if (observer) observer.observe(slot); else load(slot);
+      }
+    }
+    return { load };
+  }
+
+  function imdbIndex(titles) {
+    const m = new Map();
+    for (const t of titles || []) if (t && t.imdb_id) m.set(`${t.tmdb_id}|${t.kind}`, t.imdb_id);
+    return m;
+  }
+
+  /* Browser glue shared by the pages: a resolver over data.json's IMDb ids
+     plus an observer that loads a slot when it is within 600px of the screen.
+     page.mount(root) after each render. */
+  function forPage(titles) {
+    const imdb = imdbIndex(titles);
+    let storage = null;
+    try { storage = global.localStorage; } catch (_) { /* blocked */ }
+    const resolver = createPosterResolver({
+      fetch: url => global.fetch(url),
+      apiKey: global.TMDB_API_KEY || "",
+      storage,
+      imdbFor: (id, kind) => imdb.get(`${id}|${kind}`) || null,
+    });
+    let loader = null, observer = null;
+    if ("IntersectionObserver" in global) {
+      observer = new global.IntersectionObserver(entries => {
+        for (const e of entries) {
+          if (!e.isIntersecting) continue;
+          observer.unobserve(e.target);
+          loader.load(e.target);
+        }
+      }, { rootMargin: "600px 0px" });
+    }
+    return {
+      resolver,
+      mount(root) { loader = mountPosters(root, resolver, { observer }); return loader; },
+    };
+  }
+
+  const api = { createPosterResolver, metahubPoster, tmdbPoster, slotHtml, mountPosters, imdbIndex, forPage };
   global.Posters = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;
 })(typeof window !== "undefined" ? window : globalThis);

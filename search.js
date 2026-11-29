@@ -94,6 +94,17 @@
       escPart(name.slice(i, i + q.length)) + "</mark>" + escPart(name.slice(i + q.length));
   }
 
+  // Posters (web/posters.js): set once data.json loads. Universe hits carry
+  // TMDb's own poster_path, so they need no lookup.
+  let posterPage = null;
+  function posterSlot(tmdbId, kind, src) {
+    return global.Posters ? global.Posters.slotHtml(tmdbId, kind, { extraClass: "card-poster", src }) : "";
+  }
+  function mountPosters(root) {
+    if (posterPage) posterPage.mount(root);
+    else if (global.Posters) global.Posters.mountPosters(root, null);
+  }
+
   function renderResults(container, results, query, active, clearable) {
     container.innerHTML = "";
     if (results.length === 0) {
@@ -114,13 +125,14 @@
         }).join("");
       const card = document.createElement("article");
       card.className = "search-result";
-      card.innerHTML =
+      card.innerHTML = posterSlot(t.tmdb_id, t.kind) +
         `<h3>${highlight(t.name, query)}${fmtYear(t.year)}` +
         `<span class="kind">${global.titleCase(t.kind)}</span>${statusBadge(t)}</h3>` +
         `<div class="creds">${people}</div>` +
         statusActions(t, !!(clearable && clearable(t)));
       container.appendChild(card);
     }
+    mountPosters(container);
   }
 
   function optionEl(value, label) {
@@ -214,7 +226,8 @@
         `data-kind="${global.escapeHtml(r.kind)}" data-name="${global.escapeHtml(r.name)}">+ Add to brain</button></div>`;
       const card = document.createElement("article");
       card.className = "search-result";
-      card.innerHTML =
+      const known = global.Posters ? global.Posters.tmdbPoster(r.posterPath) : null;
+      card.innerHTML = posterSlot(r.tmdb_id, r.kind, known) +
         `<h3>${global.escapeHtml(r.name)}${fmtYear(r.year)}` +
         `<span class="kind">${global.titleCase(r.kind)}</span>${badge}</h3>${via}${overview}${add}`;
       container.appendChild(card);
@@ -226,6 +239,7 @@
       more.textContent = "Load more";
       container.appendChild(more);
     }
+    mountPosters(container);
   }
 
   async function initSearchPage() {
@@ -243,6 +257,7 @@
       dataStamp = global.StatusStore ? StatusStore.dataStamp(r) : null;
       const data = await r.json();
       titles = data.titles || [];
+      posterPage = global.Posters ? global.Posters.forPage(titles) : null;
       populateOptions(titles, data.narratives);
     } catch (e) {
       out.innerHTML = '<p class="search-hint">Could not load the catalogue.</p>';
