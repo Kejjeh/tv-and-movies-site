@@ -10,5 +10,5 @@
  * Client ID. No client secret is needed: this site never signs in to Trakt.
  * See docs/TONIGHT.md. Empty values: the Tonight page works on
  * "Mark watched" taps alone. */
-window.TRAKT_CLIENT_ID = "";
-window.TRAKT_USER = "";
+window.TRAKT_CLIENT_ID = "TPbW0YLlpWHpco6NbOhfjRmwBcYe7quha5-BFmVPWnA";
+window.TRAKT_USER = "kejjeh";
