@@ -522,7 +522,18 @@ main.search-layout { max-width: 1500px; }
 /* ===== Confirm-queue page ===== */
 main.confirm-layout { max-width: 900px; }
 #confirm-tabs { flex-wrap: wrap; }
-.confirm-card { margin-bottom: 0.7rem; }
+.confirm-card { margin-bottom: 0.7rem; display: flex; gap: 0.9rem; align-items: flex-start; }
+.confirm-body { flex: 1; min-width: 0; }
+/* The poster is how you recognise a title you've seen. Fixed 2:3 box so the
+   card doesn't jump when the image lands; hidden when there's no poster. */
+.confirm-poster {
+  flex: 0 0 auto; width: 92px; aspect-ratio: 2 / 3;
+  border-radius: 6px; overflow: hidden; background: #20242c;
+}
+.confirm-poster[hidden] { display: none; }
+.confirm-poster img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.confirm-poster img:not([src]) { visibility: hidden; }
+@media (max-width: 480px) { .confirm-poster { width: 72px; } }
 .confirm-sub { color: var(--text-dim); font-size: 0.82rem; margin: 0.15rem 0 0.55rem; }
 .status-btn.skip-btn {
   margin-left: 0.4rem; border-color: #555b6a; color: var(--text-dim);

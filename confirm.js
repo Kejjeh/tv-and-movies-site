@@ -44,10 +44,13 @@
       const data = await r.json();
       state.titles = data.titles || [];
     } catch (_) { state.titles = []; }
+    const imdbByKey = new Map();
     for (const t of state.titles) {
       state.knownKeys.add(key(t.tmdb_id, t.kind));
       if (t.seen) state.seenKeys.add(key(t.tmdb_id, t.kind));
+      if (t.imdb_id) imdbByKey.set(key(t.tmdb_id, t.kind), t.imdb_id);
     }
+    initPosters(imdbByKey);
 
     await initStatuses();
     bindTabs();
@@ -470,6 +473,50 @@
       }));
   }
 
+  /* ---- Posters (web/posters.js) ----
+     A poster is fetched only when its card nears the screen, so a long deck
+     doesn't fire hundreds of TMDb calls up front. No poster -> the slot hides
+     and the card reads as before. */
+  let posters = null, posterObserver = null;
+
+  function initPosters(imdbByKey) {
+    if (!window.Posters) return;
+    let storage = null;
+    try { storage = window.localStorage; } catch (_) { /* blocked */ }
+    posters = window.Posters.createPosterResolver({
+      fetch: (url) => fetch(url),
+      apiKey: window.TMDB_API_KEY || "",
+      storage,
+      imdbFor: (id, kind) => imdbByKey.get(key(id, kind)) || null,
+    });
+    if ("IntersectionObserver" in window) {
+      posterObserver = new IntersectionObserver(entries => {
+        for (const e of entries) {
+          if (!e.isIntersecting) continue;
+          posterObserver.unobserve(e.target);
+          loadPoster(e.target);
+        }
+      }, { rootMargin: "600px 0px" });
+    }
+  }
+
+  function loadPoster(slot) {
+    const img = slot.querySelector("img");
+    posters.resolve(Number(slot.dataset.tmdb), slot.dataset.kind).then(url => {
+      if (!url) { slot.hidden = true; return; }
+      img.onerror = () => { slot.hidden = true; };
+      img.src = url;
+    }, () => { slot.hidden = true; });
+  }
+
+  function watchPoster(card) {
+    const slot = card.querySelector(".confirm-poster");
+    if (!slot) return;
+    if (!posters) { slot.hidden = true; return; }
+    if (posterObserver) posterObserver.observe(slot);
+    else loadPoster(slot);
+  }
+
   /* ---- Deck render + actions ---- */
   // One confirm card with status + skip buttons. Shared by the deck and the
   // quick-add search so both render identically and the same click handler
@@ -480,6 +527,9 @@
     card.className = "search-result confirm-card";
     card.dataset.name = c.name;
     card.innerHTML =
+      `<div class="confirm-poster" data-tmdb="${Number(c.tmdb_id)}" data-kind="${escapeHtml(c.kind)}">` +
+      `<img alt="" decoding="async" referrerpolicy="no-referrer"></div>` +
+      `<div class="confirm-body">` +
       `<h3>${escapeHtml(c.name)}${fmtYear(c.year)}<span class="kind">${escapeHtml(window.titleCase(c.kind))}</span></h3>` +
       (c.sub ? `<div class="confirm-sub">${escapeHtml(c.sub)}</div>` : "") +
       `<div class="status-actions" data-tmdb="${c.tmdb_id}" data-kind="${escapeHtml(c.kind)}" data-name="${escapeHtml(c.name)}">` +
@@ -487,7 +537,8 @@
       STATUS_CHOICES.map(([s, label]) =>
         `<button class="status-btn status-${s}" data-status="${s}">${label}</button>`).join("") +
       `<button class="status-btn skip-btn" data-skip="1">Haven't seen</button>` +
-      `</div>`;
+      `</div></div>`;
+    watchPoster(card);
     return card;
   }
 
