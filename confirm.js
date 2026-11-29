@@ -8,6 +8,9 @@
  *   · Because…    — /recommendations neighbours of your favourites (neighbors.json).
  *   · Discover    — stratified cross-genre probes (probes.json).
  *   · Import      — drop an IMDb / Letterboxd export (import.js).
+ *   · Moods       — "is this <mood>?" yes/no on unconfirmed mood guesses
+ *                   (tone-guesses.json); votes go to Supabase tone_votes and the
+ *                   nightly bake merges them into brain.db's title_tones.
  *
  * A confirmation writes BOTH queue (so the title enters brain.db) and status
  * (so the reconcile bake marks it seen). Live Supabase statuses + skips overlay
@@ -22,6 +25,15 @@
   ];
   const STRONG_ROLES = new Set(["creator", "showrunner", "writer", "director"]);
   const key = (id, kind) => `${id}|${kind}`;
+  // The Tone tab's one-line reminder of what each mood means.
+  const TONE_HINTS = {
+    cerebral: "makes you think: ideas, puzzles, big questions",
+    dystopian: "a broken or oppressive society",
+    paranoid: "conspiracy, surveillance, who can you trust",
+    antihero: "the lead is morally grey, or worse",
+    "animation-dark": "animated, but dark or adult",
+    surreal: "dreamlike and strange; reality bends",
+  };
 
   const state = {
     titles: [],           // data.json titles merged with live statuses
@@ -29,6 +41,11 @@
     seenKeys: new Set(),   // already marked seen — an import must not overwrite these
     handled: new Set(),    // keys to hide: server statuses + skips + this session's actions
     sessionHandled: new Set(), // this session's confirms/skips — survives overlay reloads
+    // Tone tab: answered mood guesses, keyed `id|kind|tone` (ConfirmActions.toneKey).
+    // Its own sets, because a title's card on the other tabs and its mood
+    // cards here are answered independently.
+    toneHandled: new Set(),    // server votes + this session's
+    toneSession: new Set(),    // this session's votes — survives overlay reloads
     loggedIn: false,
     activeTab: "suggested",
     cache: {},             // tab id -> rendered card list (lazy)
@@ -80,7 +97,8 @@
           // un-rate made on another page. A clear is not a confirm decision:
           // it must not take the title's card out of the deck.
           if (ops.every(o => o.op === "clearStatus")) return;
-          markHandled(ops[0].key);
+          if (ops[0].op === "setToneVote") markToneHandled(ops[0].key);
+          else markHandled(ops[0].key);
           showTab(state.activeTab);
         },
       });
@@ -92,9 +110,10 @@
 
   async function reloadOverlay() {
     try {
-      const [statusMap, skips] = await Promise.all([
-        StatusStore.loadStatuses(), StatusStore.loadSkips(),
+      const [statusMap, skips, toneVotes] = await Promise.all([
+        StatusStore.loadStatuses(), StatusStore.loadSkips(), StatusStore.loadToneVotes(),
       ]);
+      state.toneHandled = new Set([...toneVotes, ...state.toneSession]);
       state.handled = new Set();
       for (const k of statusMap.keys()) {
         state.handled.add(k);
@@ -167,6 +186,7 @@
     discover: () => loadJsonSource("probes.json", "Discover", n => n.items || []),
     canon: () => loadJsonSource("lists.json", "Canon", n => n.items || []),
     rate: loadRate,
+    tone: loadTone,
   };
 
   // Tabs whose cards are the user's OWN already-seen titles: they carry an 'ok'
@@ -222,6 +242,12 @@
       return;
     }
     if (state.activeTab !== tab) return;   // the user moved on while we waited
+    if (tab === "tone") {
+      // Mood cards answer a different question than "seen it?": a skipped or
+      // rated title still has its moods asked. Filter by mood vote only.
+      renderDeck(cards.filter(c => !state.toneHandled.has(c.toneKey)));
+      return;
+    }
     const hide = OWN_TABS.has(tab) ? state.sessionHandled : state.handled;
     renderDeck(cards.filter(c => !hide.has(key(c.tmdb_id, c.kind))));
   }
@@ -317,6 +343,26 @@
         tmdb_id: t.tmdb_id, kind: t.kind, name: t.name, year: t.year,
         sub: `you marked this “${t.status === "started" ? "Started" : "Seen"}” — how was it?`,
       }));
+  }
+
+  // Tone — "is this <mood>?" for the mood guesses the 2026-11-29 audit
+  // couldn't confirm from an outside source (web/tone-guesses.json, a
+  // hand-made file in most-supported-first order). Votes already on record,
+  // and moods the title already has, are dropped by ConfirmActions.toneDeck.
+  async function loadTone() {
+    let payload;
+    try {
+      const r = await fetch("tone-guesses.json");
+      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      payload = await r.json();
+    } catch (e) {
+      throw new Error(`tone-guesses.json didn't load (${e.message || e})`);
+    }
+    const byKey = new Map(state.titles.map(t => [key(t.tmdb_id, t.kind), t]));
+    return ConfirmActions.toneDeck(payload.guesses || [], byKey, new Set()).map(c => ({
+      ...c,
+      sub: `${TONE_HINTS[c.tone] || ""}`,
+    }));
   }
 
   // Franchise completion — for each franchise you've partly seen, TMDb's
@@ -496,14 +542,28 @@
       `<div class="confirm-body">` +
       `<h3>${escapeHtml(c.name)}${fmtYear(c.year)}<span class="kind">${escapeHtml(window.titleCase(c.kind))}</span></h3>` +
       (c.sub ? `<div class="confirm-sub">${escapeHtml(c.sub)}</div>` : "") +
+      (c.tone ? toneActionsHtml(c) :
       `<div class="status-actions" data-tmdb="${c.tmdb_id}" data-kind="${escapeHtml(c.kind)}" data-name="${escapeHtml(c.name)}">` +
       `<span class="status-actions-label">Seen it?</span>` +
       STATUS_CHOICES.map(([s, label]) =>
         `<button class="status-btn status-${s}" data-status="${s}">${label}</button>`).join("") +
       `<button class="status-btn skip-btn" data-skip="1">Haven't seen</button>` +
-      `</div></div>`;
+      `</div>`) +
+      `</div>`;
     watchPoster(card);
     return card;
+  }
+
+  // The Tone card's question and its two answers. Same .status-actions wrap
+  // (so onDeckClick and dropCard find it), with the mood on it.
+  function toneActionsHtml(c) {
+    const label = window.titleCase ? window.titleCase(c.tone) : c.tone;
+    return `<div class="status-actions" data-tmdb="${c.tmdb_id}" data-kind="${escapeHtml(c.kind)}" ` +
+      `data-name="${escapeHtml(c.name)}" data-tone="${escapeHtml(c.tone)}">` +
+      `<span class="status-actions-label">${escapeHtml(label)}?</span>` +
+      `<button class="status-btn status-liked" data-verdict="yes">Yes</button>` +
+      `<button class="status-btn skip-btn" data-verdict="no">No</button>` +
+      `</div>`;
   }
 
   function renderDeck(cards) {
@@ -529,7 +589,8 @@
     const tmdbId = Number(wrap.dataset.tmdb);
     const kind = wrap.dataset.kind;
     const name = wrap.dataset.name;
-    if (btn.dataset.skip) skip(tmdbId, kind, wrap, name);
+    if (btn.dataset.verdict) voteTone(tmdbId, kind, name, wrap.dataset.tone, btn.dataset.verdict, wrap);
+    else if (btn.dataset.skip) skip(tmdbId, kind, wrap, name);
     else confirmSeen(tmdbId, kind, name, btn.dataset.status, wrap);
   }
 
@@ -557,6 +618,20 @@
   function skip(tmdbId, kind, wrap, name) {
     if (name) NAMES.set(`${tmdbId}|${kind}`, name);
     return ConfirmActions.skipTitle(actionDeps(wrap), { tmdbId, kind });
+  }
+
+  function voteTone(tmdbId, kind, name, tone, verdict, wrap) {
+    NAMES.set(ConfirmActions.toneKey(tmdbId, kind, tone), `${name} (${tone})`);
+    return ConfirmActions.voteTone({
+      ...actionDeps(wrap),
+      markHandled: k => { markToneHandled(k); dropCard(wrap); },
+      unmarkHandled: k => { state.toneHandled.delete(k); state.toneSession.delete(k); },
+    }, { tmdbId, kind, name, tone, verdict });
+  }
+
+  function markToneHandled(k) {
+    state.toneHandled.add(k);
+    state.toneSession.add(k);
   }
 
   /* The deck is built per tab, so there is no catalogue to look a key up in.

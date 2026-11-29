@@ -201,6 +201,33 @@
     }
   }
 
+  // ---- Tone votes (Confirm page, Tone tab; supabase/tone_votes.sql) ---
+  // Same mood list as sync_statuses.TONES; the table's check constraints
+  // refuse anything else. Refused here too, with Postgres's own "invalid
+  // value" code (22023) so the outbox dead-letters it at once instead of
+  // retrying a write that can never succeed.
+  const TONES = ["cerebral", "dystopian", "paranoid", "antihero", "animation-dark", "surreal"];
+  const TONE_VERDICTS = ["yes", "no"];
+
+  function toneVoteRow(a) {
+    const bad = m => Object.assign(new Error(m), { code: "22023" });
+    if (!TONES.includes(a.tone)) throw bad(`unknown tone: ${a.tone}`);
+    if (!TONE_VERDICTS.includes(a.verdict)) throw bad(`unknown verdict: ${a.verdict}`);
+    return { tmdb_id: a.tmdbId, kind: a.kind, tone: a.tone, verdict: a.verdict,
+             voted_at: new Date().toISOString() };
+  }
+
+  // Keys `${tmdb_id}|${kind}|${tone}` — ConfirmActions.toneKey.
+  function toneVotesFromRows(rows) {
+    return new Set(rows.map(r => `${r.tmdb_id}|${r.kind}|${r.tone}`));
+  }
+
+  // Resilient to the table not existing yet, like loadSkips: no votes yet.
+  async function loadToneVotes() {
+    try { return toneVotesFromRows(await loadAllRows("tone_votes", "tmdb_id,kind,tone")); }
+    catch (_) { return new Set(); }
+  }
+
   // Queue a universe title for the reconcile job to ingest into brain.db.
   //
   // ignoreDuplicates (ON CONFLICT DO NOTHING) rather than a merging upsert:
@@ -296,6 +323,8 @@
       clearStatus: a => clearStatus(a.tmdbId, a.kind),
       queueAdd: a => queueAdd(a.tmdbId, a.kind, a.name),
       markSkipped: a => markSkipped(a.tmdbId, a.kind),
+      // Not exported on its own: the outbox is the one way to send a vote.
+      setToneVote: a => upsert("tone_votes", toneVoteRow(a)),
       // Tonight (tonight.js). In the shared transport so any page's outbox can
       // replay one left over from a Tonight session.
       rateEpisode, setRotation, removeRotation, logCheckin, markWatched,
@@ -306,6 +335,7 @@
     statusKey, CLEARED, canClear, applyStatuses, statusMapFromRows, writeTransport,
     init, loadStatuses, setStatus, clearStatus, queueAdd, triggerReconcile,
     markSkipped, loadSkips, dataStamp, isDataCurrent,
+    loadToneVotes, toneVoteRow, toneVotesFromRows,
     signIn, signOut, currentUser,
     // Tonight: reads and the pure row mappers. Its writes are deliberately NOT
     // exported — they exist only inside writeTransport(), so the outbox is the

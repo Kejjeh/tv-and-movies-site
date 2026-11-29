@@ -63,6 +63,42 @@
     return rollback(deps, k, "Couldn't record “haven't seen”", result);
   }
 
+  /* ---- Tone tab: "is this <mood>?" — yes / no ----
+   * One card per mood guess, so the key is per mood: two moods of one title
+   * are two cards, two rows in tone_votes and two outbox slots. The nightly
+   * bake merges a vote into title_tones (yes adds that mood, no removes only
+   * that mood; sync_statuses.apply_tone_votes). */
+  const toneKey = (id, kind, tone) => `${id}|${kind}|${tone}`;
+
+  async function voteTone(deps, v) {
+    if (!deps.isLoggedIn()) {
+      deps.notify("Log in (top right) to answer.", "auth");
+      return { ok: false, reason: "auth" };
+    }
+    const k = toneKey(v.tmdbId, v.kind, v.tone);
+    deps.markHandled(k);
+    const result = await deps.submit([
+      { op: "setToneVote", key: k, args: { tmdbId: v.tmdbId, kind: v.kind, tone: v.tone, verdict: v.verdict } },
+    ]);
+    if (result.ok) return { ok: true };
+    return rollback(deps, k, `Couldn't save your answer for “${v.name}”`, result);
+  }
+
+  /* The Tone deck: the shipped guesses (tone-guesses.json, in its order) less
+   * any already answered — a vote on record, or the mood already on the title
+   * in data.json — and any for a title data.json can't name. Pure. */
+  function toneDeck(guesses, titlesByKey, votes) {
+    const out = [];
+    for (const g of guesses) {
+      const t = titlesByKey.get(key(g.tmdb_id, g.kind));
+      if (!t) continue;
+      const tk = toneKey(g.tmdb_id, g.kind, g.tone);
+      if (votes.has(tk) || (t.tone_tags || []).includes(g.tone)) continue;
+      out.push({ tmdb_id: g.tmdb_id, kind: g.kind, name: t.name, year: t.year, tone: g.tone, toneKey: tk });
+    }
+    return out;
+  }
+
   function rollback(deps, k, what, result) {
     deps.unmarkHandled(k);
     deps.restore();
@@ -103,7 +139,7 @@
     return String(err.message || err);
   }
 
-  const API = { confirmSeen, skipTitle };
+  const API = { confirmSeen, skipTitle, voteTone, toneDeck, toneKey };
   global.ConfirmActions = API;
   if (typeof module !== "undefined" && module.exports) module.exports = API;
 })(typeof globalThis !== "undefined" ? globalThis : this);

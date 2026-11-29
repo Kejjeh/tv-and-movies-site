@@ -155,6 +155,9 @@
     // (including removing it), is one row each. Check-ins and watches are
     // never superseded: each is its own fact.
     ["rateEpisode", "feedback"], ["setRotation", "rotation"], ["removeRotation", "rotation"],
+    // Tone tab: one tone_votes row per title AND mood (key `id|kind|tone`), so
+    // re-answering a mood supersedes, and two moods of one title never do.
+    ["setToneVote", "tone"],
   ]);
 
   const BUSY_MSG = "this account is already open in another tab — make changes there";
