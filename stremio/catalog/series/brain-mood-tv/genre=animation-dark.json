@@ -1,6 +1,22 @@
 {
  "metas": [
   {
+   "id": "tt33204697",
+   "type": "series",
+   "name": "Secret Level",
+   "poster": "https://images.metahub.space/poster/medium/tt33204697/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "7.3",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: animation-dark.\nShares Tim Miller (creator) with Love, Death & Robots (loved), Deadpool (loved).\nStreaming on Prime Video.",
+   "runtime": "1 season, 15 episodes"
+  },
+  {
    "id": "tt13309742",
    "type": "series",
    "name": "BLUE EYE SAMURAI",
@@ -17,6 +33,22 @@
    "runtime": "2 seasons, 14 episodes"
   },
   {
+   "id": "tt26545355",
+   "type": "series",
+   "name": "Creature Commandos",
+   "poster": "https://images.metahub.space/poster/medium/tt26545355/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: animation-dark.\nShares James Gunn (creator) with Peacemaker, Movie 43 (loved), Avengers: Endgame (loved)…\nStreaming on HBO Max.",
+   "runtime": "2 seasons, 8 episodes"
+  },
+  {
    "id": "tt10332508",
    "type": "series",
    "name": "Primal",
@@ -30,6 +62,22 @@
    ],
    "description": "Tone match: animation-dark.\nNarrative match: nature-reasserts-itself.\nStreaming on HBO Max, YouTube TV, Adult Swim.",
    "runtime": "4 seasons, 30 episodes"
+  },
+  {
+   "id": "tt15716776",
+   "type": "series",
+   "name": "Devil May Cry",
+   "poster": "https://images.metahub.space/poster/medium/tt15716776/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: animation-dark.\nShares Adi Shankar (creator) with Castlevania (loved), Dredd (loved), Castlevania: Nocturne (loved).\nStreaming on Netflix.",
+   "runtime": "2 seasons, 16 episodes"
   },
   {
    "id": "tt11639414",
@@ -49,6 +97,103 @@
    "runtime": "1 season, 8 episodes"
   },
   {
+   "id": "tt0465316",
+   "type": "series",
+   "name": "Afro Samurai",
+   "poster": "https://images.metahub.space/poster/medium/tt0465316/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: animation-dark.\nShares Samuel L. Jackson (actor) with Django Unchained (loved), Pulp Fiction, The Hateful Eight (loved)…\nStreaming on Crunchyroll.",
+   "runtime": "Miniseries, 5 episodes"
+  },
+  {
+   "id": "tt7216636",
+   "type": "series",
+   "name": "Hazbin Hotel",
+   "poster": "https://images.metahub.space/poster/medium/tt7216636/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "7.6",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: animation-dark.\nShares Adam Stein (writer) with It's Always Sunny in Philadelphia (loved).\nStreaming on Prime Video.",
+   "runtime": "5 seasons, 16 episodes"
+  },
+  {
+   "id": "tt0386180",
+   "type": "series",
+   "name": "Drawn Together",
+   "poster": "https://images.metahub.space/poster/medium/tt0386180/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "7.1",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Reality"
+   ],
+   "description": "Tone match: animation-dark.\nShares Elijah Aron (writer) with BoJack Horseman (loved), It's Always Sunny in Philadelphia (loved).\nStreaming on Paramount+.",
+   "runtime": "3 seasons, 36 episodes"
+  },
+  {
+   "id": "tt4326894",
+   "type": "series",
+   "name": "F is for Family",
+   "poster": "https://images.metahub.space/poster/medium/tt4326894/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.0",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Tone match: animation-dark.\nShares Vince Vaughn (producer) with True Detective (loved), Bad Monkey (loved), Mr. & Mrs. Smith (loved).\nStreaming on Netflix.",
+   "runtime": "5 seasons, 44 episodes"
+  },
+  {
+   "id": "tt14153236",
+   "type": "series",
+   "name": "Terminator Zero",
+   "poster": "https://images.metahub.space/poster/medium/tt14153236/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "6.9",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: animation-dark.\nShares Dana Goldberg (producer) with Foundation, Altered Carbon, Annihilation, World War Z (loved)…\nStreaming on Netflix.",
+   "runtime": "1 season, 8 episodes"
+  },
+  {
+   "id": "tt13616990",
+   "type": "series",
+   "name": "Chainsaw Man",
+   "poster": "https://images.metahub.space/poster/medium/tt13616990/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: animation-dark.\nShares Hiroshi Seko (writer) with JUJUTSU KAISEN, Attack on Titan.\nStreaming on Hulu, Crunchyroll.",
+   "runtime": "1 season, 12 episodes"
+  },
+  {
    "id": "tt9458304",
    "type": "series",
    "name": "Dororo",
@@ -62,6 +207,38 @@
    ],
    "description": "Tone match: animation-dark.\nNarrative match: failed-fathers, moral-injury, world-as-character.\nStreaming on Prime Video, Hulu, HiDive, Hidive.",
    "runtime": "1 season, 24 episodes"
+  },
+  {
+   "id": "tt14069590",
+   "type": "series",
+   "name": "DOTA: Dragon's Blood",
+   "poster": "https://images.metahub.space/poster/medium/tt14069590/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: animation-dark.\nShares Eugene Lee (producer) with The Mighty Nein, The Legend of Vox Machina (loved).\nStreaming on Netflix.",
+   "runtime": "3 seasons, 24 episodes"
+  },
+  {
+   "id": "tt1486217",
+   "type": "series",
+   "name": "Archer",
+   "poster": "https://images.metahub.space/poster/medium/tt1486217/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Tone match: animation-dark.\nShares Mehar Sethi (writer) with BoJack Horseman (loved), It's Always Sunny in Philadelphia (loved).\nStreaming on Hulu.",
+   "runtime": "14 seasons, 140 episodes"
   },
   {
    "id": "tt0423731",
@@ -148,6 +325,22 @@
    "runtime": "1 season, 74 episodes"
   },
   {
+   "id": "tt3742982",
+   "type": "series",
+   "name": "Akame ga Kill!",
+   "poster": "https://images.metahub.space/poster/medium/tt3742982/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Drama"
+   ],
+   "description": "Tone match: animation-dark.\nShares Masanori Miyake (producer) with Solo Leveling (loved).",
+   "runtime": "1 season, 24 episodes"
+  },
+  {
    "id": "tt1334722",
    "type": "series",
    "name": "Baccano!",
@@ -164,6 +357,23 @@
    ],
    "description": "Tone match: animation-dark.\nNarrative match: found-family, perfect-crime-undone, underdog-network.",
    "runtime": "1 season, 13 episodes"
+  },
+  {
+   "id": "tt11043632",
+   "type": "series",
+   "name": "BEASTARS",
+   "poster": "https://images.metahub.space/poster/medium/tt11043632/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.6",
+   "genres": [
+    "Animation",
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Tone match: animation-dark.\nShares Yasuhiro Geshi (director) with Attack on Titan.\nStreaming on Netflix.",
+   "runtime": "3 seasons, 48 episodes"
   },
   {
    "id": "tt2379308",
@@ -198,6 +408,23 @@
    ],
    "description": "Tone match: animation-dark, cerebral.\nNarrative match: body-as-prison, conspiracy-destroys-you, corporate-hellscape (+2 more).\nStreaming on YouTube TV.",
    "runtime": "2 seasons, 52 episodes"
+  },
+  {
+   "id": "tt1685401",
+   "type": "series",
+   "name": "High School of the Dead",
+   "poster": "https://images.metahub.space/poster/medium/tt1685401/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "7.1",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: animation-dark.\nShares Tetsuro Araki (director) with Death Note, Attack on Titan.\nStreaming on Hulu, HiDive, Hidive.",
+   "runtime": "1 season, 12 episodes"
   },
   {
    "id": "tt26737616",
@@ -282,6 +509,22 @@
    "runtime": "1 season, 24 episodes"
   },
   {
+   "id": "tt0315081",
+   "type": "series",
+   "name": "Tripping the Rift",
+   "poster": "https://images.metahub.space/poster/medium/tt0315081/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "6.8",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: animation-dark.\nShares Stephen Root (actor) with Barry (loved), No Country for Old Men, Get Out (loved), Widow's Bay (loved).",
+   "runtime": "3 seasons, 39 episodes"
+  },
+  {
    "id": "tt12590266",
    "type": "series",
    "name": "Cyberpunk: Edgerunners",
@@ -298,6 +541,38 @@
    ],
    "description": "Tone match: animation-dark, dystopian.\nNarrative match: radicalization-arc, revolution-last-resort.\nStreaming on Netflix.",
    "runtime": "2 seasons, 20 episodes"
+  },
+  {
+   "id": "tt9529546",
+   "type": "series",
+   "name": "The Rising of the Shield Hero",
+   "poster": "https://images.metahub.space/poster/medium/tt9529546/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: animation-dark.\nShares Asa Suehira (producer) with Solo Leveling (loved).\nStreaming on Netflix, Hulu, Crunchyroll.",
+   "runtime": "5 seasons, 62 episodes"
+  },
+  {
+   "id": "tt0770762",
+   "type": "series",
+   "name": "Happy Tree Friends",
+   "poster": "https://images.metahub.space/poster/medium/tt0770762/img",
+   "posterShape": "poster",
+   "releaseInfo": "2000",
+   "imdbRating": "7.0",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Tone match: animation-dark.\nShared genres: Animation, Comedy.\nStreaming on Crunchyroll.",
+   "runtime": "11 seasons, 180 episodes"
   },
   {
    "id": "tt0816398",
@@ -331,6 +606,23 @@
    "runtime": "1 season, 13 episodes"
   },
   {
+   "id": "tt8788458",
+   "type": "series",
+   "name": "The Promised Neverland",
+   "poster": "https://images.metahub.space/poster/medium/tt8788458/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.1",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: animation-dark.\nShares Kakushi Ifuku (director) with JUJUTSU KAISEN.\nStreaming on Crunchyroll, Tencent Video.",
+   "runtime": "2 seasons, 23 episodes"
+  },
+  {
    "id": "tt7222086",
    "type": "series",
    "name": "Made in Abyss",
@@ -346,6 +638,72 @@
    ],
    "description": "Tone match: animation-dark, dystopian.\nNarrative match: body-as-prison, forbidden-knowledge, love-as-only-weapon (+2 more).\nStreaming on HiDive, Hidive.",
    "runtime": "2 seasons, 25 episodes"
+  },
+  {
+   "id": "tt0480489",
+   "type": "series",
+   "name": "Elfen Lied",
+   "poster": "https://images.metahub.space/poster/medium/tt0480489/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: animation-dark.\nShares Manabu Tamura (producer) with Death Note.",
+   "runtime": "1 season, 13 episodes"
+  },
+  {
+   "id": "tt2176165",
+   "type": "series",
+   "name": "Another",
+   "poster": "https://images.metahub.space/poster/medium/tt2176165/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "7.5",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Tone match: animation-dark.\nShared genres: Animation, Drama, Mystery.\nStreaming on Crunchyroll.",
+   "runtime": "1 season, 12 episodes"
+  },
+  {
+   "id": "tt0421357",
+   "type": "series",
+   "name": "Fullmetal Alchemist",
+   "poster": "https://images.metahub.space/poster/medium/tt0421357/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: animation-dark.\nShares Toshiki Inoue (writer) with Death Note.",
+   "runtime": "1 season, 51 episodes"
+  },
+  {
+   "id": "tt3741634",
+   "type": "series",
+   "name": "Tokyo Ghoul",
+   "poster": "https://images.metahub.space/poster/medium/tt3741634/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "7.7",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: animation-dark.\nShares Yoshito Danno (producer) with Steins;Gate.\nStreaming on Crunchyroll.",
+   "runtime": "4 seasons, 48 episodes"
   },
   {
    "id": "tt1355642",

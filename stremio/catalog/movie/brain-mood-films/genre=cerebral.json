@@ -1,6 +1,22 @@
 {
  "metas": [
   {
+   "id": "tt7939766",
+   "type": "movie",
+   "name": "I'm Thinking of Ending Things",
+   "poster": "https://images.metahub.space/poster/medium/tt7939766/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "6.5",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Tone match: cerebral, surreal.\nShares Charlie Kaufman (writer) with Synecdoche, New York (loved), Eternal Sunshine of the Spotless Mind (loved)…\nStreaming on Netflix.",
+   "runtime": "135 min"
+  },
+  {
    "id": "tt3986820",
    "type": "movie",
    "name": "The Endless",
@@ -81,6 +97,22 @@
    "runtime": "101 min"
   },
   {
+   "id": "tt0139809",
+   "type": "movie",
+   "name": "The Thirteenth Floor",
+   "poster": "https://images.metahub.space/poster/medium/tt0139809/img",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "imdbRating": "7.0",
+   "genres": [
+    "Mystery",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Tone match: cerebral.\nShares Michael Ballhaus (producer) with GoodFellas (loved), The Departed (loved).\nStreaming on Howdy.",
+   "runtime": "100 min"
+  },
+  {
    "id": "tt0120907",
    "type": "movie",
    "name": "eXistenZ",
@@ -129,6 +161,24 @@
    "runtime": "100 min"
   },
   {
+   "id": "tt0169858",
+   "type": "movie",
+   "name": "Neon Genesis Evangelion: The End of Evangelion",
+   "poster": "https://images.metahub.space/poster/medium/tt0169858/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Animation",
+    "Drama",
+    "Fantasy",
+    "Science Fiction"
+   ],
+   "description": "Tone match: animation-dark, cerebral, surreal.\nShares Hideaki Anno (writer) with Neon Genesis Evangelion.\nStreaming on Netflix, Criterion Channel.",
+   "runtime": "87 min"
+  },
+  {
    "id": "tt0070909",
    "type": "movie",
    "name": "Westworld",
@@ -145,6 +195,37 @@
    "runtime": "89 min"
   },
   {
+   "id": "tt10272386",
+   "type": "movie",
+   "name": "The Father",
+   "poster": "https://images.metahub.space/poster/medium/tt10272386/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.2",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Tone match: cerebral.\nShares Ollie Madden (producer) with The Banshees of Inisherin (loved).",
+   "runtime": "97 min"
+  },
+  {
+   "id": "tt2458948",
+   "type": "movie",
+   "name": "Evangelion: 3.0+1.0 Thrice Upon a Time",
+   "poster": "https://images.metahub.space/poster/medium/tt2458948/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Animation",
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Tone match: animation-dark, cerebral, surreal.\nShares Hideaki Anno (writer) with Neon Genesis Evangelion.",
+   "runtime": "155 min"
+  },
+  {
    "id": "tt0074812",
    "type": "movie",
    "name": "Logan's Run",
@@ -158,6 +239,21 @@
    ],
    "description": "Tone match: cerebral, dystopian.\nShares Richard Jordan (actor) with Dune (loved).\nStreaming on YouTube TV.",
    "runtime": "118 min"
+  },
+  {
+   "id": "tt0050976",
+   "type": "movie",
+   "name": "The Seventh Seal",
+   "poster": "https://images.metahub.space/poster/medium/tt0050976/img",
+   "posterShape": "poster",
+   "releaseInfo": "1957",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "Fantasy"
+   ],
+   "description": "Tone match: cerebral.\nShares Max von Sydow (actor) with Minority Report (loved), Shutter Island (loved).\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "96 min"
   },
   {
    "id": "tt1187064",
@@ -283,6 +379,20 @@
    "runtime": "93 min"
   },
   {
+   "id": "tt0072443",
+   "type": "movie",
+   "name": "Mirror",
+   "poster": "https://images.metahub.space/poster/medium/tt0072443/img",
+   "posterShape": "poster",
+   "releaseInfo": "1975",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Tone match: cerebral.\nShared genres: Drama, History.\nStreaming on Criterion Channel.",
+   "runtime": "107 min"
+  },
+  {
    "id": "tt2792270",
    "type": "movie",
    "name": "TNA Final Resolution 2012",
@@ -311,6 +421,94 @@
    ],
    "description": "Tone match: animation-dark, cerebral, dystopian.\nShared genres: Action, Animation, Science Fiction.\nStreaming on Crunchyroll.",
    "runtime": "124 min"
+  },
+  {
+   "id": "tt0111495",
+   "type": "movie",
+   "name": "Three Colors: Red",
+   "poster": "https://images.metahub.space/poster/medium/tt0111495/img",
+   "posterShape": "poster",
+   "releaseInfo": "1994",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Romance"
+   ],
+   "description": "Tone match: cerebral.\nShared genres: Drama, Mystery, Romance.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "100 min"
+  },
+  {
+   "id": "tt0079944",
+   "type": "movie",
+   "name": "Stalker",
+   "poster": "https://images.metahub.space/poster/medium/tt0079944/img",
+   "posterShape": "poster",
+   "releaseInfo": "1979",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Tone match: cerebral, surreal.\nShared genres: Drama, Science Fiction.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "162 min"
+  },
+  {
+   "id": "tt0042876",
+   "type": "movie",
+   "name": "Rashomon",
+   "poster": "https://images.metahub.space/poster/medium/tt0042876/img",
+   "posterShape": "poster",
+   "releaseInfo": "1950",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Tone match: cerebral.\nShared genres: Crime, Drama, Mystery.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "88 min"
+  },
+  {
+   "id": "tt0056801",
+   "type": "movie",
+   "name": "8½",
+   "poster": "https://images.metahub.space/poster/medium/tt0056801/img",
+   "posterShape": "poster",
+   "releaseInfo": "1963",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Tone match: cerebral, surreal.\nShared genres: Drama.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "139 min"
+  },
+  {
+   "id": "tt0060827",
+   "type": "movie",
+   "name": "Persona",
+   "poster": "https://images.metahub.space/poster/medium/tt0060827/img",
+   "posterShape": "poster",
+   "releaseInfo": "1966",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Tone match: cerebral, surreal.\nShared genres: Drama.\nStreaming on HBO Max, Criterion Channel, Darkroom, Artiflix.",
+   "runtime": "85 min"
+  },
+  {
+   "id": "tt0050986",
+   "type": "movie",
+   "name": "Wild Strawberries",
+   "poster": "https://images.metahub.space/poster/medium/tt0050986/img",
+   "posterShape": "poster",
+   "releaseInfo": "1957",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Tone match: cerebral, surreal.\nShared genres: Drama.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "91 min"
   }
  ]
 }

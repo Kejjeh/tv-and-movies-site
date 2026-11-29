@@ -108,6 +108,22 @@
    "runtime": "1 season, 8 episodes"
   },
   {
+   "id": "tt16358384",
+   "type": "series",
+   "name": "Tulsa King",
+   "poster": "https://images.metahub.space/poster/medium/tt16358384/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "7.9",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nShares Taylor Sheridan (creator) with Landman, Sicario (loved), Mayor of Kingstown (loved), Lioness (liked).\nStreaming on Paramount+.",
+   "runtime": "4 seasons, 39 episodes"
+  },
+  {
    "id": "tt1255913",
    "type": "series",
    "name": "Bored to Death",
@@ -305,6 +321,21 @@
    "runtime": "2 seasons, 20 episodes"
   },
   {
+   "id": "tt5574490",
+   "type": "series",
+   "name": "Animal Kingdom",
+   "poster": "https://images.metahub.space/poster/medium/tt5574490/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.2",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nShares Jonathan Lisco (creator) with Halt and Catch Fire (loved).\nStreaming on Netflix, Prime Video, Xive TV Documentaries.",
+   "runtime": "6 seasons, 75 episodes"
+  },
+  {
    "id": "tt0384766",
    "type": "series",
    "name": "Rome",
@@ -318,6 +349,36 @@
    ],
    "description": "Tone match: antihero.\nNarrative match: civilization-is-a-story, empires-decline, power-demands-cruelty (+1 more).\nStreaming on HBO Max.",
    "runtime": "2 seasons, 22 episodes"
+  },
+  {
+   "id": "tt7016936",
+   "type": "series",
+   "name": "Killing Eve",
+   "poster": "https://images.metahub.space/poster/medium/tt7016936/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.0",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nShares Phoebe Waller-Bridge (creator) with Fleabag (started), No Time to Die (loved).\nStreaming on Netflix, Britbox, Paramount+, AMC+, BritBox, Spectrum On Demand.",
+   "runtime": "4 seasons, 32 episodes"
+  },
+  {
+   "id": "tt14164730",
+   "type": "series",
+   "name": "Dexter: New Blood",
+   "poster": "https://images.metahub.space/poster/medium/tt14164730/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.0",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nShares Bill Carraro (producer) with Blade Runner 2049, Lovecraft Country (loved), The Adjustment Bureau (loved)…\nStreaming on fuboTV, Paramount+, Spectrum On Demand, HBO Max.",
+   "runtime": "Miniseries, 10 episodes"
   },
   {
    "id": "tt13623580",
@@ -363,6 +424,51 @@
    ],
    "description": "Tone match: antihero, surreal.\nShares Philip Clarke (producer) with Peep Show (loved).\nStreaming on HBO Max, Spectrum On Demand.",
    "runtime": "Miniseries, 12 episodes"
+  },
+  {
+   "id": "tt6487482",
+   "type": "series",
+   "name": "Insatiable",
+   "poster": "https://images.metahub.space/poster/medium/tt6487482/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "6.5",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nShares Rick Cleveland (writer) with The Man in the High Castle (loved), Mad Men, House of Cards (loved)…\nStreaming on Netflix.",
+   "runtime": "2 seasons, 22 episodes"
+  },
+  {
+   "id": "tt10732104",
+   "type": "series",
+   "name": "Power Book II: Ghost",
+   "poster": "https://images.metahub.space/poster/medium/tt10732104/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "7.5",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nShares Marisol Adler (director) with The Expanse (loved).\nStreaming on Philo, Starz, Spectrum On Demand.",
+   "runtime": "4 seasons, 40 episodes"
+  },
+  {
+   "id": "tt11761194",
+   "type": "series",
+   "name": "Power Book IV: Force",
+   "poster": "https://images.metahub.space/poster/medium/tt11761194/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nShares Larysa Kondracki (director) with Legion (loved), The Americans, Better Call Saul, Halt and Catch Fire (loved).\nStreaming on Philo, Starz, Spectrum On Demand.",
+   "runtime": "3 seasons, 30 episodes"
   },
   {
    "id": "tt8398600",
