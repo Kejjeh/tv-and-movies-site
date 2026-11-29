@@ -1,6 +1,6 @@
 {
  "id": "io.github.kejjeh.tv-and-movies-brain",
- "version": "1.2.0",
+ "version": "1.3.0",
  "name": "TV & Movies Brain",
  "description": "Picks ranked by your TV & Movies Brain taste model, refreshed nightly. Catalogs only; streams come from your other add-ons.",
  "logo": "https://kejjeh.github.io/tv-and-movies-site/icon-512.png",
@@ -75,6 +75,7 @@
  ],
  "behaviorHints": {
   "adult": false,
-  "p2p": false
+  "p2p": false,
+  "configurable": true
  }
 }
