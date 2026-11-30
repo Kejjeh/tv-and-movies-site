@@ -217,15 +217,17 @@
              voted_at: new Date().toISOString() };
   }
 
-  // Keys `${tmdb_id}|${kind}|${tone}` — ConfirmActions.toneKey.
+  // Map `${tmdb_id}|${kind}|${tone}` (ConfirmActions.toneKey) -> {verdict, at},
+  // so the Answered view can show each answer, newest first.
   function toneVotesFromRows(rows) {
-    return new Set(rows.map(r => `${r.tmdb_id}|${r.kind}|${r.tone}`));
+    return new Map(rows.map(r => [`${r.tmdb_id}|${r.kind}|${r.tone}`,
+                                  { verdict: r.verdict, at: r.voted_at }]));
   }
 
   // Resilient to the table not existing yet, like loadSkips: no votes yet.
   async function loadToneVotes() {
-    try { return toneVotesFromRows(await loadAllRows("tone_votes", "tmdb_id,kind,tone")); }
-    catch (_) { return new Set(); }
+    try { return toneVotesFromRows(await loadAllRows("tone_votes", "tmdb_id,kind,tone,verdict,voted_at")); }
+    catch (_) { return new Map(); }
   }
 
   // Queue a universe title for the reconcile job to ingest into brain.db.

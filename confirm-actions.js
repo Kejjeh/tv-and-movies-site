@@ -99,6 +99,24 @@
     return out;
   }
 
+  /* The Answered view: every shipped guess you have voted on, with your
+   * answer, newest vote first, so a misclick can be changed. A "yes" stays
+   * listed after the bake puts the mood on the title. `votes` is a Map
+   * toneKey -> {verdict, at}; `at` is an ISO time, so it sorts as text. Pure. */
+  function toneAnswered(guesses, titlesByKey, votes) {
+    const out = [];
+    for (const g of guesses) {
+      const tk = toneKey(g.tmdb_id, g.kind, g.tone);
+      const v = votes.get(tk);
+      const t = titlesByKey.get(key(g.tmdb_id, g.kind));
+      if (!v || !t) continue;
+      out.push({ card: { tmdb_id: g.tmdb_id, kind: g.kind, name: t.name, year: t.year,
+                         tone: g.tone, toneKey: tk, verdict: v.verdict }, at: v.at || "" });
+    }
+    out.sort((a, b) => (a.at < b.at ? 1 : a.at > b.at ? -1 : 0));
+    return out.map(o => o.card);
+  }
+
   function rollback(deps, k, what, result) {
     deps.unmarkHandled(k);
     deps.restore();
@@ -139,7 +157,7 @@
     return String(err.message || err);
   }
 
-  const API = { confirmSeen, skipTitle, voteTone, toneDeck, toneKey };
+  const API = { confirmSeen, skipTitle, voteTone, toneDeck, toneAnswered, toneKey };
   global.ConfirmActions = API;
   if (typeof module !== "undefined" && module.exports) module.exports = API;
 })(typeof globalThis !== "undefined" ? globalThis : this);

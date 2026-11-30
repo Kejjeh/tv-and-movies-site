@@ -809,6 +809,22 @@ header h1::before {
 .poster-toggle + .auth { margin-left: 0; }
 @media (pointer: coarse) { .poster-toggle button { min-height: 44px; } }
 
+/* Moods tab: To answer / Answered switch (confirm.js), same look as the
+   poster switch. Your current answer on an Answered card is outlined. */
+.tone-views {
+  display: inline-flex; border: 1px solid var(--border-strong); border-radius: 999px;
+  padding: 3px; margin: 0 0 0.8rem 0.2rem;
+}
+.tone-views[hidden] { display: none; }
+.tone-views button {
+  border: 0; background: transparent; color: var(--text-dim); font: inherit; font-size: 0.82rem;
+  padding: 0.3rem 0.8rem; border-radius: 999px; cursor: pointer; min-height: 32px;
+}
+.tone-views button[aria-pressed="true"] { background: var(--surface-3); color: var(--text); font-weight: 600; }
+@media (pointer: coarse) { .tone-views button { min-height: 44px; } }
+.status-actions .status-btn[aria-pressed="true"] { outline: 2px solid var(--text); outline-offset: 1px; font-weight: 600; }
+.status-actions .status-btn[aria-pressed="false"] { opacity: 0.6; }
+
 /* Letter art: a big initial on a flat colour, drawn under the image. It is
    the loading state, the no-poster fallback, and the whole poster when the
    Letters style is on. */

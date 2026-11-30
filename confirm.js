@@ -10,7 +10,8 @@
  *   · Import      — drop an IMDb / Letterboxd export (import.js).
  *   · Moods       — "is this <mood>?" yes/no on unconfirmed mood guesses
  *                   (tone-guesses.json); votes go to Supabase tone_votes and the
- *                   nightly bake merges them into brain.db's title_tones.
+ *                   nightly bake merges them into brain.db's title_tones. Its
+ *                   Answered view lists your votes so one can be changed.
  *
  * A confirmation writes BOTH queue (so the title enters brain.db) and status
  * (so the reconcile bake marks it seen). Live Supabase statuses + skips overlay
@@ -44,8 +45,11 @@
     // Tone tab: answered mood guesses, keyed `id|kind|tone` (ConfirmActions.toneKey).
     // Its own sets, because a title's card on the other tabs and its mood
     // cards here are answered independently.
-    toneHandled: new Set(),    // server votes + this session's
-    toneSession: new Set(),    // this session's votes — survives overlay reloads
+    toneVotes: new Map(),      // toneKey -> {verdict, at}: server votes + this session's
+    toneSession: new Map(),    // this session's votes — survives overlay reloads
+    toneView: "open",          // "open" (still to answer) or "answered"
+    toneGuesses: [],           // tone-guesses.json, kept for the Answered view
+    titlesByKey: new Map(),
     loggedIn: false,
     activeTab: "suggested",
     cache: {},             // tab id -> rendered card list (lazy)
@@ -69,6 +73,7 @@
 
     await initStatuses();
     bindTabs();
+    bindToneViews();
     document.getElementById("confirm-deck").addEventListener("click", onDeckClick);
     showTab("suggested");
   }
@@ -97,7 +102,7 @@
           // un-rate made on another page. A clear is not a confirm decision:
           // it must not take the title's card out of the deck.
           if (ops.every(o => o.op === "clearStatus")) return;
-          if (ops[0].op === "setToneVote") markToneHandled(ops[0].key);
+          if (ops[0].op === "setToneVote") markToneVote(ops[0].key, ops[0].args.verdict);
           else markHandled(ops[0].key);
           showTab(state.activeTab);
         },
@@ -113,7 +118,7 @@
       const [statusMap, skips, toneVotes] = await Promise.all([
         StatusStore.loadStatuses(), StatusStore.loadSkips(), StatusStore.loadToneVotes(),
       ]);
-      state.toneHandled = new Set([...toneVotes, ...state.toneSession]);
+      state.toneVotes = new Map([...toneVotes, ...state.toneSession]);
       state.handled = new Set();
       for (const k of statusMap.keys()) {
         state.handled.add(k);
@@ -200,6 +205,7 @@
     const importPanel = document.getElementById("import-panel");
     const pastePanel = document.getElementById("paste-panel");
     deck.hidden = true; importPanel.hidden = true; pastePanel.hidden = true;
+    document.getElementById("tone-views").hidden = tab !== "tone";
     if (tab === "import") {
       importPanel.hidden = false;
       if (!importPanel.dataset.mounted) {
@@ -242,12 +248,7 @@
       return;
     }
     if (state.activeTab !== tab) return;   // the user moved on while we waited
-    if (tab === "tone") {
-      // Mood cards answer a different question than "seen it?": a skipped or
-      // rated title still has its moods asked. Filter by mood vote only.
-      renderDeck(cards.filter(c => !state.toneHandled.has(c.toneKey)));
-      return;
-    }
+    if (tab === "tone") { renderTone(cards); return; }
     const hide = OWN_TABS.has(tab) ? state.sessionHandled : state.handled;
     renderDeck(cards.filter(c => !hide.has(key(c.tmdb_id, c.kind))));
   }
@@ -359,10 +360,62 @@
       throw new Error(`tone-guesses.json didn't load (${e.message || e})`);
     }
     const byKey = new Map(state.titles.map(t => [key(t.tmdb_id, t.kind), t]));
-    return ConfirmActions.toneDeck(payload.guesses || [], byKey, new Set()).map(c => ({
+    state.toneGuesses = payload.guesses || [];
+    state.titlesByKey = byKey;
+    return ConfirmActions.toneDeck(state.toneGuesses, byKey, new Map()).map(c => ({
       ...c,
       sub: `${TONE_HINTS[c.tone] || ""}`,
     }));
+  }
+
+  /* The Moods tab has two views. "To answer": the guesses with no vote yet.
+   * Mood cards answer a different question than "seen it?", so a skipped or
+   * rated title still has its moods asked: filter by mood vote only.
+   * "Answered": every vote, newest first, with your answer marked, so a
+   * misclick can be changed. */
+  function renderTone(cards) {
+    const open = cards.filter(c => !state.toneVotes.has(c.toneKey));
+    const answered = ConfirmActions.toneAnswered(state.toneGuesses, state.titlesByKey, state.toneVotes)
+      .map(c => ({ ...c, sub: answeredSub(c.tone, c.verdict) }));
+    paintToneViews(open.length, answered.length);
+    if (state.toneView === "answered") {
+      renderDeck(answered, {
+        count: n => `${n} answered`,
+        empty: "No answers yet. Your votes show up here, and you can change them.",
+      });
+    } else {
+      renderDeck(open, { empty: "All answered. Open Answered to change any of them." });
+    }
+  }
+
+  function answeredSub(tone, verdict) {
+    return `You said ${verdict === "yes" ? "Yes" : "No"} · ${TONE_HINTS[tone] || ""}`;
+  }
+
+  function paintToneViews(openN, answeredN) {
+    const box = document.getElementById("tone-views");
+    for (const b of box.querySelectorAll("button")) {
+      const on = b.dataset.view === state.toneView;
+      b.setAttribute("aria-pressed", String(on));
+      const n = b.dataset.view === "answered" ? answeredN : openN;
+      if (n != null) b.textContent = `${b.dataset.view === "answered" ? "Answered" : "To answer"} (${n})`;
+    }
+  }
+
+  // Counts after a vote, without a re-render (the card was dropped in place).
+  function recountToneViews() {
+    const cards = state.cache.tone || [];
+    paintToneViews(cards.filter(c => !state.toneVotes.has(c.toneKey)).length,
+      ConfirmActions.toneAnswered(state.toneGuesses, state.titlesByKey, state.toneVotes).length);
+  }
+
+  function bindToneViews() {
+    document.getElementById("tone-views").addEventListener("click", e => {
+      const b = e.target.closest("button[data-view]");
+      if (!b || b.dataset.view === state.toneView) return;
+      state.toneView = b.dataset.view;
+      showTab("tone");
+    });
   }
 
   // Franchise completion — for each franchise you've partly seen, TMDb's
@@ -556,25 +609,30 @@
 
   // The Tone card's question and its two answers. Same .status-actions wrap
   // (so onDeckClick and dropCard find it), with the mood on it.
+  // On an Answered card (c.verdict set) your answer is pressed and the other
+  // one changes it.
   function toneActionsHtml(c) {
     const label = window.titleCase ? window.titleCase(c.tone) : c.tone;
+    const pressed = v => (c.verdict ? ` aria-pressed="${c.verdict === v}"` : "");
     return `<div class="status-actions" data-tmdb="${c.tmdb_id}" data-kind="${escapeHtml(c.kind)}" ` +
-      `data-name="${escapeHtml(c.name)}" data-tone="${escapeHtml(c.tone)}">` +
+      `data-name="${escapeHtml(c.name)}" data-tone="${escapeHtml(c.tone)}"` +
+      (c.verdict ? ` data-current="${escapeHtml(c.verdict)}"` : "") + `>` +
       `<span class="status-actions-label">${escapeHtml(label)}?</span>` +
-      `<button class="status-btn status-liked" data-verdict="yes">Yes</button>` +
-      `<button class="status-btn skip-btn" data-verdict="no">No</button>` +
+      `<button class="status-btn status-liked" data-verdict="yes"${pressed("yes")}>Yes</button>` +
+      `<button class="status-btn skip-btn" data-verdict="no"${pressed("no")}>No</button>` +
       `</div>`;
   }
 
-  function renderDeck(cards) {
+  function renderDeck(cards, opts) {
+    opts = opts || {};
     const deck = document.getElementById("confirm-deck");
     const count = document.getElementById("confirm-count");
     if (!cards.length) {
       count.textContent = "";
-      deck.innerHTML = '<p class="search-hint">Nothing left to confirm here — try another tab.</p>';
+      deck.innerHTML = `<p class="search-hint">${escapeHtml(opts.empty || "Nothing left to confirm here — try another tab.")}</p>`;
       return;
     }
-    count.textContent = `${cards.length} to review`;
+    count.textContent = opts.count ? opts.count(cards.length) : `${cards.length} to review`;
     deck.innerHTML = "";
     for (const c of cards) {
       deck.appendChild(confirmCardEl(c));
@@ -589,7 +647,10 @@
     const tmdbId = Number(wrap.dataset.tmdb);
     const kind = wrap.dataset.kind;
     const name = wrap.dataset.name;
-    if (btn.dataset.verdict) voteTone(tmdbId, kind, name, wrap.dataset.tone, btn.dataset.verdict, wrap);
+    if (btn.dataset.verdict) {
+      if (btn.dataset.verdict === wrap.dataset.current) return;   // already your answer
+      voteTone(tmdbId, kind, name, wrap.dataset.tone, btn.dataset.verdict, wrap);
+    }
     else if (btn.dataset.skip) skip(tmdbId, kind, wrap, name);
     else confirmSeen(tmdbId, kind, name, btn.dataset.status, wrap);
   }
@@ -620,18 +681,42 @@
     return ConfirmActions.skipTitle(actionDeps(wrap), { tmdbId, kind });
   }
 
+  /* A first answer drops its card from "To answer"; a change on an Answered
+   * card repaints that card in place (no re-sort under your finger). If the
+   * write fails, the previous answer is put back and the deck re-renders. */
   function voteTone(tmdbId, kind, name, tone, verdict, wrap) {
-    NAMES.set(ConfirmActions.toneKey(tmdbId, kind, tone), `${name} (${tone})`);
+    const k0 = ConfirmActions.toneKey(tmdbId, kind, tone);
+    NAMES.set(k0, `${name} (${tone})`);
+    const changing = wrap.dataset.current != null;
+    const prev = state.toneVotes.get(k0);
+    const prevSession = state.toneSession.get(k0);
     return ConfirmActions.voteTone({
       ...actionDeps(wrap),
-      markHandled: k => { markToneHandled(k); dropCard(wrap); },
-      unmarkHandled: k => { state.toneHandled.delete(k); state.toneSession.delete(k); },
+      markHandled: k => {
+        markToneVote(k, verdict);
+        if (changing) paintVerdict(wrap, tone, verdict); else dropCard(wrap);
+        recountToneViews();
+      },
+      unmarkHandled: k => {
+        if (prev) state.toneVotes.set(k, prev); else state.toneVotes.delete(k);
+        if (prevSession) state.toneSession.set(k, prevSession); else state.toneSession.delete(k);
+      },
     }, { tmdbId, kind, name, tone, verdict });
   }
 
-  function markToneHandled(k) {
-    state.toneHandled.add(k);
-    state.toneSession.add(k);
+  function markToneVote(k, verdict) {
+    const v = { verdict, at: new Date().toISOString() };
+    state.toneVotes.set(k, v);
+    state.toneSession.set(k, v);
+  }
+
+  function paintVerdict(wrap, tone, verdict) {
+    wrap.dataset.current = verdict;
+    for (const b of wrap.querySelectorAll("button[data-verdict]")) {
+      b.setAttribute("aria-pressed", String(b.dataset.verdict === verdict));
+    }
+    const sub = wrap.closest(".confirm-card").querySelector(".confirm-sub");
+    if (sub) sub.textContent = answeredSub(tone, verdict);
   }
 
   /* The deck is built per tab, so there is no catalogue to look a key up in.

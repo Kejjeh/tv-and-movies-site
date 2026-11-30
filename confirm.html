@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
   <title>Confirm &mdash; TV &amp; Movies Brain</title>
-  <link rel="stylesheet" href="styles.css?v=36">
+  <link rel="stylesheet" href="styles.css?v=37">
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#0a0a0c">
   <link rel="apple-touch-icon" href="icon-192.png">
@@ -43,6 +43,10 @@
       <button class="mode-btn" data-tab="paste">Paste a list</button>
       <button class="mode-btn" data-tab="import">Import a file</button>
     </div>
+    <div id="tone-views" class="tone-views" role="group" aria-label="Which mood cards" hidden>
+      <button type="button" data-view="open" aria-pressed="true">To answer</button>
+      <button type="button" data-view="answered" aria-pressed="false">Answered</button>
+    </div>
     <p id="confirm-count" class="search-count"></p>
     <div id="confirm-deck"></div>
     <div id="import-panel" class="import-panel" hidden></div>
@@ -50,17 +54,17 @@
   </main>
 
   <script src="vendor/supabase-js-2.110.0.min.js"></script>
-  <script src="supabase-config.js?v=36"></script>
-  <script src="status-store.js?v=36"></script>
-  <script src="ui.js?v=36"></script>
-  <script src="rating-map.js?v=36"></script>
-  <script src="tmdb-config.js?v=36"></script>
-  <script src="tmdb-search.js?v=36"></script>
-  <script src="import.js?v=36"></script>
-  <script src="paste.js?v=36"></script>
-  <script src="write-queue.js?v=36"></script>
-  <script src="confirm-actions.js?v=36"></script>
-  <script src="posters.js?v=36"></script>
-  <script src="confirm.js?v=36"></script>
+  <script src="supabase-config.js?v=37"></script>
+  <script src="status-store.js?v=37"></script>
+  <script src="ui.js?v=37"></script>
+  <script src="rating-map.js?v=37"></script>
+  <script src="tmdb-config.js?v=37"></script>
+  <script src="tmdb-search.js?v=37"></script>
+  <script src="import.js?v=37"></script>
+  <script src="paste.js?v=37"></script>
+  <script src="write-queue.js?v=37"></script>
+  <script src="confirm-actions.js?v=37"></script>
+  <script src="posters.js?v=37"></script>
+  <script src="confirm.js?v=37"></script>
 </body>
 </html>
