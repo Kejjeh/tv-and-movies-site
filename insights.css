@@ -308,3 +308,20 @@
 /* Nothing under 12px (review fix, 2026-11). */
 .role-badge, .title-chip, .auteur-narr-label, .narr-chip, .missing-meta,
 .missing-meta .imdb-y, .toggle-missing { font-size: max(0.75rem, 12px); }
+
+/* Ranking health (ranking-health.js) */
+.rh-legend { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; font-size: 0.85rem; margin-bottom: 0.4rem; }
+.rh-legend i, .rh-table i, .rh-tip i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 0.4rem; vertical-align: -1px; }
+.rh-chart { position: relative; }
+.rh-svg { width: 100%; height: auto; display: block; touch-action: pan-y; }
+.rh-grid { stroke: var(--border); stroke-width: 1; }
+.rh-axis { fill: var(--text-dim); font-size: 11px; }
+.rh-cross { stroke: var(--border-strong); stroke-width: 1; }
+.rh-tip { position: absolute; top: 0; transform: translateX(-50%); background: var(--surface-2); border: 1px solid var(--border-strong);
+  border-radius: 8px; padding: 0.4rem 0.6rem; font-size: 0.8rem; pointer-events: none; white-space: nowrap; }
+.rh-tip span { display: block; }
+.rh-table { width: 100%; border-collapse: collapse; margin-top: 0.8rem; font-size: 0.85rem; }
+.rh-table caption { text-align: left; color: var(--text-dim); padding-bottom: 0.4rem; }
+.rh-table th, .rh-table td { padding: 0.35rem 0.5rem; border-bottom: 1px solid var(--border); text-align: right; }
+.rh-table th[scope="row"], .rh-table thead th:first-child { text-align: left; font-weight: 500; }
+@media (max-width: 600px) { .rh-table { font-size: 0.75rem; } .rh-table th, .rh-table td { padding: 0.3rem 0.25rem; } }
