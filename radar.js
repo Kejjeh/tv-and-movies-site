@@ -44,9 +44,13 @@
   const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g,
     c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
-  function radarHtml(groups) {
+  // calendarUrl: the webcal:// address of calendar.ics (scripts/build_calendar.py),
+  // which carries these dates plus your rotation's episodes.
+  function radarHtml(groups, calendarUrl) {
     if (!groups.length) return "";
     return `<h2>Coming up <span class="t-dim">new seasons, people you follow, franchises</span></h2>` +
+      (calendarUrl ? `<p class="t-dim radar-sub"><a href="${esc(calendarUrl)}">Subscribe in your calendar</a>` +
+        ` · these dates and your rotation's episodes, kept up to date</p>` : "") +
       groups.map(g => `<h3 class="radar-when">${esc(g.label)}</h3><ul class="radar-list">` +
         g.items.map(i => `<li class="radar-item">` +
           `<span class="radar-date">${esc(whenText(i))}</span>` +
@@ -67,7 +71,9 @@
       const r = await fetch("radar.json");
       if (!r.ok) throw new Error(`HTTP ${r.status}`);
       const data = await r.json();
-      el.innerHTML = radarHtml(radarGroups(data.items, localToday()));
+      const cal = new URL("calendar.ics", location.href);
+      el.innerHTML = radarHtml(radarGroups(data.items, localToday()),
+        `webcal://${cal.host}${cal.pathname}`);
       el.hidden = !el.innerHTML;
     } catch (e) {
       console.warn("radar.json didn't load:", e);
