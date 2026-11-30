@@ -1166,21 +1166,6 @@
    "runtime": "6 seasons, 81 episodes"
   },
   {
-   "id": "tt2375692",
-   "type": "series",
-   "name": "Black Sails",
-   "poster": "https://images.metahub.space/poster/medium/tt2375692/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "8.2",
-   "genres": [
-    "Action & Adventure",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nNarrative match: civilization-is-a-story, empires-decline, failed-fathers (+4 more).\nStreaming on Philo, Starz, Spectrum On Demand.",
-   "runtime": "4 seasons, 38 episodes"
-  },
-  {
    "id": "tt5574490",
    "type": "series",
    "name": "Animal Kingdom",
@@ -1570,6 +1555,21 @@
    ],
    "description": "Shares Hironori Tanaka (director) with JUJUTSU KAISEN.\nShares Naoki Matsuura (director) with Attack on Titan.",
    "runtime": "2 seasons, 196 episodes"
+  },
+  {
+   "id": "tt0247902",
+   "type": "series",
+   "name": "Yu-Gi-Oh! Duel Monsters",
+   "poster": "https://images.metahub.space/poster/medium/tt0247902/img",
+   "posterShape": "poster",
+   "releaseInfo": "2000",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action & Adventure",
+    "Animation"
+   ],
+   "description": "Shares Akihiko Inari (writer) with Cowboy Bebop (started).\nShares Kenjiro Tsuda (actor) with JUJUTSU KAISEN, One-Punch Man (started).\nStreaming on Prime Video, Crunchyroll, Retrocrush, DisneyNOW, Midnight Pulp, Kartoon Channel, RetroCrush, Cineverse.",
+   "runtime": "1 season, 224 episodes"
   }
  ]
 }

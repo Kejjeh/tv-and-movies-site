@@ -1,22 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt9900092",
-   "type": "series",
-   "name": "Motherland: Fort Salem",
-   "poster": "https://images.metahub.space/poster/medium/tt9900092/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "7.3",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Will Ferrell (producer) with Succession (loved), The Menu (loved), Vice (loved), The Other Guys (loved).\nShares Adam McKay (producer) with Succession (loved), The Big Short (loved), Ant-Man (liked), Don't Look Up (loved)…",
-   "runtime": "3 seasons, 30 episodes"
-  },
-  {
    "id": "tt11525188",
    "type": "series",
    "name": "Chapelwaite",
@@ -761,6 +745,20 @@
    ],
    "description": "Shares Helen Shaver (director) with Westworld (loved), Travelers, The Outer Limits, Person of Interest (loved).\nShares John Wells (director) with The West Wing (loved).\nStreaming on Netflix.",
    "runtime": "Miniseries, 10 episodes"
+  },
+  {
+   "id": "tt10970762",
+   "type": "series",
+   "name": "The Testaments",
+   "poster": "https://images.metahub.space/poster/medium/tt10970762/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "8.2",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Shares Gianna Sobol (writer) with Counterpart (loved).\nShares Ann Dowd (producer) with The Leftovers (loved), The Handmaid's Tale.\nStreaming on Hulu.",
+   "runtime": "2 seasons, 10 episodes"
   }
  ]
 }

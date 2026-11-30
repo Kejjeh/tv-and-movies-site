@@ -655,21 +655,6 @@
    "runtime": "3 seasons, 52 episodes"
   },
   {
-   "id": "tt2375692",
-   "type": "series",
-   "name": "Black Sails",
-   "poster": "https://images.metahub.space/poster/medium/tt2375692/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "8.2",
-   "genres": [
-    "Action & Adventure",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nNarrative match: civilization-is-a-story, empires-decline, failed-fathers (+4 more).\nStreaming on Philo, Starz, Spectrum On Demand.",
-   "runtime": "4 seasons, 38 episodes"
-  },
-  {
    "id": "tt0118379",
    "type": "series",
    "name": "La Femme Nikita",
@@ -1603,6 +1588,22 @@
    ],
    "description": "Shares Zeus Cervas (writer) with SpongeBob SquarePants (loved).\nShares Todd Casey (writer) with The Legend of Vox Machina (loved).\nStreaming on Disney+.",
    "runtime": "4 seasons, 140 episodes"
+  },
+  {
+   "id": "tt4532368",
+   "type": "series",
+   "name": "DC's Legends of Tomorrow",
+   "poster": "https://images.metahub.space/poster/medium/tt4532368/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "6.7",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Ray Utarnachitt (writer) with Person of Interest (loved).\nShares Eric Laneuville (director) with Prison Break (loved), Lost (started), Marvel's Agents of S.H.I.E.L.D. (liked)…\nStreaming on Netflix.",
+   "runtime": "7 seasons, 110 episodes"
   }
  ]
 }
