@@ -117,6 +117,41 @@
     return out.map(o => o.card);
   }
 
+  /* How the guesses are doing: per mood and per number of agreeing outside
+   * sources (`support`, 0-2), how many you answered and how often Yes. `low`
+   * is the 95% Wilson lower bound on the yes rate, so 3 for 3 doesn't read as
+   * a sure thing. `ready` marks a group with enough answers (READY_MIN) whose
+   * lower bound clears READY_LOW: a candidate for tagging the rest
+   * automatically. That switch is the owner's decision; nothing here acts on
+   * it. Pure. */
+  const READY_MIN = 10;
+  const READY_LOW = 0.9;
+
+  function wilsonLow(yes, n) {
+    if (!n) return 0;
+    const z = 1.96, p = yes / n, z2 = z * z;
+    return (p + z2 / (2 * n) - z * Math.sqrt(p * (1 - p) / n + z2 / (4 * n * n))) / (1 + z2 / n);
+  }
+
+  function toneScorecard(guesses, votes) {
+    const rows = new Map();
+    for (const gu of guesses) {
+      const k = `${gu.tone}|${gu.support}`;
+      const r = rows.get(k) || { tone: gu.tone, support: gu.support, total: 0, voted: 0, yes: 0 };
+      r.total++;
+      const v = votes.get(toneKey(gu.tmdb_id, gu.kind, gu.tone));
+      if (v) { r.voted++; if (v.verdict === "yes") r.yes++; }
+      rows.set(k, r);
+    }
+    return [...rows.values()]
+      .map(r => {
+        const low = wilsonLow(r.yes, r.voted);
+        return { ...r, left: r.total - r.voted, rate: r.voted ? r.yes / r.voted : null, low,
+                 ready: r.voted >= READY_MIN && low >= READY_LOW };
+      })
+      .sort((a, b) => a.tone.localeCompare(b.tone) || b.support - a.support);
+  }
+
   function rollback(deps, k, what, result) {
     deps.unmarkHandled(k);
     deps.restore();
@@ -157,7 +192,7 @@
     return String(err.message || err);
   }
 
-  const API = { confirmSeen, skipTitle, voteTone, toneDeck, toneAnswered, toneKey };
+  const API = { confirmSeen, skipTitle, voteTone, toneDeck, toneAnswered, toneKey, toneScorecard, wilsonLow };
   global.ConfirmActions = API;
   if (typeof module !== "undefined" && module.exports) module.exports = API;
 })(typeof globalThis !== "undefined" ? globalThis : this);

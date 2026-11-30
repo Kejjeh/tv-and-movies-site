@@ -816,6 +816,13 @@ header h1::before {
   padding: 3px; margin: 0 0 0.8rem 0.2rem;
 }
 .tone-views[hidden] { display: none; }
+.tone-score { margin: 0 0 0.9rem 0.2rem; }
+.tone-score[hidden] { display: none; }
+.tone-score summary { cursor: pointer; color: var(--text-dim); font-size: 0.9rem; }
+.tone-score-table { border-collapse: collapse; font-size: 0.85rem; margin: 0.5rem 0; width: 100%; max-width: 560px; }
+.tone-score-table th, .tone-score-table td { text-align: left; padding: 0.25rem 0.5rem 0.25rem 0; border-bottom: 1px solid var(--border); }
+.tone-score-table th { color: var(--text-dim); font-weight: 600; }
+.tone-score-table tr.ready td { font-weight: 600; }
 .tone-views button {
   border: 0; background: transparent; color: var(--text-dim); font: inherit; font-size: 0.82rem;
   padding: 0.3rem 0.8rem; border-radius: 999px; cursor: pointer; min-height: 32px;

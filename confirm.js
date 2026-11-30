@@ -206,6 +206,7 @@
     const pastePanel = document.getElementById("paste-panel");
     deck.hidden = true; importPanel.hidden = true; pastePanel.hidden = true;
     document.getElementById("tone-views").hidden = tab !== "tone";
+    document.getElementById("tone-score").hidden = true;
     if (tab === "import") {
       importPanel.hidden = false;
       if (!importPanel.dataset.mounted) {
@@ -378,6 +379,7 @@
     const answered = ConfirmActions.toneAnswered(state.toneGuesses, state.titlesByKey, state.toneVotes)
       .map(c => ({ ...c, sub: answeredSub(c.tone, c.verdict) }));
     paintToneViews(open.length, answered.length);
+    paintScorecard(answered.length && state.toneView === "answered");
     if (state.toneView === "answered") {
       renderDeck(answered, {
         count: n => `${n} answered`,
@@ -386,6 +388,32 @@
     } else {
       renderDeck(open, { empty: "All answered. Open Answered to change any of them." });
     }
+  }
+
+  /* "How the guesses are doing" above the Answered list: per mood and per
+   * number of outside sources that agreed, your yes rate. A group marked
+   * "ready" has enough answers to consider tagging the rest automatically;
+   * that is your decision, and nothing on this page acts on it. */
+  function paintScorecard(show) {
+    const el = document.getElementById("tone-score");
+    el.hidden = !show;
+    if (!show) return;
+    const rows = ConfirmActions.toneScorecard(state.toneGuesses, state.toneVotes).filter(r => r.voted);
+    const pct = x => `${Math.round(x * 100)}%`;
+    const src = n => (n === 0 ? "none" : n === 1 ? "1 source" : `${n} sources`);
+    const open = el.open;
+    el.innerHTML = `<summary>How the guesses are doing</summary>` +
+      `<table class="tone-score-table"><thead><tr><th>Mood</th><th>Agreed</th>` +
+      `<th>Answered</th><th>Yes</th><th>At least</th></tr></thead><tbody>` +
+      rows.map(r => `<tr${r.ready ? ' class="ready"' : ""}>` +
+        `<td>${escapeHtml(window.titleCase ? window.titleCase(r.tone) : r.tone)}</td>` +
+        `<td>${src(r.support)}</td><td>${r.voted} of ${r.total}</td>` +
+        `<td>${pct(r.rate)}</td><td>${pct(r.low)}${r.ready ? " · ready" : ""}</td></tr>`).join("") +
+      `</tbody></table>` +
+      `<p class="search-hint">“At least” is a cautious floor on the yes rate given how few you've answered. ` +
+      `“Ready” means 10+ answers and a floor of 90%: the rest of that group could be tagged ` +
+      `without asking, if you decide so.</p>`;
+    el.open = open;
   }
 
   function answeredSub(tone, verdict) {
