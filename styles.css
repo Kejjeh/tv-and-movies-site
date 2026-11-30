@@ -816,6 +816,8 @@ header h1::before {
   padding: 3px; margin: 0 0 0.8rem 0.2rem;
 }
 .tone-views[hidden] { display: none; }
+.chip.mood-only { font-style: italic; }
+.chip.mood-only[hidden] { display: none; }
 .tone-score { margin: 0 0 0.9rem 0.2rem; }
 .tone-score[hidden] { display: none; }
 .tone-score summary { cursor: pointer; color: var(--text-dim); font-size: 0.9rem; }

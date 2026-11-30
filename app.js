@@ -60,6 +60,8 @@ const state = {
   minRating: 7.5,
   topN: 10,
   kind: "all",
+  time: 0,            // 0 = any length; else minutes (film, or one episode)
+  moodOnly: false,    // mood chips as a strict filter instead of a ranking nudge
   mode: "recs",       // "recs" | "anti" — anti flips sort to ascending (blind spots)
   lane: null,         // null | cluster_id
   laneMembers: null,  // Set of {tmdb_id, kind} keys belonging to selected lane (seen titles)
@@ -84,6 +86,7 @@ async function load() {
   buildThemeChips();
   buildNarrativeChips();
   buildKindChips();
+  buildTimeChips();
   buildModeChips();
   bindControls();
   setSubtitle();
@@ -381,6 +384,33 @@ function buildMoodChips() {
     };
     c.appendChild(b);
   }
+  // "Only these": the chosen moods as a filter. Off by default, so the
+  // mood chips keep their usual role of nudging the ranking.
+  const only = document.createElement("button");
+  only.className = "chip mood-only";
+  only.id = "mood-only";
+  only.textContent = "only these";
+  only.title = "Show only titles with one of the chosen moods";
+  only.hidden = true;
+  only.onclick = () => {
+    state.moodOnly = !state.moodOnly;
+    only.classList.toggle("active", state.moodOnly);
+    render();
+  };
+  c.appendChild(only);
+}
+
+// "Up to 90 min": films that long, or shows whose episodes are
+// (QuickFilters.fitsTime; a title with no known length is left out).
+function buildTimeChips() {
+  document.querySelectorAll("#time-chips .chip").forEach(b => {
+    b.onclick = () => {
+      state.time = Number(b.dataset.time);
+      document.querySelectorAll("#time-chips .chip").forEach(x => x.classList.remove("active"));
+      b.classList.add("active");
+      render();
+    };
+  });
 }
 
 function buildKindChips() {
@@ -611,6 +641,12 @@ function render() {
   let cands = DATA.titles.filter(t => !t.seen);
   if (state.kind !== "all") cands = cands.filter(t => t.kind === state.kind);
   cands = cands.filter(t => t.imdb_rating === null || t.imdb_rating >= state.minRating);
+  cands = cands.filter(t => QuickFilters.fitsTime(t, state.time));
+  const onlyChip = document.getElementById("mood-only");
+  if (onlyChip) onlyChip.hidden = state.mood.size === 0;
+  if (state.moodOnly && state.mood.size > 0) {
+    cands = cands.filter(t => QuickFilters.fitsMood(t, [...state.mood]));
+  }
 
   // Lane filter: candidate must share at least 1 person with the selected lane's seen titles
   if (state.lane !== null && state.lanePeople) {
