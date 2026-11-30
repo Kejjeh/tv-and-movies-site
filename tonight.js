@@ -33,7 +33,7 @@
     shows: new Map(), showErrors: [],
     checkin: undefined,          // undefined: not asked yet tonight; null: skipped
     pick: { energy: null, want: null }, shortOnly: false,
-    films: [], candidates: [],
+    films: [], started: [], scoredTv: [],
   };
 
   /* ---------- small helpers ---------- */
@@ -105,9 +105,10 @@
     st.films = scored.filter(x => x.t.kind === "movie").slice(0, 40)
       .map(x => ({ tmdbId: x.t.tmdb_id, name: x.t.name, year: x.t.year, imdb: x.t.imdb_rating,
                    genres: x.t.genres || [], tone_tags: x.t.tone_tags || [], baseScore: x.score / top }));
-    const started = DATA.titles.filter(t => t.kind === "tv" && t.seen && t.status === "started");
-    st.candidates = [...started.map(t => ({ t, why: "you started it" })),
-                     ...scored.filter(x => x.t.kind === "tv").slice(0, 12).map(x => ({ t: x.t, why: "top of your recommendations" }))];
+    // Shows to offer for the rotation (rotation-picks.js): started ones, then
+    // the top-scored unseen ones, on your services first.
+    st.started = DATA.titles.filter(t => t.kind === "tv" && t.seen && t.status === "started");
+    st.scoredTv = scored.filter(x => x.t.kind === "tv").slice(0, 12);
   }
 
   async function loadTrakt() {
@@ -272,13 +273,26 @@
         <button class="auth-btn" data-remove>Remove</button>
       </li>`).join("");
     const active = st.rotation.filter(r => !r.paused).length;
-    const offer = st.candidates.filter(c => !inRot.has(c.t.tmdb_id)).slice(0, 8);
+    const picks = global.RotationPicks.rotationPicks({ started: st.started, scored: st.scoredTv,
+      inRotation: inRot, services: global.QuickFilters.MY_SERVICES });
+    const need = global.RotationPicks.toFill(st.rotation);
+    const fill = picks.slice(0, need);
+    const offer = picks.slice(need, need + 8);
+    const fillBox = fill.length ? `
+      <div class="t-fill">
+        <h3>Fill your rotation</h3>
+        <p class="t-dim">${active ? `${active} active; the plan is ${global.RotationPicks.PLANNED}.` : `Nothing in rotation yet; the plan is ${global.RotationPicks.PLANNED} shows.`} These fit best:</p>
+        <ul>${fill.map(p => `<li><strong>${esc(p.t.name)}</strong> <span class="t-dim">${esc(p.why)}</span>
+          <button class="auth-btn" data-add="${p.t.tmdb_id}">Add</button></li>`).join("")}</ul>
+        ${fill.length > 1 ? `<button class="auth-btn" id="t-fill-all" data-ids="${fill.map(p => p.t.tmdb_id).join(",")}">Add all ${fill.length}</button>` : ""}
+      </div>` : "";
     const options = DATA.titles.filter(t => t.kind === "tv" && !inRot.has(t.tmdb_id))
       .sort((a, b) => a.name.localeCompare(b.name))
       .map(t => `<option value="${esc(t.name)}${t.year ? ` (${t.year})` : ""}" data-id="${t.tmdb_id}"></option>`).join("");
     el.innerHTML = `<h2>Rotation <span class="t-dim">${active} active${active > 3 ? " — more than the 3 you planned" : ""}</span></h2>
       <ul class="t-rot-list">${rows || '<li class="t-dim">No shows yet.</li>'}</ul>
-      <h3>Add a show</h3>
+      ${fillBox}
+      <h3>${fill.length ? "Or add another" : "Add a show"}</h3>
       ${offer.length ? `<div class="t-chips">${offer.map(c =>
         `<button class="chip" data-add="${c.t.tmdb_id}" title="${esc(c.why)}">${esc(c.t.name)}</button>`).join("")}</div>` : ""}
       <div class="t-add">
@@ -370,6 +384,9 @@
       }
     }
     if (b.dataset.add) return addShow(Number(b.dataset.add));
+    if (b.id === "t-fill-all") {
+      return (async () => { for (const id of b.dataset.ids.split(",")) await addShow(Number(id)); })();
+    }
     if (b.id === "t-add-btn") {
       const v = $("t-add-name").value.trim();
       const opt = [...document.querySelectorAll("#t-titles option")].find(o => o.value === v);

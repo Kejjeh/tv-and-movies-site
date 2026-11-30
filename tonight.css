@@ -34,6 +34,11 @@ main.tonight {
 .t-sug { background: var(--surface-2); border-radius: 8px; padding: 0.5rem 0.8rem; margin: 0 0 0.5rem; font-size: 0.9rem; }
 
 .t-rot-list { list-style: none; padding: 0; margin: 0 0 1rem; }
+.t-fill { margin: 0 0 1rem; padding: 0.7rem 1rem; border: 1px solid var(--border-strong); border-radius: 12px; }
+.t-fill h3 { margin-top: 0; }
+.t-fill ul { list-style: none; padding: 0; margin: 0.4rem 0 0.6rem; }
+.t-fill li { display: flex; flex-wrap: wrap; gap: 0.4rem 0.6rem; align-items: center; padding: 0.3rem 0; }
+.t-fill li .t-dim { flex: 1 1 12rem; }
 .t-rot { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; padding: 0.45rem 0;
          border-bottom: 1px solid var(--border); }
 .t-rot > span { flex: 1 1 10rem; }
