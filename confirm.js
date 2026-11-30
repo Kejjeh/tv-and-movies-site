@@ -334,17 +334,12 @@
 
   // "Rate seen" — your own watched titles that never got a real reaction
   // ('ok' shrugs and 'started'). Re-rating these harvests the graded and
-  // negative signal the taste profile is starved of (the multiplier scale runs
-  // on 2 of its 6 values today). Most-recent-ish first by tmdb_id as a proxy.
+  // negative signal the taste profile is starved of. What you watched most
+  // recently (Trakt, via data.json watched_at) comes first: ConfirmActions.rateDeck.
   async function loadRate() {
-    return state.titles
-      .filter(t => t.seen && (t.status === "ok" || t.status === "started"))
-      .sort((a, b) => (b.tmdb_id || 0) - (a.tmdb_id || 0))
-      .slice(0, 80)
-      .map(t => ({
-        tmdb_id: t.tmdb_id, kind: t.kind, name: t.name, year: t.year,
-        sub: `you marked this “${t.status === "started" ? "Started" : "Seen"}” — how was it?`,
-      }));
+    const d = new Date();
+    const today = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    return ConfirmActions.rateDeck(state.titles, today);
   }
 
   // Tone — "is this <mood>?" for the mood guesses the 2026-11-29 audit

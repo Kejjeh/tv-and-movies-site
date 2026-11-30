@@ -192,7 +192,38 @@
     return String(err.message || err);
   }
 
-  const API = { confirmSeen, skipTitle, voteTone, toneDeck, toneAnswered, toneKey, toneScorecard, wilsonLow };
+  /* "Rate seen": seen titles with no real reaction yet ("Seen" shrugs and
+     "Started"). The ones you watched most recently come first (watched_at:
+     Trakt's last watch, a UTC day), so tonight's watch is on top while you
+     still remember it; then the rest, newest TMDb id first as a proxy. */
+  const RATE_CAP = 80;
+  const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+  function watchedWhen(day, today) {
+    const days = Math.round((Date.parse(today) - Date.parse(day)) / 86400000);
+    if (days <= 0) return "today";
+    if (days === 1) return "yesterday";
+    if (days < 7) return `${days} days ago`;
+    const [y, m, d] = day.split("-").map(Number);
+    return `on ${MONTHS[m - 1]} ${d}` + (y === Number(today.slice(0, 4)) ? "" : `, ${y}`);
+  }
+
+  function rateDeck(titles, today) {
+    return titles
+      .filter(t => t.seen && (t.status === "ok" || t.status === "started"))
+      .sort((a, b) => (b.watched_at || "").localeCompare(a.watched_at || "") ||
+                      (b.tmdb_id || 0) - (a.tmdb_id || 0))
+      .slice(0, RATE_CAP)
+      .map(t => ({
+        tmdb_id: t.tmdb_id, kind: t.kind, name: t.name, year: t.year,
+        sub: t.watched_at
+          ? `you watched this ${watchedWhen(t.watched_at, today)} — how was it?`
+          : `you marked this “${t.status === "started" ? "Started" : "Seen"}” — how was it?`,
+      }));
+  }
+
+  const API = { confirmSeen, skipTitle, voteTone, toneDeck, toneAnswered, toneKey, toneScorecard, wilsonLow,
+                rateDeck, watchedWhen };
   global.ConfirmActions = API;
   if (typeof module !== "undefined" && module.exports) module.exports = API;
 })(typeof globalThis !== "undefined" ? globalThis : this);
