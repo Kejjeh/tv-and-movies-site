@@ -817,6 +817,12 @@ header h1::before {
 }
 .tone-views[hidden] { display: none; }
 .chip.mood-only { font-style: italic; }
+#arrivals { margin: 0 0 1.2rem; }
+.arrivals-h { font-size: 1.1rem; margin: 0 0 0.4rem; }
+.arrivals-list { list-style: none; padding: 0; margin: 0; }
+.arrivals-list li { padding: 0.3rem 0; border-bottom: 1px solid var(--border); }
+.arrivals-list .kind { margin-left: 0.3rem; }
+.arrivals-when { color: var(--text-dim); font-size: 0.85rem; }
 .chip.mood-only[hidden] { display: none; }
 .tone-score { margin: 0 0 0.9rem 0.2rem; }
 .tone-score[hidden] { display: none; }

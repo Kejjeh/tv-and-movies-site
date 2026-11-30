@@ -62,6 +62,7 @@ const state = {
   kind: "all",
   time: 0,            // 0 = any length; else minutes (film, or one episode)
   moodOnly: false,    // mood chips as a strict filter instead of a ranking nudge
+  myServices: false,  // only titles streaming on QuickFilters.MY_SERVICES
   mode: "recs",       // "recs" | "anti" — anti flips sort to ascending (blind spots)
   lane: null,         // null | cluster_id
   laneMembers: null,  // Set of {tmdb_id, kind} keys belonging to selected lane (seen titles)
@@ -87,6 +88,9 @@ async function load() {
   buildNarrativeChips();
   buildKindChips();
   buildTimeChips();
+  const svc = document.getElementById("on-my-services");
+  svc.textContent = `On ${QuickFilters.MY_SERVICES.join(" / ")}`;
+  svc.onclick = () => { state.myServices = !state.myServices; svc.classList.toggle("active", state.myServices); render(); };
   buildModeChips();
   bindControls();
   setSubtitle();
@@ -400,6 +404,26 @@ function buildMoodChips() {
   c.appendChild(only);
 }
 
+// "New on Apple TV": candidates that arrived on one of your services in the
+// last 30 days (data.json `arrivals`), best-scoring first. Independent of the
+// filters below it, so a new arrival is never hidden by an unrelated chip.
+function renderArrivals(profile, params) {
+  const el = document.getElementById("arrivals");
+  const fresh = DATA.titles.filter(t => !t.seen && QuickFilters.newOnMyServices(t).length);
+  el.hidden = fresh.length === 0;
+  if (!fresh.length) { el.innerHTML = ""; return; }
+  const ranked = fresh.map(t => ({ t, s: scoreCandidate(t, profile, [], params).score }))
+    .sort((a, b) => b.s - a.s).slice(0, 8);
+  const fmt = d => new Date(d + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
+  el.innerHTML = `<h2 class="arrivals-h">New on ${escapeHtml(QuickFilters.MY_SERVICES.join(" / "))}</h2>` +
+    `<ul class="arrivals-list">${ranked.map(({ t }) => {
+      const a = QuickFilters.newOnMyServices(t)[0];
+      return `<li><strong>${escapeHtml(t.name)}</strong>${t.year ? ` (${t.year})` : ""}` +
+        ` <span class="kind">${t.kind === "tv" ? "TV" : "Movie"}</span>` +
+        ` <span class="arrivals-when">since ${fmt(a.date)}</span></li>`;
+    }).join("")}</ul>`;
+}
+
 // "Up to 90 min": films that long, or shows whose episodes are
 // (QuickFilters.fitsTime; a title with no known length is left out).
 function buildTimeChips() {
@@ -642,6 +666,7 @@ function render() {
   if (state.kind !== "all") cands = cands.filter(t => t.kind === state.kind);
   cands = cands.filter(t => t.imdb_rating === null || t.imdb_rating >= state.minRating);
   cands = cands.filter(t => QuickFilters.fitsTime(t, state.time));
+  if (state.myServices) cands = cands.filter(t => QuickFilters.onMyServices(t));
   const onlyChip = document.getElementById("mood-only");
   if (onlyChip) onlyChip.hidden = state.mood.size === 0;
   if (state.moodOnly && state.mood.size > 0) {
@@ -671,6 +696,7 @@ function render() {
   const params = scoringParams();
   const profile = buildProfile(seen, STATUS_AFFINITY);  // derive the seen-graph once, not per candidate
   const recs = cands.map(c => scoreCandidate(c, profile, mood, params));
+  renderArrivals(profile, params);
   recs.sort((a, b) => b.score - a.score);
   if (state.mode === "anti") {
     recs.reverse();

@@ -7,6 +7,8 @@
  *     chosen moods), instead of the gentle ranking nudge they give by default.
  *   · on my services: streams on one of the services you pay for
  *     (MY_SERVICES; names as scripts/enrich_extras.py normalizes them).
+ *   · new on my services: arrived on one of them in the last 30 days
+ *     (data.json `arrivals`, from brain.db provider_history).
  *
  * Pure; app.js applies them before scoring.
  */
@@ -30,7 +32,16 @@
     return (t.providers || []).some(p => mine.includes(p));
   }
 
-  const API = { fitsTime, fitsMood, onMyServices, MY_SERVICES };
+  // [{service, date}] for your services this title arrived on, newest first.
+  function newOnMyServices(t, services) {
+    const mine = services || MY_SERVICES;
+    return Object.entries(t.arrivals || {})
+      .filter(([s]) => mine.includes(s))
+      .map(([service, date]) => ({ service, date }))
+      .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+  }
+
+  const API = { fitsTime, fitsMood, onMyServices, newOnMyServices, MY_SERVICES };
   global.QuickFilters = API;
   if (typeof module !== "undefined" && module.exports) module.exports = API;
 })(typeof globalThis !== "undefined" ? globalThis : this);
