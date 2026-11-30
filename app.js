@@ -63,7 +63,10 @@ const state = {
   time: 0,            // 0 = any length; else minutes (film, or one episode)
   moodOnly: false,    // mood chips as a strict filter instead of a ranking nudge
   myServices: false,  // only titles streaming on QuickFilters.MY_SERVICES
-  mode: "recs",       // "recs" | "anti" — anti flips sort to ascending (blind spots)
+  mode: "recs",       // "recs" | "anti" | "together" — anti flips sort to ascending (blind spots);
+                      // together ranks by the lower of your and their score (together.js)
+  partner: null,      // together: {label, fmt, rows} — this browser only (Together.load)
+  partnerMatch: null, // together: matchPartner result + their profile, derived from partner
   lane: null,         // null | cluster_id
   laneMembers: null,  // Set of {tmdb_id, kind} keys belonging to selected lane (seen titles)
   lanePeople: null,   // Set of person ids covered by the selected lane
@@ -88,6 +91,14 @@ async function load() {
   buildNarrativeChips();
   buildKindChips();
   buildTimeChips();
+  state.partner = Together.load();
+  const tog = document.getElementById("together-chip");
+  tog.onclick = () => {
+    state.mode = state.mode === "together" ? "recs" : "together";
+    buildModeChips();
+    setSubtitle();
+    render();
+  };
   const svc = document.getElementById("on-my-services");
   svc.textContent = `On ${QuickFilters.MY_SERVICES.join(" / ")}`;
   svc.onclick = () => { state.myServices = !state.myServices; svc.classList.toggle("active", state.myServices); render(); };
@@ -364,7 +375,7 @@ function setSubtitle() {
   const base = `${seen} seen · ${loved} loved · ${cands} candidates`;
   const suffix = state.mode === "anti"
     ? " · showing candidates least like your seen-set"
-    : "";
+    : state.mode === "together" ? " · picks you'd both like" : "";
   document.getElementById("subtitle").textContent = base + suffix;
 }
 
@@ -402,6 +413,60 @@ function buildMoodChips() {
     render();
   };
   c.appendChild(only);
+}
+
+/* ---- Watch together (together.js) ----
+   Their export is parsed and kept in this browser only; nothing is sent. */
+function partnerMatch() {
+  if (!state.partner) return null;
+  if (!state.partnerMatch) {
+    const m = Together.matchPartner(state.partner.rows, state.partner.fmt, DATA.titles);
+    m.profile = buildProfile(m.seen, STATUS_AFFINITY);
+    state.partnerMatch = m;
+  }
+  return state.partnerMatch;
+}
+
+function renderTogetherPanel() {
+  const el = document.getElementById("together");
+  document.getElementById("together-chip").classList.toggle("active", state.mode === "together");
+  el.hidden = state.mode !== "together";
+  if (el.hidden) return;
+  const m = partnerMatch();
+  const input = `<label class="together-file">${m ? "Use another file" : "Choose their export (.csv)"}` +
+    `<input type="file" id="together-input" accept=".csv,text/csv" hidden></label>`;
+  el.innerHTML = m
+    ? `<p><strong>Picking for you and ${escapeHtml(state.partner.label)}.</strong> ` +
+      `${m.matched} of their ${m.total} titles are in your brain, so their taste comes from those. ` +
+      `Ranked by the lower of your two scores; anything either of you has seen is left out.</p>` +
+      `<p class="together-actions">${input} <button class="chip" id="together-forget">Forget them</button></p>`
+    : `<p><strong>Pick something you'd both like.</strong> Add the other person's IMDb ratings export ` +
+      `or Letterboxd ratings.csv / watched.csv. It's read here and kept only in this browser; ` +
+      `it's never uploaded.</p><p class="together-actions">${input}</p>` +
+      `<p class="together-msg" id="together-msg"></p>`;
+  document.getElementById("together-input").onchange = e => loadPartnerFile(e.target.files[0]);
+  const f = document.getElementById("together-forget");
+  if (f) f.onclick = () => { Together.forget(); state.partner = null; state.partnerMatch = null; render(); };
+}
+
+async function loadPartnerFile(file) {
+  if (!file) return;
+  const say = msg => { const m = document.getElementById("together-msg"); if (m) m.textContent = msg; else alert(msg); };
+  let records;
+  try { records = Import.parseCsv(await file.text()); }
+  catch (e) { say(`Couldn't read that file: ${e.message || e}`); return; }
+  const fmt = Import.detectFormat(records);
+  if (!fmt) { say("That doesn't look like an IMDb or Letterboxd export."); return; }
+  // Keep only what matching needs.
+  const rows = fmt === "imdb"
+    ? Import.imdbRows(records).map(r => ({ imdbId: r.imdbId, rating: r.rating }))
+    : Import.letterboxdRows(records).map(r => ({ name: r.name, year: r.year, rating: r.rating }));
+  if (!rows.length) { say("No titles found in that file."); return; }
+  const label = file.name.replace(/\.csv$/i, "");
+  state.partner = { label, fmt, rows };
+  state.partnerMatch = null;
+  Together.save(state.partner);
+  render();
 }
 
 // "New on Apple TV": candidates that arrived on one of your services in the
@@ -455,6 +520,7 @@ function buildModeChips() {
   const modes = [
     { id: "recs", label: "recs" },
     { id: "anti", label: "blind spots" },
+    { id: "together", label: "together" },
   ];
   for (const m of modes) {
     const b = document.createElement("button");
@@ -614,6 +680,7 @@ function renderFiltersActive() {
   // Kind and mood chips sit above the panel, always visible: not repeated.
   parts.push(`IMDb ${state.minRating}+`);
   if (state.mode === "anti") parts.push("blind spots");
+  if (state.mode === "together") parts.push("together");
   if (state.lane !== null) parts.push("1 lane");
   if (state.themes.size) parts.push(plural(state.themes.size, "theme"));
   if (state.narratives.size) parts.push(plural(state.narratives.size, "narrative"));
@@ -695,8 +762,25 @@ function render() {
   const mood = [...state.mood];
   const params = scoringParams();
   const profile = buildProfile(seen, STATUS_AFFINITY);  // derive the seen-graph once, not per candidate
-  const recs = cands.map(c => scoreCandidate(c, profile, mood, params));
   renderArrivals(profile, params);
+  const together = state.mode === "together";
+  renderTogetherPanel();
+  const match = together ? partnerMatch() : null;
+  if (together && !match) {
+    document.getElementById("results").innerHTML =
+      '<p class="empty">Add the other person\'s ratings export above to see picks for you both.</p>';
+    return;
+  }
+  // Together: neither of you has seen it.
+  if (match) cands = cands.filter(t => !match.seenKeys.has(`${t.tmdb_id}|${t.kind}`));
+  const recs = cands.map(c => scoreCandidate(c, profile, mood, params));
+  if (match) {
+    for (const rec of recs) {
+      const theirs = scoreCandidate(rec.title, match.profile, mood, params).score;
+      rec.together = Together.blendScores(rec.score, theirs);
+      rec.score = rec.together.score;
+    }
+  }
   recs.sort((a, b) => b.score - a.score);
   if (state.mode === "anti") {
     recs.reverse();
@@ -726,6 +810,7 @@ function render() {
       escapeHtml((t.genres || []).slice(0, 3).join(", ")),
       t.imdb_rating ? `<span class="imdb">IMDb ${t.imdb_rating}</span>` : "",
       `score ${rec.score.toFixed(3)}`,
+      rec.together ? `you ${Math.round(rec.together.mine * 100)} \u00b7 them ${Math.round(rec.together.theirs * 100)}` : "",
     ].filter(Boolean).join(" \u00b7 ");
     const reasonsList = isAnti ? buildAntiReasons(rec) : rec.reasons;
     const themes = (t.themes || []);
