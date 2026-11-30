@@ -975,6 +975,14 @@ main.confirm-layout { display: block; }
 .confirm-card h3 { font-size: 1.3rem; font-weight: 700; }
 .tonight h2 { font-size: 1.6rem; font-weight: 700; }
 .tonight h3 { font-size: 1.35rem; font-weight: 700; line-height: 1.1; }
+/* "Coming up" (radar.js) */
+.tonight h3.radar-when { font-size: 1rem; margin: 1rem 0 0.4rem; color: var(--text-dim); font-weight: 600; }
+.radar-list { list-style: none; padding: 0; margin: 0; }
+.radar-item { display: flex; gap: 0.8rem; padding: 0.45rem 0; border-bottom: 1px solid var(--border); }
+.radar-date { flex: 0 0 5.5rem; color: var(--text-dim); font-variant-numeric: tabular-nums; }
+.radar-body { min-width: 0; }
+.radar-body .kind { margin-left: 0.4rem; }
+.radar-why { display: block; color: var(--text-dim); font-size: 0.85rem; overflow-wrap: anywhere; }
 .t-card .card-poster { float: left; margin: 0 0.9rem 0.5rem 0; width: 78px; }
 .t-chips .chip.active { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
 .t-badge { background: var(--surface-3); }
