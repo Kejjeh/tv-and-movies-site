@@ -325,3 +325,5 @@
 .rh-table th, .rh-table td { padding: 0.35rem 0.5rem; border-bottom: 1px solid var(--border); text-align: right; }
 .rh-table th[scope="row"], .rh-table thead th:first-child { text-align: left; font-weight: 500; }
 @media (max-width: 600px) { .rh-table { font-size: 0.75rem; } .rh-table th, .rh-table td { padding: 0.3rem 0.25rem; } }
+.rh-using { margin: 0 0 0.6rem; }
+.rh-inuse { margin-left: 0.4rem; padding: 0 0.35rem; border: 1px solid var(--border-strong); border-radius: 3px; font-size: 0.72rem; color: var(--text-dim); }

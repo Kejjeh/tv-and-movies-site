@@ -5,7 +5,9 @@
  * among the real candidates, record where it lands. The chart shows the
  * median of those ranks over time, for the hand weights and for the learned
  * weights (cross-validated, the honest estimate). Lower is better. The table
- * under it shows the latest night's full numbers.
+ * under it shows the latest night's full numbers, and marks the set the site
+ * used that night (`in_use`: learned weights ship only when they beat the hand
+ * weights by fit_weights.py's margin; older rows have no `in_use`).
  *
  * Pure: chartModel, latestTable. DOM: mountRankingHealth.
  */
@@ -42,10 +44,12 @@
   function latestTable(rows) {
     if (!rows || !rows.length) return null;
     const r = rows[rows.length - 1];
+    const inUse = r.in_use === "hand" || r.in_use === "learned" ? r.in_use : null;
+    const used = { hand: "hand", learned_cv: "learned" };
     return {
-      date: r.date, loved: r.loved, pool: r.pool,
+      date: r.date, loved: r.loved, pool: r.pool, inUse,
       rows: SERIES.filter(s => r[s.key]).map(s => ({
-        label: s.label, color: s.color, median: r[s.key].median,
+        label: s.label, color: s.color, median: r[s.key].median, inUse: used[s.key] === inUse,
         r10: pct(r[s.key].r10), r20: pct(r[s.key].r20), r50: pct(r[s.key].r50), mrr: r[s.key].mrr.toFixed(3),
       })),
     };
@@ -114,13 +118,17 @@
     const chart = m
       ? `${legend}<div class="rh-chart">${svgFor(m)}<div class="rh-tip" hidden></div></div>`
       : '<p class="section-blurb">The chart starts after a second night; here is the first.</p>';
-    body.innerHTML = `${chart}
+    const using = t.inUse
+      ? `<p class="section-blurb rh-using">The site uses the <strong>${t.inUse === "hand" ? "hand" : "learned"} weights</strong>.
+          Learned weights are used only on nights their median rank is at least 10% better than the hand weights&rsquo;.</p>`
+      : "";
+    body.innerHTML = `${using}${chart}
       <table class="rh-table">
         <caption>${esc(t.date)}: ${t.loved} loved titles, each ranked among ${t.pool} candidates</caption>
         <thead><tr><th scope="col">Weights</th><th scope="col">Median rank</th><th scope="col">In top 10</th>
           <th scope="col">Top 20</th><th scope="col">Top 50</th><th scope="col">MRR</th></tr></thead>
         <tbody>${t.rows.map(r => `<tr><th scope="row"><i style="background:${r.color}"></i>${esc(r.label)}</th>
-          <td>${r.median}</td><td>${r.r10}</td><td>${r.r20}</td><td>${r.r50}</td><td>${r.mrr}</td></tr>`).join("")}</tbody>
+          <td>${r.median}${r.inUse ? ' <span class="rh-inuse">in use</span>' : ""}</td><td>${r.r10}</td><td>${r.r20}</td><td>${r.r50}</td><td>${r.mrr}</td></tr>`).join("")}</tbody>
       </table>`;
     if (m) bindHover(body, m);
   }
