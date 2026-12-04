@@ -794,6 +794,8 @@ function render() {
     return;
   }
   const isAnti = state.mode === "anti";
+  // "Held back by" compares each pick with the other picks on screen.
+  const peers = top.map(r => r.breakdown);
   top.forEach((rec, i) => {
     const card = document.createElement("article");
     // The top pick gets the hero treatment; blind spots are never a hero.
@@ -838,6 +840,10 @@ function render() {
     // only on the hero on a wide screen.
     const shownReasons = reasonsList.slice(0, REASONS_SHOWN);
     const moreReasons = reasonsList.slice(REASONS_SHOWN, 6);
+    const held = isAnti ? [] : HeldBack.heldBack(rec.breakdown, peers, WEIGHTS,
+      { moodSelected: state.mood.size > 0 });
+    const heldHtml = held.length ? `<p class="held-label">Held back by</p>
+      <ul class="reasons reasons-held">${held.map(h => reasonLi(h.text)).join("")}</ul>` : "";
     const parts = anatomyParts(rec);
     const match = `<span class="match" title="score ${rec.score.toFixed(3)}">${Math.round(rec.score * 100)} <small>score</small></span>`;
     card.innerHTML = `
@@ -861,6 +867,7 @@ function render() {
       ${moreReasons.length ? `<ul class="reasons reasons-more">
         ${moreReasons.map(reasonLi).join("")}
       </ul>` : ""}
+      ${heldHtml}
       </details>
       <div class="status-actions" data-tmdb="${t.tmdb_id}" data-kind="${t.kind}">
         <span class="status-actions-label">I've seen this:</span>

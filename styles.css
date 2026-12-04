@@ -1026,3 +1026,7 @@ main.confirm-layout { display: block; }
 .stale-banner { position: relative; z-index: 20; margin: 0; padding: 0.6rem 1rem;
   background: var(--surface-2); color: var(--text); border-bottom: 2px solid var(--genre);
   font-size: 0.85rem; line-height: 1.4; }
+
+/* "Held back by" (held-back.js): what kept a pick lower than the others on screen. */
+.held-label { margin: 0.6rem 0 0.2rem; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-dim); }
+.reasons-held li, .reasons-held li:first-child { color: var(--text-dim); }
