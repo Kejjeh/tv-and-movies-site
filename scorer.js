@@ -129,20 +129,22 @@
         .join(", ");
       pairs.push([contrib, `Shares ${p.name} (${p.role}) with ${names}`]);
     }
-    if (sharedTones.length > 0) {
-      const c = sharedTones.length / cand.tone_tags.length * weights.tone_match;
-      pairs.push([c, `Tone match: ${[...sharedTones].sort().join(", ")}`]);
+    // Tone, genre and story reasons show weight x that dimension's value, the
+    // number the card's legend shows (brain.scoring._build_reasons). One that
+    // rounds to 0.000 (tags only seen on hated titles) is not a reason.
+    const share = dim => weights[dim] * breakdown[dim];
+    if (sharedTones.length > 0 && share("tone_match") >= 0.0005) {
+      pairs.push([share("tone_match"), `Tone match: ${[...sharedTones].sort().join(", ")}`]);
     }
-    if (sharedGenres.length > 0) {
-      const c = sharedGenres.length / cand.genres.length * weights.genre_fit;
-      pairs.push([c, `Shared genres: ${[...sharedGenres].sort().join(", ")}`]);
+    if (sharedGenres.length > 0 && share("genre_fit") >= 0.0005) {
+      pairs.push([share("genre_fit"), `Shared genres: ${[...sharedGenres].sort().join(", ")}`]);
     }
     if (moodMatched.length > 0) {
       const c = moodMatched.length / moodTones.length * weights.mood_match;
       pairs.push([c, `Mood match: ${[...moodMatched].sort().join(", ")}`]);
     }
-    if (sharedNarratives.length > 0) {
-      const c = sharedNarratives.length / candNarratives.length * weights.narrative_match;
+    if (sharedNarratives.length > 0 && share("narrative_match") >= 0.0005) {
+      const c = share("narrative_match");
       const labels = sharedNarratives.slice().sort().map(id => {
         const f = narratives.find(n => n.id === id);
         return f ? f.label : id;
