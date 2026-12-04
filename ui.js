@@ -208,8 +208,51 @@
     };
   }
 
+  // ---- stale-data banner ------------------------------------------------
+  // web/heartbeat.json ({"last_run": ISO time}) is rewritten by every nightly
+  // update that gets as far as publishing. data.json's generated_at can't be
+  // used: export skips the write on a quiet night, so it ages even when the
+  // pipeline is healthy. Past STALE_HOURS, every page says ratings made since
+  // then haven't been baked in. No file, a broken one, or a time in the future
+  // shows nothing: only a real, old run is reported.
+  const STALE_HOURS = 48;
+  const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  function staleNotice(lastRun, now) {
+    const t = typeof lastRun === "string" ? Date.parse(lastRun) : NaN;
+    if (!Number.isFinite(t)) return null;
+    const hours = (now.getTime() - t) / 3600e3;
+    if (!(hours >= STALE_HOURS)) return null;
+    const d = new Date(t);
+    const days = Math.floor(hours / 24);
+    return `The nightly update last ran on ${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]} ` +
+      `(${days} days ago), so ratings you've made since then aren't in your recommendations yet. ` +
+      "Check the Reconcile runs on GitHub.";
+  }
+  async function mountStaleBanner(doc) {
+    let beat;
+    try {
+      const r = await fetch("heartbeat.json", { cache: "no-cache" });
+      if (!r.ok) return;
+      beat = await r.json();
+    } catch (e) { return; }
+    const msg = staleNotice(beat && beat.last_run, new Date());
+    if (!msg || doc.querySelector(".stale-banner")) return;
+    const el = doc.createElement("div");
+    el.className = "stale-banner";
+    el.setAttribute("role", "status");
+    el.textContent = msg;
+    doc.body.insertBefore(el, doc.body.firstChild);
+  }
+  if (global.document && typeof fetch === "function") {
+    if (global.document.readyState === "loading") {
+      global.document.addEventListener("DOMContentLoaded", () => mountStaleBanner(global.document));
+    } else {
+      mountStaleBanner(global.document);
+    }
+  }
+
   const UI = { escapeHtml, formatYear, narrativeLabel, colorFor, titleCase,
-               outboxMessage, renderOutbox, discardPrompt };
+               outboxMessage, renderOutbox, discardPrompt, staleNotice, STALE_HOURS };
 
   // Browser globals (classic scripts).
   global.escapeHtml = escapeHtml;

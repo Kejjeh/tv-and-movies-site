@@ -1021,3 +1021,8 @@ main.confirm-layout { display: block; }
 @media (pointer: coarse) {
   #search-filters input, #search { min-height: 44px; }
 }
+
+/* Stale-data banner (ui.js staleNotice): the nightly update hasn't run for 48 hours. */
+.stale-banner { position: relative; z-index: 20; margin: 0; padding: 0.6rem 1rem;
+  background: var(--surface-2); color: var(--text); border-bottom: 2px solid var(--genre);
+  font-size: 0.85rem; line-height: 1.4; }
