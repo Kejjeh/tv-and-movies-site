@@ -202,6 +202,20 @@
    "runtime": "7 seasons, 314 episodes"
   },
   {
+   "id": "tt1657563",
+   "type": "series",
+   "name": "Check It Out! with Dr. Steve Brule",
+   "poster": "https://images.metahub.space/poster/medium/tt1657563/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Tone match: surreal.\nShares John C. Reilly (creator) with Magnolia (loved), The Lobster (loved).\nStreaming on Peacock, YouTube TV, Pure Flix, Peacock Premium+.",
+   "runtime": "4 seasons, 24 episodes"
+  },
+  {
    "id": "tt1266020",
    "type": "series",
    "name": "Parks and Recreation",
@@ -230,18 +244,20 @@
    "runtime": "5 seasons, 84 episodes"
   },
   {
-   "id": "tt1657563",
+   "id": "tt1486217",
    "type": "series",
-   "name": "Check It Out! with Dr. Steve Brule",
-   "poster": "https://images.metahub.space/poster/medium/tt1657563/img",
+   "name": "Archer",
+   "poster": "https://images.metahub.space/poster/medium/tt1486217/img",
    "posterShape": "poster",
-   "releaseInfo": "2010",
+   "releaseInfo": "2009",
    "imdbRating": "8.6",
    "genres": [
+    "Action & Adventure",
+    "Animation",
     "Comedy"
    ],
-   "description": "Tone match: surreal.\nShares John C. Reilly (creator) with Magnolia (loved), The Lobster (loved).\nStreaming on Peacock, YouTube TV, Pure Flix, Peacock Premium+.",
-   "runtime": "4 seasons, 24 episodes"
+   "description": "Tone match: animation-dark.\nShares Mehar Sethi (writer) with BoJack Horseman (loved), It's Always Sunny in Philadelphia (loved).\nStreaming on Hulu.",
+   "runtime": "14 seasons, 140 episodes"
   },
   {
    "id": "tt5788792",
@@ -290,22 +306,6 @@
    ],
    "description": "Shares Michael Ferris (writer) with The Game (loved).\nShares Seth Rogen (writer) with INVINCIBLE, The Boys, Preacher (loved), The Studio (loved), Future Man (loved), Gen V…\nStreaming on Disney+, Hulu, fuboTV, YouTube TV, FXNow, FOX One.",
    "runtime": "38 seasons, 816 episodes"
-  },
-  {
-   "id": "tt1486217",
-   "type": "series",
-   "name": "Archer",
-   "poster": "https://images.metahub.space/poster/medium/tt1486217/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "8.6",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy"
-   ],
-   "description": "Tone match: animation-dark.\nShares Mehar Sethi (writer) with BoJack Horseman (loved), It's Always Sunny in Philadelphia (loved).\nStreaming on Hulu.",
-   "runtime": "14 seasons, 140 episodes"
   },
   {
    "id": "tt3895150",
@@ -370,6 +370,57 @@
    "runtime": "3 seasons, 40 episodes"
   },
   {
+   "id": "tt2674806",
+   "type": "series",
+   "name": "Inside No. 9",
+   "poster": "https://images.metahub.space/poster/medium/tt2674806/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: surreal.\nNarrative match: dread-without-horror, emotionally-brutal-comedy, nihilist-comedy (+1 more).",
+   "runtime": "9 seasons, 53 episodes"
+  },
+  {
+   "id": "tt0397150",
+   "type": "series",
+   "name": "Garth Marenghi's Darkplace",
+   "poster": "https://images.metahub.space/poster/medium/tt0397150/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Comedy",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: surreal.\nNarrative match: nihilist-comedy.\nStreaming on Prime Video.",
+   "runtime": "1 season, 6 episodes"
+  },
+  {
+   "id": "tt0423731",
+   "type": "series",
+   "name": "Samurai Champloo",
+   "poster": "https://images.metahub.space/poster/medium/tt0423731/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Tone match: animation-dark.\nNarrative match: found-family, world-as-character.\nStreaming on Crunchyroll.",
+   "runtime": "1 season, 26 episodes"
+  },
+  {
    "id": "tt1586680",
    "type": "series",
    "name": "Shameless",
@@ -383,6 +434,23 @@
    ],
    "description": "Shares John Wells (creator) with The West Wing (loved).\nShares William H. Macy (writer) with Magnolia (loved), Thank You for Smoking (loved).\nStreaming on Netflix.",
    "runtime": "11 seasons, 134 episodes"
+  },
+  {
+   "id": "tt5897304",
+   "type": "series",
+   "name": "Mob Psycho 100",
+   "poster": "https://images.metahub.space/poster/medium/tt5897304/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: animation-dark, surreal.\nShares Akio Otsuka (actor) with Lazarus, Solo Leveling (loved), Howl's Moving Castle (loved).\nStreaming on Netflix, Hulu, Crunchyroll.",
+   "runtime": "3 seasons, 37 episodes"
   },
   {
    "id": "tt1439629",
@@ -501,24 +569,6 @@
    "runtime": "11 seasons, 164 episodes"
   },
   {
-   "id": "tt2674806",
-   "type": "series",
-   "name": "Inside No. 9",
-   "poster": "https://images.metahub.space/poster/medium/tt2674806/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: surreal.\nNarrative match: dread-without-horror, emotionally-brutal-comedy, nihilist-comedy (+1 more).",
-   "runtime": "9 seasons, 53 episodes"
-  },
-  {
    "id": "tt0487831",
    "type": "series",
    "name": "The IT Crowd",
@@ -548,56 +598,6 @@
    "runtime": "1 season, 16 episodes"
   },
   {
-   "id": "tt0423731",
-   "type": "series",
-   "name": "Samurai Champloo",
-   "poster": "https://images.metahub.space/poster/medium/tt0423731/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy"
-   ],
-   "description": "Tone match: animation-dark.\nNarrative match: found-family, world-as-character.\nStreaming on Crunchyroll.",
-   "runtime": "1 season, 26 episodes"
-  },
-  {
-   "id": "tt5897304",
-   "type": "series",
-   "name": "Mob Psycho 100",
-   "poster": "https://images.metahub.space/poster/medium/tt5897304/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: animation-dark, surreal.\nShares Akio Otsuka (actor) with Lazarus, Solo Leveling (loved), Howl's Moving Castle (loved).\nStreaming on Netflix, Hulu, Crunchyroll.",
-   "runtime": "3 seasons, 37 episodes"
-  },
-  {
-   "id": "tt0397150",
-   "type": "series",
-   "name": "Garth Marenghi's Darkplace",
-   "poster": "https://images.metahub.space/poster/medium/tt0397150/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Comedy",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: surreal.\nNarrative match: nihilist-comedy.\nStreaming on Prime Video.",
-   "runtime": "1 season, 6 episodes"
-  },
-  {
    "id": "tt5994364",
    "type": "series",
    "name": "Guardian: The Lonely and Great God",
@@ -612,6 +612,55 @@
    ],
    "description": "Shared genres: Comedy, Drama, Sci-Fi & Fantasy.\nStreaming on Rakuten Viki, Tencent Video.",
    "runtime": "1 season, 16 episodes"
+  },
+  {
+   "id": "tt14134550",
+   "type": "series",
+   "name": "ODDTAXI",
+   "poster": "https://images.metahub.space/poster/medium/tt14134550/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.4",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Crime",
+    "Mystery"
+   ],
+   "description": "Tone match: animation-dark.\nNarrative match: emotionally-brutal-comedy, nihilist-comedy.\nStreaming on Crunchyroll.",
+   "runtime": "1 season, 13 episodes"
+  },
+  {
+   "id": "tt8398600",
+   "type": "series",
+   "name": "After Life",
+   "poster": "https://images.metahub.space/poster/medium/tt8398600/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.4",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Tone match: antihero, surreal.\nShares Tony Way (actor) with Edge of Tomorrow (loved).\nStreaming on Netflix.",
+   "runtime": "3 seasons, 18 episodes"
+  },
+  {
+   "id": "tt1942683",
+   "type": "series",
+   "name": "The Amazing World of Gumball",
+   "poster": "https://images.metahub.space/poster/medium/tt1942683/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "8.4",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: surreal.\nShared genres: Animation, Comedy, Family, Sci-Fi & Fantasy.\nStreaming on Hulu.",
+   "runtime": "6 seasons, 240 episodes"
   },
   {
    "id": "tt0112084",
@@ -752,38 +801,6 @@
    "runtime": "2 seasons, 16 episodes"
   },
   {
-   "id": "tt8398600",
-   "type": "series",
-   "name": "After Life",
-   "poster": "https://images.metahub.space/poster/medium/tt8398600/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.4",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Tone match: antihero, surreal.\nShares Tony Way (actor) with Edge of Tomorrow (loved).\nStreaming on Netflix.",
-   "runtime": "3 seasons, 18 episodes"
-  },
-  {
-   "id": "tt14134550",
-   "type": "series",
-   "name": "ODDTAXI",
-   "poster": "https://images.metahub.space/poster/medium/tt14134550/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.4",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Crime",
-    "Mystery"
-   ],
-   "description": "Tone match: animation-dark.\nNarrative match: emotionally-brutal-comedy, nihilist-comedy.\nStreaming on Crunchyroll.",
-   "runtime": "1 season, 13 episodes"
-  },
-  {
    "id": "tt7221388",
    "type": "series",
    "name": "Cobra Kai",
@@ -814,23 +831,6 @@
    ],
    "description": "Shared genres: Comedy, Drama.\nStreaming on Peacock, Peacock Premium+.",
    "runtime": "1 season, 335 episodes"
-  },
-  {
-   "id": "tt1942683",
-   "type": "series",
-   "name": "The Amazing World of Gumball",
-   "poster": "https://images.metahub.space/poster/medium/tt1942683/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "8.4",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: surreal.\nShared genres: Animation, Comedy, Family, Sci-Fi & Fantasy.\nStreaming on Hulu.",
-   "runtime": "6 seasons, 240 episodes"
   },
   {
    "id": "tt13433812",
@@ -914,6 +914,24 @@
    "runtime": "3 seasons, 28 episodes"
   },
   {
+   "id": "tt0220880",
+   "type": "series",
+   "name": "Courage the Cowardly Dog",
+   "poster": "https://images.metahub.space/poster/medium/tt0220880/img",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "imdbRating": "8.3",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Kids",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: surreal.\nShares Stephen Root (actor) with Barry (loved), No Country for Old Men, Get Out (loved), Widow's Bay (loved).",
+   "runtime": "4 seasons, 102 episodes"
+  },
+  {
    "id": "tt0094582",
    "type": "series",
    "name": "The Wonder Years",
@@ -977,22 +995,21 @@
    "runtime": "5 seasons, 57 episodes"
   },
   {
-   "id": "tt0220880",
+   "id": "tt11639414",
    "type": "series",
-   "name": "Courage the Cowardly Dog",
-   "poster": "https://images.metahub.space/poster/medium/tt0220880/img",
+   "name": "The Midnight Gospel",
+   "poster": "https://images.metahub.space/poster/medium/tt11639414/img",
    "posterShape": "poster",
-   "releaseInfo": "1999",
-   "imdbRating": "8.3",
+   "releaseInfo": "2020",
+   "imdbRating": "8.2",
    "genres": [
     "Animation",
     "Comedy",
-    "Family",
-    "Kids",
+    "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Tone match: surreal.\nShares Stephen Root (actor) with Barry (loved), No Country for Old Men, Get Out (loved), Widow's Bay (loved).",
-   "runtime": "4 seasons, 102 episodes"
+   "description": "Tone match: animation-dark, surreal.\nNarrative match: emotionally-brutal-comedy, nihilist-comedy.\nStreaming on Netflix.",
+   "runtime": "1 season, 8 episodes"
   },
   {
    "id": "tt11815682",
@@ -1008,6 +1025,54 @@
    ],
    "description": "Tone match: antihero.\nShares Jen Statsky (creator) with The Good Place (loved).\nStreaming on HBO Max.",
    "runtime": "5 seasons, 47 episodes"
+  },
+  {
+   "id": "tt0108906",
+   "type": "series",
+   "name": "The Kingdom",
+   "poster": "https://images.metahub.space/poster/medium/tt0108906/img",
+   "posterShape": "poster",
+   "releaseInfo": "1994",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Tone match: surreal.\nNarrative match: dread-without-horror, gaslit-reality, puzzle-box (+3 more).\nStreaming on MUBI.",
+   "runtime": "3 seasons, 13 episodes"
+  },
+  {
+   "id": "tt0083505",
+   "type": "series",
+   "name": "The Young Ones",
+   "poster": "https://images.metahub.space/poster/medium/tt0083505/img",
+   "posterShape": "poster",
+   "releaseInfo": "1982",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Tone match: surreal.\nShared genres: Comedy.",
+   "runtime": "2 seasons, 12 episodes"
+  },
+  {
+   "id": "tt1334722",
+   "type": "series",
+   "name": "Baccano!",
+   "poster": "https://images.metahub.space/poster/medium/tt1334722/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Crime",
+    "Mystery"
+   ],
+   "description": "Tone match: animation-dark.\nNarrative match: found-family, perfect-crime-undone, underdog-network.",
+   "runtime": "1 season, 13 episodes"
   },
   {
    "id": "tt1480684",
@@ -1071,23 +1136,6 @@
    ],
    "description": "Shares Howard Overman (writer) with Future Man (loved).\nShares Iain B. MacDonald (director) with Preacher (loved).\nStreaming on Prime Video, BritBox.",
    "runtime": "8 seasons, 48 episodes"
-  },
-  {
-   "id": "tt11639414",
-   "type": "series",
-   "name": "The Midnight Gospel",
-   "poster": "https://images.metahub.space/poster/medium/tt11639414/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "8.2",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: animation-dark, surreal.\nNarrative match: emotionally-brutal-comedy, nihilist-comedy.\nStreaming on Netflix.",
-   "runtime": "1 season, 8 episodes"
   },
   {
    "id": "tt0238784",
@@ -1181,38 +1229,6 @@
    "runtime": "3 seasons, 50 episodes"
   },
   {
-   "id": "tt0083505",
-   "type": "series",
-   "name": "The Young Ones",
-   "poster": "https://images.metahub.space/poster/medium/tt0083505/img",
-   "posterShape": "poster",
-   "releaseInfo": "1982",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Tone match: surreal.\nShared genres: Comedy.",
-   "runtime": "2 seasons, 12 episodes"
-  },
-  {
-   "id": "tt1334722",
-   "type": "series",
-   "name": "Baccano!",
-   "poster": "https://images.metahub.space/poster/medium/tt1334722/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "8.2",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy",
-    "Crime",
-    "Mystery"
-   ],
-   "description": "Tone match: animation-dark.\nNarrative match: found-family, perfect-crime-undone, underdog-network.",
-   "runtime": "1 season, 13 episodes"
-  },
-  {
    "id": "tt1561755",
    "type": "series",
    "name": "Bob's Burgers",
@@ -1228,22 +1244,6 @@
    "runtime": "16 seasons, 313 episodes"
   },
   {
-   "id": "tt0108906",
-   "type": "series",
-   "name": "The Kingdom",
-   "poster": "https://images.metahub.space/poster/medium/tt0108906/img",
-   "posterShape": "poster",
-   "releaseInfo": "1994",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Tone match: surreal.\nNarrative match: dread-without-horror, gaslit-reality, puzzle-box (+3 more).\nStreaming on MUBI.",
-   "runtime": "3 seasons, 13 episodes"
-  },
-  {
    "id": "tt0197159",
    "type": "series",
    "name": "Home Movies",
@@ -1257,20 +1257,6 @@
    ],
    "description": "Shared genres: Animation, Comedy.\nStreaming on HBO Max, YouTube TV, Adult Swim.",
    "runtime": "4 seasons, 52 episodes"
-  },
-  {
-   "id": "tt4677934",
-   "type": "series",
-   "name": "Documentary Now!",
-   "poster": "https://images.metahub.space/poster/medium/tt4677934/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.1",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Shares Bill Hader (creator) with Barry (loved), Sausage Party (loved), Superbad (loved).\nShares Fred Armisen (creator) with Portlandia (loved).\nStreaming on Philo, AMC+, YouTube TV, Spectrum On Demand.",
-   "runtime": "4 seasons, 27 episodes"
   },
   {
    "id": "tt0348913",
@@ -1304,19 +1290,20 @@
    "runtime": "4 seasons, 36 episodes"
   },
   {
-   "id": "tt2235759",
+   "id": "tt2452242",
    "type": "series",
-   "name": "The Great",
-   "poster": "https://images.metahub.space/poster/medium/tt2235759/img",
+   "name": "HAPPY!",
+   "poster": "https://images.metahub.space/poster/medium/tt2452242/img",
    "posterShape": "poster",
-   "releaseInfo": "2020",
+   "releaseInfo": "2017",
    "imdbRating": "8.1",
    "genres": [
+    "Action & Adventure",
     "Comedy",
-    "Drama"
+    "Sci-Fi & Fantasy"
    ],
-   "description": "Shares Elle Fanning (producer) with Super 8 (loved).\nShares Sheree Folkson (director) with 12 Monkeys (loved).\nStreaming on Hulu, The Great Courses.",
-   "runtime": "3 seasons, 30 episodes"
+   "description": "Tone match: surreal.\nNarrative match: nihilist-comedy, perfect-crime-undone, time-as-prison.\nStreaming on Yipee Kids TV.",
+   "runtime": "2 seasons, 18 episodes"
   },
   {
    "id": "tt10050772",
@@ -1331,6 +1318,35 @@
    ],
    "description": "Tone match: surreal.\nShares Akiva Schaffer (director) with Palm Springs (loved).\nStreaming on Netflix.",
    "runtime": "3 seasons, 18 episodes"
+  },
+  {
+   "id": "tt4677934",
+   "type": "series",
+   "name": "Documentary Now!",
+   "poster": "https://images.metahub.space/poster/medium/tt4677934/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.1",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Shares Bill Hader (creator) with Barry (loved), Sausage Party (loved), Superbad (loved).\nShares Fred Armisen (creator) with Portlandia (loved).\nStreaming on Philo, AMC+, YouTube TV, Spectrum On Demand.",
+   "runtime": "4 seasons, 27 episodes"
+  },
+  {
+   "id": "tt2235759",
+   "type": "series",
+   "name": "The Great",
+   "poster": "https://images.metahub.space/poster/medium/tt2235759/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.1",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Elle Fanning (producer) with Super 8 (loved).\nShares Sheree Folkson (director) with 12 Monkeys (loved).\nStreaming on Hulu, The Great Courses.",
+   "runtime": "3 seasons, 30 episodes"
   },
   {
    "id": "tt0852863",
@@ -1348,22 +1364,6 @@
    ],
    "description": "Shares Dan Povenmire (creator) with SpongeBob SquarePants (loved).\nShares Mike Bell (writer) with SpongeBob SquarePants (loved).\nStreaming on Disney+, fuboTV, YouTube TV, DisneyNOW.",
    "runtime": "6 seasons, 263 episodes"
-  },
-  {
-   "id": "tt2452242",
-   "type": "series",
-   "name": "HAPPY!",
-   "poster": "https://images.metahub.space/poster/medium/tt2452242/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "8.1",
-   "genres": [
-    "Action & Adventure",
-    "Comedy",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: surreal.\nNarrative match: nihilist-comedy, perfect-crime-undone, time-as-prison.\nStreaming on Yipee Kids TV.",
-   "runtime": "2 seasons, 18 episodes"
   },
   {
    "id": "tt0165598",
@@ -1492,22 +1492,6 @@
    "runtime": "5 seasons, 154 episodes"
   },
   {
-   "id": "tt11691774",
-   "type": "series",
-   "name": "Only Murders in the Building",
-   "poster": "https://images.metahub.space/poster/medium/tt11691774/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.0",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Mystery"
-   ],
-   "description": "Shares J. J. Philbin (writer) with Heroes (loved).\nShares Ben Smith (writer) with Barry (loved).\nStreaming on Disney+, Hulu.",
-   "runtime": "6 seasons, 60 episodes"
-  },
-  {
    "id": "tt0096708",
    "type": "series",
    "name": "Tales from the Crypt",
@@ -1524,6 +1508,37 @@
    "runtime": "7 seasons, 81 episodes"
   },
   {
+   "id": "tt4326894",
+   "type": "series",
+   "name": "F is for Family",
+   "poster": "https://images.metahub.space/poster/medium/tt4326894/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.0",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Tone match: animation-dark.\nShares Vince Vaughn (producer) with True Detective (loved), Bad Monkey (loved), Mr. & Mrs. Smith (loved).\nStreaming on Netflix.",
+   "runtime": "5 seasons, 44 episodes"
+  },
+  {
+   "id": "tt11691774",
+   "type": "series",
+   "name": "Only Murders in the Building",
+   "poster": "https://images.metahub.space/poster/medium/tt11691774/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.0",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Mystery"
+   ],
+   "description": "Shares J. J. Philbin (writer) with Heroes (loved).\nShares Ben Smith (writer) with Barry (loved).\nStreaming on Disney+, Hulu.",
+   "runtime": "6 seasons, 60 episodes"
+  },
+  {
    "id": "tt7587890",
    "type": "series",
    "name": "The Rookie",
@@ -1538,22 +1553,6 @@
    ],
    "description": "Shares Mark Gordon (producer) with Source Code (loved), Saving Private Ryan (loved)…\nShares Greg Beeman (director) with Heroes (loved).\nStreaming on Hulu, fuboTV, Philo, YouTube TV.",
    "runtime": "9 seasons, 145 episodes"
-  },
-  {
-   "id": "tt6257970",
-   "type": "series",
-   "name": "The End of the F***ing World",
-   "poster": "https://images.metahub.space/poster/medium/tt6257970/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "8.0",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Shares Destiny Ekaragha (director) with Ted Lasso (loved).\nShares Wunmi Mosaku (actor) with Scavengers Reign (loved), Lovecraft Country (loved), Loki (loved).",
-   "runtime": "2 seasons, 16 episodes"
   }
  ]
 }

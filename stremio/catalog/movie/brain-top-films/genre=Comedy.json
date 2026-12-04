@@ -17,6 +17,21 @@
    "runtime": "149 min"
   },
   {
+   "id": "tt1019452",
+   "type": "movie",
+   "name": "A Serious Man",
+   "poster": "https://images.metahub.space/poster/medium/tt1019452/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "7.0",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nNarrative match: ego-dissolution, emotionally-brutal-comedy, gaslit-reality (+3 more).",
+   "runtime": "106 min"
+  },
+  {
    "id": "tt6334354",
    "type": "movie",
    "name": "The Suicide Squad",
@@ -31,6 +46,53 @@
    ],
    "description": "Tone match: antihero.\nShares James Gunn (writer) with Peacemaker, Movie 43 (loved), Avengers: Endgame (loved)…\nStreaming on HBO Max, YouTube TV.",
    "runtime": "132 min"
+  },
+  {
+   "id": "tt13521006",
+   "type": "movie",
+   "name": "Beau Is Afraid",
+   "poster": "https://images.metahub.space/poster/medium/tt13521006/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "6.6",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "description": "Tone match: surreal.\nShares Ari Aster (writer) with Bugonia (loved), Dream Scenario (loved), The Drama (liked).",
+   "runtime": "179 min"
+  },
+  {
+   "id": "tt0120735",
+   "type": "movie",
+   "name": "Lock, Stock and Two Smoking Barrels",
+   "poster": "https://images.metahub.space/poster/medium/tt0120735/img",
+   "posterShape": "poster",
+   "releaseInfo": "1998",
+   "imdbRating": "8.1",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ],
+   "description": "Tone match: antihero.\nShares Guy Ritchie (writer) with MobLand, Snatch (loved), Sherlock Holmes (loved)…",
+   "runtime": "105 min"
+  },
+  {
+   "id": "tt0088680",
+   "type": "movie",
+   "name": "After Hours",
+   "poster": "https://images.metahub.space/poster/medium/tt0088680/img",
+   "posterShape": "poster",
+   "releaseInfo": "1985",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Tone match: surreal.\nShares Martin Scorsese (director) with Uncut Gems, GoodFellas (loved), Casino (loved), The Departed (loved)…\nStreaming on Prime Video, Howdy.",
+   "runtime": "97 min"
   },
   {
    "id": "tt0362270",
@@ -64,20 +126,56 @@
    "runtime": "111 min"
   },
   {
-   "id": "tt13521006",
+   "id": "tt9873892",
    "type": "movie",
-   "name": "Beau Is Afraid",
-   "poster": "https://images.metahub.space/poster/medium/tt13521006/img",
+   "name": "They Cloned Tyrone",
+   "poster": "https://images.metahub.space/poster/medium/tt9873892/img",
    "posterShape": "poster",
    "releaseInfo": "2023",
-   "imdbRating": "6.6",
+   "imdbRating": "6.7",
    "genres": [
+    "Comedy",
+    "Mystery",
+    "Science Fiction"
+   ],
+   "description": "Tone match: surreal.\nShares Jamie Foxx (producer) with Django Unchained (loved), Baby Driver (loved), Collateral (loved).\nStreaming on Netflix.",
+   "runtime": "122 min"
+  },
+  {
+   "id": "tt1341338",
+   "type": "movie",
+   "name": "Good Luck, Have Fun, Don't Die",
+   "poster": "https://images.metahub.space/poster/medium/tt1341338/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "7.0",
+   "genres": [
+    "Action",
     "Adventure",
     "Comedy",
-    "Fantasy"
+    "Science Fiction"
    ],
-   "description": "Tone match: surreal.\nShares Ari Aster (writer) with Bugonia (loved), Dream Scenario (loved), The Drama (liked).",
-   "runtime": "179 min"
+   "description": "Tone match: surreal.\nShares Erwin Stoff (producer) with The Matrix (loved), Edge of Tomorrow (loved).\nStreaming on Hulu.",
+   "runtime": "134 min"
+  },
+  {
+   "id": "tt0452039",
+   "type": "movie",
+   "name": "Mind Game",
+   "poster": "https://images.metahub.space/poster/medium/tt0452039/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "7.7",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Tone match: animation-dark, surreal.\nNarrative match: ego-dissolution, gaslit-reality, simulation (+1 more).\nStreaming on HBO Max.",
+   "runtime": "103 min"
   },
   {
    "id": "tt32565993",
@@ -127,21 +225,6 @@
    "runtime": "129 min"
   },
   {
-   "id": "tt1019452",
-   "type": "movie",
-   "name": "A Serious Man",
-   "poster": "https://images.metahub.space/poster/medium/tt1019452/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "7.0",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nNarrative match: ego-dissolution, emotionally-brutal-comedy, gaslit-reality (+3 more).",
-   "runtime": "106 min"
-  },
-  {
    "id": "tt3553976",
    "type": "movie",
    "name": "Captain Fantastic",
@@ -172,21 +255,6 @@
    "runtime": "142 min"
   },
   {
-   "id": "tt0120735",
-   "type": "movie",
-   "name": "Lock, Stock and Two Smoking Barrels",
-   "poster": "https://images.metahub.space/poster/medium/tt0120735/img",
-   "posterShape": "poster",
-   "releaseInfo": "1998",
-   "imdbRating": "8.1",
-   "genres": [
-    "Comedy",
-    "Crime"
-   ],
-   "description": "Tone match: antihero.\nShares Guy Ritchie (writer) with MobLand, Snatch (loved), Sherlock Holmes (loved)…",
-   "runtime": "105 min"
-  },
-  {
    "id": "tt14257582",
    "type": "movie",
    "name": "Wolfs",
@@ -200,21 +268,6 @@
    ],
    "description": "Shares Brad Pitt (producer) with Outer Range, Se7en (loved), Inglourious Basterds (loved)…\nShares George Clooney (producer) with Michael Clayton (loved), O Brother, Where Art Thou? (loved)…\nStreaming on Apple TV.",
    "runtime": "108 min"
-  },
-  {
-   "id": "tt0095705",
-   "type": "movie",
-   "name": "The Naked Gun: From the Files of Police Squad!",
-   "poster": "https://images.metahub.space/poster/medium/tt0095705/img",
-   "posterShape": "poster",
-   "releaseInfo": "1988",
-   "imdbRating": "7.6",
-   "genres": [
-    "Comedy",
-    "Crime"
-   ],
-   "description": "Shares Jerry Zucker (writer) with Airplane! (loved).\nShares Jim Abrahams (writer) with Airplane! (loved).\nStreaming on fuboTV, Paramount+.",
-   "runtime": "86 min"
   },
   {
    "id": "tt2404463",
@@ -233,6 +286,21 @@
    "runtime": "117 min"
   },
   {
+   "id": "tt0095705",
+   "type": "movie",
+   "name": "The Naked Gun: From the Files of Police Squad!",
+   "poster": "https://images.metahub.space/poster/medium/tt0095705/img",
+   "posterShape": "poster",
+   "releaseInfo": "1988",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ],
+   "description": "Shares Jerry Zucker (writer) with Airplane! (loved).\nShares Jim Abrahams (writer) with Airplane! (loved).\nStreaming on fuboTV, Paramount+.",
+   "runtime": "86 min"
+  },
+  {
    "id": "tt0387808",
    "type": "movie",
    "name": "Idiocracy",
@@ -248,20 +316,35 @@
    "runtime": "85 min"
   },
   {
-   "id": "tt0088680",
+   "id": "tt0388473",
    "type": "movie",
-   "name": "After Hours",
-   "poster": "https://images.metahub.space/poster/medium/tt0088680/img",
+   "name": "Tokyo Godfathers",
+   "poster": "https://images.metahub.space/poster/medium/tt0388473/img",
    "posterShape": "poster",
-   "releaseInfo": "1985",
-   "imdbRating": "7.6",
+   "releaseInfo": "2003",
+   "imdbRating": "7.8",
    "genres": [
+    "Animation",
     "Comedy",
-    "Drama",
-    "Thriller"
+    "Drama"
    ],
-   "description": "Tone match: surreal.\nShares Martin Scorsese (director) with Uncut Gems, GoodFellas (loved), Casino (loved), The Departed (loved)…\nStreaming on Prime Video, Howdy.",
-   "runtime": "97 min"
+   "description": "Tone match: animation-dark.\nNarrative match: found-family, love-as-only-weapon.",
+   "runtime": "92 min"
+  },
+  {
+   "id": "tt0000417",
+   "type": "movie",
+   "name": "A Trip to the Moon",
+   "poster": "https://images.metahub.space/poster/medium/tt0000417/img",
+   "posterShape": "poster",
+   "releaseInfo": "1902",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Science Fiction"
+   ],
+   "description": "Tone match: surreal.\nShared genres: Adventure, Comedy, Science Fiction.\nStreaming on HBO Max, Artiflix.",
+   "runtime": "15 min"
   },
   {
    "id": "tt3104988",
@@ -293,6 +376,55 @@
    ],
    "description": "Shares Jeff Nathanson (writer) with Catch Me If You Can (loved).\nShares Michael De Luca (producer) with The Social Network (loved), Moneyball (loved), Magnolia (loved), Shōgun (loved)…\nStreaming on fuboTV, Paramount+.",
    "runtime": "90 min"
+  },
+  {
+   "id": "tt0015324",
+   "type": "movie",
+   "name": "Sherlock Jr.",
+   "poster": "https://images.metahub.space/poster/medium/tt0015324/img",
+   "posterShape": "poster",
+   "releaseInfo": "1924",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Mystery"
+   ],
+   "description": "Tone match: surreal.\nShared genres: Action, Comedy, Mystery.\nStreaming on FlixFling, TCM, IndieFlix, Kino Film Collection, IndieFlix Shorts, FILMBOX+ Now.",
+   "runtime": "45 min"
+  },
+  {
+   "id": "tt0455326",
+   "type": "movie",
+   "name": "Aqua Teen Hunger Force Colon Movie Film for Theaters",
+   "poster": "https://images.metahub.space/poster/medium/tt0455326/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "6.7",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Fantasy",
+    "Science Fiction"
+   ],
+   "description": "Tone match: animation-dark, surreal.\nShares Fred Armisen (actor) with Portlandia (loved).",
+   "runtime": "86 min"
+  },
+  {
+   "id": "tt0071129",
+   "type": "movie",
+   "name": "Amarcord",
+   "poster": "https://images.metahub.space/poster/medium/tt0071129/img",
+   "posterShape": "poster",
+   "releaseInfo": "1973",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Tone match: surreal.\nShared genres: Comedy, Drama.\nStreaming on HBO Max, YouTube TV, Criterion Channel.",
+   "runtime": "123 min"
   },
   {
    "id": "tt1272878",
@@ -343,6 +475,23 @@
    "runtime": "124 min"
   },
   {
+   "id": "tt29474455",
+   "type": "movie",
+   "name": "South Park: Joining the Panderverse",
+   "poster": "https://images.metahub.space/poster/medium/tt29474455/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.8",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Science Fiction",
+    "TV Movie"
+   ],
+   "description": "Tone match: animation-dark.\nShares Trey Parker (writer) with Team America: World Police (liked).\nStreaming on Paramount+.",
+   "runtime": "49 min"
+  },
+  {
    "id": "tt1756855",
    "type": "movie",
    "name": "Coyote vs. Acme",
@@ -374,6 +523,21 @@
    ],
    "description": "Shares Jim Abrahams (writer) with Airplane! (loved).\nShares Jim Abrahams (director) with Airplane! (loved).\nStreaming on YouTube TV.",
    "runtime": "85 min"
+  },
+  {
+   "id": "tt0978762",
+   "type": "movie",
+   "name": "Mary and Max",
+   "poster": "https://images.metahub.space/poster/medium/tt0978762/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Tone match: animation-dark.\nShares Philip Seymour Hoffman (actor) with Synecdoche, New York (loved), The Big Lebowski, Moneyball (loved)…\nStreaming on Philo, AMC+, Sundance Now.",
+   "runtime": "92 min"
   },
   {
    "id": "tt29355505",
@@ -475,22 +639,6 @@
    "runtime": "111 min"
   },
   {
-   "id": "tt9873892",
-   "type": "movie",
-   "name": "They Cloned Tyrone",
-   "poster": "https://images.metahub.space/poster/medium/tt9873892/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "6.7",
-   "genres": [
-    "Comedy",
-    "Mystery",
-    "Science Fiction"
-   ],
-   "description": "Tone match: surreal.\nShares Jamie Foxx (producer) with Django Unchained (loved), Baby Driver (loved), Collateral (loved).\nStreaming on Netflix.",
-   "runtime": "122 min"
-  },
-  {
    "id": "tt27613895",
    "type": "movie",
    "name": "GOAT",
@@ -507,21 +655,6 @@
    "runtime": "100 min"
   },
   {
-   "id": "tt4481414",
-   "type": "movie",
-   "name": "Gifted",
-   "poster": "https://images.metahub.space/poster/medium/tt4481414/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "7.6",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Shares Ben Browning (producer) with Conclave (loved), The Invite (liked).\nShares Glen Basner (producer) with Arrival, Conclave (loved), The Invite (liked).\nStreaming on Peacock, Peacock Premium+.",
-   "runtime": "101 min"
-  },
-  {
    "id": "tt0198781",
    "type": "movie",
    "name": "Monsters, Inc.",
@@ -536,6 +669,21 @@
    ],
    "description": "Shares Andrew Stanton (writer) with Tales from the Loop, Legion (loved), For All Mankind, Better Call Saul…\nShares Andrew Stanton (producer) with Tales from the Loop, Legion (loved), For All Mankind, Better Call Saul…\nStreaming on Disney+.",
    "runtime": "92 min"
+  },
+  {
+   "id": "tt4481414",
+   "type": "movie",
+   "name": "Gifted",
+   "poster": "https://images.metahub.space/poster/medium/tt4481414/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Ben Browning (producer) with Conclave (loved), The Invite (liked).\nShares Glen Basner (producer) with Arrival, Conclave (loved), The Invite (liked).\nStreaming on Peacock, Peacock Premium+.",
+   "runtime": "101 min"
   },
   {
    "id": "tt6966692",
@@ -605,23 +753,6 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt1341338",
-   "type": "movie",
-   "name": "Good Luck, Have Fun, Don't Die",
-   "poster": "https://images.metahub.space/poster/medium/tt1341338/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "7.0",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Science Fiction"
-   ],
-   "description": "Tone match: surreal.\nShares Erwin Stoff (producer) with The Matrix (loved), Edge of Tomorrow (loved).\nStreaming on Hulu.",
-   "runtime": "134 min"
-  },
-  {
    "id": "tt0099800",
    "type": "movie",
    "name": "House Party",
@@ -654,6 +785,20 @@
    "runtime": "104 min"
   },
   {
+   "id": "tt10172266",
+   "type": "movie",
+   "name": "Red, White & Royal Blue",
+   "poster": "https://images.metahub.space/poster/medium/tt10172266/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "description": "Shares Uma Thurman (actor) with Pulp Fiction, Gattaca (loved).\nShares Clifton Collins Jr. (actor) with Pacific Rim (loved).\nStreaming on Prime Video.",
+   "runtime": "118 min"
+  },
+  {
    "id": "tt2096673",
    "type": "movie",
    "name": "Inside Out",
@@ -669,20 +814,6 @@
    ],
    "description": "Shares Andrew Stanton (producer) with Tales from the Loop, Legion (loved), For All Mankind, Better Call Saul…\nShares Kyle MacLachlan (actor) with Fallout, Dune (loved), Portlandia (loved).\nStreaming on Disney+.",
    "runtime": "95 min"
-  },
-  {
-   "id": "tt10172266",
-   "type": "movie",
-   "name": "Red, White & Royal Blue",
-   "poster": "https://images.metahub.space/poster/medium/tt10172266/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "genres": [
-    "Comedy",
-    "Romance"
-   ],
-   "description": "Shares Uma Thurman (actor) with Pulp Fiction, Gattaca (loved).\nShares Clifton Collins Jr. (actor) with Pacific Rim (loved).\nStreaming on Prime Video.",
-   "runtime": "118 min"
   },
   {
    "id": "tt5164432",
@@ -795,23 +926,6 @@
    "runtime": "118 min"
   },
   {
-   "id": "tt29474455",
-   "type": "movie",
-   "name": "South Park: Joining the Panderverse",
-   "poster": "https://images.metahub.space/poster/medium/tt29474455/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.8",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Science Fiction",
-    "TV Movie"
-   ],
-   "description": "Tone match: animation-dark.\nShares Trey Parker (writer) with Team America: World Police (liked).\nStreaming on Paramount+.",
-   "runtime": "49 min"
-  },
-  {
    "id": "tt0317219",
    "type": "movie",
    "name": "Cars",
@@ -827,21 +941,6 @@
    ],
    "description": "Shares Owen Wilson (actor) with The Royal Tenenbaums (liked), Loki (loved).\nShares Tony Shalhoub (actor) with Gattaca (loved), Too Big to Fail (loved).\nStreaming on Disney+.",
    "runtime": "117 min"
-  },
-  {
-   "id": "tt0978762",
-   "type": "movie",
-   "name": "Mary and Max",
-   "poster": "https://images.metahub.space/poster/medium/tt0978762/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Tone match: animation-dark.\nShares Philip Seymour Hoffman (actor) with Synecdoche, New York (loved), The Big Lebowski, Moneyball (loved)…\nStreaming on Philo, AMC+, Sundance Now.",
-   "runtime": "92 min"
   },
   {
    "id": "tt2388725",
@@ -877,25 +976,6 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt0455326",
-   "type": "movie",
-   "name": "Aqua Teen Hunger Force Colon Movie Film for Theaters",
-   "poster": "https://images.metahub.space/poster/medium/tt0455326/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "6.7",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Animation",
-    "Comedy",
-    "Fantasy",
-    "Science Fiction"
-   ],
-   "description": "Tone match: animation-dark, surreal.\nShares Fred Armisen (actor) with Portlandia (loved).",
-   "runtime": "86 min"
-  },
-  {
    "id": "tt3672742",
    "type": "movie",
    "name": "Turbo Kid",
@@ -910,41 +990,6 @@
    ],
    "description": "Shares Michael Ironside (actor) with Starship Troopers (loved), Total Recall (loved), The Machinist (liked)…\nShares Catherine Nadeau (producer) with Arrival.\nStreaming on Prime Video, fuboTV.",
    "runtime": "95 min"
-  },
-  {
-   "id": "tt0452039",
-   "type": "movie",
-   "name": "Mind Game",
-   "poster": "https://images.metahub.space/poster/medium/tt0452039/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "7.7",
-   "genres": [
-    "Adventure",
-    "Animation",
-    "Comedy",
-    "Drama",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Tone match: animation-dark, surreal.\nNarrative match: ego-dissolution, gaslit-reality, simulation (+1 more).\nStreaming on HBO Max.",
-   "runtime": "103 min"
-  },
-  {
-   "id": "tt0070735",
-   "type": "movie",
-   "name": "The Sting",
-   "poster": "https://images.metahub.space/poster/medium/tt0070735/img",
-   "posterShape": "poster",
-   "releaseInfo": "1973",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Shares Charles Durning (actor) with O Brother, Where Art Thou? (loved).\nShared genres: Comedy, Crime, Drama.\nStreaming on Prime Video, YouTube TV.",
-   "runtime": "129 min"
   },
   {
    "id": "tt0017925",
@@ -991,6 +1036,22 @@
    "runtime": "124 min"
   },
   {
+   "id": "tt0070735",
+   "type": "movie",
+   "name": "The Sting",
+   "poster": "https://images.metahub.space/poster/medium/tt0070735/img",
+   "posterShape": "poster",
+   "releaseInfo": "1973",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Charles Durning (actor) with O Brother, Where Art Thou? (loved).\nShared genres: Comedy, Crime, Drama.\nStreaming on Prime Video, YouTube TV.",
+   "runtime": "129 min"
+  },
+  {
    "id": "tt0211915",
    "type": "movie",
    "name": "Amélie",
@@ -1018,21 +1079,6 @@
    ],
    "description": "Shared genres: Comedy, Romance.\nStreaming on HBO Max.",
    "runtime": "103 min"
-  },
-  {
-   "id": "tt0000417",
-   "type": "movie",
-   "name": "A Trip to the Moon",
-   "poster": "https://images.metahub.space/poster/medium/tt0000417/img",
-   "posterShape": "poster",
-   "releaseInfo": "1902",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Science Fiction"
-   ],
-   "description": "Tone match: surreal.\nShared genres: Adventure, Comedy, Science Fiction.\nStreaming on HBO Max, Artiflix.",
-   "runtime": "15 min"
   },
   {
    "id": "tt5074352",
@@ -1094,22 +1140,6 @@
    ],
    "description": "Shared genres: Comedy.",
    "runtime": "98 min"
-  },
-  {
-   "id": "tt0015324",
-   "type": "movie",
-   "name": "Sherlock Jr.",
-   "poster": "https://images.metahub.space/poster/medium/tt0015324/img",
-   "posterShape": "poster",
-   "releaseInfo": "1924",
-   "imdbRating": "8.1",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Mystery"
-   ],
-   "description": "Tone match: surreal.\nShared genres: Action, Comedy, Mystery.\nStreaming on FlixFling, TCM, IndieFlix, Kino Film Collection, IndieFlix Shorts, FILMBOX+ Now.",
-   "runtime": "45 min"
   },
   {
    "id": "tt0015864",
@@ -1283,22 +1313,6 @@
    "runtime": "4 min"
   },
   {
-   "id": "tt0388473",
-   "type": "movie",
-   "name": "Tokyo Godfathers",
-   "poster": "https://images.metahub.space/poster/medium/tt0388473/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "7.8",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Tone match: animation-dark.\nNarrative match: found-family, love-as-only-weapon.",
-   "runtime": "92 min"
-  },
-  {
    "id": "tt0034172",
    "type": "movie",
    "name": "Shadow of the Thin Man",
@@ -1328,20 +1342,6 @@
    ],
    "description": "Shared genres: Comedy, Drama.",
    "runtime": "171 min"
-  },
-  {
-   "id": "tt0071129",
-   "type": "movie",
-   "name": "Amarcord",
-   "poster": "https://images.metahub.space/poster/medium/tt0071129/img",
-   "posterShape": "poster",
-   "releaseInfo": "1973",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Tone match: surreal.\nShared genres: Comedy, Drama.\nStreaming on HBO Max, YouTube TV, Criterion Channel.",
-   "runtime": "123 min"
   },
   {
    "id": "tt0053779",

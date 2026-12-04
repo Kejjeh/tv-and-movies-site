@@ -16,21 +16,6 @@
    "runtime": "5 seasons, 56 episodes"
   },
   {
-   "id": "tt15435876",
-   "type": "series",
-   "name": "The Penguin",
-   "poster": "https://images.metahub.space/poster/medium/tt15435876/img",
-   "posterShape": "poster",
-   "releaseInfo": "2024",
-   "imdbRating": "8.6",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero, paranoid.\nShares Nick Towne (writer) with Preacher (loved).\nStreaming on HBO Max, Spectrum On Demand.",
-   "runtime": "Miniseries, 8 episodes"
-  },
-  {
    "id": "tt0348914",
    "type": "series",
    "name": "Deadwood",
@@ -62,21 +47,6 @@
    "runtime": "6 seasons, 78 episodes"
   },
   {
-   "id": "tt4998350",
-   "type": "series",
-   "name": "The Deuce",
-   "poster": "https://images.metahub.space/poster/medium/tt4998350/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nNarrative match: empires-decline, masculinity-in-crisis, power-demands-cruelty (+2 more).\nStreaming on HBO Max.",
-   "runtime": "3 seasons, 25 episodes"
-  },
-  {
    "id": "tt2017109",
    "type": "series",
    "name": "Banshee",
@@ -90,6 +60,21 @@
    ],
    "description": "Tone match: antihero.\nNarrative match: failed-fathers, man-against-the-world, masculinity-in-crisis (+5 more).\nStreaming on Spectrum On Demand, HBO Max.",
    "runtime": "4 seasons, 38 episodes"
+  },
+  {
+   "id": "tt4998350",
+   "type": "series",
+   "name": "The Deuce",
+   "poster": "https://images.metahub.space/poster/medium/tt4998350/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nNarrative match: empires-decline, masculinity-in-crisis, power-demands-cruelty (+2 more).\nStreaming on HBO Max.",
+   "runtime": "3 seasons, 25 episodes"
   },
   {
    "id": "tt2980696",
@@ -108,20 +93,20 @@
    "runtime": "1 season, 8 episodes"
   },
   {
-   "id": "tt16358384",
+   "id": "tt0914387",
    "type": "series",
-   "name": "Tulsa King",
-   "poster": "https://images.metahub.space/poster/medium/tt16358384/img",
+   "name": "Damages",
+   "poster": "https://images.metahub.space/poster/medium/tt0914387/img",
    "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "7.9",
+   "releaseInfo": "2007",
+   "imdbRating": "8.1",
    "genres": [
-    "Comedy",
     "Crime",
-    "Drama"
+    "Drama",
+    "Mystery"
    ],
-   "description": "Tone match: antihero.\nShares Taylor Sheridan (creator) with Landman, Sicario (loved), Mayor of Kingstown (loved), Lioness (liked).\nStreaming on Paramount+.",
-   "runtime": "4 seasons, 39 episodes"
+   "description": "Tone match: antihero.\nNarrative match: corporate-hellscape, failed-fathers, obsession-that-consumes (+2 more).\nStreaming on Prime Video, Hulu.",
+   "runtime": "5 seasons, 59 episodes"
   },
   {
    "id": "tt1255913",
@@ -141,6 +126,21 @@
    "runtime": "3 seasons, 24 episodes"
   },
   {
+   "id": "tt15435876",
+   "type": "series",
+   "name": "The Penguin",
+   "poster": "https://images.metahub.space/poster/medium/tt15435876/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero, paranoid.\nShares Nick Towne (writer) with Preacher (loved).\nStreaming on HBO Max, Spectrum On Demand.",
+   "runtime": "Miniseries, 8 episodes"
+  },
+  {
    "id": "tt2183404",
    "type": "series",
    "name": "Rectify",
@@ -154,22 +154,6 @@
    ],
    "description": "Tone match: antihero.\nNarrative match: failed-fathers, masculinity-in-crisis, moral-injury (+4 more).\nStreaming on Netflix, Philo, AMC+, Spectrum On Demand.",
    "runtime": "4 seasons, 30 episodes"
-  },
-  {
-   "id": "tt0914387",
-   "type": "series",
-   "name": "Damages",
-   "poster": "https://images.metahub.space/poster/medium/tt0914387/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Tone match: antihero.\nNarrative match: corporate-hellscape, failed-fathers, obsession-that-consumes (+2 more).\nStreaming on Prime Video, Hulu.",
-   "runtime": "5 seasons, 59 episodes"
   },
   {
    "id": "tt8634332",
@@ -201,37 +185,6 @@
    "runtime": "5 seasons, 63 episodes"
   },
   {
-   "id": "tt0286486",
-   "type": "series",
-   "name": "The Shield",
-   "poster": "https://images.metahub.space/poster/medium/tt0286486/img",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "imdbRating": "8.7",
-   "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nNarrative match: failed-fathers, masculinity-in-crisis, power-demands-cruelty.\nStreaming on Prime Video, Hulu.",
-   "runtime": "7 seasons, 88 episodes"
-  },
-  {
-   "id": "tt11815682",
-   "type": "series",
-   "name": "Hacks",
-   "poster": "https://images.metahub.space/poster/medium/tt11815682/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nShares Jen Statsky (creator) with The Good Place (loved).\nStreaming on HBO Max.",
-   "runtime": "5 seasons, 47 episodes"
-  },
-  {
    "id": "tt3647998",
    "type": "series",
    "name": "Taboo",
@@ -245,21 +198,6 @@
    ],
    "description": "Tone match: antihero, paranoid.\nNarrative match: failed-fathers, man-against-the-world, masculinity-in-crisis (+4 more).\nStreaming on fuboTV, Peacock, Peacock Premium+.",
    "runtime": "1 season, 8 episodes"
-  },
-  {
-   "id": "tt31806037",
-   "type": "series",
-   "name": "Adolescence",
-   "poster": "https://images.metahub.space/poster/medium/tt31806037/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero, paranoid.\nShares Stephen Graham (creator) with The Irishman, Snatch (loved).\nStreaming on Netflix.",
-   "runtime": "Miniseries, 4 episodes"
   },
   {
    "id": "tt2887954",
@@ -277,21 +215,6 @@
    "runtime": "2 seasons, 18 episodes"
   },
   {
-   "id": "tt13623608",
-   "type": "series",
-   "name": "The Curse",
-   "poster": "https://images.metahub.space/poster/medium/tt13623608/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.1",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Tone match: antihero, surreal.\nShares Benny Safdie (creator) with Uncut Gems, Oppenheimer (loved).\nStreaming on fuboTV, Paramount+, Spectrum On Demand.",
-   "runtime": "1 season, 10 episodes"
-  },
-  {
    "id": "tt2937900",
    "type": "series",
    "name": "The Knick",
@@ -306,19 +229,20 @@
    "runtime": "2 seasons, 20 episodes"
   },
   {
-   "id": "tt5574490",
+   "id": "tt0286486",
    "type": "series",
-   "name": "Animal Kingdom",
-   "poster": "https://images.metahub.space/poster/medium/tt5574490/img",
+   "name": "The Shield",
+   "poster": "https://images.metahub.space/poster/medium/tt0286486/img",
    "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.2",
+   "releaseInfo": "2002",
+   "imdbRating": "8.7",
    "genres": [
+    "Action & Adventure",
     "Crime",
     "Drama"
    ],
-   "description": "Tone match: antihero.\nShares Jonathan Lisco (creator) with Halt and Catch Fire (loved).\nStreaming on Netflix, Prime Video, Xive TV Documentaries.",
-   "runtime": "6 seasons, 75 episodes"
+   "description": "Tone match: antihero.\nNarrative match: failed-fathers, masculinity-in-crisis, power-demands-cruelty.\nStreaming on Prime Video, Hulu.",
+   "runtime": "7 seasons, 88 episodes"
   },
   {
    "id": "tt0384766",
@@ -336,6 +260,98 @@
    "runtime": "2 seasons, 22 episodes"
   },
   {
+   "id": "tt16358384",
+   "type": "series",
+   "name": "Tulsa King",
+   "poster": "https://images.metahub.space/poster/medium/tt16358384/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "7.9",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nShares Taylor Sheridan (creator) with Landman, Sicario (loved), Mayor of Kingstown (loved), Lioness (liked).\nStreaming on Paramount+.",
+   "runtime": "4 seasons, 39 episodes"
+  },
+  {
+   "id": "tt5460226",
+   "type": "series",
+   "name": "Search Party",
+   "poster": "https://images.metahub.space/poster/medium/tt5460226/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero, surreal.\nNarrative match: emotionally-brutal-comedy, masculinity-in-crisis, nihilist-comedy (+3 more).\nStreaming on Netflix.",
+   "runtime": "5 seasons, 50 episodes"
+  },
+  {
+   "id": "tt11815682",
+   "type": "series",
+   "name": "Hacks",
+   "poster": "https://images.metahub.space/poster/medium/tt11815682/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nShares Jen Statsky (creator) with The Good Place (loved).\nStreaming on HBO Max.",
+   "runtime": "5 seasons, 47 episodes"
+  },
+  {
+   "id": "tt31806037",
+   "type": "series",
+   "name": "Adolescence",
+   "poster": "https://images.metahub.space/poster/medium/tt31806037/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero, paranoid.\nShares Stephen Graham (creator) with The Irishman, Snatch (loved).\nStreaming on Netflix.",
+   "runtime": "Miniseries, 4 episodes"
+  },
+  {
+   "id": "tt13623608",
+   "type": "series",
+   "name": "The Curse",
+   "poster": "https://images.metahub.space/poster/medium/tt13623608/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.1",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Tone match: antihero, surreal.\nShares Benny Safdie (creator) with Uncut Gems, Oppenheimer (loved).\nStreaming on fuboTV, Paramount+, Spectrum On Demand.",
+   "runtime": "1 season, 10 episodes"
+  },
+  {
+   "id": "tt5574490",
+   "type": "series",
+   "name": "Animal Kingdom",
+   "poster": "https://images.metahub.space/poster/medium/tt5574490/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.2",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nShares Jonathan Lisco (creator) with Halt and Catch Fire (loved).\nStreaming on Netflix, Prime Video, Xive TV Documentaries.",
+   "runtime": "6 seasons, 75 episodes"
+  },
+  {
    "id": "tt7016936",
    "type": "series",
    "name": "Killing Eve",
@@ -349,6 +365,21 @@
    ],
    "description": "Tone match: antihero.\nShares Phoebe Waller-Bridge (creator) with Fleabag (started), No Time to Die (loved).\nStreaming on Netflix, Britbox, Paramount+, AMC+, BritBox, Spectrum On Demand.",
    "runtime": "4 seasons, 32 episodes"
+  },
+  {
+   "id": "tt7472896",
+   "type": "series",
+   "name": "Mr Inbetween",
+   "poster": "https://images.metahub.space/poster/medium/tt7472896/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.7",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero, surreal.\nNarrative match: emotionally-brutal-comedy, man-against-the-world, masculinity-in-crisis (+5 more).\nStreaming on Hulu.",
+   "runtime": "3 seasons, 26 episodes"
   },
   {
    "id": "tt14164730",
@@ -366,6 +397,21 @@
    "runtime": "Miniseries, 10 episodes"
   },
   {
+   "id": "tt2049116",
+   "type": "series",
+   "name": "Gomorrah",
+   "poster": "https://images.metahub.space/poster/medium/tt2049116/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nNarrative match: empires-decline, moral-injury, power-demands-cruelty (+2 more).\nStreaming on HBO Max.",
+   "runtime": "5 seasons, 58 episodes"
+  },
+  {
    "id": "tt13623580",
    "type": "series",
    "name": "Reservation Dogs",
@@ -379,22 +425,6 @@
    ],
    "description": "Tone match: antihero, surreal.\nShares Taika Waititi (creator) with The Mandalorian, Jojo Rabbit (loved).\nStreaming on Hulu.",
    "runtime": "3 seasons, 28 episodes"
-  },
-  {
-   "id": "tt5460226",
-   "type": "series",
-   "name": "Search Party",
-   "poster": "https://images.metahub.space/poster/medium/tt5460226/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "7.6",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero, surreal.\nNarrative match: emotionally-brutal-comedy, masculinity-in-crisis, nihilist-comedy (+3 more).\nStreaming on Netflix.",
-   "runtime": "5 seasons, 50 episodes"
   },
   {
    "id": "tt11204260",
@@ -469,36 +499,6 @@
    ],
    "description": "Tone match: antihero, surreal.\nShares Tony Way (actor) with Edge of Tomorrow (loved).\nStreaming on Netflix.",
    "runtime": "3 seasons, 18 episodes"
-  },
-  {
-   "id": "tt2049116",
-   "type": "series",
-   "name": "Gomorrah",
-   "poster": "https://images.metahub.space/poster/medium/tt2049116/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "8.6",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nNarrative match: empires-decline, moral-injury, power-demands-cruelty (+2 more).\nStreaming on HBO Max.",
-   "runtime": "5 seasons, 58 episodes"
-  },
-  {
-   "id": "tt7472896",
-   "type": "series",
-   "name": "Mr Inbetween",
-   "poster": "https://images.metahub.space/poster/medium/tt7472896/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "8.7",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero, surreal.\nNarrative match: emotionally-brutal-comedy, man-against-the-world, masculinity-in-crisis (+5 more).\nStreaming on Hulu.",
-   "runtime": "3 seasons, 26 episodes"
   }
  ]
 }

@@ -17,6 +17,22 @@
    "runtime": "135 min"
   },
   {
+   "id": "tt0070909",
+   "type": "movie",
+   "name": "Westworld",
+   "poster": "https://images.metahub.space/poster/medium/tt0070909/img",
+   "posterShape": "poster",
+   "releaseInfo": "1973",
+   "imdbRating": "6.9",
+   "genres": [
+    "Adventure",
+    "Science Fiction",
+    "Western"
+   ],
+   "description": "Tone match: cerebral, dystopian.\nNarrative match: body-as-prison, civilization-is-a-story, forbidden-knowledge (+6 more).",
+   "runtime": "89 min"
+  },
+  {
    "id": "tt3986820",
    "type": "movie",
    "name": "The Endless",
@@ -65,6 +81,22 @@
    "runtime": "136 min"
   },
   {
+   "id": "tt0120907",
+   "type": "movie",
+   "name": "eXistenZ",
+   "poster": "https://images.metahub.space/poster/medium/tt0120907/img",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "imdbRating": "6.8",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Tone match: cerebral, surreal.\nShares Ian Holm (actor) with Alien (loved).\nStreaming on Howdy.",
+   "runtime": "97 min"
+  },
+  {
    "id": "tt0114558",
    "type": "movie",
    "name": "Strange Days",
@@ -80,21 +112,6 @@
    ],
    "description": "Tone match: cerebral, dystopian, paranoid.\nShares James Cameron (writer) with The Terminator (loved), Terminator 2: Judgment Day (loved), Avatar (loved)…\nStreaming on Prime Video, Disney+, Hulu.",
    "runtime": "145 min"
-  },
-  {
-   "id": "tt0118929",
-   "type": "movie",
-   "name": "Dark City",
-   "poster": "https://images.metahub.space/poster/medium/tt0118929/img",
-   "posterShape": "poster",
-   "releaseInfo": "1998",
-   "imdbRating": "7.6",
-   "genres": [
-    "Mystery",
-    "Science Fiction"
-   ],
-   "description": "Tone match: cerebral, dystopian, surreal.\nShares David S. Goyer (writer) with FlashForward, Foundation, Murderbot, The Sandman, The Dark Knight (loved)…",
-   "runtime": "101 min"
   },
   {
    "id": "tt0139809",
@@ -113,22 +130,6 @@
    "runtime": "100 min"
   },
   {
-   "id": "tt0120907",
-   "type": "movie",
-   "name": "eXistenZ",
-   "poster": "https://images.metahub.space/poster/medium/tt0120907/img",
-   "posterShape": "poster",
-   "releaseInfo": "1999",
-   "imdbRating": "6.8",
-   "genres": [
-    "Action",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Tone match: cerebral, surreal.\nShares Ian Holm (actor) with Alien (loved).\nStreaming on Howdy.",
-   "runtime": "97 min"
-  },
-  {
    "id": "tt0452694",
    "type": "movie",
    "name": "The Time Traveler's Wife",
@@ -143,6 +144,21 @@
    ],
    "description": "Tone match: cerebral, surreal.\nShares Jeremy Simser (writer) with Doctor Strange in the Multiverse of Madness (loved).\nStreaming on Paramount+.",
    "runtime": "107 min"
+  },
+  {
+   "id": "tt0118929",
+   "type": "movie",
+   "name": "Dark City",
+   "poster": "https://images.metahub.space/poster/medium/tt0118929/img",
+   "posterShape": "poster",
+   "releaseInfo": "1998",
+   "imdbRating": "7.6",
+   "genres": [
+    "Mystery",
+    "Science Fiction"
+   ],
+   "description": "Tone match: cerebral, dystopian, surreal.\nShares David S. Goyer (writer) with FlashForward, Foundation, Murderbot, The Sandman, The Dark Knight (loved)…",
+   "runtime": "101 min"
   },
   {
    "id": "tt0405296",
@@ -161,6 +177,22 @@
    "runtime": "100 min"
   },
   {
+   "id": "tt0113568",
+   "type": "movie",
+   "name": "Ghost in the Shell",
+   "poster": "https://images.metahub.space/poster/medium/tt0113568/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action",
+    "Animation",
+    "Science Fiction"
+   ],
+   "description": "Tone match: animation-dark, cerebral.\nNarrative match: body-as-prison, forbidden-knowledge, man-against-the-world (+1 more).\nStreaming on MovieSphere+.",
+   "runtime": "83 min"
+  },
+  {
    "id": "tt0169858",
    "type": "movie",
    "name": "Neon Genesis Evangelion: The End of Evangelion",
@@ -177,22 +209,6 @@
    ],
    "description": "Tone match: animation-dark, cerebral, surreal.\nShares Hideaki Anno (writer) with Neon Genesis Evangelion.\nStreaming on Netflix, Criterion Channel.",
    "runtime": "87 min"
-  },
-  {
-   "id": "tt0070909",
-   "type": "movie",
-   "name": "Westworld",
-   "poster": "https://images.metahub.space/poster/medium/tt0070909/img",
-   "posterShape": "poster",
-   "releaseInfo": "1973",
-   "imdbRating": "6.9",
-   "genres": [
-    "Adventure",
-    "Science Fiction",
-    "Western"
-   ],
-   "description": "Tone match: cerebral, dystopian.\nNarrative match: body-as-prison, civilization-is-a-story, forbidden-knowledge (+6 more).",
-   "runtime": "89 min"
   },
   {
    "id": "tt10272386",
@@ -226,19 +242,34 @@
    "runtime": "155 min"
   },
   {
-   "id": "tt0074812",
+   "id": "tt2669336",
    "type": "movie",
-   "name": "Logan's Run",
-   "poster": "https://images.metahub.space/poster/medium/tt0074812/img",
+   "name": "Time Lapse",
+   "poster": "https://images.metahub.space/poster/medium/tt2669336/img",
    "posterShape": "poster",
-   "releaseInfo": "1976",
-   "imdbRating": "6.8",
+   "releaseInfo": "2014",
+   "imdbRating": "6.5",
    "genres": [
-    "Action",
-    "Science Fiction"
+    "Mystery",
+    "Science Fiction",
+    "Thriller"
    ],
-   "description": "Tone match: cerebral, dystopian.\nShares Richard Jordan (actor) with Dune (loved).\nStreaming on YouTube TV.",
-   "runtime": "118 min"
+   "description": "Tone match: cerebral, paranoid.\nShares Jason Spisak (actor) with Arcane (loved).\nStreaming on XLTV.",
+   "runtime": "104 min"
+  },
+  {
+   "id": "tt1187064",
+   "type": "movie",
+   "name": "Triangle",
+   "poster": "https://images.metahub.space/poster/medium/tt1187064/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "6.9",
+   "genres": [
+    "Horror"
+   ],
+   "description": "Tone match: cerebral, surreal.\nShares Angella McPherson (director) with Predestination (loved).\nStreaming on Prime Video, fuboTV, Peacock, Philo, Peacock Premium+.",
+   "runtime": "99 min"
   },
   {
    "id": "tt0050976",
@@ -256,34 +287,19 @@
    "runtime": "96 min"
   },
   {
-   "id": "tt1187064",
+   "id": "tt0074812",
    "type": "movie",
-   "name": "Triangle",
-   "poster": "https://images.metahub.space/poster/medium/tt1187064/img",
+   "name": "Logan's Run",
+   "poster": "https://images.metahub.space/poster/medium/tt0074812/img",
    "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "6.9",
+   "releaseInfo": "1976",
+   "imdbRating": "6.8",
    "genres": [
-    "Horror"
+    "Action",
+    "Science Fiction"
    ],
-   "description": "Tone match: cerebral, surreal.\nShares Angella McPherson (director) with Predestination (loved).\nStreaming on Prime Video, fuboTV, Peacock, Philo, Peacock Premium+.",
-   "runtime": "99 min"
-  },
-  {
-   "id": "tt2669336",
-   "type": "movie",
-   "name": "Time Lapse",
-   "poster": "https://images.metahub.space/poster/medium/tt2669336/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "6.5",
-   "genres": [
-    "Mystery",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Tone match: cerebral, paranoid.\nShares Jason Spisak (actor) with Arcane (loved).\nStreaming on XLTV.",
-   "runtime": "104 min"
+   "description": "Tone match: cerebral, dystopian.\nShares Richard Jordan (actor) with Dune (loved).\nStreaming on YouTube TV.",
+   "runtime": "118 min"
   },
   {
    "id": "tt2884206",
@@ -299,38 +315,6 @@
    ],
    "description": "Tone match: cerebral, surreal.\nShares Cara Seymour (actor) with Adaptation. (loved).",
    "runtime": "106 min"
-  },
-  {
-   "id": "tt0067756",
-   "type": "movie",
-   "name": "Silent Running",
-   "poster": "https://images.metahub.space/poster/medium/tt0067756/img",
-   "posterShape": "poster",
-   "releaseInfo": "1972",
-   "imdbRating": "6.6",
-   "genres": [
-    "Adventure",
-    "Drama",
-    "Science Fiction"
-   ],
-   "description": "Tone match: cerebral, dystopian.\nShares Bruce Dern (actor) with Once Upon a Time... in Hollywood (loved), The Hateful Eight (loved).",
-   "runtime": "89 min"
-  },
-  {
-   "id": "tt0113568",
-   "type": "movie",
-   "name": "Ghost in the Shell",
-   "poster": "https://images.metahub.space/poster/medium/tt0113568/img",
-   "posterShape": "poster",
-   "releaseInfo": "1995",
-   "imdbRating": "7.9",
-   "genres": [
-    "Action",
-    "Animation",
-    "Science Fiction"
-   ],
-   "description": "Tone match: animation-dark, cerebral.\nNarrative match: body-as-prison, forbidden-knowledge, man-against-the-world (+1 more).\nStreaming on MovieSphere+.",
-   "runtime": "83 min"
   },
   {
    "id": "tt0125659",
@@ -379,18 +363,20 @@
    "runtime": "93 min"
   },
   {
-   "id": "tt0072443",
+   "id": "tt0067756",
    "type": "movie",
-   "name": "Mirror",
-   "poster": "https://images.metahub.space/poster/medium/tt0072443/img",
+   "name": "Silent Running",
+   "poster": "https://images.metahub.space/poster/medium/tt0067756/img",
    "posterShape": "poster",
-   "releaseInfo": "1975",
+   "releaseInfo": "1972",
+   "imdbRating": "6.6",
    "genres": [
+    "Adventure",
     "Drama",
-    "History"
+    "Science Fiction"
    ],
-   "description": "Tone match: cerebral.\nShared genres: Drama, History.\nStreaming on Criterion Channel.",
-   "runtime": "107 min"
+   "description": "Tone match: cerebral, dystopian.\nShares Bruce Dern (actor) with Once Upon a Time... in Hollywood (loved), The Hateful Eight (loved).",
+   "runtime": "89 min"
   },
   {
    "id": "tt2792270",
@@ -407,35 +393,18 @@
    "runtime": "170 min"
   },
   {
-   "id": "tt0094625",
+   "id": "tt0072443",
    "type": "movie",
-   "name": "Akira",
-   "poster": "https://images.metahub.space/poster/medium/tt0094625/img",
+   "name": "Mirror",
+   "poster": "https://images.metahub.space/poster/medium/tt0072443/img",
    "posterShape": "poster",
-   "releaseInfo": "1988",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action",
-    "Animation",
-    "Science Fiction"
-   ],
-   "description": "Tone match: animation-dark, cerebral, dystopian.\nShared genres: Action, Animation, Science Fiction.\nStreaming on Crunchyroll.",
-   "runtime": "124 min"
-  },
-  {
-   "id": "tt0111495",
-   "type": "movie",
-   "name": "Three Colors: Red",
-   "poster": "https://images.metahub.space/poster/medium/tt0111495/img",
-   "posterShape": "poster",
-   "releaseInfo": "1994",
+   "releaseInfo": "1975",
    "genres": [
     "Drama",
-    "Mystery",
-    "Romance"
+    "History"
    ],
-   "description": "Tone match: cerebral.\nShared genres: Drama, Mystery, Romance.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "100 min"
+   "description": "Tone match: cerebral.\nShared genres: Drama, History.\nStreaming on Criterion Channel.",
+   "runtime": "107 min"
   },
   {
    "id": "tt0079944",
@@ -453,20 +422,19 @@
    "runtime": "162 min"
   },
   {
-   "id": "tt0042876",
+   "id": "tt0111495",
    "type": "movie",
-   "name": "Rashomon",
-   "poster": "https://images.metahub.space/poster/medium/tt0042876/img",
+   "name": "Three Colors: Red",
+   "poster": "https://images.metahub.space/poster/medium/tt0111495/img",
    "posterShape": "poster",
-   "releaseInfo": "1950",
-   "imdbRating": "8.1",
+   "releaseInfo": "1994",
    "genres": [
-    "Crime",
     "Drama",
-    "Mystery"
+    "Mystery",
+    "Romance"
    ],
-   "description": "Tone match: cerebral.\nShared genres: Crime, Drama, Mystery.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "88 min"
+   "description": "Tone match: cerebral.\nShared genres: Drama, Mystery, Romance.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "100 min"
   },
   {
    "id": "tt0056801",
@@ -509,6 +477,38 @@
    ],
    "description": "Tone match: cerebral, surreal.\nShared genres: Drama.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "91 min"
+  },
+  {
+   "id": "tt0042876",
+   "type": "movie",
+   "name": "Rashomon",
+   "poster": "https://images.metahub.space/poster/medium/tt0042876/img",
+   "posterShape": "poster",
+   "releaseInfo": "1950",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Tone match: cerebral.\nShared genres: Crime, Drama, Mystery.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "88 min"
+  },
+  {
+   "id": "tt0094625",
+   "type": "movie",
+   "name": "Akira",
+   "poster": "https://images.metahub.space/poster/medium/tt0094625/img",
+   "posterShape": "poster",
+   "releaseInfo": "1988",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Animation",
+    "Science Fiction"
+   ],
+   "description": "Tone match: animation-dark, cerebral, dystopian.\nShared genres: Action, Animation, Science Fiction.\nStreaming on Crunchyroll.",
+   "runtime": "124 min"
   }
  ]
 }

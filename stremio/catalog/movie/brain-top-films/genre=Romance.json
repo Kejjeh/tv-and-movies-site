@@ -16,6 +16,106 @@
    "runtime": "130 min"
   },
   {
+   "id": "tt0100935",
+   "type": "movie",
+   "name": "Wild at Heart",
+   "poster": "https://images.metahub.space/poster/medium/tt0100935/img",
+   "posterShape": "poster",
+   "releaseInfo": "1990",
+   "imdbRating": "7.2",
+   "genres": [
+    "Crime",
+    "Romance",
+    "Thriller"
+   ],
+   "description": "Tone match: surreal.\nNarrative match: dread-without-horror, gaslit-reality.\nStreaming on Criterion Channel.",
+   "runtime": "125 min"
+  },
+  {
+   "id": "tt0414993",
+   "type": "movie",
+   "name": "The Fountain",
+   "poster": "https://images.metahub.space/poster/medium/tt0414993/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "7.1",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Romance",
+    "Science Fiction"
+   ],
+   "description": "Tone match: surreal.\nNarrative match: ego-dissolution, forbidden-knowledge, unknowable-truth.",
+   "runtime": "96 min"
+  },
+  {
+   "id": "tt2194499",
+   "type": "movie",
+   "name": "About Time",
+   "poster": "https://images.metahub.space/poster/medium/tt2194499/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Tone match: cerebral.\nShares Tim Bevan (producer) with Tinker Tailor Soldier Spy (loved), O Brother, Where Art Thou? (loved)…\nStreaming on Netflix.",
+   "runtime": "123 min"
+  },
+  {
+   "id": "tt0259711",
+   "type": "movie",
+   "name": "Vanilla Sky",
+   "poster": "https://images.metahub.space/poster/medium/tt0259711/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "6.9",
+   "genres": [
+    "Mystery",
+    "Romance",
+    "Science Fiction"
+   ],
+   "description": "Tone match: cerebral, surreal.\nShares Tom Cruise (producer) with Edge of Tomorrow (loved), Minority Report (loved), Magnolia (loved)…\nStreaming on fuboTV, Paramount+.",
+   "runtime": "136 min"
+  },
+  {
+   "id": "tt0452694",
+   "type": "movie",
+   "name": "The Time Traveler's Wife",
+   "poster": "https://images.metahub.space/poster/medium/tt0452694/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "7.1",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Tone match: cerebral, surreal.\nShares Jeremy Simser (writer) with Doctor Strange in the Multiverse of Madness (loved).\nStreaming on Paramount+.",
+   "runtime": "107 min"
+  },
+  {
+   "id": "tt0452039",
+   "type": "movie",
+   "name": "Mind Game",
+   "poster": "https://images.metahub.space/poster/medium/tt0452039/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "7.7",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Tone match: animation-dark, surreal.\nNarrative match: ego-dissolution, gaslit-reality, simulation (+1 more).\nStreaming on HBO Max.",
+   "runtime": "103 min"
+  },
+  {
    "id": "tt0120338",
    "type": "movie",
    "name": "Titanic",
@@ -76,38 +176,6 @@
    "runtime": "142 min"
   },
   {
-   "id": "tt0100935",
-   "type": "movie",
-   "name": "Wild at Heart",
-   "poster": "https://images.metahub.space/poster/medium/tt0100935/img",
-   "posterShape": "poster",
-   "releaseInfo": "1990",
-   "imdbRating": "7.2",
-   "genres": [
-    "Crime",
-    "Romance",
-    "Thriller"
-   ],
-   "description": "Tone match: surreal.\nNarrative match: dread-without-horror, gaslit-reality.\nStreaming on Criterion Channel.",
-   "runtime": "125 min"
-  },
-  {
-   "id": "tt2194499",
-   "type": "movie",
-   "name": "About Time",
-   "poster": "https://images.metahub.space/poster/medium/tt2194499/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "7.8",
-   "genres": [
-    "Drama",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Tone match: cerebral.\nShares Tim Bevan (producer) with Tinker Tailor Soldier Spy (loved), O Brother, Where Art Thou? (loved)…\nStreaming on Netflix.",
-   "runtime": "123 min"
-  },
-  {
    "id": "tt3104988",
    "type": "movie",
    "name": "Crazy Rich Asians",
@@ -123,6 +191,21 @@
    "runtime": "121 min"
   },
   {
+   "id": "tt0291350",
+   "type": "movie",
+   "name": "Millennium Actress",
+   "poster": "https://images.metahub.space/poster/medium/tt0291350/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Romance"
+   ],
+   "description": "Tone match: surreal.\nShares Masao Maruyama (producer) with Death Note.\nStreaming on HBO Max, Retrocrush, AsianCrush.",
+   "runtime": "87 min"
+  },
+  {
    "id": "tt0332280",
    "type": "movie",
    "name": "The Notebook",
@@ -135,22 +218,6 @@
    ],
    "description": "Shares Lynn Harris (producer) with Se7en (loved), Magnolia (loved).\nShares Mark Johnson (producer) with Breaking Bad, Better Call Saul, Halt and Catch Fire (loved)…",
    "runtime": "123 min"
-  },
-  {
-   "id": "tt0259711",
-   "type": "movie",
-   "name": "Vanilla Sky",
-   "poster": "https://images.metahub.space/poster/medium/tt0259711/img",
-   "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "6.9",
-   "genres": [
-    "Mystery",
-    "Romance",
-    "Science Fiction"
-   ],
-   "description": "Tone match: cerebral, surreal.\nShares Tom Cruise (producer) with Edge of Tomorrow (loved), Minority Report (loved), Magnolia (loved)…\nStreaming on fuboTV, Paramount+.",
-   "runtime": "136 min"
   },
   {
    "id": "tt1478839",
@@ -168,6 +235,21 @@
    "runtime": "109 min"
   },
   {
+   "id": "tt0111495",
+   "type": "movie",
+   "name": "Three Colors: Red",
+   "poster": "https://images.metahub.space/poster/medium/tt0111495/img",
+   "posterShape": "poster",
+   "releaseInfo": "1994",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Romance"
+   ],
+   "description": "Tone match: cerebral.\nShared genres: Drama, Mystery, Romance.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "100 min"
+  },
+  {
    "id": "tt0817177",
    "type": "movie",
    "name": "Flipped",
@@ -181,6 +263,23 @@
    ],
    "description": "Shares Rob Reiner (writer) with The Wolf of Wall Street (loved).\nShares Rob Reiner (director) with The Wolf of Wall Street (loved).\nStreaming on Howdy.",
    "runtime": "89 min"
+  },
+  {
+   "id": "tt30472557",
+   "type": "movie",
+   "name": "Chainsaw Man - The Movie: Reze Arc",
+   "poster": "https://images.metahub.space/poster/medium/tt30472557/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action",
+    "Animation",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Tone match: animation-dark.\nShares Reina Ueda (actor) with Solo Leveling (loved).\nStreaming on Crunchyroll.",
+   "runtime": "100 min"
   },
   {
    "id": "tt32063050",
@@ -197,39 +296,6 @@
    ],
    "description": "Shares Tim Bevan (producer) with Tinker Tailor Soldier Spy (loved), O Brother, Where Art Thou? (loved)…\nShares Eric Fellner (producer) with Tinker Tailor Soldier Spy (loved), O Brother, Where Art Thou? (loved)…\nStreaming on Peacock, Peacock Premium+.",
    "runtime": "124 min"
-  },
-  {
-   "id": "tt0414993",
-   "type": "movie",
-   "name": "The Fountain",
-   "poster": "https://images.metahub.space/poster/medium/tt0414993/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "7.1",
-   "genres": [
-    "Adventure",
-    "Drama",
-    "Romance",
-    "Science Fiction"
-   ],
-   "description": "Tone match: surreal.\nNarrative match: ego-dissolution, forbidden-knowledge, unknowable-truth.",
-   "runtime": "96 min"
-  },
-  {
-   "id": "tt0452694",
-   "type": "movie",
-   "name": "The Time Traveler's Wife",
-   "poster": "https://images.metahub.space/poster/medium/tt0452694/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "7.1",
-   "genres": [
-    "Drama",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Tone match: cerebral, surreal.\nShares Jeremy Simser (writer) with Doctor Strange in the Multiverse of Madness (loved).\nStreaming on Paramount+.",
-   "runtime": "107 min"
   },
   {
    "id": "tt3544112",
@@ -354,23 +420,6 @@
    "runtime": "145 min"
   },
   {
-   "id": "tt30472557",
-   "type": "movie",
-   "name": "Chainsaw Man - The Movie: Reze Arc",
-   "poster": "https://images.metahub.space/poster/medium/tt30472557/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action",
-    "Animation",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Tone match: animation-dark.\nShares Reina Ueda (actor) with Solo Leveling (loved).\nStreaming on Crunchyroll.",
-   "runtime": "100 min"
-  },
-  {
    "id": "tt9426210",
    "type": "movie",
    "name": "Weathering with You",
@@ -465,23 +514,19 @@
    "runtime": "101 min"
   },
   {
-   "id": "tt0452039",
+   "id": "tt0017925",
    "type": "movie",
-   "name": "Mind Game",
-   "poster": "https://images.metahub.space/poster/medium/tt0452039/img",
+   "name": "The General",
+   "poster": "https://images.metahub.space/poster/medium/tt0017925/img",
    "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "7.7",
+   "releaseInfo": "1926",
    "genres": [
-    "Adventure",
-    "Animation",
     "Comedy",
-    "Drama",
-    "Fantasy",
-    "Romance"
+    "Romance",
+    "War"
    ],
-   "description": "Tone match: animation-dark, surreal.\nNarrative match: ego-dissolution, gaslit-reality, simulation (+1 more).\nStreaming on HBO Max.",
-   "runtime": "103 min"
+   "description": "Shared genres: Comedy, Romance, War.\nStreaming on Prime Video, fuboTV, MGM+, FlixFling, Cohen Media, Kino Film Collection, Artiflix.",
+   "runtime": "79 min"
   },
   {
    "id": "tt5323662",
@@ -498,21 +543,6 @@
    ],
    "description": "Shares Kensuke Tateishi (producer) with Attack on Titan.\nShares Osamu Yoshiba (producer) with Attack on Titan.\nStreaming on Crunchyroll.",
    "runtime": "129 min"
-  },
-  {
-   "id": "tt0017925",
-   "type": "movie",
-   "name": "The General",
-   "poster": "https://images.metahub.space/poster/medium/tt0017925/img",
-   "posterShape": "poster",
-   "releaseInfo": "1926",
-   "genres": [
-    "Comedy",
-    "Romance",
-    "War"
-   ],
-   "description": "Shared genres: Comedy, Romance, War.\nStreaming on Prime Video, fuboTV, MGM+, FlixFling, Cohen Media, Kino Film Collection, Artiflix.",
-   "runtime": "79 min"
   },
   {
    "id": "tt7236034",
@@ -558,21 +588,6 @@
    ],
    "description": "Shared genres: Comedy, Romance.\nStreaming on HBO Max.",
    "runtime": "103 min"
-  },
-  {
-   "id": "tt0291350",
-   "type": "movie",
-   "name": "Millennium Actress",
-   "poster": "https://images.metahub.space/poster/medium/tt0291350/img",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "genres": [
-    "Animation",
-    "Drama",
-    "Romance"
-   ],
-   "description": "Tone match: surreal.\nShares Masao Maruyama (producer) with Death Note.\nStreaming on HBO Max, Retrocrush, AsianCrush.",
-   "runtime": "87 min"
   },
   {
    "id": "tt0031381",
@@ -896,21 +911,6 @@
    ],
    "description": "Shared genres: Animation, Comedy, Romance.",
    "runtime": "4 min"
-  },
-  {
-   "id": "tt0111495",
-   "type": "movie",
-   "name": "Three Colors: Red",
-   "poster": "https://images.metahub.space/poster/medium/tt0111495/img",
-   "posterShape": "poster",
-   "releaseInfo": "1994",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Romance"
-   ],
-   "description": "Tone match: cerebral.\nShared genres: Drama, Mystery, Romance.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "100 min"
   }
  ]
 }

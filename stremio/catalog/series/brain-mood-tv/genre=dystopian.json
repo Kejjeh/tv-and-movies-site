@@ -1,21 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt9308346",
-   "type": "series",
-   "name": "The Plot Against America",
-   "poster": "https://images.metahub.space/poster/medium/tt9308346/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "7.3",
-   "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: dystopian, paranoid.\nNarrative match: civilization-is-a-story, complicity-by-inaction, past-wont-stay-buried (+2 more).\nStreaming on HBO Max.",
-   "runtime": "Miniseries, 6 episodes"
-  },
-  {
    "id": "tt1135300",
    "type": "series",
    "name": "Dollhouse",
@@ -32,20 +17,19 @@
    "runtime": "2 seasons, 25 episodes"
   },
   {
-   "id": "tt5232792",
+   "id": "tt9308346",
    "type": "series",
-   "name": "Lost in Space",
-   "poster": "https://images.metahub.space/poster/medium/tt5232792/img",
+   "name": "The Plot Against America",
+   "poster": "https://images.metahub.space/poster/medium/tt9308346/img",
    "posterShape": "poster",
-   "releaseInfo": "2018",
+   "releaseInfo": "2020",
    "imdbRating": "7.3",
    "genres": [
-    "Action & Adventure",
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Tone match: dystopian.\nNarrative match: found-family, underdog-network.\nStreaming on Netflix.",
-   "runtime": "3 seasons, 28 episodes"
+   "description": "Tone match: dystopian, paranoid.\nNarrative match: civilization-is-a-story, complicity-by-inaction, past-wont-stay-buried (+2 more).\nStreaming on HBO Max.",
+   "runtime": "Miniseries, 6 episodes"
   },
   {
    "id": "tt11198330",
@@ -80,20 +64,20 @@
    "runtime": "2 seasons, 24 episodes"
   },
   {
-   "id": "tt7949218",
+   "id": "tt5232792",
    "type": "series",
-   "name": "See",
-   "poster": "https://images.metahub.space/poster/medium/tt7949218/img",
+   "name": "Lost in Space",
+   "poster": "https://images.metahub.space/poster/medium/tt5232792/img",
    "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "7.6",
+   "releaseInfo": "2018",
+   "imdbRating": "7.3",
    "genres": [
     "Action & Adventure",
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Tone match: dystopian.\nNarrative match: regular-people-stepping-up, world-as-character.\nStreaming on Apple TV.",
-   "runtime": "3 seasons, 24 episodes"
+   "description": "Tone match: dystopian.\nNarrative match: found-family, underdog-network.\nStreaming on Netflix.",
+   "runtime": "3 seasons, 28 episodes"
   },
   {
    "id": "tt2548418",
@@ -109,6 +93,22 @@
    ],
    "description": "Tone match: dystopian, surreal.\nNarrative match: civilization-is-a-story.\nStreaming on Prime Video.",
    "runtime": "Miniseries, 7 episodes"
+  },
+  {
+   "id": "tt7949218",
+   "type": "series",
+   "name": "See",
+   "poster": "https://images.metahub.space/poster/medium/tt7949218/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: dystopian.\nNarrative match: regular-people-stepping-up, world-as-character.\nStreaming on Apple TV.",
+   "runtime": "3 seasons, 24 episodes"
   },
   {
    "id": "tt0805663",
@@ -128,37 +128,6 @@
    "runtime": "2 seasons, 29 episodes"
   },
   {
-   "id": "tt12809988",
-   "type": "series",
-   "name": "Sweet Tooth",
-   "poster": "https://images.metahub.space/poster/medium/tt12809988/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "7.7",
-   "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: dystopian.\nNarrative match: love-as-only-weapon, nature-reasserts-itself, regular-people-stepping-up.\nStreaming on Netflix.",
-   "runtime": "3 seasons, 24 episodes"
-  },
-  {
-   "id": "tt4122068",
-   "type": "series",
-   "name": "Humans",
-   "poster": "https://images.metahub.space/poster/medium/tt4122068/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "7.9",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: cerebral, dystopian.\nNarrative match: body-as-prison, forbidden-knowledge.\nStreaming on Prime Video, Peacock.",
-   "runtime": "3 seasons, 24 episodes"
-  },
-  {
    "id": "tt8694364",
    "type": "series",
    "name": "Years and Years",
@@ -175,20 +144,51 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
-   "id": "tt1286039",
+   "id": "tt12809988",
    "type": "series",
-   "name": "Stargate Universe",
-   "poster": "https://images.metahub.space/poster/medium/tt1286039/img",
+   "name": "Sweet Tooth",
+   "poster": "https://images.metahub.space/poster/medium/tt12809988/img",
    "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "7.6",
+   "releaseInfo": "2021",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: dystopian.\nNarrative match: love-as-only-weapon, nature-reasserts-itself, regular-people-stepping-up.\nStreaming on Netflix.",
+   "runtime": "3 seasons, 24 episodes"
+  },
+  {
+   "id": "tt0485301",
+   "type": "series",
+   "name": "Torchwood",
+   "poster": "https://images.metahub.space/poster/medium/tt0485301/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "7.7",
    "genres": [
     "Action & Adventure",
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Tone match: dystopian.\nNarrative match: found-family, underdog-network.\nStreaming on Prime Video.",
-   "runtime": "2 seasons, 40 episodes"
+   "description": "Tone match: dystopian, paranoid.\nNarrative match: conspiracy-destroys-you, underdog-network.",
+   "runtime": "4 seasons, 41 episodes"
+  },
+  {
+   "id": "tt4122068",
+   "type": "series",
+   "name": "Humans",
+   "poster": "https://images.metahub.space/poster/medium/tt4122068/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: cerebral, dystopian.\nNarrative match: body-as-prison, forbidden-knowledge.\nStreaming on Prime Video, Peacock.",
+   "runtime": "3 seasons, 24 episodes"
   },
   {
    "id": "tt5607976",
@@ -223,20 +223,51 @@
    "runtime": "5 seasons, 110 episodes"
   },
   {
-   "id": "tt0485301",
+   "id": "tt4192998",
    "type": "series",
-   "name": "Torchwood",
-   "poster": "https://images.metahub.space/poster/medium/tt0485301/img",
+   "name": "Occupied",
+   "poster": "https://images.metahub.space/poster/medium/tt4192998/img",
    "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "7.7",
+   "releaseInfo": "2015",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Tone match: dystopian, paranoid.\nNarrative match: revolution-last-resort.\nStreaming on Prime Video.",
+   "runtime": "3 seasons, 24 episodes"
+  },
+  {
+   "id": "tt1286039",
+   "type": "series",
+   "name": "Stargate Universe",
+   "poster": "https://images.metahub.space/poster/medium/tt1286039/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "7.6",
    "genres": [
     "Action & Adventure",
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Tone match: dystopian, paranoid.\nNarrative match: conspiracy-destroys-you, underdog-network.",
-   "runtime": "4 seasons, 41 episodes"
+   "description": "Tone match: dystopian.\nNarrative match: found-family, underdog-network.\nStreaming on Prime Video.",
+   "runtime": "2 seasons, 40 episodes"
+  },
+  {
+   "id": "tt10795658",
+   "type": "series",
+   "name": "Alice in Borderland",
+   "poster": "https://images.metahub.space/poster/medium/tt10795658/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Tone match: cerebral, dystopian.\nNarrative match: man-against-the-world, puzzle-box, time-as-prison.\nStreaming on Netflix.",
+   "runtime": "3 seasons, 22 episodes"
   },
   {
    "id": "tt0374455",
@@ -270,71 +301,6 @@
    "runtime": "10 seasons, 214 episodes"
   },
   {
-   "id": "tt0436992",
-   "type": "series",
-   "name": "Doctor Who",
-   "poster": "https://images.metahub.space/poster/medium/tt0436992/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: dystopian.\nNarrative match: underdog-network.\nStreaming on Philo, AMC+, Kanopy, Spectrum On Demand.",
-   "runtime": "13 seasons, 153 episodes"
-  },
-  {
-   "id": "tt0409630",
-   "type": "series",
-   "name": "Texhnolyze",
-   "poster": "https://images.metahub.space/poster/medium/tt0409630/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "7.5",
-   "genres": [
-    "Animation",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: animation-dark, cerebral, dystopian.\nShares Noboru Takagi (writer) with Attack on Titan.",
-   "runtime": "1 season, 20 episodes"
-  },
-  {
-   "id": "tt0187636",
-   "type": "series",
-   "name": "Farscape",
-   "poster": "https://images.metahub.space/poster/medium/tt0187636/img",
-   "posterShape": "poster",
-   "releaseInfo": "1999",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: dystopian.\nNarrative match: found-family, underdog-network.\nStreaming on Prime Video, fuboTV, Peacock, Peacock Premium+, Shout! Factory.",
-   "runtime": "4 seasons, 88 episodes"
-  },
-  {
-   "id": "tt3358020",
-   "type": "series",
-   "name": "Parasyte -the maxim-",
-   "poster": "https://images.metahub.space/poster/medium/tt3358020/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "8.2",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: animation-dark, dystopian.\nNarrative match: body-as-prison, forbidden-knowledge, nature-reasserts-itself.\nStreaming on HiDive, Hidive.",
-   "runtime": "1 season, 24 episodes"
-  },
-  {
    "id": "tt12590266",
    "type": "series",
    "name": "Cyberpunk: Edgerunners",
@@ -353,20 +319,53 @@
    "runtime": "2 seasons, 20 episodes"
   },
   {
-   "id": "tt10795658",
+   "id": "tt0436992",
    "type": "series",
-   "name": "Alice in Borderland",
-   "poster": "https://images.metahub.space/poster/medium/tt10795658/img",
+   "name": "Doctor Who",
+   "poster": "https://images.metahub.space/poster/medium/tt0436992/img",
    "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "7.8",
+   "releaseInfo": "2005",
+   "imdbRating": "8.5",
    "genres": [
     "Action & Adventure",
     "Drama",
-    "Mystery"
+    "Sci-Fi & Fantasy"
    ],
-   "description": "Tone match: cerebral, dystopian.\nNarrative match: man-against-the-world, puzzle-box, time-as-prison.\nStreaming on Netflix.",
-   "runtime": "3 seasons, 22 episodes"
+   "description": "Tone match: dystopian.\nNarrative match: underdog-network.\nStreaming on Philo, AMC+, Kanopy, Spectrum On Demand.",
+   "runtime": "13 seasons, 153 episodes"
+  },
+  {
+   "id": "tt0187636",
+   "type": "series",
+   "name": "Farscape",
+   "poster": "https://images.metahub.space/poster/medium/tt0187636/img",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: dystopian.\nNarrative match: found-family, underdog-network.\nStreaming on Prime Video, fuboTV, Peacock, Peacock Premium+, Shout! Factory.",
+   "runtime": "4 seasons, 88 episodes"
+  },
+  {
+   "id": "tt0096633",
+   "type": "series",
+   "name": "Legend of the Galactic Heroes",
+   "poster": "https://images.metahub.space/poster/medium/tt0096633/img",
+   "posterShape": "poster",
+   "releaseInfo": "1988",
+   "imdbRating": "9.0",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Sci-Fi & Fantasy",
+    "War & Politics"
+   ],
+   "description": "Tone match: animation-dark, dystopian.\nNarrative match: civilization-is-a-story, empires-decline, revolution-last-resort.",
+   "runtime": "4 seasons, 110 episodes"
   },
   {
    "id": "tt7222086",
@@ -386,36 +385,37 @@
    "runtime": "2 seasons, 25 episodes"
   },
   {
-   "id": "tt4192998",
+   "id": "tt3358020",
    "type": "series",
-   "name": "Occupied",
-   "poster": "https://images.metahub.space/poster/medium/tt4192998/img",
+   "name": "Parasyte -the maxim-",
+   "poster": "https://images.metahub.space/poster/medium/tt3358020/img",
    "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "7.6",
+   "releaseInfo": "2014",
+   "imdbRating": "8.2",
    "genres": [
+    "Action & Adventure",
+    "Animation",
     "Drama",
-    "War & Politics"
+    "Sci-Fi & Fantasy"
    ],
-   "description": "Tone match: dystopian, paranoid.\nNarrative match: revolution-last-resort.\nStreaming on Prime Video.",
-   "runtime": "3 seasons, 24 episodes"
+   "description": "Tone match: animation-dark, dystopian.\nNarrative match: body-as-prison, forbidden-knowledge, nature-reasserts-itself.\nStreaming on HiDive, Hidive.",
+   "runtime": "1 season, 24 episodes"
   },
   {
-   "id": "tt0096633",
+   "id": "tt0409630",
    "type": "series",
-   "name": "Legend of the Galactic Heroes",
-   "poster": "https://images.metahub.space/poster/medium/tt0096633/img",
+   "name": "Texhnolyze",
+   "poster": "https://images.metahub.space/poster/medium/tt0409630/img",
    "posterShape": "poster",
-   "releaseInfo": "1988",
-   "imdbRating": "9.0",
+   "releaseInfo": "2003",
+   "imdbRating": "7.5",
    "genres": [
     "Animation",
     "Drama",
-    "Sci-Fi & Fantasy",
-    "War & Politics"
+    "Sci-Fi & Fantasy"
    ],
-   "description": "Tone match: animation-dark, dystopian.\nNarrative match: civilization-is-a-story, empires-decline, revolution-last-resort.",
-   "runtime": "4 seasons, 110 episodes"
+   "description": "Tone match: animation-dark, cerebral, dystopian.\nShares Noboru Takagi (writer) with Attack on Titan.",
+   "runtime": "1 season, 20 episodes"
   }
  ]
 }

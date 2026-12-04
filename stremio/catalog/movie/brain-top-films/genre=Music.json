@@ -172,6 +172,20 @@
    "runtime": "105 min"
   },
   {
+   "id": "tt2125608",
+   "type": "movie",
+   "name": "Searching for Sugar Man",
+   "poster": "https://images.metahub.space/poster/medium/tt2125608/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "genres": [
+    "Documentary",
+    "Music"
+   ],
+   "description": "Shared genres: Music.\nStreaming on Howdy.",
+   "runtime": "85 min"
+  },
+  {
    "id": "tt0120731",
    "type": "movie",
    "name": "The Legend of 1900",
@@ -185,20 +199,6 @@
    ],
    "description": "Shares Tim Roth (actor) with Pulp Fiction, Reservoir Dogs (loved), The Hateful Eight (loved).\nShared genres: Drama, Music.",
    "runtime": "170 min"
-  },
-  {
-   "id": "tt2125608",
-   "type": "movie",
-   "name": "Searching for Sugar Man",
-   "poster": "https://images.metahub.space/poster/medium/tt2125608/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "genres": [
-    "Documentary",
-    "Music"
-   ],
-   "description": "Shared genres: Music.\nStreaming on Howdy.",
-   "runtime": "85 min"
   }
  ]
 }

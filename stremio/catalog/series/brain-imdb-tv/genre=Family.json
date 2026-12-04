@@ -102,6 +102,23 @@
    "runtime": "3 seasons, 43 episodes"
   },
   {
+   "id": "tt1942683",
+   "type": "series",
+   "name": "The Amazing World of Gumball",
+   "poster": "https://images.metahub.space/poster/medium/tt1942683/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "8.4",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: surreal.\nShared genres: Animation, Comedy, Family, Sci-Fi & Fantasy.\nStreaming on Hulu.",
+   "runtime": "6 seasons, 240 episodes"
+  },
+  {
    "id": "tt1734135",
    "type": "series",
    "name": "Trollhunters: Tales of Arcadia",
@@ -137,39 +154,6 @@
    "runtime": "5 seasons, 76 episodes"
   },
   {
-   "id": "tt1942683",
-   "type": "series",
-   "name": "The Amazing World of Gumball",
-   "poster": "https://images.metahub.space/poster/medium/tt1942683/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "8.4",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: surreal.\nShared genres: Animation, Comedy, Family, Sci-Fi & Fantasy.\nStreaming on Hulu.",
-   "runtime": "6 seasons, 240 episodes"
-  },
-  {
-   "id": "tt0094582",
-   "type": "series",
-   "name": "The Wonder Years",
-   "poster": "https://images.metahub.space/poster/medium/tt0094582/img",
-   "posterShape": "poster",
-   "releaseInfo": "1988",
-   "imdbRating": "8.3",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Family"
-   ],
-   "description": "Shares Arlene Sanford (director) with The West Wing (loved).\nShares Thomas Schlamme (director) with The Americans, Snowfall, House of Cards (loved), The West Wing (loved).\nStreaming on Hulu.",
-   "runtime": "6 seasons, 115 episodes"
-  },
-  {
    "id": "tt0220880",
    "type": "series",
    "name": "Courage the Cowardly Dog",
@@ -186,6 +170,22 @@
    ],
    "description": "Tone match: surreal.\nShares Stephen Root (actor) with Barry (loved), No Country for Old Men, Get Out (loved), Widow's Bay (loved).",
    "runtime": "4 seasons, 102 episodes"
+  },
+  {
+   "id": "tt0094582",
+   "type": "series",
+   "name": "The Wonder Years",
+   "poster": "https://images.metahub.space/poster/medium/tt0094582/img",
+   "posterShape": "poster",
+   "releaseInfo": "1988",
+   "imdbRating": "8.3",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+   ],
+   "description": "Shares Arlene Sanford (director) with The West Wing (loved).\nShares Thomas Schlamme (director) with The Americans, Snowfall, House of Cards (loved), The West Wing (loved).\nStreaming on Hulu.",
+   "runtime": "6 seasons, 115 episodes"
   },
   {
    "id": "tt6922826",
@@ -273,6 +273,21 @@
    "runtime": "5 seasons, 154 episodes"
   },
   {
+   "id": "tt0098800",
+   "type": "series",
+   "name": "The Fresh Prince of Bel-Air",
+   "poster": "https://images.metahub.space/poster/medium/tt0098800/img",
+   "posterShape": "poster",
+   "releaseInfo": "1990",
+   "imdbRating": "7.9",
+   "genres": [
+    "Comedy",
+    "Family"
+   ],
+   "description": "Shares Will Smith (writer) with Suicide Squad (loved).\nShares Matt Tarses (writer) with Bad Monkey (loved).\nStreaming on Hulu.",
+   "runtime": "6 seasons, 148 episodes"
+  },
+  {
    "id": "tt2758770",
    "type": "series",
    "name": "Star vs. the Forces of Evil",
@@ -289,21 +304,6 @@
    ],
    "description": "Shares Zeus Cervas (writer) with SpongeBob SquarePants (loved).\nShares Todd Casey (writer) with The Legend of Vox Machina (loved).\nStreaming on Disney+.",
    "runtime": "4 seasons, 140 episodes"
-  },
-  {
-   "id": "tt0098800",
-   "type": "series",
-   "name": "The Fresh Prince of Bel-Air",
-   "poster": "https://images.metahub.space/poster/medium/tt0098800/img",
-   "posterShape": "poster",
-   "releaseInfo": "1990",
-   "imdbRating": "7.9",
-   "genres": [
-    "Comedy",
-    "Family"
-   ],
-   "description": "Shares Will Smith (writer) with Suicide Squad (loved).\nShares Matt Tarses (writer) with Bad Monkey (loved).\nStreaming on Hulu.",
-   "runtime": "6 seasons, 148 episodes"
   },
   {
    "id": "tt3825904",
@@ -633,22 +633,6 @@
    "runtime": "4 seasons, 106 episodes"
   },
   {
-   "id": "tt0115341",
-   "type": "series",
-   "name": "Sabrina, the Teenage Witch",
-   "poster": "https://images.metahub.space/poster/medium/tt0115341/img",
-   "posterShape": "poster",
-   "releaseInfo": "1996",
-   "imdbRating": "6.7",
-   "genres": [
-    "Comedy",
-    "Family",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Henry Winkler (director) with Barry (loved).\nShares David Grossman (director) with 12 Monkeys (loved), The Expanse (loved), Buffy the Vampire Slayer, Lost (started).\nStreaming on Hulu, Paramount+.",
-   "runtime": "7 seasons, 163 episodes"
-  },
-  {
    "id": "tt5189554",
    "type": "series",
    "name": "Soy Luna",
@@ -664,6 +648,22 @@
    ],
    "description": "Shared genres: Comedy, Family, Mystery.\nStreaming on Disney+.",
    "runtime": "3 seasons, 220 episodes"
+  },
+  {
+   "id": "tt0115341",
+   "type": "series",
+   "name": "Sabrina, the Teenage Witch",
+   "poster": "https://images.metahub.space/poster/medium/tt0115341/img",
+   "posterShape": "poster",
+   "releaseInfo": "1996",
+   "imdbRating": "6.7",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Henry Winkler (director) with Barry (loved).\nShares David Grossman (director) with 12 Monkeys (loved), The Expanse (loved), Buffy the Vampire Slayer, Lost (started).\nStreaming on Hulu, Paramount+.",
+   "runtime": "7 seasons, 163 episodes"
   },
   {
    "id": "tt1131746",

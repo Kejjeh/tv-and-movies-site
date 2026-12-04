@@ -1,24 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt1734135",
-   "type": "series",
-   "name": "Trollhunters: Tales of Arcadia",
-   "poster": "https://images.metahub.space/poster/medium/tt1734135/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy",
-    "Family",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Guillermo del Toro (creator) with Pacific Rim (loved).\nShares Guillermo del Toro (writer) with Pacific Rim (loved).\nStreaming on Netflix.",
-   "runtime": "3 seasons, 52 episodes"
-  },
-  {
    "id": "tt1865718",
    "type": "series",
    "name": "Gravity Falls",
@@ -37,21 +19,57 @@
    "runtime": "2 seasons, 40 episodes"
   },
   {
-   "id": "tt10436228",
+   "id": "tt0220880",
    "type": "series",
-   "name": "Jurassic World Camp Cretaceous",
-   "poster": "https://images.metahub.space/poster/medium/tt10436228/img",
+   "name": "Courage the Cowardly Dog",
+   "poster": "https://images.metahub.space/poster/medium/tt0220880/img",
    "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "7.5",
+   "releaseInfo": "1999",
+   "imdbRating": "8.3",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Kids",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: surreal.\nShares Stephen Root (actor) with Barry (loved), No Country for Old Men, Get Out (loved), Widow's Bay (loved).",
+   "runtime": "4 seasons, 102 episodes"
+  },
+  {
+   "id": "tt1942683",
+   "type": "series",
+   "name": "The Amazing World of Gumball",
+   "poster": "https://images.metahub.space/poster/medium/tt1942683/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "8.4",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: surreal.\nShared genres: Animation, Comedy, Family, Sci-Fi & Fantasy.\nStreaming on Hulu.",
+   "runtime": "6 seasons, 240 episodes"
+  },
+  {
+   "id": "tt1734135",
+   "type": "series",
+   "name": "Trollhunters: Tales of Arcadia",
+   "poster": "https://images.metahub.space/poster/medium/tt1734135/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.4",
    "genres": [
     "Action & Adventure",
     "Animation",
+    "Comedy",
     "Family",
-    "Kids"
+    "Sci-Fi & Fantasy"
    ],
-   "description": "Shares Steven Spielberg (producer) with Minority Report (loved), Saving Private Ryan (loved)…\nShares Sean Giambrone (actor) with Solar Opposites (loved).\nStreaming on Netflix.",
-   "runtime": "5 seasons, 49 episodes"
+   "description": "Shares Guillermo del Toro (creator) with Pacific Rim (loved).\nShares Guillermo del Toro (writer) with Pacific Rim (loved).\nStreaming on Netflix.",
+   "runtime": "3 seasons, 52 episodes"
   },
   {
    "id": "tt5421602",
@@ -67,6 +85,23 @@
    ],
    "description": "Shares Jane Maggs (writer) with The Man Who Fell to Earth (loved).\nShares Helen Shaver (director) with Westworld (loved), Travelers, The Outer Limits, Person of Interest (loved).\nStreaming on Netflix.",
    "runtime": "3 seasons, 27 episodes"
+  },
+  {
+   "id": "tt10436228",
+   "type": "series",
+   "name": "Jurassic World Camp Cretaceous",
+   "poster": "https://images.metahub.space/poster/medium/tt10436228/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Family",
+    "Kids"
+   ],
+   "description": "Shares Steven Spielberg (producer) with Minority Report (loved), Saving Private Ryan (loved)…\nShares Sean Giambrone (actor) with Solar Opposites (loved).\nStreaming on Netflix.",
+   "runtime": "5 seasons, 49 episodes"
   },
   {
    "id": "tt9018736",
@@ -199,6 +234,51 @@
    "runtime": "5 seasons, 186 episodes"
   },
   {
+   "id": "tt0106080",
+   "type": "series",
+   "name": "The Nanny",
+   "poster": "https://images.metahub.space/poster/medium/tt0106080/img",
+   "posterShape": "poster",
+   "releaseInfo": "1993",
+   "imdbRating": "7.2",
+   "genres": [
+    "Comedy",
+    "Family"
+   ],
+   "description": "Shares Bill Lawrence (writer) with Shrinking (loved), Ted Lasso (loved), Bad Monkey (loved).\nShares Daniel Davis (actor) with The Prestige (loved).\nStreaming on Prime Video, Hulu.",
+   "runtime": "6 seasons, 144 episodes"
+  },
+  {
+   "id": "tt0405576",
+   "type": "series",
+   "name": "Ned's Declassified School Survival Guide",
+   "poster": "https://images.metahub.space/poster/medium/tt0405576/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "7.4",
+   "genres": [
+    "Comedy",
+    "Kids"
+   ],
+   "description": "Shares Fred Savage (director) with It's Always Sunny in Philadelphia (loved).\nShares Joe Menendez (director) with 12 Monkeys (loved).\nStreaming on Paramount+.",
+   "runtime": "3 seasons, 55 episodes"
+  },
+  {
+   "id": "tt0098800",
+   "type": "series",
+   "name": "The Fresh Prince of Bel-Air",
+   "poster": "https://images.metahub.space/poster/medium/tt0098800/img",
+   "posterShape": "poster",
+   "releaseInfo": "1990",
+   "imdbRating": "7.9",
+   "genres": [
+    "Comedy",
+    "Family"
+   ],
+   "description": "Shares Will Smith (writer) with Suicide Squad (loved).\nShares Matt Tarses (writer) with Bad Monkey (loved).\nStreaming on Hulu.",
+   "runtime": "6 seasons, 148 episodes"
+  },
+  {
    "id": "tt0103584",
    "type": "series",
    "name": "X-Men",
@@ -232,51 +312,6 @@
    ],
    "description": "Shares Zeus Cervas (writer) with SpongeBob SquarePants (loved).\nShares Todd Casey (writer) with The Legend of Vox Machina (loved).\nStreaming on Disney+.",
    "runtime": "4 seasons, 140 episodes"
-  },
-  {
-   "id": "tt0405576",
-   "type": "series",
-   "name": "Ned's Declassified School Survival Guide",
-   "poster": "https://images.metahub.space/poster/medium/tt0405576/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "7.4",
-   "genres": [
-    "Comedy",
-    "Kids"
-   ],
-   "description": "Shares Fred Savage (director) with It's Always Sunny in Philadelphia (loved).\nShares Joe Menendez (director) with 12 Monkeys (loved).\nStreaming on Paramount+.",
-   "runtime": "3 seasons, 55 episodes"
-  },
-  {
-   "id": "tt0106080",
-   "type": "series",
-   "name": "The Nanny",
-   "poster": "https://images.metahub.space/poster/medium/tt0106080/img",
-   "posterShape": "poster",
-   "releaseInfo": "1993",
-   "imdbRating": "7.2",
-   "genres": [
-    "Comedy",
-    "Family"
-   ],
-   "description": "Shares Bill Lawrence (writer) with Shrinking (loved), Ted Lasso (loved), Bad Monkey (loved).\nShares Daniel Davis (actor) with The Prestige (loved).\nStreaming on Prime Video, Hulu.",
-   "runtime": "6 seasons, 144 episodes"
-  },
-  {
-   "id": "tt0098800",
-   "type": "series",
-   "name": "The Fresh Prince of Bel-Air",
-   "poster": "https://images.metahub.space/poster/medium/tt0098800/img",
-   "posterShape": "poster",
-   "releaseInfo": "1990",
-   "imdbRating": "7.9",
-   "genres": [
-    "Comedy",
-    "Family"
-   ],
-   "description": "Shares Will Smith (writer) with Suicide Squad (loved).\nShares Matt Tarses (writer) with Bad Monkey (loved).\nStreaming on Hulu.",
-   "runtime": "6 seasons, 148 episodes"
   },
   {
    "id": "tt3718778",
@@ -396,22 +431,6 @@
    "runtime": "4 seasons, 65 episodes"
   },
   {
-   "id": "tt0115341",
-   "type": "series",
-   "name": "Sabrina, the Teenage Witch",
-   "poster": "https://images.metahub.space/poster/medium/tt0115341/img",
-   "posterShape": "poster",
-   "releaseInfo": "1996",
-   "imdbRating": "6.7",
-   "genres": [
-    "Comedy",
-    "Family",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Henry Winkler (director) with Barry (loved).\nShares David Grossman (director) with 12 Monkeys (loved), The Expanse (loved), Buffy the Vampire Slayer, Lost (started).\nStreaming on Hulu, Paramount+.",
-   "runtime": "7 seasons, 163 episodes"
-  },
-  {
    "id": "tt5189554",
    "type": "series",
    "name": "Soy Luna",
@@ -427,6 +446,22 @@
    ],
    "description": "Shared genres: Comedy, Family, Mystery.\nStreaming on Disney+.",
    "runtime": "3 seasons, 220 episodes"
+  },
+  {
+   "id": "tt0115341",
+   "type": "series",
+   "name": "Sabrina, the Teenage Witch",
+   "poster": "https://images.metahub.space/poster/medium/tt0115341/img",
+   "posterShape": "poster",
+   "releaseInfo": "1996",
+   "imdbRating": "6.7",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Henry Winkler (director) with Barry (loved).\nShares David Grossman (director) with 12 Monkeys (loved), The Expanse (loved), Buffy the Vampire Slayer, Lost (started).\nStreaming on Hulu, Paramount+.",
+   "runtime": "7 seasons, 163 episodes"
   },
   {
    "id": "tt0229889",
@@ -478,24 +513,6 @@
    "runtime": "9 seasons, 200 episodes"
   },
   {
-   "id": "tt0760437",
-   "type": "series",
-   "name": "Ben 10",
-   "poster": "https://images.metahub.space/poster/medium/tt0760437/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "7.6",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy",
-    "Kids",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Tara Strong (actor) with Loki (loved).\nShares Dee Bradley Baker (actor) with Peacemaker, SpongeBob SquarePants (loved).\nStreaming on YouTube TV.",
-   "runtime": "4 seasons, 52 episodes"
-  },
-  {
    "id": "tt0130417",
    "type": "series",
    "name": "The Tom and Jerry Show",
@@ -513,22 +530,22 @@
    "runtime": "1 season, 48 episodes"
   },
   {
-   "id": "tt0220880",
+   "id": "tt0760437",
    "type": "series",
-   "name": "Courage the Cowardly Dog",
-   "poster": "https://images.metahub.space/poster/medium/tt0220880/img",
+   "name": "Ben 10",
+   "poster": "https://images.metahub.space/poster/medium/tt0760437/img",
    "posterShape": "poster",
-   "releaseInfo": "1999",
-   "imdbRating": "8.3",
+   "releaseInfo": "2005",
+   "imdbRating": "7.6",
    "genres": [
+    "Action & Adventure",
     "Animation",
     "Comedy",
-    "Family",
     "Kids",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Tone match: surreal.\nShares Stephen Root (actor) with Barry (loved), No Country for Old Men, Get Out (loved), Widow's Bay (loved).",
-   "runtime": "4 seasons, 102 episodes"
+   "description": "Shares Tara Strong (actor) with Loki (loved).\nShares Dee Bradley Baker (actor) with Peacemaker, SpongeBob SquarePants (loved).\nStreaming on YouTube TV.",
+   "runtime": "4 seasons, 52 episodes"
   },
   {
    "id": "tt0090390",
@@ -594,23 +611,6 @@
    ],
    "description": "Shares Fred Savage (director) with It's Always Sunny in Philadelphia (loved).\nShared genres: Comedy, Sci-Fi & Fantasy.\nStreaming on Disney+.",
    "runtime": "4 seasons, 106 episodes"
-  },
-  {
-   "id": "tt1942683",
-   "type": "series",
-   "name": "The Amazing World of Gumball",
-   "poster": "https://images.metahub.space/poster/medium/tt1942683/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "8.4",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: surreal.\nShared genres: Animation, Comedy, Family, Sci-Fi & Fantasy.\nStreaming on Hulu.",
-   "runtime": "6 seasons, 240 episodes"
   },
   {
    "id": "tt4839610",
