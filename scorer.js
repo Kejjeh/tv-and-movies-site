@@ -154,7 +154,11 @@
       pairs.push([c, `Narrative match: ${shown}${more}`]);
     }
     pairs.sort((a, b) => b[0] - a[0]);
-    const reasons = pairs.map(([c, t]) => `(+${c.toFixed(3)}) ${t}`);
+    // "+0.250" or "-0.105" (someone from a disliked or hated title counts
+    // against it); a value that rounds to zero reads "+0.000". Same as
+    // brain.scoring._signed.
+    const signed = c => { const v = c.toFixed(3); return v === "-0.000" ? "+0.000" : (v[0] === "-" ? v : "+" + v); };
+    const reasons = pairs.map(([c, t]) => `(${signed(c)}) ${t}`);
 
     return { title: cand, score, breakdown, reasons };
   }
