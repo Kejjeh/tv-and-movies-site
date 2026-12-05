@@ -129,7 +129,8 @@
         `<h3>${highlight(t.name, query)}${fmtYear(t.year)}` +
         `<span class="kind">${global.titleCase(t.kind)}</span>${statusBadge(t)}</h3>` +
         `<div class="creds">${people}</div>` +
-        statusActions(t, !!(clearable && clearable(t)));
+        statusActions(t, !!(clearable && clearable(t))) +
+        (global.MoreLike ? global.MoreLike.buttonHtml(t) : "");
       container.appendChild(card);
     }
     mountPosters(container);
@@ -251,12 +252,18 @@
       "filter-tone", "filter-theme", "filter-narrative", "filter-year-min", "filter-year-max",
       "filter-rating-min", "filter-rating-max", "filter-people"];
     let titles = [];
+    let scoring = null;     // data.json's scoring params, for More like this
     let dataStamp = null;   // which data.json this page judged canClear from
     try {
       const r = await fetch("data.json");
       dataStamp = global.StatusStore ? StatusStore.dataStamp(r) : null;
       const data = await r.json();
       titles = data.titles || [];
+      scoring = {
+        weights: data.weights, role_weights: data.role_weights,
+        status_multipliers: data.status_multipliers, status_affinity: data.status_affinity,
+        narratives: data.narratives,
+      };
       posterPage = global.Posters ? global.Posters.forPage(titles) : null;
       populateOptions(titles, data.narratives);
     } catch (e) {
@@ -471,7 +478,11 @@
       alert("Could not queue: " + ((result.error && result.error.message) || result.error));
     }
 
+    let skips = new Set();   // not-seen marks; More like this leaves them out
     out.addEventListener("click", e => {
+      if (global.MoreLike && global.MoreLike.handleClick(e, {
+        getTitles: () => titles, getParams: () => scoring, getSkipped: () => skips,
+      })) return;
       const clearBtn = e.target.closest(".clear-rating-btn");
       if (clearBtn) {
         const wrap = clearBtn.closest(".status-actions");
@@ -540,6 +551,9 @@
     });
 
     await initStatuses();   // merge stored statuses, set up the auth bar
+    if (global.StatusStore && global.SUPABASE_URL) {
+      StatusStore.loadSkips().then(s => { skips = s; }).catch(() => {});
+    }
     run();
     input.focus();
   }

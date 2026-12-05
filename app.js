@@ -21,6 +21,9 @@ const STATUS_AFFINITY_FALLBACK = {
 };
 
 let DATA = null;
+// "tmdb_id|kind" keys marked not-seen in the confirm queue; More like this
+// leaves them out. Empty until loaded (StatusStore.loadSkips never throws).
+let SKIPS = new Set();
 let POSTERS = null;   // web/posters.js page glue, set once data.json loads
 let WEIGHTS = null;
 let ROLE_WEIGHTS = null;
@@ -108,6 +111,15 @@ async function load() {
   setUpdated();
   document.getElementById("results").addEventListener("click", onStatusClick);
   document.getElementById("continue").addEventListener("click", onStatusClick);
+  // More like this (web/more-like.js): a panel of titles like that one card.
+  document.getElementById("results").addEventListener("click", e => MoreLike.handleClick(e, {
+    getTitles: () => DATA.titles,
+    getParams: () => ({ ...scoringParams(), status_affinity: STATUS_AFFINITY }),
+    getSkipped: () => SKIPS,
+  }));
+  if (window.StatusStore && window.SUPABASE_URL) {
+    StatusStore.loadSkips().then(s => { SKIPS = s; }).catch(() => {});
+  }
   render();
 }
 
@@ -874,6 +886,7 @@ function render() {
         ${STATUS_CHOICES.map(([st, label]) =>
           `<button class="status-btn status-${st}" data-status="${st}">${label}</button>`).join("")}
       </div>
+      ${MoreLike.buttonHtml(t)}
       </div>
     `;
     container.appendChild(card);

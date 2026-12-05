@@ -1,0 +1,30 @@
+/* "More like this" (web/more-like.js): the button on For you and Search
+   cards, and the inline panel it opens. */
+.more-like-btn {
+  margin-top: 0.6rem;
+  background: none;
+  border: 1px solid var(--border-strong);
+  color: var(--text);
+  border-radius: 6px;
+  padding: 0.3rem 0.7rem;
+  font: inherit;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+.more-like-btn:hover, .more-like-btn[aria-expanded="true"] { border-color: var(--accent); color: var(--accent); }
+.more-like-panel {
+  margin-top: 0.6rem;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+.ml-head { margin: 0 0 0.4rem; font-weight: 600; font-size: 0.9rem; }
+.ml-empty { margin: 0; color: var(--text-dim); font-size: 0.85rem; }
+.ml-list { margin: 0; padding-left: 1.3rem; font-size: 0.86rem; }
+.ml-list li { margin-bottom: 0.35rem; }
+.ml-list .ml-name { font-weight: 500; }
+.ml-list .kind { margin-left: 0.4rem; font-size: 0.72rem; color: var(--text-dim); text-transform: uppercase; }
+.ml-list .ml-score { margin-left: 0.4rem; font-size: 0.75rem; color: var(--text-dim); font-variant-numeric: tabular-nums; }
+.ml-list .ml-score::after { content: " score"; }
+.ml-reason { display: block; color: var(--text-dim); font-size: 0.8rem; }
+.ml-reason .r-val { font-variant-numeric: tabular-nums; }
