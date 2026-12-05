@@ -234,6 +234,7 @@
         <div class="t-ep">${epLabel(c.next)}${c.next.name ? ` · “${esc(c.next.name)}”` : ""}${c.next.runtime ? ` · ${c.next.runtime} min` : ""}</div>
         <ul class="t-reasons">${c.reasons.map(r => `<li>${esc(r)}</li>`).join("")}</ul>
         ${c.warnings.map(w => `<p class="t-warn">⚠ ${esc(w)}</p>`).join("")}
+        ${previouslyOnHtml(c)}
         <button class="auth-btn" data-watched="${c.tmdbId}|${c.next.season}|${c.next.episode}">Mark watched</button>
       </article>`);
     const f = L.film;
@@ -252,6 +253,33 @@
     if (film) order.splice(f.promoted ? Math.min(1, order.length) : order.length, 0, film);
     el.innerHTML = `<h2>Tonight's lineup</h2>` + order.join("") + empty;
     mountPosters(el);
+  }
+
+  /* ---------- "Previously on…" (previously-on.js) ----------
+   * After a 14-night gap, a folded recap of the last two episodes watched.
+   * The TMDb summaries are fetched only when it's opened. */
+  const PREV_CACHE = global.PreviouslyOn ? global.PreviouslyOn.sessionCache() : null;
+  function previouslyOnHtml(card) {
+    const P = global.PreviouslyOn;
+    if (!P) return "";
+    const entry = st.rotation.find(r => r.tmdbId === card.tmdbId) || {};
+    return P.detailsHtml(P.recapFor({ tmdbId: card.tmdbId, watches: allWatches(), next: card.next, now: new Date(),
+      from: entry.fromSeason ? { season: entry.fromSeason, episode: entry.fromEpisode || 0 } : null }));
+  }
+  async function onPrevToggle(ev) {
+    const d = ev.target;
+    if (!d.matches || !d.matches("details.t-prev") || !d.open || d.dataset.loaded) return;
+    const P = global.PreviouslyOn, body = d.querySelector(".t-prev-body");
+    const { tmdbId, episodes } = P.parsePrev(d.dataset.prev);
+    d.dataset.loaded = "1";
+    body.innerHTML = `<p class="t-dim">Loading…</p>`;
+    try {
+      body.innerHTML = P.overviewsHtml(await P.loadOverviews(tmdbId, episodes,
+        { apiKey: global.TMDB_API_KEY, cache: PREV_CACHE }), esc);
+    } catch (e) {
+      delete d.dataset.loaded;   // closing and reopening tries again
+      body.innerHTML = `<p class="t-dim">Couldn't load the summaries: ${esc(e.message || e)}</p>`;
+    }
   }
 
   function renderSuggestions(sugs) {
@@ -447,6 +475,7 @@
   async function main() {
     document.addEventListener("click", onClick);
     document.addEventListener("change", onChange);
+    document.addEventListener("toggle", onPrevToggle, true);   // toggle doesn't bubble
     const kept = localStore.get(CHECKIN_STORE);
     if (kept && Date.now() - kept.at < CHECKIN_KEEP_HOURS * 3600e3) { st.checkin = kept.checkin; st.shortOnly = !!kept.shortOnly; }
     try { await loadData(); } catch (e) { status(`Couldn't load data.json: ${e.message || e}`, "error"); return; }
