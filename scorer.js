@@ -123,8 +123,10 @@
       const contrib = totalPeopleW > 0
         ? roleWeight(roleWeights, p.role) * best / totalPeopleW / statusMult.loved
           * weights.people_overlap : 0;
-      // Annotate each shared title with the status that drives its pull.
-      const names = sources
+      // Annotate each shared title with the status that drives its pull. A
+      // person with two credits on one seen title is indexed under it twice;
+      // name each title once (brain.scoring._build_reasons does the same).
+      const names = [...new Set(sources)]
         .map(t => (t.status && t.status !== "ok") ? `${t.name} (${t.status})` : t.name)
         .join(", ");
       pairs.push([contrib, `Shares ${p.name} (${p.role}) with ${names}`]);
