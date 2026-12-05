@@ -779,6 +779,7 @@ function render() {
   renderTogetherPanel();
   const match = together ? partnerMatch() : null;
   if (together && !match) {
+    renderDecide([]);
     document.getElementById("results").innerHTML =
       '<p class="empty">Add the other person\'s ratings export above to see picks for you both.</p>';
     return;
@@ -798,6 +799,7 @@ function render() {
     recs.reverse();
   }
   const top = recs.slice(0, state.topN);
+  renderDecide(top);
 
   const container = document.getElementById("results");
   container.innerHTML = "";
@@ -893,6 +895,74 @@ function render() {
   });
   mountPosters(container);
 }
+
+/* ====== Decide for me ======
+ * One button that picks a single title for tonight from the picks on screen
+ * (so every filter applies), weighted toward higher scores by decide.js.
+ * "Pick again" never repeats a title until the list runs out. Hidden in
+ * blind spots mode: a random blind spot is not a pick for tonight. Kept apart
+ * from card rendering: render() only hands it the picks on screen. */
+const DECIDE = { top: [], shown: [], pick: null };
+
+function renderDecide(top) {
+  const el = document.getElementById("decide");
+  if (!el || !window.Decide) return;
+  DECIDE.top = state.mode === "anti" ? [] : top;
+  // render() builds new rec objects each time: swap in the fresh one by key.
+  // Filters changed or the pick was marked seen: the pick is gone, start fresh.
+  if (DECIDE.pick) {
+    DECIDE.pick = Decide.current(DECIDE.pick, DECIDE.top);
+    if (!DECIDE.pick) DECIDE.shown = [];
+  }
+  if (DECIDE.top.length === 0) { el.hidden = true; el.innerHTML = ""; return; }
+  el.hidden = false;
+  if (!DECIDE.pick) {
+    el.innerHTML = `<button type="button" class="decide-btn" data-decide="pick">Decide for me</button>` +
+      `<span class="decide-hint">One pick from these ${DECIDE.top.length}, better scores more likely</span>`;
+  } else {
+    const rec = DECIDE.pick;
+    const t = rec.title;
+    const meta = [
+      t.year ? String(t.year) : "",
+      t.kind === "movie" ? "Film" : "TV",
+      escapeHtml((t.genres || []).slice(0, 3).join(", ")),
+      t.imdb_rating ? `IMDb ${t.imdb_rating}` : "",
+    ].filter(Boolean).join(" \u00b7 ");
+    const rank = DECIDE.top.indexOf(rec) + 1;
+    const seenAll = DECIDE.shown.length;
+    el.innerHTML = `<article class="decide-card">` + posterSlot(t, true) +
+      `<div class="decide-body">` +
+      `<p class="decide-label">Tonight, watch</p>` +
+      `<h3>${escapeHtml(t.name)}</h3>` +
+      `<div class="meta">${meta} \u00b7 No. ${rank} on your list \u00b7 ` +
+      `<span class="match">${Math.round(rec.score * 100)} <small>score</small></span></div>` +
+      `<ul class="reasons">${(rec.reasons || []).slice(0, REASONS_SHOWN).map(reasonLi).join("")}</ul>` +
+      `<div class="decide-actions">` +
+      `<button type="button" class="decide-btn" data-decide="again">Pick again</button>` +
+      `<button type="button" class="decide-close" data-decide="close">Back to the list</button>` +
+      `<span class="decide-hint">${seenAll} of ${DECIDE.top.length} shown</span>` +
+      `</div></div></article>`;
+    mountPosters(el);
+  }
+}
+
+function onDecideClick(e) {
+  const btn = e.target.closest("[data-decide]");
+  if (!btn) return;
+  const act = btn.dataset.decide;
+  if (act === "close") {
+    DECIDE.pick = null;
+    DECIDE.shown = [];
+  } else {
+    const r = Decide.pickAgain(DECIDE.top, DECIDE.shown);
+    DECIDE.pick = r.pick;
+    DECIDE.shown = r.shown;
+  }
+  renderDecide(DECIDE.top);
+  const again = document.querySelector('#decide [data-decide="again"]');
+  if (act !== "close" && again) again.focus();
+}
+document.getElementById("decide")?.addEventListener("click", onDecideClick);
 
 /* escapeHtml is provided by ui.js (loaded first). */
 

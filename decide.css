@@ -1,0 +1,35 @@
+/* "Decide for me" on For you (web/decide.js + the Decide block in app.js).
+   Its own file so it stays apart from the card styles in styles.css. */
+.decide { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; margin: 0 0 1rem; }
+.decide[hidden] { display: none; }
+.decide-btn {
+  font: 600 0.95rem var(--body); padding: 0.55rem 1.1rem; border-radius: 999px; cursor: pointer;
+  background: var(--accent); color: var(--accent-ink); border: 1px solid var(--accent);
+}
+.decide-btn:hover { filter: brightness(1.08); }
+.decide-btn:focus-visible, .decide-close:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+.decide-close {
+  font: 500 0.9rem var(--body); padding: 0.5rem 0.9rem; border-radius: 999px; cursor: pointer;
+  background: none; color: var(--text); border: 1px solid var(--border-strong);
+}
+.decide-close:hover { border-color: var(--accent); }
+.decide-hint { color: var(--text-dim); font-size: 0.82rem; }
+
+.decide-card {
+  flex: 1 1 100%; display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; padding: 1.25rem;
+  background: var(--surface); border: 1px solid var(--accent); border-radius: 12px;
+}
+.decide-card .card-poster { float: none; margin: 0; flex: 0 1 180px; width: auto; min-width: 120px; align-self: flex-start; }
+.decide-body { flex: 999 1 320px; min-width: 0; }
+.decide-label {
+  margin: 0; color: var(--accent); font-size: 0.8rem; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.1em;
+}
+.decide-card h3 {
+  font-family: var(--display); font-size: clamp(2rem, 6vw, 3.5rem); font-weight: 800;
+  line-height: 0.95; letter-spacing: -0.03em; margin: 0.4rem 0 0.5rem; overflow-wrap: anywhere;
+}
+.decide-card .meta .match { font-size: 1.1rem; }
+.decide-card .reasons { margin: 0.75rem 0; max-width: 40rem; }
+.decide-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.75rem; }
+@media (max-width: 480px) { .decide-card .card-poster { flex-basis: 96px; min-width: 96px; } }
