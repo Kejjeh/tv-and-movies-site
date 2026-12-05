@@ -171,6 +171,8 @@
     if (st.trakt.unmapped.length) banner.push(`${st.trakt.unmapped.length} Trakt episode(s) couldn't be matched to a TMDb show and were left out.`);
     if (st.showErrors.length) banner.push(`Couldn't load episodes for: ${st.showErrors.join("; ")}`);
     if (banner.length && $("t-status").hidden) status(banner.join(" "), st.traktError ? "error" : "note");
+    // "Does it get better?" (season-trend-panel.js): started shows are public, so it shows logged out too.
+    if (global.SeasonTrendPanel) global.SeasonTrendPanel.update($("t-trend"), { rotation: user ? st.rotation : [], started: st.started });
     if (!user) {
       $("t-checkin").innerHTML = `<p class="empty">Log in (top right) to use Tonight.</p>`;
       ["t-rate", "t-lineup", "t-suggest"].forEach(id => { $(id).hidden = true; });
