@@ -969,7 +969,36 @@ document.getElementById("decide")?.addEventListener("click", onDecideClick);
 // A rejected load (bad deploy, offline, malformed data.json) used to leave the
 // page on "Loading data…" forever with only an unhandled rejection in the
 // console. Surface it where the user is already looking.
-load().catch(err => {
+load().then(() => runQuickAdd().catch(e => console.warn("quick add failed:", e))).catch(err => {
   const el = document.getElementById("subtitle");
   if (el) el.textContent = "Couldn't load data.json — try reloading. (" + (err && err.message || err) + ")";
 });
+
+
+/* ====== Save from anywhere (quick-add.js, bookmarklet.js) ======
+   index.html?add=tt1234567 queues that title, through the outbox like every
+   other write. Runs once data.json and the sign-in state are loaded. */
+async function runQuickAdd() {
+  if (!window.QuickAdd) return;
+  const tt = QuickAdd.parseAddParam(location.search);
+  if (!tt && !new URLSearchParams(location.search).has("add")) return;
+  const banner = document.createElement("p");
+  banner.className = "quick-add-banner";
+  banner.setAttribute("role", "status");
+  banner.textContent = tt ? `Saving ${tt}…` : "";
+  document.querySelector("header").insertAdjacentElement("afterend", banner);
+  const result = await QuickAdd.quickAdd(tt, {
+    titles: RAW_TITLES,
+    isLoggedIn: () => loggedIn,
+    findByImdbId: id => window.findByImdbId(id),
+    submit: ops => (WRITES
+      ? WRITES.submit(ops)
+      : Promise.resolve({ ok: false, permanent: true, error: new Error("not connected") })),
+  });
+  banner.textContent = QuickAdd.bannerText(result, tt || "That link");
+  banner.dataset.outcome = result.outcome;
+  if (QuickAdd.shouldStrip(result)) {
+    history.replaceState(history.state, "",
+      QuickAdd.stripAddParam(location.pathname, location.search, location.hash));
+  }
+}

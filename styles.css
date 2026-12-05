@@ -1030,3 +1030,11 @@ main.confirm-layout { display: block; }
 /* "Held back by" (held-back.js): what kept a pick lower than the others on screen. */
 .held-label { margin: 0.6rem 0 0.2rem; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-dim); }
 .reasons-held li, .reasons-held li:first-child { color: var(--text-dim); }
+
+/* Save from anywhere (quick-add.js): the ?add= result, under the header. */
+.quick-add-banner { margin: 0; padding: 0.6rem 1rem; background: var(--surface-2); color: var(--text);
+  border-bottom: 2px solid var(--genre); font-size: 0.9rem; line-height: 1.4; }
+.quick-add-banner[data-outcome="added"], .quick-add-banner[data-outcome="known"] { border-bottom-color: var(--accent, var(--genre)); }
+.save-anywhere { margin-top: 1.5rem; font-size: 0.85rem; color: var(--text-dim); }
+.save-anywhere summary { cursor: pointer; }
+.save-anywhere a { display: inline-block; cursor: grab; }
