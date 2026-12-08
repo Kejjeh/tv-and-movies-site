@@ -1,0 +1,62 @@
+/* family.css: the screen family's shared look.
+ *
+ * Canonical copy: Kejjeh/screen-family docs/family.css, copied byte-identical
+ * into each member like family.js. Tokens follow the brain site's "cinema"
+ * palette (near-black ground, one acid-lime accent), so every site reads as
+ * one family. The brain keeps its own styles.css; members built from scratch
+ * can use .fam-* building blocks directly.
+ */
+:root {
+  --fam-bg: #0a0a0c;
+  --fam-surface: #131317;
+  --fam-surface-2: #1b1b21;
+  --fam-text: #f4f2ec;
+  --fam-dim: #a3a39b;
+  --fam-accent: #e8ff59;
+  --fam-accent-ink: #0a0a0c;
+  --fam-border: #24242b;
+  --fam-border-strong: #34343d;
+  --fam-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --fam-body: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* The family bar: a thin strip above each site's own header. */
+.family-bar {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.1rem;
+  padding: 0.35rem 2rem; font: 500 0.78rem/1.6 var(--fam-body);
+  background: var(--fam-bg); border-bottom: 1px solid var(--fam-border);
+  letter-spacing: 0.02em;
+}
+.family-bar a { color: var(--fam-dim); text-decoration: none; padding: 0.15rem 0; }
+.family-bar a:hover { color: var(--fam-text); }
+.family-bar a.current { color: var(--fam-accent); }
+@media (max-width: 760px) { .family-bar { padding: 0.35rem 1rem; overflow-x: auto; flex-wrap: nowrap; } }
+
+/* "Elsewhere:" badges on a title card: labels side by side, never a score. */
+.family-badges { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.3rem 0.45rem; margin-top: 0.5rem; font-size: 0.8rem; }
+.family-lead { color: var(--fam-dim); }
+.family-badge {
+  color: var(--fam-text); text-decoration: none; white-space: nowrap;
+  border: 1px solid var(--fam-border-strong); border-radius: 999px; padding: 0.05rem 0.6rem;
+}
+.family-badge b { color: var(--fam-accent); font-weight: 600; }
+.family-badge:hover { border-color: var(--fam-text); }
+
+/* Building blocks for members built from scratch. */
+.fam-page { margin: 0; background: var(--fam-bg); color: var(--fam-text); font-family: var(--fam-body); line-height: 1.5; }
+.fam-header { padding: 1.5rem 2rem 1rem; border-bottom: 1px solid var(--fam-border); }
+.fam-header h1 { margin: 0; font: 700 1.6rem/1.2 var(--fam-display); }
+.fam-header p { margin: 0.25rem 0 0; color: var(--fam-dim); font-size: 0.9rem; }
+.fam-main { max-width: 1100px; margin: 0 auto; padding: 1.5rem 2rem 4rem; }
+.fam-card { background: var(--fam-surface); border: 1px solid var(--fam-border); border-radius: 12px; padding: 1rem 1.1rem; }
+.fam-card.target { border-color: var(--fam-accent); }
+.fam-dim { color: var(--fam-dim); }
+.fam-score { color: var(--fam-accent); font-weight: 700; font-variant-numeric: tabular-nums; }
+.fam-chip {
+  background: transparent; color: var(--fam-text); border: 1px solid var(--fam-border-strong);
+  border-radius: 999px; padding: 0.4rem 0.9rem; font: inherit; font-size: 0.85rem; cursor: pointer;
+}
+.fam-chip[aria-pressed="true"] { background: var(--fam-text); color: var(--fam-bg); border-color: var(--fam-text); }
+.fam-footer { color: var(--fam-dim); font-size: 0.78rem; padding: 2rem; text-align: center; border-top: 1px solid var(--fam-border); }
+.fam-footer a { color: var(--fam-dim); }
+@media (max-width: 760px) { .fam-header, .fam-main { padding-left: 1rem; padding-right: 1rem; } }

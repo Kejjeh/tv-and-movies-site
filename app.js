@@ -121,6 +121,8 @@ async function load() {
     StatusStore.loadSkips().then(s => { SKIPS = s; }).catch(() => {});
   }
   render();
+  // Screen family: re-render once the links index arrives, for the badges.
+  if (window.FamilyGlue) FamilyGlue.onLinks(() => render());
 }
 
 /* ====== Status editing (Supabase) ====== */
@@ -891,6 +893,9 @@ function render() {
       ${MoreLike.buttonHtml(t)}
       </div>
     `;
+    // Screen family: "Elsewhere" badges (family-glue.js), above the rate row.
+    const famRow = window.FamilyGlue ? FamilyGlue.badgeRow(document, t) : null;
+    if (famRow) card.querySelector(".rec-body").insertBefore(famRow, card.querySelector(".status-actions"));
     container.appendChild(card);
   });
   mountPosters(container);

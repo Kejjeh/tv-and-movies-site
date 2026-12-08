@@ -131,6 +131,9 @@
         `<div class="creds">${people}</div>` +
         statusActions(t, !!(clearable && clearable(t))) +
         (global.MoreLike ? global.MoreLike.buttonHtml(t) : "");
+      // Screen family: "Elsewhere" badges (family-glue.js).
+      const famRow = global.FamilyGlue ? global.FamilyGlue.badgeRow(document, t) : null;
+      if (famRow) card.appendChild(famRow);
       container.appendChild(card);
     }
     mountPosters(container);
@@ -554,8 +557,22 @@
     if (global.StatusStore && global.SUPABASE_URL) {
       StatusStore.loadSkips().then(s => { skips = s; }).catch(() => {});
     }
+    // Screen family: search.html#title=movie:550 opens that title (the link
+    // every family site uses for the brain); badges appear once links load.
+    const openFromHash = () => {
+      const key = global.Family ? global.Family.titleFromHash(global.location.hash) : null;
+      const parsed = key && global.Family.parseKey(key);
+      const t = parsed && RAW_BY_KEY.get(`${parsed.id}|${parsed.kind}`);
+      if (!t) return false;
+      if (mode !== "catalogue") document.querySelector('[data-mode="catalogue"]')?.click();
+      input.value = t.name;
+      return true;
+    };
+    const opened = openFromHash();
+    global.addEventListener("hashchange", () => { if (openFromHash()) run(); });
+    if (global.FamilyGlue) global.FamilyGlue.onLinks(() => { if (mode !== "universe") runCatalogue(); });
     run();
-    input.focus();
+    if (!opened) input.focus();
   }
 
   if (global.document) {
