@@ -91,6 +91,16 @@ DESCRIPTION:Directed by Matt Shakman\, who you follow
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:radar-movie-911916@tv-and-movies-brain
+DTSTAMP:20270616T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Spider-Man: Beyond the Spider-Verse (movie)
+DESCRIPTION:Written by Phil Lord\, who you follow · Next in the Spider-Man
+ : Spider-Verse Collection\, which you've partly seen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:radar-tv-125988@tv-and-movies-brain
 DTSTAMP:20270708T000000Z
 DTSTART;VALUE=DATE:20270708
