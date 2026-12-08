@@ -127,6 +127,55 @@
    "runtime": "150 min"
   },
   {
+   "id": "tt0112573",
+   "type": "movie",
+   "name": "Braveheart",
+   "poster": "https://images.metahub.space/poster/medium/tt0112573/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action",
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shares Brendan Gleeson (actor) with Edge of Tomorrow (loved), 28 Days Later (loved), In Bruges (loved)…\nShared genres: Action, Drama, History, War.\nStreaming on fuboTV, Paramount+.",
+   "runtime": "178 min"
+  },
+  {
+   "id": "tt0057115",
+   "type": "movie",
+   "name": "The Great Escape",
+   "poster": "https://images.metahub.space/poster/medium/tt0057115/img",
+   "posterShape": "poster",
+   "releaseInfo": "1963",
+   "imdbRating": "8.2",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "War"
+   ],
+   "description": "Shares James Clavell (writer) with Shōgun (loved).\nShares James Clavell (producer) with Shōgun (loved).\nStreaming on fuboTV, MGM+, YouTube TV, History Vault.",
+   "runtime": "173 min"
+  },
+  {
+   "id": "tt0031381",
+   "type": "movie",
+   "name": "Gone with the Wind",
+   "poster": "https://images.metahub.space/poster/medium/tt0031381/img",
+   "posterShape": "poster",
+   "releaseInfo": "1939",
+   "imdbRating": "8.2",
+   "genres": [
+    "Drama",
+    "Romance",
+    "War"
+   ],
+   "description": "Shared genres: Drama, Romance, War.\nStreaming on HBO Max, YouTube TV.",
+   "runtime": "238 min"
+  },
+  {
    "id": "tt2119532",
    "type": "movie",
    "name": "Hacksaw Ridge",
@@ -141,6 +190,37 @@
    ],
    "description": "Shares Lawrence Bender (producer) with Inglourious Basterds (loved), Pulp Fiction, Reservoir Dogs (loved).\nShares Brian Oliver (producer) with Legend (loved).\nStreaming on Peacock, Philo, AMC+, Angel Studios, Lionsgate+, Peacock Premium+.",
    "runtime": "139 min"
+  },
+  {
+   "id": "tt0077416",
+   "type": "movie",
+   "name": "The Deer Hunter",
+   "poster": "https://images.metahub.space/poster/medium/tt0077416/img",
+   "posterShape": "poster",
+   "releaseInfo": "1978",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Shares Michael Deeley (producer) with Blade Runner (loved).\nShares Robert De Niro (actor) with GoodFellas (loved), Casino (loved), Heat (loved), The Irishman, Joker (loved).\nStreaming on Netflix.",
+   "runtime": "183 min"
+  },
+  {
+   "id": "tt0017925",
+   "type": "movie",
+   "name": "The General",
+   "poster": "https://images.metahub.space/poster/medium/tt0017925/img",
+   "posterShape": "poster",
+   "releaseInfo": "1926",
+   "imdbRating": "8.1",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "War"
+   ],
+   "description": "Shared genres: Comedy, Romance, War.\nStreaming on Prime Video, fuboTV, JustWatch TV+, MGM+, FlixFling, Cohen Media, Kino Film Collection, Artiflix.",
+   "runtime": "79 min"
   },
   {
    "id": "tt2084970",
@@ -173,6 +253,21 @@
    ],
    "description": "Shared genres: Drama, War.\nStreaming on HBO Max, Criterion Channel, Darkroom, Artiflix.",
    "runtime": "104 min"
+  },
+  {
+   "id": "tt0060474",
+   "type": "movie",
+   "name": "Don't Look Now... We're Being Shot At!",
+   "poster": "https://images.metahub.space/poster/medium/tt0060474/img",
+   "posterShape": "poster",
+   "releaseInfo": "1966",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "War"
+   ],
+   "description": "Shared genres: Comedy, War.\nStreaming on France Channel.",
+   "runtime": "132 min"
   },
   {
    "id": "tt0041996",

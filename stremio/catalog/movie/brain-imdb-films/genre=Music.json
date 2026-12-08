@@ -34,6 +34,37 @@
    "runtime": "105 min"
   },
   {
+   "id": "tt2125608",
+   "type": "movie",
+   "name": "Searching for Sugar Man",
+   "poster": "https://images.metahub.space/poster/medium/tt2125608/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.2",
+   "genres": [
+    "Documentary",
+    "Music"
+   ],
+   "description": "Shared genres: Music.\nStreaming on Howdy.",
+   "runtime": "85 min"
+  },
+  {
+   "id": "tt10366460",
+   "type": "movie",
+   "name": "CODA",
+   "poster": "https://images.metahub.space/poster/medium/tt10366460/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Music",
+    "Romance"
+   ],
+   "description": "Shares Patrick Wachsberger (producer) with Mr. & Mrs. Smith (loved).\nShares Philippe Rousselet (producer) with Source Code (loved).\nStreaming on Apple TV.",
+   "runtime": "112 min"
+  },
+  {
    "id": "tt2948372",
    "type": "movie",
    "name": "Soul",
@@ -52,6 +83,21 @@
    "runtime": "101 min"
   },
   {
+   "id": "tt0084503",
+   "type": "movie",
+   "name": "Pink Floyd: The Wall",
+   "poster": "https://images.metahub.space/poster/medium/tt0084503/img",
+   "posterShape": "poster",
+   "releaseInfo": "1982",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Music"
+   ],
+   "description": "Shares Alan Marshall (producer) with Starship Troopers (loved).\nShared genres: Drama, Music.",
+   "runtime": "95 min"
+  },
+  {
    "id": "tt0120731",
    "type": "movie",
    "name": "The Legend of 1900",
@@ -65,6 +111,38 @@
    ],
    "description": "Shares Tim Roth (actor) with Pulp Fiction, Reservoir Dogs (loved), The Hateful Eight (loved).\nShared genres: Drama, Music.",
    "runtime": "170 min"
+  },
+  {
+   "id": "tt1727824",
+   "type": "movie",
+   "name": "Bohemian Rhapsody",
+   "poster": "https://images.metahub.space/poster/medium/tt1727824/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Music"
+   ],
+   "description": "Shares Anthony McCarten (writer) with Darkest Hour (loved).\nShares Arnon Milchan (producer) with The Lighthouse, Gone Girl (loved), Heat (loved), Fight Club…\nStreaming on YouTube TV.",
+   "runtime": "135 min"
+  },
+  {
+   "id": "tt3544112",
+   "type": "movie",
+   "name": "Sing Street",
+   "poster": "https://images.metahub.space/poster/medium/tt3544112/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.9",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Music",
+    "Romance"
+   ],
+   "description": "Shares Anthony Bregman (producer) with Synecdoche, New York (loved), Eternal Sunshine of the Spotless Mind (loved).\nShares Bob Weinstein (producer) with Inglourious Basterds (loved), Django Unchained (loved), Pulp Fiction…\nStreaming on HBO Max, Starz.",
+   "runtime": "105 min"
   },
   {
    "id": "tt6473066",
@@ -95,6 +173,23 @@
    ],
    "description": "Tone match: antihero.\nNarrative match: emotionally-brutal-comedy, masculinity-in-crisis.",
    "runtime": "105 min"
+  },
+  {
+   "id": "tt14205554",
+   "type": "movie",
+   "name": "KPop Demon Hunters",
+   "poster": "https://images.metahub.space/poster/medium/tt14205554/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "7.4",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Fantasy",
+    "Music"
+   ],
+   "description": "Shares Daniel Dae Kim (actor) with Pantheon (loved), Lost (started).\nShares Lee Byung-hun (actor) with Squid Game (loved).\nStreaming on Netflix.",
+   "runtime": "96 min"
   },
   {
    "id": "tt11378946",

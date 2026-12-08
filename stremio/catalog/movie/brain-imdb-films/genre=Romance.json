@@ -160,6 +160,24 @@
    "runtime": "126 min"
   },
   {
+   "id": "tt2388725",
+   "type": "movie",
+   "name": "Paperman",
+   "poster": "https://images.metahub.space/poster/medium/tt2388725/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.2",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Shares Kari Wahlgren (actor) with Rick and Morty, Solar Opposites (loved).\nShared genres: Animation, Comedy, Family, Fantasy, Romance.\nStreaming on Disney+.",
+   "runtime": "7 min"
+  },
+  {
    "id": "tt5323662",
    "type": "movie",
    "name": "A Silent Voice: The Movie",
@@ -174,6 +192,37 @@
    ],
    "description": "Shares Kensuke Tateishi (producer) with Attack on Titan.\nShares Osamu Yoshiba (producer) with Attack on Titan.\nStreaming on Crunchyroll.",
    "runtime": "129 min"
+  },
+  {
+   "id": "tt0211915",
+   "type": "movie",
+   "name": "Amélie",
+   "poster": "https://images.metahub.space/poster/medium/tt0211915/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "description": "Shared genres: Comedy, Romance.",
+   "runtime": "122 min"
+  },
+  {
+   "id": "tt0031381",
+   "type": "movie",
+   "name": "Gone with the Wind",
+   "poster": "https://images.metahub.space/poster/medium/tt0031381/img",
+   "posterShape": "poster",
+   "releaseInfo": "1939",
+   "imdbRating": "8.2",
+   "genres": [
+    "Drama",
+    "Romance",
+    "War"
+   ],
+   "description": "Shared genres: Drama, Romance, War.\nStreaming on HBO Max, YouTube TV.",
+   "runtime": "238 min"
   },
   {
    "id": "tt0052357",
@@ -239,6 +288,22 @@
    "runtime": "101 min"
   },
   {
+   "id": "tt0017925",
+   "type": "movie",
+   "name": "The General",
+   "poster": "https://images.metahub.space/poster/medium/tt0017925/img",
+   "posterShape": "poster",
+   "releaseInfo": "1926",
+   "imdbRating": "8.1",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "War"
+   ],
+   "description": "Shared genres: Comedy, Romance, War.\nStreaming on Prime Video, fuboTV, JustWatch TV+, MGM+, FlixFling, Cohen Media, Kino Film Collection, Artiflix.",
+   "runtime": "79 min"
+  },
+  {
    "id": "tt7236034",
    "type": "movie",
    "name": "I Want to Eat Your Pancreas",
@@ -255,6 +320,85 @@
    "runtime": "108 min"
   },
   {
+   "id": "tt0120338",
+   "type": "movie",
+   "name": "Titanic",
+   "poster": "https://images.metahub.space/poster/medium/tt0120338/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Shares James Cameron (writer) with The Terminator (loved), Terminator 2: Judgment Day (loved), Avatar (loved)…\nShares James Cameron (director) with The Terminator (loved), Terminator 2: Judgment Day (loved), Avatar (loved)…\nStreaming on Apple TV, Paramount+, YouTube TV.",
+   "runtime": "194 min"
+  },
+  {
+   "id": "tt3783958",
+   "type": "movie",
+   "name": "La La Land",
+   "poster": "https://images.metahub.space/poster/medium/tt3783958/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.0",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "description": "Shares Damien Chazelle (writer) with Whiplash (loved), Babylon (loved).\nShares Gary Gilbert (producer) with Counterpart (loved).\nStreaming on fuboTV, Lionsgate+.",
+   "runtime": "129 min"
+  },
+  {
+   "id": "tt0111495",
+   "type": "movie",
+   "name": "Three Colors: Red",
+   "poster": "https://images.metahub.space/poster/medium/tt0111495/img",
+   "posterShape": "poster",
+   "releaseInfo": "1994",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Romance"
+   ],
+   "description": "Tone match: cerebral.\nShared genres: Drama, Mystery, Romance.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "100 min"
+  },
+  {
+   "id": "tt10366460",
+   "type": "movie",
+   "name": "CODA",
+   "poster": "https://images.metahub.space/poster/medium/tt10366460/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Music",
+    "Romance"
+   ],
+   "description": "Shares Patrick Wachsberger (producer) with Mr. & Mrs. Smith (loved).\nShares Philippe Rousselet (producer) with Source Code (loved).\nStreaming on Apple TV.",
+   "runtime": "112 min"
+  },
+  {
+   "id": "tt0032976",
+   "type": "movie",
+   "name": "Rebecca",
+   "poster": "https://images.metahub.space/poster/medium/tt0032976/img",
+   "posterShape": "poster",
+   "releaseInfo": "1940",
+   "imdbRating": "8.0",
+   "genres": [
+    "Mystery",
+    "Romance",
+    "Thriller"
+   ],
+   "description": "Shared genres: Mystery, Romance, Thriller.\nStreaming on JustWatch TV+, Brew.",
+   "runtime": "130 min"
+  },
+  {
    "id": "tt0112870",
    "type": "movie",
    "name": "Dilwale Dulhania Le Jayenge",
@@ -269,6 +413,22 @@
    ],
    "description": "Shared genres: Comedy, Drama, Romance.\nStreaming on Netflix.",
    "runtime": "190 min"
+  },
+  {
+   "id": "tt0046250",
+   "type": "movie",
+   "name": "Roman Holiday",
+   "poster": "https://images.metahub.space/poster/medium/tt0046250/img",
+   "posterShape": "poster",
+   "releaseInfo": "1953",
+   "imdbRating": "8.0",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "description": "Shared genres: Comedy, Drama, Romance.\nStreaming on fuboTV, MGM+, Philo.",
+   "runtime": "119 min"
   },
   {
    "id": "tt0118694",
@@ -299,6 +459,23 @@
    ],
    "description": "Shared genres: Drama, Romance.\nStreaming on HBO Max.",
    "runtime": "121 min"
+  },
+  {
+   "id": "tt3544112",
+   "type": "movie",
+   "name": "Sing Street",
+   "poster": "https://images.metahub.space/poster/medium/tt3544112/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.9",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Music",
+    "Romance"
+   ],
+   "description": "Shares Anthony Bregman (producer) with Synecdoche, New York (loved), Eternal Sunshine of the Spotless Mind (loved).\nShares Bob Weinstein (producer) with Inglourious Basterds (loved), Django Unchained (loved), Pulp Fiction…\nStreaming on HBO Max, Starz.",
+   "runtime": "105 min"
   },
   {
    "id": "tt1188996",
@@ -332,6 +509,21 @@
    "runtime": "102 min"
   },
   {
+   "id": "tt1702014",
+   "type": "movie",
+   "name": "The Way He Looks",
+   "poster": "https://images.metahub.space/poster/medium/tt1702014/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Shared genres: Drama, Romance.\nStreaming on Strand Releasing.",
+   "runtime": "96 min"
+  },
+  {
    "id": "tt2194499",
    "type": "movie",
    "name": "About Time",
@@ -363,6 +555,37 @@
    "runtime": "128 min"
   },
   {
+   "id": "tt0291350",
+   "type": "movie",
+   "name": "Millennium Actress",
+   "poster": "https://images.metahub.space/poster/medium/tt0291350/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "7.8",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Romance"
+   ],
+   "description": "Tone match: surreal.\nShares Masao Maruyama (producer) with Death Note.\nStreaming on HBO Max, Retrocrush, AsianCrush.",
+   "runtime": "87 min"
+  },
+  {
+   "id": "tt0332280",
+   "type": "movie",
+   "name": "The Notebook",
+   "poster": "https://images.metahub.space/poster/medium/tt0332280/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Shares Lynn Harris (producer) with Se7en (loved), Magnolia (loved).\nShares Mark Johnson (producer) with Breaking Bad, Better Call Saul, Halt and Catch Fire (loved)…\nStreaming on Apple TV.",
+   "runtime": "123 min"
+  },
+  {
    "id": "tt5726616",
    "type": "movie",
    "name": "Call Me by Your Name",
@@ -392,6 +615,22 @@
    ],
    "description": "Shares Masanori Miyake (producer) with Solo Leveling (loved).\nShares Koki Uchiyama (actor) with Devilman Crybaby.",
    "runtime": "45 min"
+  },
+  {
+   "id": "tt0110877",
+   "type": "movie",
+   "name": "The Postman",
+   "poster": "https://images.metahub.space/poster/medium/tt0110877/img",
+   "posterShape": "poster",
+   "releaseInfo": "1994",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "description": "Shared genres: Comedy, Drama, Romance.",
+   "runtime": "114 min"
   },
   {
    "id": "tt0452039",
@@ -443,6 +682,55 @@
    "runtime": "89 min"
   },
   {
+   "id": "tt6969946",
+   "type": "movie",
+   "name": "In a Heartbeat",
+   "poster": "https://images.metahub.space/poster/medium/tt6969946/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.6",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Romance"
+   ],
+   "description": "Shared genres: Animation, Comedy, Romance.",
+   "runtime": "4 min"
+  },
+  {
+   "id": "tt5164432",
+   "type": "movie",
+   "name": "Love, Simon",
+   "poster": "https://images.metahub.space/poster/medium/tt5164432/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "7.5",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "description": "Shares Wyck Godfrey (producer) with Babylon (loved).\nShares Jennifer Garner (actor) with Deadpool & Wolverine (loved).\nStreaming on HBO Max, Cinemax.",
+   "runtime": "110 min"
+  },
+  {
+   "id": "tt9426210",
+   "type": "movie",
+   "name": "Weathering with You",
+   "poster": "https://images.metahub.space/poster/medium/tt9426210/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.5",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Shares Minami Ichikawa (producer) with Godzilla Minus One (loved).\nShares Chieko Baisho (actor) with Howl's Moving Castle (loved).\nStreaming on HBO Max.",
+   "runtime": "112 min"
+  },
+  {
    "id": "tt5776858",
    "type": "movie",
    "name": "Phantom Thread",
@@ -456,6 +744,21 @@
    ],
    "description": "Tone match: antihero.\nNarrative match: failed-fathers, masculinity-in-crisis, obsession-that-consumes.\nStreaming on Netflix.",
    "runtime": "130 min"
+  },
+  {
+   "id": "tt2674426",
+   "type": "movie",
+   "name": "Me Before You",
+   "poster": "https://images.metahub.space/poster/medium/tt2674426/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.4",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Shares Janet McTeer (actor) with MobLand, The Menu (loved).\nShares Vanessa Kirby (actor) with Napoleon (loved).",
+   "runtime": "110 min"
   },
   {
    "id": "tt10375624",
@@ -536,6 +839,21 @@
    ],
    "description": "Tone match: cerebral, surreal.\nShares Jeremy Simser (writer) with Doctor Strange in the Multiverse of Madness (loved).\nStreaming on Paramount+.",
    "runtime": "107 min"
+  },
+  {
+   "id": "tt10172266",
+   "type": "movie",
+   "name": "Red, White & Royal Blue",
+   "poster": "https://images.metahub.space/poster/medium/tt10172266/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.0",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "description": "Shares Uma Thurman (actor) with Pulp Fiction, Gattaca (loved).\nShares Clifton Collins Jr. (actor) with Pacific Rim (loved).\nStreaming on Prime Video.",
+   "runtime": "118 min"
   },
   {
    "id": "tt0259711",

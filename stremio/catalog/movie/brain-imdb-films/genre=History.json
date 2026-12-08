@@ -82,6 +82,23 @@
    "runtime": "150 min"
   },
   {
+   "id": "tt0112573",
+   "type": "movie",
+   "name": "Braveheart",
+   "poster": "https://images.metahub.space/poster/medium/tt0112573/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action",
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shares Brendan Gleeson (actor) with Edge of Tomorrow (loved), 28 Days Later (loved), In Bruges (loved)…\nShared genres: Action, Drama, History, War.\nStreaming on fuboTV, Paramount+.",
+   "runtime": "178 min"
+  },
+  {
    "id": "tt0055031",
    "type": "movie",
    "name": "Judgment at Nuremberg",
@@ -144,6 +161,21 @@
    "runtime": "160 min"
   },
   {
+   "id": "tt0081398",
+   "type": "movie",
+   "name": "Raging Bull",
+   "poster": "https://images.metahub.space/poster/medium/tt0081398/img",
+   "posterShape": "poster",
+   "releaseInfo": "1980",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Tone match: antihero.\nShares Robert De Niro (writer) with GoodFellas (loved), Casino (loved), Heat (loved), The Irishman, Joker (loved).\nStreaming on fuboTV, MGM+, Philo.",
+   "runtime": "129 min"
+  },
+  {
    "id": "tt1950186",
    "type": "movie",
    "name": "Ford v Ferrari",
@@ -158,6 +190,21 @@
    ],
    "description": "Shares Jez Butterworth (writer) with MobLand, Edge of Tomorrow (loved), Spectre (loved), The Agency (loved).\nShares John-Henry Butterworth (writer) with Edge of Tomorrow (loved), The Agency (loved).\nStreaming on fuboTV, YouTube TV, FXNow.",
    "runtime": "153 min"
+  },
+  {
+   "id": "tt2024544",
+   "type": "movie",
+   "name": "12 Years a Slave",
+   "poster": "https://images.metahub.space/poster/medium/tt2024544/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Shares Brad Pitt (producer) with Outer Range, Se7en (loved), Inglourious Basterds (loved)…\nShares Arnon Milchan (producer) with The Lighthouse, Gone Girl (loved), Heat (loved), Fight Club…",
+   "runtime": "134 min"
   },
   {
    "id": "tt0072684",
@@ -191,6 +238,38 @@
    "runtime": "139 min"
   },
   {
+   "id": "tt14961016",
+   "type": "movie",
+   "name": "I'm Still Here",
+   "poster": "https://images.metahub.space/poster/medium/tt14961016/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Shares Rodrigo Teixeira (producer) with The Lighthouse, Ad Astra.\nShares Lourenço Sant'Anna (producer) with The Lighthouse, Ad Astra.\nStreaming on Hulu.",
+   "runtime": "138 min"
+  },
+  {
+   "id": "tt0052618",
+   "type": "movie",
+   "name": "Ben-Hur",
+   "poster": "https://images.metahub.space/poster/medium/tt0052618/img",
+   "posterShape": "poster",
+   "releaseInfo": "1959",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "History"
+   ],
+   "description": "Shared genres: Action, Adventure, Drama, History.",
+   "runtime": "212 min"
+  },
+  {
    "id": "tt0019254",
    "type": "movie",
    "name": "The Passion of Joan of Arc",
@@ -221,6 +300,51 @@
    ],
    "description": "Shares Morten Tyldum (director) with Counterpart (loved), Silo (loved).\nShares Mark Strong (actor) with The Mighty Nein, Tinker Tailor Soldier Spy (loved), 1917 (loved)…\nStreaming on Lionsgate+, Howdy.",
    "runtime": "113 min"
+  },
+  {
+   "id": "tt0050613",
+   "type": "movie",
+   "name": "Throne of Blood",
+   "poster": "https://images.metahub.space/poster/medium/tt0050613/img",
+   "posterShape": "poster",
+   "releaseInfo": "1957",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Shared genres: Drama, History.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "108 min"
+  },
+  {
+   "id": "tt0072443",
+   "type": "movie",
+   "name": "Mirror",
+   "poster": "https://images.metahub.space/poster/medium/tt0072443/img",
+   "posterShape": "poster",
+   "releaseInfo": "1975",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Tone match: cerebral.\nShared genres: Drama, History.\nStreaming on Criterion Channel.",
+   "runtime": "107 min"
+  },
+  {
+   "id": "tt0790636",
+   "type": "movie",
+   "name": "Dallas Buyers Club",
+   "poster": "https://images.metahub.space/poster/medium/tt0790636/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Shares David L. Bushell (producer) with Eternal Sunshine of the Spotless Mind (loved).\nShares Robbie Brenner (producer) with Barbie (loved).\nStreaming on Netflix.",
+   "runtime": "117 min"
   },
   {
    "id": "tt5116302",
@@ -287,6 +411,21 @@
    "runtime": "95 min"
   },
   {
+   "id": "tt16277242",
+   "type": "movie",
+   "name": "Society of the Snow",
+   "poster": "https://images.metahub.space/poster/medium/tt16277242/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Shared genres: Drama, History.\nStreaming on Netflix.",
+   "runtime": "143 min"
+  },
+  {
    "id": "tt21800162",
    "type": "movie",
    "name": "There's Still Tomorrow",
@@ -318,6 +457,21 @@
    ],
    "description": "Shares Frank Doelger (producer) with Game of Thrones (loved).\nShares Stanley Tucci (actor) with Citadel (liked), Conclave (loved), The Hunger Games: Mockingjay - Part 2 (liked).\nStreaming on HBO Max.",
    "runtime": "96 min"
+  },
+  {
+   "id": "tt7533152",
+   "type": "movie",
+   "name": "The Boy Who Harnessed the Wind",
+   "poster": "https://images.metahub.space/poster/medium/tt7533152/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Shares Chiwetel Ejiofor (writer) with Children of Men (loved), The Martian (loved), American Gangster (loved)…\nShares Chiwetel Ejiofor (director) with Children of Men (loved), The Martian (loved), American Gangster (loved)…\nStreaming on Netflix.",
+   "runtime": "113 min"
   },
   {
    "id": "tt0408306",
