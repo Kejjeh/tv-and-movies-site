@@ -1,0 +1,56 @@
+/* "Driven by" on For you (web/driven-by.js): the tab row over the picks,
+   the narrowers under it, and each card's "Connects to" line. */
+.drive-tabs {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 0.25rem;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  border-bottom: 1px solid var(--border);
+  margin: 0 0 0.6rem;
+  padding-bottom: 1px;
+}
+.drive-tabs[hidden], .drive-sub[hidden] { display: none; }
+.drive-tab {
+  flex: 0 0 auto;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: var(--text-dim);
+  font: inherit;
+  font-size: 0.88rem;
+  padding: 0.5rem 0.7rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.drive-tab:hover { color: var(--text); }
+.drive-tab.active { color: var(--text); border-bottom-color: var(--accent); font-weight: 600; }
+.drive-tab:disabled { opacity: 0.4; cursor: default; }
+.drive-count { font-size: 0.75rem; color: var(--text-dim); font-variant-numeric: tabular-nums; }
+.chip.active .drive-count { color: inherit; opacity: 0.7; }
+.drive-sub { margin: 0 0 1rem; font-size: 0.85rem; color: var(--text-dim); }
+.drive-row { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; align-items: center; }
+.drive-rank { display: inline-flex; gap: 0.35rem; align-items: center; }
+.drive-rank .chip, .drive-people .chip { padding: 0.25rem 0.65rem; font-size: 0.8rem; }
+.drive-fav { max-width: 100%; }
+.drive-fav select {
+  margin-left: 0.35rem;
+  max-width: min(18rem, 100%);
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+  padding: 0.25rem 0.4rem;
+  font: inherit;
+}
+.drive-people { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.5rem; }
+.rec-connect, .rec-tie { margin: 0.35rem 0 0; font-size: 0.84rem; line-height: 1.4; color: var(--text-dim); }
+.rec-connect strong { color: var(--love); font-weight: 600; }
+.rec-connect-label {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text);
+  margin-right: 0.3rem;
+}
+.rec-tie .rec-connect-label { color: var(--accent); }

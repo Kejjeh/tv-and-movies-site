@@ -74,6 +74,12 @@ const state = {
   lane: null,         // null | cluster_id
   laneMembers: null,  // Set of {tmdb_id, kind} keys belonging to selected lane (seen titles)
   lanePeople: null,   // Set of person ids covered by the selected lane
+  // "Driven by" tabs (web/driven-by.js): which tie to a loved/liked title the
+  // picks must have. ?by=writer opens a tab.
+  drive: DrivenBy.facetFromQuery(location.search),
+  driveRank: "score", // "score" | "tie": within a tab, overall order or that tie's strength
+  driveFav: null,     // "tmdb_id|kind" of a loved/liked title the picks must tie to
+  drivePerson: null,  // a person id, on a people tab
 };
 
 const THEMES_INITIAL = 30;
@@ -114,7 +120,7 @@ async function load() {
     one.onclick = () => {
       state.service = null;
       one.hidden = true;
-      history.replaceState(null, "", location.pathname + location.hash);
+      setQueryParam("service", null);
       render();
     };
   }
@@ -122,6 +128,7 @@ async function load() {
   bindControls();
   setSubtitle();
   setUpdated();
+  bindDriveControls();
   document.getElementById("results").addEventListener("click", onStatusClick);
   document.getElementById("continue").addEventListener("click", onStatusClick);
   // More like this (web/more-like.js): a panel of titles like that one card.
@@ -769,6 +776,122 @@ function renderServicesNudge(ranked) {
   el.replaceChildren(p);
 }
 
+/* ====== Driven by (web/driven-by.js) ======
+ * Tabs over the picks: the ones that share a creator, writer, director, actor
+ * or producer with something you loved or liked, or its tone, story type,
+ * genres, themes or franchise. Under the tabs: rank within the tab by overall
+ * score or by that tie, narrow to one loved/liked title, and on a people tab
+ * to one person. Each card says which loved/liked title it connects to. */
+
+// Set or drop one query parameter, keeping the others (?service= too).
+function setQueryParam(name, value) {
+  const q = new URLSearchParams(location.search);
+  if (value == null || value === "") q.delete(name); else q.set(name, value);
+  const qs = q.toString();
+  history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash);
+}
+
+const NARR_LABELS = () => new Map((DATA.narratives || []).map(n => [n.id, n.label]));
+
+function driveHtml(rec) {
+  const d = rec.drive;
+  if (!d) return "";
+  const conn = DrivenBy.connection(d, 2);
+  let html = "";
+  if (conn.length) {
+    const parts = conn.map(c => {
+      const name = `<strong>${escapeHtml(c.title.name)}</strong>`;
+      if (c.via) {
+        const what = c.via === "story" ? "story" : c.via === "tone" ? "tone" : "themes";
+        return `closest in ${what} to ${name} (${c.status})${c.why ? `: ${escapeHtml(c.why)}` : ""}`;
+      }
+      return `${c.status} ${name}${c.why ? `: ${escapeHtml(c.why)}` : ""}`;
+    });
+    html += `<p class="rec-connect"><span class="rec-connect-label">Connects to</span> ${parts.join(" \u00b7 ")}</p>`;
+  }
+  if (state.drive !== "all") {
+    const line = DrivenBy.facetLine(d, state.drive, NARR_LABELS());
+    const f = DrivenBy.facetById(state.drive);
+    if (line) html += `<p class="rec-tie"><span class="rec-connect-label">${escapeHtml(f.label)}</span> ${escapeHtml(line)}</p>`;
+  }
+  return html;
+}
+
+function renderDriveTabs(analyzed) {
+  const nav = document.getElementById("drive-tabs");
+  const sub = document.getElementById("drive-sub");
+  if (!nav || !sub) return;
+  nav.hidden = sub.hidden = !analyzed;
+  if (!analyzed) return;
+  // The narrowers can point at something the other filters just removed.
+  const favs = DrivenBy.favCounts(analyzed);
+  if (state.driveFav && !favs.some(f => f.key === state.driveFav)) state.driveFav = null;
+  const counts = DrivenBy.counts(analyzed, { fav: state.driveFav });
+  nav.innerHTML = DrivenBy.FACETS.map(f => {
+    const on = state.drive === f.id;
+    return `<button type="button" role="tab" class="drive-tab${on ? " active" : ""}" data-facet="${f.id}"` +
+      ` aria-selected="${on}"${f.hint ? ` title="${escapeHtml(f.hint)}"` : ""}${counts[f.id] ? "" : " disabled"}>` +
+      `${escapeHtml(f.label)} <span class="drive-count">${counts[f.id]}</span></button>`;
+  }).join("");
+
+  const facet = DrivenBy.facetById(state.drive);
+  const bits = [];
+  if (facet && facet.id !== "all") {
+    bits.push(`<span class="drive-hint">${escapeHtml(facet.hint)}.</span>`);
+    bits.push(`<span class="drive-rank" role="group" aria-label="Order">Order: ` +
+      `<button type="button" class="chip${state.driveRank === "score" ? " active" : ""}" data-rank="score">best overall</button>` +
+      `<button type="button" class="chip${state.driveRank === "tie" ? " active" : ""}" data-rank="tie">strongest ${escapeHtml(facet.noun)} tie</button></span>`);
+  }
+  bits.push(`<label class="drive-fav">Connected to <select id="drive-fav"><option value="">any loved or liked title</option>` +
+    favs.slice(0, 80).map(f => `<option value="${escapeHtml(f.key)}"${f.key === state.driveFav ? " selected" : ""}>` +
+      `${escapeHtml(f.title.name)}${f.title.year ? ` (${f.title.year})` : ""} \u00b7 ${f.count}</option>`).join("") +
+    `</select></label>`);
+  let people = "";
+  if (DrivenBy.ROLES.includes(state.drive)) {
+    const scope = DrivenBy.filterByFacet(analyzed, state.drive, { fav: state.driveFav });
+    const top = DrivenBy.topPeople(scope, state.drive, 14);
+    if (state.drivePerson != null && !top.some(p => p.id === state.drivePerson) &&
+        !scope.some(a => a.drive.facets[state.drive].people.some(p => p.id === state.drivePerson))) {
+      state.drivePerson = null;
+    }
+    if (top.length) {
+      people = `<div class="drive-people" role="group" aria-label="People">` + top.map(p =>
+        `<button type="button" class="chip${p.id === state.drivePerson ? " active" : ""}" data-person="${p.id}">` +
+        `${escapeHtml(p.name)} <span class="drive-count">${p.count}</span></button>`).join("") + `</div>`;
+    }
+  }
+  sub.innerHTML = `<div class="drive-row">${bits.join("")}</div>${people}`;
+}
+
+function bindDriveControls() {
+  const nav = document.getElementById("drive-tabs");
+  const sub = document.getElementById("drive-sub");
+  if (!nav || !sub) return;
+  nav.addEventListener("click", e => {
+    const b = e.target.closest("[data-facet]");
+    if (!b || b.disabled || b.dataset.facet === state.drive) return;
+    state.drive = b.dataset.facet;
+    state.drivePerson = null;
+    setQueryParam("by", state.drive === "all" ? null : state.drive);
+    render();
+  });
+  sub.addEventListener("click", e => {
+    const r = e.target.closest("[data-rank]");
+    if (r) { state.driveRank = r.dataset.rank; render(); return; }
+    const p = e.target.closest("[data-person]");
+    if (p) {
+      const id = Number(p.dataset.person);
+      state.drivePerson = state.drivePerson === id ? null : id;
+      render();
+    }
+  });
+  sub.addEventListener("change", e => {
+    if (e.target.id !== "drive-fav") return;
+    state.driveFav = e.target.value || null;
+    render();
+  });
+}
+
 function render() {
   if (!DATA) return;
   syncPressed();
@@ -833,14 +956,26 @@ function render() {
   if (state.mode === "anti") {
     recs.reverse();
   }
-  const top = recs.slice(0, state.topN);
+  // Driven by: each pick's ties to your loved/liked titles, then the tab.
+  // Blind spots have no ties worth filtering on, so the tabs hide there.
+  const driving = state.mode !== "anti";
+  const favIdx = DrivenBy.buildFavIndex(seen);
+  const analyzed = recs.map(rec => ({ rec, drive: DrivenBy.analyze(rec, favIdx, params) }));
+  for (const a of analyzed) a.rec.drive = a.drive;
+  const shown = driving ? DrivenBy.filterByFacet(analyzed, state.drive, {
+    rankBy: state.driveRank, fav: state.driveFav, person: state.drivePerson,
+  }).map(a => a.rec) : recs;
+  renderDriveTabs(driving ? analyzed : null);
+  const top = shown.slice(0, state.topN);
   renderDecide(top);
   renderServicesNudge(state.mode === "recs" && !state.myServices && !state.service ? recs.map(r => r.title) : null);
 
   const container = document.getElementById("results");
   container.innerHTML = "";
   if (top.length === 0) {
-    container.innerHTML = '<p class="empty">No candidates match these filters.</p>';
+    container.innerHTML = state.drive !== "all" || state.driveFav
+      ? '<p class="empty">None of the picks have that tie with these filters. Try another tab, or turn a filter off.</p>'
+      : '<p class="empty">No candidates match these filters.</p>';
     return;
   }
   const isAnti = state.mode === "anti";
@@ -850,6 +985,7 @@ function render() {
     const card = document.createElement("article");
     // The top pick gets the hero treatment; blind spots are never a hero.
     const hero = i === 0 && !isAnti;
+    const facet = state.drive !== "all" ? DrivenBy.facetById(state.drive) : null;
     card.className = "rec" + (isAnti ? " anti" : "") + (hero ? " rec-hero" : "");
     const t = rec.title;
     const statusBadge = t.status && t.status !== "ok"
@@ -900,11 +1036,12 @@ function render() {
       ${posterSlot(t, hero)}
       <div class="rec-body">
       <div class="rec-top">
-        <span class="rank">${hero ? "Number one for you" : `No. ${i + 1}`}</span>
+        <span class="rank">${hero ? (facet ? `Top pick \u00b7 ${escapeHtml(facet.label)}` : "Number one for you") : `No. ${i + 1}`}</span>
         ${hero ? "" : match}
       </div>
       <h3>${escapeHtml(t.name)}${statusBadge}${antiBadge}</h3>
       <div class="meta">${meta}</div>
+      ${isAnti ? "" : driveHtml(rec)}
       <div class="rec-score">${hero ? match : ""}${anatomyHtml(parts)}</div>
       <ul class="reasons">
         ${shownReasons.map(reasonLi).join("")}
