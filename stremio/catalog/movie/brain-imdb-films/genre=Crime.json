@@ -229,7 +229,7 @@
     "Crime",
     "Drama"
    ],
-   "description": "Shares Charles Durning (actor) with O Brother, Where Art Thou? (loved).\nShared genres: Comedy, Crime, Drama.\nStreaming on Prime Video, YouTube TV.",
+   "description": "Shares Charles Durning (actor) with O Brother, Where Art Thou? (loved).\nShares Robert Redford (actor) with Captain America: The Winter Soldier (liked).\nStreaming on Prime Video, YouTube TV.",
    "runtime": "129 min"
   },
   {
@@ -513,7 +513,7 @@
     "Action",
     "Crime"
    ],
-   "description": "Shares Matthew Vaughn (writer) with Kingsman: The Secret Service (loved), Snatch (loved).\nShares Jane Goldman (writer) with Kingsman: The Secret Service (loved).\nStreaming on Prime Video, YouTube TV, MovieSphere+, Howdy.",
+   "description": "Shares Matthew Vaughn (writer) with Kingsman: The Secret Service (loved), Snatch (loved)…\nShares Jane Goldman (writer) with Kingsman: The Secret Service (loved), X-Men: Days of Future Past (liked).\nStreaming on Prime Video, YouTube TV, MovieSphere+, Howdy.",
    "runtime": "118 min"
   },
   {
@@ -595,6 +595,21 @@
    "runtime": "154 min"
   },
   {
+   "id": "tt5580266",
+   "type": "movie",
+   "name": "The Hate U Give",
+   "poster": "https://images.metahub.space/poster/medium/tt5580266/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "7.5",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Wyck Godfrey (producer) with Babylon (loved).\nShares Common (actor) with Silo (loved), John Wick: Chapter 2 (loved), Now You See Me (loved).\nStreaming on Starz.",
+   "runtime": "133 min"
+  },
+  {
    "id": "tt0096895",
    "type": "movie",
    "name": "Batman",
@@ -609,21 +624,6 @@
    ],
    "description": "Shares Michael Uslan (producer) with The Dark Knight (loved), The Dark Knight Rises (loved), Joker (loved).\nShares Benjamin Melniker (producer) with The Dark Knight (loved), The Dark Knight Rises (loved).\nStreaming on HBO Max, Cinemax.",
    "runtime": "126 min"
-  },
-  {
-   "id": "tt5580266",
-   "type": "movie",
-   "name": "The Hate U Give",
-   "poster": "https://images.metahub.space/poster/medium/tt5580266/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "7.5",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Shares Wyck Godfrey (producer) with Babylon (loved).\nShares Common (actor) with Silo (loved), John Wick: Chapter 2 (loved), Now You See Me (loved).\nStreaming on Starz.",
-   "runtime": "133 min"
   },
   {
    "id": "tt0074860",
@@ -703,7 +703,7 @@
     "Drama",
     "Thriller"
    ],
-   "description": "Tone match: antihero.\nShares Walter Hill (writer) with Prometheus (loved), Alien (loved).\nStreaming on YouTube TV.",
+   "description": "Tone match: antihero.\nShares Walter Hill (writer) with Prometheus (loved), Alien (loved), Aliens (liked).\nStreaming on YouTube TV.",
    "runtime": "123 min"
   },
   {
@@ -750,7 +750,7 @@
     "Drama",
     "Thriller"
    ],
-   "description": "Tone match: antihero.\nShares Matthew Vaughn (director) with Kingsman: The Secret Service (loved), Snatch (loved).",
+   "description": "Tone match: antihero.\nShares Matthew Vaughn (director) with Kingsman: The Secret Service (loved), Snatch (loved)…",
    "runtime": "105 min"
   },
   {
@@ -895,7 +895,7 @@
     "Crime",
     "Thriller"
    ],
-   "description": "Shares Taylor Sheridan (writer) with Landman, Sicario (loved), Mayor of Kingstown (loved), Lioness (liked).\nShares Dariusz Wolski (director) with Prometheus (loved), The Martian (loved).\nStreaming on Starz.",
+   "description": "Shares Taylor Sheridan (writer) with Landman, Sicario (loved), Mayor of Kingstown (loved), Lioness (liked).\nShares Dariusz Wolski (director) with Prometheus (loved), The Martian (loved).\nStreaming on Starz, Sony Pictures Core.",
    "runtime": "122 min"
   },
   {
@@ -911,7 +911,7 @@
     "Crime",
     "Thriller"
    ],
-   "description": "Shares Joe Russo (writer) with FROM, Citadel (liked), Avengers: Endgame (loved), Avengers: Infinity War (loved)…\nShares Christopher Markus (producer) with Avengers: Endgame (loved), Avengers: Infinity War (loved).\nStreaming on Netflix.",
+   "description": "Shares Joe Russo (writer) with FROM, Citadel (liked), Avengers: Endgame (loved), Avengers: Infinity War (loved)…\nShares Christopher Markus (producer) with Avengers: Endgame (loved), Avengers: Infinity War (loved)…\nStreaming on Netflix.",
    "runtime": "122 min"
   },
   {
@@ -976,7 +976,7 @@
     "Crime",
     "Thriller"
    ],
-   "description": "Shares Don Lee (actor) with Eternals (liked).\nShared genres: Action, Crime, Thriller.\nStreaming on Prime Video, Peacock, Rakuten Viki, Hi-YAH, Peacock Premium+.",
+   "description": "Shares Sylvester Stallone (producer) with Guardians of the Galaxy Vol. 2 (liked).\nShares Don Lee (actor) with Eternals (liked).\nStreaming on Prime Video, Peacock, Rakuten Viki, Hi-YAH, Peacock Premium+.",
    "runtime": "110 min"
   },
   {
@@ -1104,7 +1104,7 @@
     "Comedy",
     "Crime"
    ],
-   "description": "Shares Jeffrey Stott (producer) with Drive (loved).\nShares Randall Emmett (producer) with The Irishman, End of Watch (loved).\nStreaming on Starz.",
+   "description": "Shares Jeffrey Stott (producer) with Drive (loved).\nShares Randall Emmett (producer) with The Irishman, End of Watch (loved).\nStreaming on Philo, Starz.",
    "runtime": "109 min"
   },
   {
@@ -1203,7 +1203,7 @@
     "Comedy",
     "Crime"
    ],
-   "description": "Shares Katie Dippold (writer) with Widow's Bay (loved).\nShares Jenno Topping (producer) with Dawn of the Planet of the Apes (loved), Backrooms (loved), Man on Fire (liked).\nStreaming on fuboTV, FXNow.",
+   "description": "Shares Katie Dippold (writer) with Widow's Bay (loved).\nShares Jenno Topping (producer) with Dawn of the Planet of the Apes (loved), Backrooms (loved), Man on Fire (liked).\nStreaming on Netflix.",
    "runtime": "117 min"
   },
   {
@@ -1223,22 +1223,6 @@
    "runtime": "102 min"
   },
   {
-   "id": "tt0279331",
-   "type": "movie",
-   "name": "Dark Blue",
-   "poster": "https://images.metahub.space/poster/medium/tt0279331/img",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "imdbRating": "6.6",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Shares David Ayer (writer) with End of Watch (loved), Training Day (loved), Suicide Squad (loved).\nShares Sean Daniel (producer) with Tombstone (loved).",
-   "runtime": "118 min"
-  },
-  {
    "id": "tt1821694",
    "type": "movie",
    "name": "RED 2",
@@ -1255,6 +1239,22 @@
    ],
    "description": "Shares Jake Myers (producer) with Interstellar (loved), Dunkirk.\nShares Bruce Willis (actor) with Looper, Pulp Fiction, Twelve Monkeys (loved).\nStreaming on YouTube TV, Lionsgate+.",
    "runtime": "116 min"
+  },
+  {
+   "id": "tt0279331",
+   "type": "movie",
+   "name": "Dark Blue",
+   "poster": "https://images.metahub.space/poster/medium/tt0279331/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "6.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shares David Ayer (writer) with End of Watch (loved), Training Day (loved), Suicide Squad (loved).\nShares Sean Daniel (producer) with Tombstone (loved).",
+   "runtime": "118 min"
   },
   {
    "id": "tt1833116",
@@ -1284,8 +1284,23 @@
     "Crime",
     "Drama"
    ],
-   "description": "Shares William H. Macy (actor) with Magnolia (loved), Thank You for Smoking (loved).\nShares Henry Bromell (writer) with Homeland.",
+   "description": "Shares William H. Macy (actor) with Magnolia (loved), Thank You for Smoking (loved), Shameless (liked).\nShares Henry Bromell (writer) with Homeland.",
    "runtime": "88 min"
+  },
+  {
+   "id": "tt14257582",
+   "type": "movie",
+   "name": "Wolfs",
+   "poster": "https://images.metahub.space/poster/medium/tt14257582/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "6.5",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ],
+   "description": "Shares Brad Pitt (producer) with Outer Range, Se7en (loved), Inglourious Basterds (loved)…\nShares George Clooney (producer) with Michael Clayton (loved), O Brother, Where Art Thou? (loved)…\nStreaming on Apple TV.",
+   "runtime": "108 min"
   },
   {
    "id": "tt0963178",
@@ -1317,23 +1332,8 @@
     "Adventure",
     "Crime"
    ],
-   "description": "Shares Mark Millar (writer) with Kingsman: The Secret Service (loved).\nShares Matthew Vaughn (producer) with Kingsman: The Secret Service (loved), Snatch (loved).\nStreaming on Netflix.",
+   "description": "Shares Mark Millar (writer) with Kingsman: The Secret Service (loved).\nShares Matthew Vaughn (producer) with Kingsman: The Secret Service (loved), Snatch (loved)…\nStreaming on Netflix.",
    "runtime": "103 min"
-  },
-  {
-   "id": "tt14257582",
-   "type": "movie",
-   "name": "Wolfs",
-   "poster": "https://images.metahub.space/poster/medium/tt14257582/img",
-   "posterShape": "poster",
-   "releaseInfo": "2024",
-   "imdbRating": "6.5",
-   "genres": [
-    "Comedy",
-    "Crime"
-   ],
-   "description": "Shares Brad Pitt (producer) with Outer Range, Se7en (loved), Inglourious Basterds (loved)…\nShares George Clooney (producer) with Michael Clayton (loved), O Brother, Where Art Thou? (loved)…\nStreaming on Apple TV.",
-   "runtime": "108 min"
   },
   {
    "id": "tt3631112",
@@ -1365,7 +1365,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Shares Scott Frank (writer) with Dept. Q, The Queen's Gambit, Minority Report (loved).\nShares Danny DeVito (producer) with It's Always Sunny in Philadelphia (loved), Pulp Fiction, Gattaca (loved).",
+   "description": "Shares Scott Frank (writer) with Dept. Q, The Queen's Gambit, Minority Report (loved), Shameless (liked).\nShares Danny DeVito (producer) with It's Always Sunny in Philadelphia (loved), Pulp Fiction, Gattaca (loved).",
    "runtime": "114 min"
   },
   {

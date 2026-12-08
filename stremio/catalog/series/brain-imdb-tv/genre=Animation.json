@@ -218,6 +218,22 @@
    "runtime": "10 seasons, 279 episodes"
   },
   {
+   "id": "tt3398540",
+   "type": "series",
+   "name": "Haikyu!!",
+   "poster": "https://images.metahub.space/poster/medium/tt3398540/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.7",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Yuya Horiuchi (director) with Solo Leveling (loved).\nShares Mitsuhisa Ishikawa (producer) with Attack on Titan.\nStreaming on Netflix, Hulu, Crunchyroll, Tencent Video.",
+   "runtime": "4 seasons, 85 episodes"
+  },
+  {
    "id": "tt3718778",
    "type": "series",
    "name": "Over the Garden Wall",
@@ -234,22 +250,6 @@
    ],
    "description": "Shares Vi-Dieu Nguyen (writer) with Spider-Man: Into the Spider-Verse (loved).\nShares Nate Cash (director) with SpongeBob SquarePants (loved).\nStreaming on Prime Video, Hulu.",
    "runtime": "Miniseries, 10 episodes"
-  },
-  {
-   "id": "tt3398540",
-   "type": "series",
-   "name": "Haikyu!!",
-   "poster": "https://images.metahub.space/poster/medium/tt3398540/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "8.7",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Shares Yuya Horiuchi (director) with Solo Leveling (loved).\nShares Mitsuhisa Ishikawa (producer) with Attack on Titan.\nStreaming on Netflix, Hulu, Crunchyroll, Tencent Video.",
-   "runtime": "4 seasons, 85 episodes"
   },
   {
    "id": "tt0988824",
@@ -299,6 +299,21 @@
    "runtime": "14 seasons, 140 episodes"
   },
   {
+   "id": "tt0096697",
+   "type": "series",
+   "name": "The Simpsons",
+   "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
+   "posterShape": "poster",
+   "releaseInfo": "1989",
+   "imdbRating": "8.6",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Shares Michael Ferris (writer) with The Game (loved).\nShares Seth Rogen (writer) with INVINCIBLE, The Boys, Preacher (loved), The Studio (loved), Future Man (loved), Gen V…\nStreaming on Disney+, Hulu, fuboTV, YouTube TV, FXNow, FOX One.",
+   "runtime": "38 seasons, 816 episodes"
+  },
+  {
    "id": "tt8050756",
    "type": "series",
    "name": "The Owl House",
@@ -315,21 +330,6 @@
    ],
    "description": "Shares Charley Feldman (writer) with X-Men '97 (loved).\nShares Grey DeLisle (actor) with INVINCIBLE, The Legend of Vox Machina (loved), Sausage Party: Foodtopia (liked).\nStreaming on Disney+.",
    "runtime": "3 seasons, 43 episodes"
-  },
-  {
-   "id": "tt0096697",
-   "type": "series",
-   "name": "The Simpsons",
-   "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
-   "posterShape": "poster",
-   "releaseInfo": "1989",
-   "imdbRating": "8.6",
-   "genres": [
-    "Animation",
-    "Comedy"
-   ],
-   "description": "Shares Michael Ferris (writer) with The Game (loved).\nShares Seth Rogen (writer) with INVINCIBLE, The Boys, Preacher (loved), The Studio (loved), Future Man (loved), Gen V…\nStreaming on Disney+, Hulu, fuboTV, YouTube TV, FXNow, FOX One.",
-   "runtime": "38 seasons, 816 episodes"
   },
   {
    "id": "tt3895150",
@@ -609,7 +609,7 @@
     "Comedy"
    ],
    "description": "Shares Mike Judge (creator) with Common Side Effects, Silicon Valley (loved).\nShares Lew Morton (writer) with Silicon Valley (loved).\nStreaming on Netflix, fuboTV, Paramount+, Philo.",
-   "runtime": "4 seasons, 83 episodes"
+   "runtime": "4 seasons, 93 episodes"
   },
   {
    "id": "tt0103584",
@@ -1547,23 +1547,6 @@
    "runtime": "3 seasons, 47 episodes"
   },
   {
-   "id": "tt0130417",
-   "type": "series",
-   "name": "The Tom and Jerry Show",
-   "poster": "https://images.metahub.space/poster/medium/tt0130417/img",
-   "posterShape": "poster",
-   "releaseInfo": "1975",
-   "imdbRating": "7.8",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family",
-    "Kids"
-   ],
-   "description": "Shared genres: Animation, Comedy, Family.",
-   "runtime": "1 season, 48 episodes"
-  },
-  {
    "id": "tt1528406",
    "type": "series",
    "name": "Fairy Tail",
@@ -1579,6 +1562,23 @@
    ],
    "description": "Shares Hiroki Touchi (actor) with Solo Leveling (loved).\nShares Shouji Yonemura (writer) with Death Note.\nStreaming on Crunchyroll.",
    "runtime": "8 seasons, 328 episodes"
+  },
+  {
+   "id": "tt0130417",
+   "type": "series",
+   "name": "The Tom and Jerry Show",
+   "poster": "https://images.metahub.space/poster/medium/tt0130417/img",
+   "posterShape": "poster",
+   "releaseInfo": "1975",
+   "imdbRating": "7.8",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Kids"
+   ],
+   "description": "Shared genres: Animation, Comedy, Family.",
+   "runtime": "1 season, 48 episodes"
   },
   {
    "id": "tt4839610",

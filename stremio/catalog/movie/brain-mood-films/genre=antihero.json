@@ -32,21 +32,6 @@
    "runtime": "105 min"
   },
   {
-   "id": "tt1019452",
-   "type": "movie",
-   "name": "A Serious Man",
-   "poster": "https://images.metahub.space/poster/medium/tt1019452/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "7.0",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nNarrative match: ego-dissolution, emotionally-brutal-comedy, gaslit-reality (+3 more).",
-   "runtime": "106 min"
-  },
-  {
    "id": "tt6334354",
    "type": "movie",
    "name": "The Suicide Squad",
@@ -61,6 +46,21 @@
    ],
    "description": "Tone match: antihero.\nShares James Gunn (writer) with Peacemaker, Movie 43 (loved), Avengers: Endgame (loved)…\nStreaming on HBO Max, YouTube TV.",
    "runtime": "132 min"
+  },
+  {
+   "id": "tt1019452",
+   "type": "movie",
+   "name": "A Serious Man",
+   "poster": "https://images.metahub.space/poster/medium/tt1019452/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "7.0",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nNarrative match: ego-dissolution, emotionally-brutal-comedy, gaslit-reality (+3 more).",
+   "runtime": "106 min"
   },
   {
    "id": "tt5776858",
@@ -152,7 +152,7 @@
     "Drama",
     "Thriller"
    ],
-   "description": "Tone match: antihero.\nShares Matthew Vaughn (director) with Kingsman: The Secret Service (loved), Snatch (loved).",
+   "description": "Tone match: antihero.\nShares Matthew Vaughn (director) with Kingsman: The Secret Service (loved), Snatch (loved)…",
    "runtime": "105 min"
   },
   {
@@ -308,7 +308,7 @@
     "Drama",
     "Thriller"
    ],
-   "description": "Tone match: antihero.\nShares Walter Hill (writer) with Prometheus (loved), Alien (loved).\nStreaming on YouTube TV.",
+   "description": "Tone match: antihero.\nShares Walter Hill (writer) with Prometheus (loved), Alien (loved), Aliens (liked).\nStreaming on YouTube TV.",
    "runtime": "123 min"
   },
   {

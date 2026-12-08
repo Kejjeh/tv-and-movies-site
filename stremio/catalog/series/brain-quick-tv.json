@@ -123,6 +123,22 @@
    "runtime": "Miniseries, 8 episodes"
   },
   {
+   "id": "tt0362192",
+   "type": "series",
+   "name": "State of Play",
+   "poster": "https://images.metahub.space/poster/medium/tt0362192/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "8.3",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Tone match: paranoid.\nNarrative match: conspiracy-destroys-you, tradecraft.",
+   "runtime": "Miniseries, 6 episodes"
+  },
+  {
    "id": "tt7161312",
    "type": "series",
    "name": "Informer",
@@ -229,22 +245,6 @@
    "runtime": "Miniseries, 3 episodes"
   },
   {
-   "id": "tt0362192",
-   "type": "series",
-   "name": "State of Play",
-   "poster": "https://images.metahub.space/poster/medium/tt0362192/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.3",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Tone match: paranoid.\nNarrative match: conspiracy-destroys-you, tradecraft.",
-   "runtime": "Miniseries, 6 episodes"
-  },
-  {
    "id": "tt1554369",
    "type": "series",
    "name": "The Booth at the End",
@@ -291,20 +291,6 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
-   "id": "tt7157248",
-   "type": "series",
-   "name": "The New Pope",
-   "poster": "https://images.metahub.space/poster/medium/tt7157248/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Tone match: surreal.\nNarrative match: civilization-is-a-story, empires-decline, power-demands-cruelty.\nStreaming on HBO Max.",
-   "runtime": "Miniseries, 9 episodes"
-  },
-  {
    "id": "tt8332438",
    "type": "series",
    "name": "ZeroZeroZero",
@@ -318,6 +304,20 @@
    ],
    "description": "Tone match: paranoid.\nNarrative match: conspiracy-destroys-you, moral-injury, perfect-crime-undone (+2 more).",
    "runtime": "Miniseries, 8 episodes"
+  },
+  {
+   "id": "tt7157248",
+   "type": "series",
+   "name": "The New Pope",
+   "poster": "https://images.metahub.space/poster/medium/tt7157248/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Tone match: surreal.\nNarrative match: civilization-is-a-story, empires-decline, power-demands-cruelty.\nStreaming on HBO Max.",
+   "runtime": "Miniseries, 9 episodes"
   },
   {
    "id": "tt11639414",
@@ -354,21 +354,6 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
-   "id": "tt3230780",
-   "type": "series",
-   "name": "The Returned",
-   "poster": "https://images.metahub.space/poster/medium/tt3230780/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "7.0",
-   "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: cerebral, surreal.\nShares Regina Corrado (writer) with Mayor of Kingstown (loved).",
-   "runtime": "1 season, 10 episodes"
-  },
-  {
    "id": "tt31806037",
    "type": "series",
    "name": "Adolescence",
@@ -382,6 +367,21 @@
    ],
    "description": "Tone match: antihero, paranoid.\nShares Stephen Graham (creator) with The Irishman, Snatch (loved).\nStreaming on Netflix.",
    "runtime": "Miniseries, 4 episodes"
+  },
+  {
+   "id": "tt3230780",
+   "type": "series",
+   "name": "The Returned",
+   "poster": "https://images.metahub.space/poster/medium/tt3230780/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.0",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: cerebral, surreal.\nShares Regina Corrado (writer) with Mayor of Kingstown (loved).",
+   "runtime": "1 season, 10 episodes"
   },
   {
    "id": "tt13623608",
@@ -461,6 +461,22 @@
    "runtime": "1 season, 6 episodes"
   },
   {
+   "id": "tt26545355",
+   "type": "series",
+   "name": "Creature Commandos",
+   "poster": "https://images.metahub.space/poster/medium/tt26545355/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: animation-dark.\nShares James Gunn (creator) with Peacemaker, Movie 43 (loved), Avengers: Endgame (loved)…\nStreaming on HBO Max.",
+   "runtime": "2 seasons, 8 episodes"
+  },
+  {
    "id": "tt14164730",
    "type": "series",
    "name": "Dexter: New Blood",
@@ -472,7 +488,7 @@
     "Crime",
     "Drama"
    ],
-   "description": "Tone match: antihero.\nShares Bill Carraro (producer) with Blade Runner 2049, Lovecraft Country (loved), The Adjustment Bureau (loved)…\nStreaming on fuboTV, Paramount+, Spectrum On Demand, HBO Max.",
+   "description": "Tone match: antihero.\nShares Bill Carraro (producer) with Blade Runner 2049, Lovecraft Country (loved), The Adjustment Bureau (loved)…\nStreaming on fuboTV, Paramount+, Spectrum On Demand.",
    "runtime": "Miniseries, 10 episodes"
   },
   {
@@ -489,22 +505,6 @@
    ],
    "description": "Shares Joss Whedon (creator) with Buffy the Vampire Slayer, The Avengers (loved), Firefly (started)…\nShares Joss Whedon (writer) with Buffy the Vampire Slayer, The Avengers (loved), Firefly (started)…",
    "runtime": "1 season, 6 episodes"
-  },
-  {
-   "id": "tt26545355",
-   "type": "series",
-   "name": "Creature Commandos",
-   "poster": "https://images.metahub.space/poster/medium/tt26545355/img",
-   "posterShape": "poster",
-   "releaseInfo": "2024",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: animation-dark.\nShares James Gunn (creator) with Peacemaker, Movie 43 (loved), Avengers: Endgame (loved)…\nStreaming on HBO Max.",
-   "runtime": "2 seasons, 8 episodes"
   },
   {
    "id": "tt2304589",
@@ -580,7 +580,7 @@
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Shares Terry Matalas (creator) with 12 Monkeys (loved).\nShares Michael Taylor (writer) with Battlestar Galactica, Pantheon (loved).\nStreaming on Disney+.",
+   "description": "Shares Terry Matalas (creator) with 12 Monkeys (loved), Nikita (loved).\nShares Michael Taylor (writer) with Battlestar Galactica, Pantheon (loved).\nStreaming on Disney+.",
    "runtime": "Miniseries, 8 episodes"
   },
   {
@@ -647,21 +647,6 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
-   "id": "tt31121364",
-   "type": "series",
-   "name": "Death by Lightning",
-   "poster": "https://images.metahub.space/poster/medium/tt31121364/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "7.6",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Shares David Benioff (producer) with It's Always Sunny in Philadelphia (loved), Game of Thrones (loved).\nShares Matt Ross (director) with Silicon Valley (loved), Twelve Monkeys (loved), American Psycho (loved).\nStreaming on Netflix.",
-   "runtime": "Miniseries, 4 episodes"
-  },
-  {
    "id": "tt0374463",
    "type": "series",
    "name": "The Pacific",
@@ -676,6 +661,21 @@
    ],
    "description": "Shares Graham Yost (writer) with The Americans, Slow Horses, Silo (loved).\nShares George Pelecanos (writer) with The Wire (loved), Bosch.\nStreaming on HBO Max.",
    "runtime": "Miniseries, 10 episodes"
+  },
+  {
+   "id": "tt31121364",
+   "type": "series",
+   "name": "Death by Lightning",
+   "poster": "https://images.metahub.space/poster/medium/tt31121364/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares David Benioff (producer) with It's Always Sunny in Philadelphia (loved), Game of Thrones (loved).\nShares Matt Ross (director) with Silicon Valley (loved), Twelve Monkeys (loved), American Psycho (loved).\nStreaming on Netflix.",
+   "runtime": "Miniseries, 4 episodes"
   },
   {
    "id": "tt10574236",
@@ -988,23 +988,8 @@
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Shares Amanda Segel (writer) with Person of Interest (loved).\nShares Ian Sobel (writer) with 12 Monkeys (loved).\nStreaming on Hulu.",
+   "description": "Shares Amanda Segel (writer) with Person of Interest (loved), Nikita (loved).\nShares Ian Sobel (writer) with 12 Monkeys (loved).\nStreaming on Hulu.",
    "runtime": "1 season, 10 episodes"
-  },
-  {
-   "id": "tt5822112",
-   "type": "series",
-   "name": "Rabbit Hole",
-   "poster": "https://images.metahub.space/poster/medium/tt5822112/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.4",
-   "genres": [
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Shares Wendy Riss (writer) with Mayor of Kingstown (loved).\nShares Kiefer Sutherland (producer) with 24 (loved).\nStreaming on Paramount+.",
-   "runtime": "1 season, 8 episodes"
   },
   {
    "id": "tt31314791",
@@ -1023,6 +1008,35 @@
    "runtime": "1 season, 8 episodes"
   },
   {
+   "id": "tt5822112",
+   "type": "series",
+   "name": "Rabbit Hole",
+   "poster": "https://images.metahub.space/poster/medium/tt5822112/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.4",
+   "genres": [
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Shares Wendy Riss (writer) with Mayor of Kingstown (loved).\nShares Kiefer Sutherland (producer) with 24 (loved).\nStreaming on Paramount+.",
+   "runtime": "1 season, 8 episodes"
+  },
+  {
+   "id": "tt11337908",
+   "type": "series",
+   "name": "Maid",
+   "poster": "https://images.metahub.space/poster/medium/tt11337908/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Shares Helen Shaver (director) with Westworld (loved), Travelers, The Outer Limits, Person of Interest (loved).\nShares John Wells (director) with The West Wing (loved), Shameless (liked).\nStreaming on Netflix.",
+   "runtime": "Miniseries, 10 episodes"
+  },
+  {
    "id": "tt14690136",
    "type": "series",
    "name": "Mating Season",
@@ -1037,6 +1051,34 @@
    ],
    "description": "Shares Nick Kroll (creator) with Sausage Party (loved).\nShares Nick Kroll (writer) with Sausage Party (loved).\nStreaming on Netflix.",
    "runtime": "1 season, 10 episodes"
+  },
+  {
+   "id": "tt36303968",
+   "type": "series",
+   "name": "Furious",
+   "poster": "https://images.metahub.space/poster/medium/tt36303968/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Brian Kirk (director) with Game of Thrones (loved), Citadel (liked).\nShares Brian Kirk (producer) with Game of Thrones (loved), Citadel (liked).\nStreaming on Disney+, Hulu.",
+   "runtime": "1 season, 8 episodes"
+  },
+  {
+   "id": "tt7137906",
+   "type": "series",
+   "name": "When They See Us",
+   "poster": "https://images.metahub.space/poster/medium/tt7137906/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.8",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Shares Robin Swicord (writer) with The Curious Case of Benjamin Button (loved).\nShares Robert De Niro (producer) with GoodFellas (loved), Casino (loved), Heat (loved), The Irishman, Joker (loved).\nStreaming on Netflix.",
+   "runtime": "Miniseries, 4 episodes"
   },
   {
    "id": "tt27497393",
@@ -1054,35 +1096,6 @@
    "runtime": "2 seasons, 10 episodes"
   },
   {
-   "id": "tt7137906",
-   "type": "series",
-   "name": "When They See Us",
-   "poster": "https://images.metahub.space/poster/medium/tt7137906/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.8",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Shares Robin Swicord (writer) with The Curious Case of Benjamin Button (loved).\nShares Robert De Niro (producer) with GoodFellas (loved), Casino (loved), Heat (loved), The Irishman, Joker (loved).\nStreaming on Netflix.",
-   "runtime": "Miniseries, 4 episodes"
-  },
-  {
-   "id": "tt11525188",
-   "type": "series",
-   "name": "Chapelwaite",
-   "poster": "https://images.metahub.space/poster/medium/tt11525188/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "7.1",
-   "genres": [
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Shares Adrien Brody (producer) with The Grand Budapest Hotel (loved), The French Dispatch of the Liberty…\nShares Michael Nankin (director) with FlashForward, Battlestar Galactica, Heroes (loved).\nStreaming on fuboTV, MGM+, Philo, Spectrum On Demand.",
-   "runtime": "1 season, 10 episodes"
-  },
-  {
    "id": "tt8594276",
    "type": "series",
    "name": "Jett",
@@ -1098,18 +1111,19 @@
    "runtime": "1 season, 9 episodes"
   },
   {
-   "id": "tt36303968",
+   "id": "tt11525188",
    "type": "series",
-   "name": "Furious",
-   "poster": "https://images.metahub.space/poster/medium/tt36303968/img",
+   "name": "Chapelwaite",
+   "poster": "https://images.metahub.space/poster/medium/tt11525188/img",
    "posterShape": "poster",
-   "releaseInfo": "2026",
+   "releaseInfo": "2021",
+   "imdbRating": "7.1",
    "genres": [
-    "Crime",
-    "Drama"
+    "Drama",
+    "Mystery"
    ],
-   "description": "Shares Brian Kirk (director) with Game of Thrones (loved), Citadel (liked).\nShares Brian Kirk (producer) with Game of Thrones (loved), Citadel (liked).\nStreaming on Disney+, Hulu.",
-   "runtime": "1 season, 8 episodes"
+   "description": "Shares Adrien Brody (producer) with The Grand Budapest Hotel (loved), The French Dispatch of the Liberty…\nShares Michael Nankin (director) with FlashForward, Battlestar Galactica, Heroes (loved).\nStreaming on fuboTV, MGM+, Philo, Spectrum On Demand.",
+   "runtime": "1 season, 10 episodes"
   },
   {
    "id": "tt34771210",
@@ -1156,20 +1170,6 @@
    "runtime": "Miniseries, 4 episodes"
   },
   {
-   "id": "tt11337908",
-   "type": "series",
-   "name": "Maid",
-   "poster": "https://images.metahub.space/poster/medium/tt11337908/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Shares Helen Shaver (director) with Westworld (loved), Travelers, The Outer Limits, Person of Interest (loved).\nShares John Wells (director) with The West Wing (loved).\nStreaming on Netflix.",
-   "runtime": "Miniseries, 10 episodes"
-  },
-  {
    "id": "tt10970762",
    "type": "series",
    "name": "The Testaments",
@@ -1180,7 +1180,7 @@
    "genres": [
     "Drama"
    ],
-   "description": "Shares Gianna Sobol (writer) with Counterpart (loved).\nShares Ann Dowd (producer) with The Leftovers (loved), The Handmaid's Tale.\nStreaming on Hulu.",
+   "description": "Shares Gianna Sobol (writer) with Counterpart (loved).\nShares Ann Dowd (producer) with The Leftovers (loved), The Handmaid's Tale.\nStreaming on Disney+, Hulu.",
    "runtime": "2 seasons, 10 episodes"
   },
   {
@@ -1209,7 +1209,7 @@
    "genres": [
     "Drama"
    ],
-   "description": "Shares Mary Laws (writer) with Severance (loved), Preacher (loved), Succession (loved).\nShares Michael Uppendahl (director) with Legion (loved), Mad Men, Fargo (started).\nStreaming on Disney+, Hulu.",
+   "description": "Shares Mary Laws (writer) with Severance (loved), Preacher (loved), Succession (loved).\nShares Michael Uppendahl (director) with Legion (loved), Mad Men, Fargo (started), Shameless (liked).\nStreaming on Disney+, Hulu.",
    "runtime": "Miniseries, 8 episodes"
   },
   {

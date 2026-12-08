@@ -1,20 +1,20 @@
 {
  "metas": [
   {
-   "id": "tt26545355",
+   "id": "tt0061287",
    "type": "series",
-   "name": "Creature Commandos",
-   "poster": "https://images.metahub.space/poster/medium/tt26545355/img",
+   "name": "The Prisoner",
+   "poster": "https://images.metahub.space/poster/medium/tt0061287/img",
    "posterShape": "poster",
-   "releaseInfo": "2024",
-   "imdbRating": "7.8",
+   "releaseInfo": "1967",
+   "imdbRating": "8.5",
    "genres": [
-    "Action & Adventure",
-    "Animation",
+    "Drama",
+    "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Tone match: animation-dark.\nShares James Gunn (creator) with Peacemaker, Movie 43 (loved), Avengers: Endgame (loved)…\nStreaming on HBO Max.",
-   "runtime": "2 seasons, 8 episodes"
+   "description": "Tone match: cerebral, surreal.\nNarrative match: puzzle-box, simulation, time-as-prison.\nStreaming on Prime Video, fuboTV, Night Flight+, Shout! Factory.",
+   "runtime": "1 season, 17 episodes"
   },
   {
    "id": "tt2304589",
@@ -31,20 +31,6 @@
    ],
    "description": "Shares Mark Bomback (creator) with Dawn of the Planet of the Apes (loved).\nShares Mark Bomback (writer) with Dawn of the Planet of the Apes (loved).\nStreaming on Apple TV.",
    "runtime": "Miniseries, 8 episodes"
-  },
-  {
-   "id": "tt0063929",
-   "type": "series",
-   "name": "Monty Python's Flying Circus",
-   "poster": "https://images.metahub.space/poster/medium/tt0063929/img",
-   "posterShape": "poster",
-   "releaseInfo": "1969",
-   "imdbRating": "8.8",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Tone match: surreal.\nShares Terry Gilliam (writer) with Twelve Monkeys (loved), Fear and Loathing in Las Vegas (loved).\nStreaming on Prime Video, fuboTV, Peacock, Peacock Premium+, Shout! Factory.",
-   "runtime": "4 seasons, 45 episodes"
   },
   {
    "id": "tt0374455",
@@ -78,33 +64,18 @@
    "runtime": "5 seasons, 58 episodes"
   },
   {
-   "id": "tt13623580",
+   "id": "tt0063929",
    "type": "series",
-   "name": "Reservation Dogs",
-   "poster": "https://images.metahub.space/poster/medium/tt13623580/img",
+   "name": "Monty Python's Flying Circus",
+   "poster": "https://images.metahub.space/poster/medium/tt0063929/img",
    "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.3",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Tone match: antihero, surreal.\nShares Taika Waititi (creator) with The Mandalorian, Jojo Rabbit (loved).\nStreaming on Hulu.",
-   "runtime": "3 seasons, 28 episodes"
-  },
-  {
-   "id": "tt10050772",
-   "type": "series",
-   "name": "I Think You Should Leave with Tim Robinson",
-   "poster": "https://images.metahub.space/poster/medium/tt10050772/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.1",
+   "releaseInfo": "1969",
+   "imdbRating": "8.8",
    "genres": [
     "Comedy"
    ],
-   "description": "Tone match: surreal.\nShares Akiva Schaffer (director) with Palm Springs (loved).\nStreaming on Netflix.",
-   "runtime": "3 seasons, 18 episodes"
+   "description": "Tone match: surreal.\nShares Terry Gilliam (writer) with Twelve Monkeys (loved), Fear and Loathing in Las Vegas (loved).\nStreaming on Prime Video, fuboTV, Peacock, Peacock Premium+, Shout! Factory.",
+   "runtime": "4 seasons, 45 episodes"
   },
   {
    "id": "tt4136774",
@@ -120,6 +91,35 @@
    ],
    "description": "Tone match: cerebral.\nNarrative match: time-as-redemption.\nStreaming on ViX.",
    "runtime": "4 seasons, 42 episodes"
+  },
+  {
+   "id": "tt13623580",
+   "type": "series",
+   "name": "Reservation Dogs",
+   "poster": "https://images.metahub.space/poster/medium/tt13623580/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.3",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Tone match: antihero, surreal.\nShares Taika Waititi (creator) with The Mandalorian, Jojo Rabbit (loved), Thor: Ragnarok (liked).\nStreaming on Hulu.",
+   "runtime": "3 seasons, 28 episodes"
+  },
+  {
+   "id": "tt10050772",
+   "type": "series",
+   "name": "I Think You Should Leave with Tim Robinson",
+   "poster": "https://images.metahub.space/poster/medium/tt10050772/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.1",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Tone match: surreal.\nShares Akiva Schaffer (director) with Palm Springs (loved).\nStreaming on Netflix.",
+   "runtime": "3 seasons, 18 episodes"
   },
   {
    "id": "tt8332130",
@@ -169,6 +169,22 @@
    "runtime": "3 seasons, 30 episodes"
   },
   {
+   "id": "tt0096708",
+   "type": "series",
+   "name": "Tales from the Crypt",
+   "poster": "https://images.metahub.space/poster/medium/tt0096708/img",
+   "posterShape": "poster",
+   "releaseInfo": "1989",
+   "imdbRating": "8.0",
+   "genres": [
+    "Comedy",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: surreal.\nShares Walter Hill (writer) with Prometheus (loved), Alien (loved), Aliens (liked).\nStreaming on Philo, AMC+, Shudder, Spectrum On Demand.",
+   "runtime": "7 seasons, 81 episodes"
+  },
+  {
    "id": "tt8518136",
    "type": "series",
    "name": "Dickinson",
@@ -184,35 +200,6 @@
    "runtime": "3 seasons, 30 episodes"
   },
   {
-   "id": "tt0912343",
-   "type": "series",
-   "name": "Tim and Eric Awesome Show, Great Job!",
-   "poster": "https://images.metahub.space/poster/medium/tt0912343/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "7.7",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Tone match: surreal.\nShares Jonathan Krisel (writer) with Portlandia (loved).\nStreaming on YouTube TV, Adult Swim.",
-   "runtime": "5 seasons, 50 episodes"
-  },
-  {
-   "id": "tt13991232",
-   "type": "series",
-   "name": "1883",
-   "poster": "https://images.metahub.space/poster/medium/tt13991232/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.6",
-   "genres": [
-    "Drama",
-    "Western"
-   ],
-   "description": "Shares Taylor Sheridan (creator) with Landman, Sicario (loved), Mayor of Kingstown (loved), Lioness (liked).\nShares Taylor Sheridan (writer) with Landman, Sicario (loved), Mayor of Kingstown (loved), Lioness (liked).\nStreaming on Paramount+.",
-   "runtime": "Miniseries, 10 episodes"
-  },
-  {
    "id": "tt0118480",
    "type": "series",
    "name": "Stargate SG-1",
@@ -226,6 +213,20 @@
    ],
    "description": "Tone match: dystopian.\nNarrative match: found-family, underdog-network.\nStreaming on Netflix, Prime Video, fuboTV, MGM+, Philo, YouTube TV, Spectrum On Demand.",
    "runtime": "10 seasons, 214 episodes"
+  },
+  {
+   "id": "tt0912343",
+   "type": "series",
+   "name": "Tim and Eric Awesome Show, Great Job!",
+   "poster": "https://images.metahub.space/poster/medium/tt0912343/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.7",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Tone match: surreal.\nShares Jonathan Krisel (writer) with Portlandia (loved).\nStreaming on YouTube TV, Adult Swim.",
+   "runtime": "5 seasons, 50 episodes"
   },
   {
    "id": "tt0346314",
@@ -245,20 +246,19 @@
    "runtime": "2 seasons, 52 episodes"
   },
   {
-   "id": "tt0096708",
+   "id": "tt13991232",
    "type": "series",
-   "name": "Tales from the Crypt",
-   "poster": "https://images.metahub.space/poster/medium/tt0096708/img",
+   "name": "1883",
+   "poster": "https://images.metahub.space/poster/medium/tt13991232/img",
    "posterShape": "poster",
-   "releaseInfo": "1989",
-   "imdbRating": "8.0",
+   "releaseInfo": "2021",
+   "imdbRating": "8.6",
    "genres": [
-    "Comedy",
-    "Mystery",
-    "Sci-Fi & Fantasy"
+    "Drama",
+    "Western"
    ],
-   "description": "Tone match: surreal.\nShares Walter Hill (writer) with Prometheus (loved), Alien (loved).\nStreaming on Philo, AMC+, Shudder, Spectrum On Demand.",
-   "runtime": "7 seasons, 81 episodes"
+   "description": "Shares Taylor Sheridan (creator) with Landman, Sicario (loved), Mayor of Kingstown (loved), Lioness (liked).\nShares Taylor Sheridan (writer) with Landman, Sicario (loved), Mayor of Kingstown (loved), Lioness (liked).\nStreaming on Paramount+.",
+   "runtime": "Miniseries, 10 episodes"
   },
   {
    "id": "tt11204260",
@@ -273,22 +273,6 @@
    ],
    "description": "Tone match: antihero, surreal.\nShares Philip Clarke (producer) with Peep Show (loved).\nStreaming on HBO Max, Spectrum On Demand.",
    "runtime": "Miniseries, 12 episodes"
-  },
-  {
-   "id": "tt0433722",
-   "type": "series",
-   "name": "Paranoia Agent",
-   "poster": "https://images.metahub.space/poster/medium/tt0433722/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "8.0",
-   "genres": [
-    "Animation",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: animation-dark, surreal.\nNarrative match: dread-without-horror, ego-dissolution, gaslit-reality (+3 more).\nStreaming on Crunchyroll.",
-   "runtime": "1 season, 13 episodes"
   },
   {
    "id": "tt0434706",
@@ -308,6 +292,22 @@
    "runtime": "1 season, 74 episodes"
   },
   {
+   "id": "tt0433722",
+   "type": "series",
+   "name": "Paranoia Agent",
+   "poster": "https://images.metahub.space/poster/medium/tt0433722/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.0",
+   "genres": [
+    "Animation",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: animation-dark, surreal.\nNarrative match: dread-without-horror, ego-dissolution, gaslit-reality (+3 more).\nStreaming on Crunchyroll.",
+   "runtime": "1 season, 13 episodes"
+  },
+  {
    "id": "tt23112594",
    "type": "series",
    "name": "VisionQuest",
@@ -319,7 +319,7 @@
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Shares Terry Matalas (creator) with 12 Monkeys (loved).\nShares Michael Taylor (writer) with Battlestar Galactica, Pantheon (loved).\nStreaming on Disney+.",
+   "description": "Shares Terry Matalas (creator) with 12 Monkeys (loved), Nikita (loved).\nShares Michael Taylor (writer) with Battlestar Galactica, Pantheon (loved).\nStreaming on Disney+.",
    "runtime": "Miniseries, 8 episodes"
   },
   {
@@ -337,6 +337,22 @@
    ],
    "description": "Shares Bryan Andrews (writer) with The Avengers (loved), Avengers: Age of Ultron (liked)…\nShares Kevin Feige (producer) with Iron Man (loved), Iron Man 2 (loved), The Avengers (loved)…\nStreaming on Disney+.",
    "runtime": "3 seasons, 26 episodes"
+  },
+  {
+   "id": "tt0851851",
+   "type": "series",
+   "name": "Terminator: The Sarah Connor Chronicles",
+   "poster": "https://images.metahub.space/poster/medium/tt0851851/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Josh Friedman (creator) with Foundation, War of the Worlds (loved), Avatar: The Way of Water (loved).\nShares Josh Friedman (writer) with Foundation, War of the Worlds (loved), Avatar: The Way of Water (loved).",
+   "runtime": "2 seasons, 31 episodes"
   },
   {
    "id": "tt18347622",
@@ -387,22 +403,6 @@
    "runtime": "Miniseries, 12 episodes"
   },
   {
-   "id": "tt0791205",
-   "type": "series",
-   "name": "Ergo Proxy",
-   "poster": "https://images.metahub.space/poster/medium/tt0791205/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "7.9",
-   "genres": [
-    "Animation",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: animation-dark, cerebral.\nNarrative match: body-as-prison, dread-without-horror, forbidden-knowledge (+3 more).\nStreaming on Crunchyroll.",
-   "runtime": "1 season, 23 episodes"
-  },
-  {
    "id": "tt14192504",
    "type": "series",
    "name": "We Own This City",
@@ -418,20 +418,20 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
-   "id": "tt0851851",
+   "id": "tt0791205",
    "type": "series",
-   "name": "Terminator: The Sarah Connor Chronicles",
-   "poster": "https://images.metahub.space/poster/medium/tt0851851/img",
+   "name": "Ergo Proxy",
+   "poster": "https://images.metahub.space/poster/medium/tt0791205/img",
    "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "7.6",
+   "releaseInfo": "2006",
+   "imdbRating": "7.9",
    "genres": [
-    "Action & Adventure",
-    "Drama",
+    "Animation",
+    "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Shares Josh Friedman (creator) with Foundation, War of the Worlds (loved), Avatar: The Way of Water (loved).\nShares Josh Friedman (writer) with Foundation, War of the Worlds (loved), Avatar: The Way of Water (loved).",
-   "runtime": "2 seasons, 31 episodes"
+   "description": "Tone match: animation-dark, cerebral.\nNarrative match: body-as-prison, dread-without-horror, forbidden-knowledge (+3 more).\nStreaming on Crunchyroll.",
+   "runtime": "1 season, 23 episodes"
   },
   {
    "id": "tt0500092",
@@ -497,6 +497,21 @@
    "runtime": "10 seasons, 279 episodes"
   },
   {
+   "id": "tt2543328",
+   "type": "series",
+   "name": "TURN: Washington's Spies",
+   "poster": "https://images.metahub.space/poster/medium/tt2543328/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Shares Craig Silverstein (creator) with Pantheon (loved), Nikita (loved).\nShares Andrew Colville (writer) with Severance (loved), Monarch: Legacy of Monsters, Mad Men, Nikita (loved).\nStreaming on Philo, AMC+, Spectrum On Demand.",
+   "runtime": "4 seasons, 40 episodes"
+  },
+  {
    "id": "tt12590266",
    "type": "series",
    "name": "Cyberpunk: Edgerunners",
@@ -545,18 +560,20 @@
    "runtime": "7 seasons, 122 episodes"
   },
   {
-   "id": "tt0273028",
+   "id": "tt0374463",
    "type": "series",
-   "name": "Undeclared",
-   "poster": "https://images.metahub.space/poster/medium/tt0273028/img",
+   "name": "The Pacific",
+   "poster": "https://images.metahub.space/poster/medium/tt0374463/img",
    "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "7.9",
+   "releaseInfo": "2010",
+   "imdbRating": "8.3",
    "genres": [
-    "Comedy"
+    "Action & Adventure",
+    "Drama",
+    "War & Politics"
    ],
-   "description": "Shares Judd Apatow (creator) with Pineapple Express (loved), Superbad (loved).\nShares Seth Rogen (writer) with INVINCIBLE, The Boys, Preacher (loved), The Studio (loved), Future Man (loved), Gen V…",
-   "runtime": "1 season, 16 episodes"
+   "description": "Shares Graham Yost (writer) with The Americans, Slow Horses, Silo (loved).\nShares George Pelecanos (writer) with The Wire (loved), Bosch.\nStreaming on HBO Max.",
+   "runtime": "Miniseries, 10 episodes"
   },
   {
    "id": "tt31121364",
@@ -572,6 +589,36 @@
    ],
    "description": "Shares David Benioff (producer) with It's Always Sunny in Philadelphia (loved), Game of Thrones (loved).\nShares Matt Ross (director) with Silicon Valley (loved), Twelve Monkeys (loved), American Psycho (loved).\nStreaming on Netflix.",
    "runtime": "Miniseries, 4 episodes"
+  },
+  {
+   "id": "tt0273028",
+   "type": "series",
+   "name": "Undeclared",
+   "poster": "https://images.metahub.space/poster/medium/tt0273028/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "7.9",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Shares Judd Apatow (creator) with Pineapple Express (loved), Superbad (loved).\nShares Seth Rogen (writer) with INVINCIBLE, The Boys, Preacher (loved), The Studio (loved), Future Man (loved), Gen V…",
+   "runtime": "1 season, 16 episodes"
+  },
+  {
+   "id": "tt1462059",
+   "type": "series",
+   "name": "Falling Skies",
+   "poster": "https://images.metahub.space/poster/medium/tt1462059/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "7.1",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Robert Rodat (creator) with Saving Private Ryan (loved).\nShares Robert Rodat (writer) with Saving Private Ryan (loved).\nStreaming on Netflix.",
+   "runtime": "5 seasons, 52 episodes"
   },
   {
    "id": "tt10466872",
@@ -623,6 +670,21 @@
    "runtime": "4 seasons, 110 episodes"
   },
   {
+   "id": "tt2592094",
+   "type": "series",
+   "name": "Believe",
+   "poster": "https://images.metahub.space/poster/medium/tt2592094/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "7.0",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Alfonso Cuarón (creator) with Children of Men (loved), Gravity (liked).\nShares Mark Friedman (creator) with Severance (loved).\nStreaming on fuboTV.",
+   "runtime": "1 season, 13 episodes"
+  },
+  {
    "id": "tt14134550",
    "type": "series",
    "name": "ODDTAXI",
@@ -637,21 +699,6 @@
     "Mystery"
    ],
    "description": "Tone match: animation-dark.\nNarrative match: emotionally-brutal-comedy, nihilist-comedy.\nStreaming on Crunchyroll.",
-   "runtime": "1 season, 13 episodes"
-  },
-  {
-   "id": "tt2592094",
-   "type": "series",
-   "name": "Believe",
-   "poster": "https://images.metahub.space/poster/medium/tt2592094/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "7.0",
-   "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Alfonso Cuarón (creator) with Children of Men (loved), Gravity (liked).\nShares Mark Friedman (creator) with Severance (loved).\nStreaming on fuboTV.",
    "runtime": "1 season, 13 episodes"
   },
   {
@@ -685,34 +732,18 @@
    "runtime": "3 seasons, 30 episodes"
   },
   {
-   "id": "tt1592154",
+   "id": "tt10574236",
    "type": "series",
-   "name": "Nikita",
-   "poster": "https://images.metahub.space/poster/medium/tt1592154/img",
+   "name": "Station Eleven",
+   "poster": "https://images.metahub.space/poster/medium/tt10574236/img",
    "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "7.7",
+   "releaseInfo": "2021",
+   "imdbRating": "7.5",
    "genres": [
-    "Action & Adventure",
-    "Drama"
-   ],
-   "description": "Shares Craig Silverstein (creator) with Pantheon (loved).\nShares Albert Kim (writer) with Pantheon (loved).\nStreaming on Prime Video, Howdy.",
-   "runtime": "4 seasons, 73 episodes"
-  },
-  {
-   "id": "tt0374463",
-   "type": "series",
-   "name": "The Pacific",
-   "poster": "https://images.metahub.space/poster/medium/tt0374463/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
     "Drama",
-    "War & Politics"
+    "Mystery"
    ],
-   "description": "Shares Graham Yost (writer) with The Americans, Slow Horses, Silo (loved).\nShares George Pelecanos (writer) with The Wire (loved), Bosch.\nStreaming on HBO Max.",
+   "description": "Shares Patrick Somerville (creator) with The Leftovers (loved), 24 (loved).\nShares Patrick Somerville (writer) with The Leftovers (loved), 24 (loved).\nStreaming on HBO Max.",
    "runtime": "Miniseries, 10 episodes"
   },
   {
@@ -730,37 +761,6 @@
    "runtime": "3 seasons, 24 episodes"
   },
   {
-   "id": "tt10574236",
-   "type": "series",
-   "name": "Station Eleven",
-   "poster": "https://images.metahub.space/poster/medium/tt10574236/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Shares Patrick Somerville (creator) with The Leftovers (loved), 24 (loved).\nShares Patrick Somerville (writer) with The Leftovers (loved), 24 (loved).\nStreaming on HBO Max.",
-   "runtime": "Miniseries, 10 episodes"
-  },
-  {
-   "id": "tt1462059",
-   "type": "series",
-   "name": "Falling Skies",
-   "poster": "https://images.metahub.space/poster/medium/tt1462059/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "7.1",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Robert Rodat (creator) with Saving Private Ryan (loved).\nShares Robert Rodat (writer) with Saving Private Ryan (loved).\nStreaming on Netflix.",
-   "runtime": "5 seasons, 52 episodes"
-  },
-  {
    "id": "tt4236770",
    "type": "series",
    "name": "Yellowstone",
@@ -774,21 +774,6 @@
    ],
    "description": "Shares Taylor Sheridan (creator) with Landman, Sicario (loved), Mayor of Kingstown (loved), Lioness (liked).\nShares Taylor Sheridan (writer) with Landman, Sicario (loved), Mayor of Kingstown (loved), Lioness (liked).\nStreaming on fuboTV, Peacock, Philo, YouTube TV, Peacock Premium+.",
    "runtime": "5 seasons, 53 episodes"
-  },
-  {
-   "id": "tt2543328",
-   "type": "series",
-   "name": "TURN: Washington's Spies",
-   "poster": "https://images.metahub.space/poster/medium/tt2543328/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Shares Craig Silverstein (creator) with Pantheon (loved).\nShares Andrew Colville (writer) with Severance (loved), Monarch: Legacy of Monsters, Mad Men.\nStreaming on Philo, AMC+, Spectrum On Demand.",
-   "runtime": "4 seasons, 40 episodes"
   },
   {
    "id": "tt15716776",
@@ -949,6 +934,23 @@
    "runtime": "1 season, 8 episodes"
   },
   {
+   "id": "tt2628232",
+   "type": "series",
+   "name": "Penny Dreadful",
+   "poster": "https://images.metahub.space/poster/medium/tt2628232/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares John Logan (creator) with Gladiator (loved), Skyfall (loved), Spectre (loved).\nShares John Logan (writer) with Gladiator (loved), Skyfall (loved), Spectre (loved).\nStreaming on fuboTV, Paramount+.",
+   "runtime": "3 seasons, 27 episodes"
+  },
+  {
    "id": "tt4181172",
    "type": "series",
    "name": "Shooter",
@@ -980,21 +982,20 @@
    "runtime": "5 seasons, 105 episodes"
   },
   {
-   "id": "tt2628232",
+   "id": "tt3322312",
    "type": "series",
-   "name": "Penny Dreadful",
-   "poster": "https://images.metahub.space/poster/medium/tt2628232/img",
+   "name": "Marvel's Daredevil",
+   "poster": "https://images.metahub.space/poster/medium/tt3322312/img",
    "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "8.2",
+   "releaseInfo": "2015",
+   "imdbRating": "8.6",
    "genres": [
     "Action & Adventure",
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
+    "Crime",
+    "Drama"
    ],
-   "description": "Shares John Logan (creator) with Gladiator (loved), Skyfall (loved), Spectre (loved).\nShares John Logan (writer) with Gladiator (loved), Skyfall (loved), Spectre (loved).\nStreaming on fuboTV, Paramount+.",
-   "runtime": "3 seasons, 27 episodes"
+   "description": "Shares Drew Goddard (creator) with Buffy the Vampire Slayer, World War Z (loved), The Good Place (loved)…\nShares Stan Lee (writer) with Legion (loved), Spider-Man: Into the Spider-Verse (loved), Iron Man (loved)…\nStreaming on Disney+.",
+   "runtime": "3 seasons, 39 episodes"
   },
   {
    "id": "tt0423731",
@@ -1013,22 +1014,6 @@
    "runtime": "1 season, 26 episodes"
   },
   {
-   "id": "tt3322312",
-   "type": "series",
-   "name": "Marvel's Daredevil",
-   "poster": "https://images.metahub.space/poster/medium/tt3322312/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.6",
-   "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Shares Drew Goddard (creator) with Buffy the Vampire Slayer, World War Z (loved), The Good Place (loved)…\nShares Stan Lee (writer) with Legion (loved), Spider-Man: Into the Spider-Verse (loved), Iron Man (loved)…\nStreaming on Disney+.",
-   "runtime": "3 seasons, 39 episodes"
-  },
-  {
    "id": "tt30460310",
    "type": "series",
    "name": "Spider-Noir",
@@ -1043,35 +1028,6 @@
    ],
    "description": "Shares Oren Uziel (creator) with 22 Jump Street (loved).\nShares Oren Uziel (writer) with 22 Jump Street (loved).\nStreaming on Prime Video.",
    "runtime": "1 season, 8 episodes"
-  },
-  {
-   "id": "tt1586680",
-   "type": "series",
-   "name": "Shameless",
-   "poster": "https://images.metahub.space/poster/medium/tt1586680/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Shares John Wells (creator) with The West Wing (loved).\nShares William H. Macy (writer) with Magnolia (loved), Thank You for Smoking (loved).\nStreaming on Netflix.",
-   "runtime": "11 seasons, 134 episodes"
-  },
-  {
-   "id": "tt0083505",
-   "type": "series",
-   "name": "The Young Ones",
-   "poster": "https://images.metahub.space/poster/medium/tt0083505/img",
-   "posterShape": "poster",
-   "releaseInfo": "1982",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Tone match: surreal.\nShared genres: Comedy.",
-   "runtime": "2 seasons, 12 episodes"
   },
   {
    "id": "tt10155688",
@@ -1105,6 +1061,20 @@
    "runtime": "2 seasons, 27 episodes"
   },
   {
+   "id": "tt0083505",
+   "type": "series",
+   "name": "The Young Ones",
+   "poster": "https://images.metahub.space/poster/medium/tt0083505/img",
+   "posterShape": "poster",
+   "releaseInfo": "1982",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Tone match: surreal.\nShared genres: Comedy.",
+   "runtime": "2 seasons, 12 episodes"
+  },
+  {
    "id": "tt3514324",
    "type": "series",
    "name": "Scorpion",
@@ -1134,24 +1104,6 @@
    ],
    "description": "Shares Paul Redford (writer) with The West Wing (loved), Suits (started).\nShares Shawn Ryan (writer) with The Night Agent (loved).\nStreaming on Prime Video, Hulu.",
    "runtime": "4 seasons, 69 episodes"
-  },
-  {
-   "id": "tt0220880",
-   "type": "series",
-   "name": "Courage the Cowardly Dog",
-   "poster": "https://images.metahub.space/poster/medium/tt0220880/img",
-   "posterShape": "poster",
-   "releaseInfo": "1999",
-   "imdbRating": "8.3",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family",
-    "Kids",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: surreal.\nShares Stephen Root (actor) with Barry (loved), No Country for Old Men, Get Out (loved), Widow's Bay (loved).",
-   "runtime": "4 seasons, 102 episodes"
   },
   {
    "id": "tt10160804",
@@ -1187,22 +1139,20 @@
    "runtime": "Miniseries, 5 episodes"
   },
   {
-   "id": "tt1334722",
+   "id": "tt9208876",
    "type": "series",
-   "name": "Baccano!",
-   "poster": "https://images.metahub.space/poster/medium/tt1334722/img",
+   "name": "The Falcon and the Winter Soldier",
+   "poster": "https://images.metahub.space/poster/medium/tt9208876/img",
    "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "8.2",
+   "releaseInfo": "2021",
+   "imdbRating": "7.1",
    "genres": [
     "Action & Adventure",
-    "Animation",
-    "Comedy",
-    "Crime",
-    "Mystery"
+    "Drama",
+    "Sci-Fi & Fantasy"
    ],
-   "description": "Tone match: animation-dark.\nNarrative match: found-family, perfect-crime-undone, underdog-network.",
-   "runtime": "1 season, 13 episodes"
+   "description": "Shares Derek Kolstad (writer) with John Wick (loved), John Wick: Chapter 2 (loved)…\nShares Michael Kastelein (writer) with Moon Knight (loved).\nStreaming on Disney+.",
+   "runtime": "Miniseries, 6 episodes"
   },
   {
    "id": "tt5675620",
@@ -1221,6 +1171,24 @@
    "runtime": "2 seasons, 26 episodes"
   },
   {
+   "id": "tt1334722",
+   "type": "series",
+   "name": "Baccano!",
+   "poster": "https://images.metahub.space/poster/medium/tt1334722/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Crime",
+    "Mystery"
+   ],
+   "description": "Tone match: animation-dark.\nNarrative match: found-family, perfect-crime-undone, underdog-network.",
+   "runtime": "1 season, 13 episodes"
+  },
+  {
    "id": "tt0773262",
    "type": "series",
    "name": "Dexter",
@@ -1237,20 +1205,22 @@
    "runtime": "8 seasons, 96 episodes"
   },
   {
-   "id": "tt9208876",
+   "id": "tt0220880",
    "type": "series",
-   "name": "The Falcon and the Winter Soldier",
-   "poster": "https://images.metahub.space/poster/medium/tt9208876/img",
+   "name": "Courage the Cowardly Dog",
+   "poster": "https://images.metahub.space/poster/medium/tt0220880/img",
    "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "7.1",
+   "releaseInfo": "1999",
+   "imdbRating": "8.3",
    "genres": [
-    "Action & Adventure",
-    "Drama",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Kids",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Shares Derek Kolstad (writer) with John Wick (loved), John Wick: Chapter 2 (loved)…\nShares Michael Kastelein (writer) with Moon Knight (loved).\nStreaming on Disney+.",
-   "runtime": "Miniseries, 6 episodes"
+   "description": "Tone match: surreal.\nShares Stephen Root (actor) with Barry (loved), No Country for Old Men, Get Out (loved), Widow's Bay (loved).",
+   "runtime": "4 seasons, 102 episodes"
   },
   {
    "id": "tt5052460",
@@ -1302,23 +1272,6 @@
    "runtime": "7 seasons, 176 episodes"
   },
   {
-   "id": "tt1942683",
-   "type": "series",
-   "name": "The Amazing World of Gumball",
-   "poster": "https://images.metahub.space/poster/medium/tt1942683/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "8.4",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: surreal.\nShared genres: Animation, Comedy, Family, Sci-Fi & Fantasy.\nStreaming on Hulu.",
-   "runtime": "6 seasons, 240 episodes"
-  },
-  {
    "id": "tt0386676",
    "type": "series",
    "name": "The Office",
@@ -1363,18 +1316,21 @@
    "runtime": "4 seasons, 40 episodes"
   },
   {
-   "id": "tt13366604",
+   "id": "tt1942683",
    "type": "series",
-   "name": "Platonic",
-   "poster": "https://images.metahub.space/poster/medium/tt13366604/img",
+   "name": "The Amazing World of Gumball",
+   "poster": "https://images.metahub.space/poster/medium/tt1942683/img",
    "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.2",
+   "releaseInfo": "2011",
+   "imdbRating": "8.4",
    "genres": [
-    "Comedy"
+    "Animation",
+    "Comedy",
+    "Family",
+    "Sci-Fi & Fantasy"
    ],
-   "description": "Shares Nicholas Stoller (creator) with The Studio (loved), Neighbors (loved).\nShares Nicholas Stoller (writer) with The Studio (loved), Neighbors (loved).\nStreaming on Apple TV.",
-   "runtime": "3 seasons, 20 episodes"
+   "description": "Tone match: surreal.\nShared genres: Animation, Comedy, Family, Sci-Fi & Fantasy.\nStreaming on Hulu.",
+   "runtime": "6 seasons, 240 episodes"
   },
   {
    "id": "tt4301160",
@@ -1406,6 +1362,52 @@
    ],
    "description": "Shares Stan Lee (writer) with Legion (loved), Spider-Man: Into the Spider-Verse (loved), Iron Man (loved)…\nShares Drew Goddard (writer) with Buffy the Vampire Slayer, World War Z (loved), The Good Place (loved)…\nStreaming on Disney+.",
    "runtime": "Miniseries, 8 episodes"
+  },
+  {
+   "id": "tt13366604",
+   "type": "series",
+   "name": "Platonic",
+   "poster": "https://images.metahub.space/poster/medium/tt13366604/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.2",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Shares Nicholas Stoller (creator) with The Studio (loved), Neighbors (loved).\nShares Nicholas Stoller (writer) with The Studio (loved), Neighbors (loved).\nStreaming on Apple TV.",
+   "runtime": "3 seasons, 20 episodes"
+  },
+  {
+   "id": "tt0386180",
+   "type": "series",
+   "name": "Drawn Together",
+   "poster": "https://images.metahub.space/poster/medium/tt0386180/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "7.1",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Reality"
+   ],
+   "description": "Tone match: animation-dark.\nShares Elijah Aron (writer) with BoJack Horseman (loved), It's Always Sunny in Philadelphia (loved).\nStreaming on Paramount+.",
+   "runtime": "3 seasons, 36 episodes"
+  },
+  {
+   "id": "tt2647544",
+   "type": "series",
+   "name": "Sleepy Hollow",
+   "poster": "https://images.metahub.space/poster/medium/tt2647544/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "7.3",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Alex Kurtzman (creator) with Fringe, The Man Who Fell to Earth (loved), Cowboys & Aliens (loved)…\nShares Roberto Orci (creator) with Fringe, Cowboys & Aliens (loved), Now You See Me (loved).\nStreaming on Disney+, Hulu.",
+   "runtime": "4 seasons, 62 episodes"
   },
   {
    "id": "tt5774002",
@@ -1457,20 +1459,19 @@
    "runtime": "2 seasons, 20 episodes"
   },
   {
-   "id": "tt0386180",
+   "id": "tt14168162",
    "type": "series",
-   "name": "Drawn Together",
-   "poster": "https://images.metahub.space/poster/medium/tt0386180/img",
+   "name": "Bosch: Legacy",
+   "poster": "https://images.metahub.space/poster/medium/tt14168162/img",
    "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "7.1",
+   "releaseInfo": "2022",
+   "imdbRating": "8.4",
    "genres": [
-    "Animation",
-    "Comedy",
-    "Reality"
+    "Crime",
+    "Drama"
    ],
-   "description": "Tone match: animation-dark.\nShares Elijah Aron (writer) with BoJack Horseman (loved), It's Always Sunny in Philadelphia (loved).\nStreaming on Paramount+.",
-   "runtime": "3 seasons, 36 episodes"
+   "description": "Shares Eric Overmyer (creator) with The Man in the High Castle (loved), The Wire (loved), Bosch.\nShares Titus Welliver (writer) with Bosch, The Town (loved).\nStreaming on Prime Video.",
+   "runtime": "3 seasons, 30 episodes"
   },
   {
    "id": "tt7216636",
@@ -1490,19 +1491,35 @@
    "runtime": "5 seasons, 16 episodes"
   },
   {
-   "id": "tt14168162",
+   "id": "tt0052520",
    "type": "series",
-   "name": "Bosch: Legacy",
-   "poster": "https://images.metahub.space/poster/medium/tt14168162/img",
+   "name": "The Twilight Zone",
+   "poster": "https://images.metahub.space/poster/medium/tt0052520/img",
    "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "8.4",
+   "releaseInfo": "1959",
+   "imdbRating": "9.0",
    "genres": [
-    "Crime",
-    "Drama"
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
    ],
-   "description": "Shares Eric Overmyer (creator) with The Man in the High Castle (loved), The Wire (loved), Bosch.\nShares Titus Welliver (writer) with Bosch, The Town (loved).\nStreaming on Prime Video.",
-   "runtime": "3 seasons, 30 episodes"
+   "description": "Tone match: cerebral, surreal.\nShares Jerome Bixby (writer) with The Man from Earth (loved).\nStreaming on Paramount+.",
+   "runtime": "5 seasons, 156 episodes"
+  },
+  {
+   "id": "tt4326894",
+   "type": "series",
+   "name": "F is for Family",
+   "poster": "https://images.metahub.space/poster/medium/tt4326894/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.0",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Tone match: animation-dark.\nShares Vince Vaughn (producer) with True Detective (loved), Bad Monkey (loved), Mr. & Mrs. Smith (loved).\nStreaming on Netflix.",
+   "runtime": "5 seasons, 44 episodes"
   },
   {
    "id": "tt4209256",
@@ -1520,20 +1537,18 @@
    "runtime": "3 seasons, 36 episodes"
   },
   {
-   "id": "tt0052520",
+   "id": "tt0108757",
    "type": "series",
-   "name": "The Twilight Zone",
-   "poster": "https://images.metahub.space/poster/medium/tt0052520/img",
+   "name": "ER",
+   "poster": "https://images.metahub.space/poster/medium/tt0108757/img",
    "posterShape": "poster",
-   "releaseInfo": "1959",
-   "imdbRating": "9.0",
+   "releaseInfo": "1994",
+   "imdbRating": "7.9",
    "genres": [
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
+    "Drama"
    ],
-   "description": "Tone match: cerebral, surreal.\nShares Jerome Bixby (writer) with The Man from Earth (loved).\nStreaming on Paramount+.",
-   "runtime": "5 seasons, 156 episodes"
+   "description": "Shares Michael Crichton (creator) with Westworld (loved), Jurassic Park (loved).\nShares Michael Crichton (writer) with Westworld (loved), Jurassic Park (loved).\nStreaming on Hulu, HBO Max.",
+   "runtime": "15 seasons, 331 episodes"
   },
   {
    "id": "tt13622776",
@@ -1551,22 +1566,6 @@
    ],
    "description": "Shares Kathleen Kennedy (producer) with Andor (loved), The Mandalorian, The Curious Case of Benjamin Button (loved)…\nShares Colin Wilson (producer) with The Mandalorian, War of the Worlds (loved), Avatar (loved).\nStreaming on Disney+.",
    "runtime": "2 seasons, 16 episodes"
-  },
-  {
-   "id": "tt5614844",
-   "type": "series",
-   "name": "Marvel's Cloak & Dagger",
-   "poster": "https://images.metahub.space/poster/medium/tt5614844/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "6.6",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Joe Pokaski (creator) with Monarch: Legacy of Monsters, Heroes (loved).\nShares Joe Pokaski (writer) with Monarch: Legacy of Monsters, Heroes (loved).\nStreaming on Disney+.",
-   "runtime": "2 seasons, 20 episodes"
   }
  ]
 }

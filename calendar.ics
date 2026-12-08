@@ -42,7 +42,8 @@ DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Avengers: Doomsday (movie)
-DESCRIPTION:Next in The Avengers Collection\, which you've partly seen
+DESCRIPTION:Directed by Joe Russo\, who you follow · Next in The Avengers 
+ Collection\, which you've partly seen
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -79,6 +80,15 @@ DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:The Studio (TV)
 DESCRIPTION:Season 2 of a show you loved
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-movie-458896@tv-and-movies-brain
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:The Nightingale (movie)
+DESCRIPTION:Directed by Michael Morris\, who you follow
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

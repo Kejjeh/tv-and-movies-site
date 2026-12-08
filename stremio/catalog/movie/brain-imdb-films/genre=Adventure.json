@@ -228,21 +228,6 @@
    "runtime": "228 min"
   },
   {
-   "id": "tt0107290",
-   "type": "movie",
-   "name": "Jurassic Park",
-   "poster": "https://images.metahub.space/poster/medium/tt0107290/img",
-   "posterShape": "poster",
-   "releaseInfo": "1993",
-   "imdbRating": "8.2",
-   "genres": [
-    "Adventure",
-    "Science Fiction"
-   ],
-   "description": "Shares David Koepp (writer) with War of the Worlds (loved).\nShares Michael Crichton (writer) with Westworld (loved).\nStreaming on Peacock, YouTube TV, Starz, Peacock Premium+.",
-   "runtime": "127 min"
-  },
-  {
    "id": "tt0057115",
    "type": "movie",
    "name": "The Great Escape",
@@ -305,20 +290,21 @@
    "runtime": "126 min"
   },
   {
-   "id": "tt10872600",
+   "id": "tt29623480",
    "type": "movie",
-   "name": "Spider-Man: No Way Home",
-   "poster": "https://images.metahub.space/poster/medium/tt10872600/img",
+   "name": "The Wild Robot",
+   "poster": "https://images.metahub.space/poster/medium/tt29623480/img",
    "posterShape": "poster",
-   "releaseInfo": "2021",
+   "releaseInfo": "2024",
    "imdbRating": "8.1",
    "genres": [
-    "Action",
     "Adventure",
+    "Animation",
+    "Family",
     "Science Fiction"
    ],
-   "description": "Shares Stan Lee (writer) with Legion (loved), Spider-Man: Into the Spider-Verse (loved), Iron Man (loved)…\nShares Steve Ditko (writer) with Doctor Strange (loved).\nStreaming on Disney+, fuboTV, YouTube TV, FXNow, Starz.",
-   "runtime": "148 min"
+   "description": "Shares Bill Nighy (actor) with Castlevania (loved), The Man Who Fell to Earth (loved).\nShares Catherine O'Hara (actor) with The Studio (loved), The Outer Limits.\nStreaming on Prime Video.",
+   "runtime": "102 min"
   },
   {
    "id": "tt0000417",
@@ -337,23 +323,6 @@
    "runtime": "15 min"
   },
   {
-   "id": "tt29623480",
-   "type": "movie",
-   "name": "The Wild Robot",
-   "poster": "https://images.metahub.space/poster/medium/tt29623480/img",
-   "posterShape": "poster",
-   "releaseInfo": "2024",
-   "imdbRating": "8.1",
-   "genres": [
-    "Adventure",
-    "Animation",
-    "Family",
-    "Science Fiction"
-   ],
-   "description": "Shares Bill Nighy (actor) with Castlevania (loved), The Man Who Fell to Earth (loved).\nShares Catherine O'Hara (actor) with The Studio (loved), The Outer Limits.\nStreaming on Prime Video.",
-   "runtime": "102 min"
-  },
-  {
    "id": "tt1201607",
    "type": "movie",
    "name": "Harry Potter and the Deathly Hallows: Part 2",
@@ -367,23 +336,6 @@
    ],
    "description": "Shares David Heyman (producer) with Once Upon a Time... in Hollywood (loved), Barbie (loved), Gravity (liked)…\nShares Lionel Wigram (producer) with Sherlock Holmes (loved), Sherlock Holmes: A Game of Shadows (loved).\nStreaming on HBO Max, YouTube TV.",
    "runtime": "130 min"
-  },
-  {
-   "id": "tt0892769",
-   "type": "movie",
-   "name": "How to Train Your Dragon",
-   "poster": "https://images.metahub.space/poster/medium/tt0892769/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.1",
-   "genres": [
-    "Adventure",
-    "Animation",
-    "Family",
-    "Fantasy"
-   ],
-   "description": "Shares Jay Baruchel (actor) with This Is the End (loved), Tropic Thunder (loved).\nShares Jonah Hill (actor) with Sausage Party (loved), This Is the End (loved), Superbad (loved), Moneyball (loved)…\nStreaming on Paramount+, Peacock, Peacock Premium+.",
-   "runtime": "98 min"
   },
   {
    "id": "tt2096673",
@@ -466,22 +418,6 @@
    ],
    "description": "Shared genres: Adventure, Comedy, Drama.\nStreaming on Prime Video, HBO Max, Criterion Channel, History Vault, Eternal Family, FILMBOX+ Now, Artiflix.",
    "runtime": "95 min"
-  },
-  {
-   "id": "tt22084616",
-   "type": "movie",
-   "name": "Spider-Man: Brand New Day",
-   "poster": "https://images.metahub.space/poster/medium/tt22084616/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Science Fiction"
-   ],
-   "description": "Shares Stan Lee (writer) with Legion (loved), Spider-Man: Into the Spider-Verse (loved), Iron Man (loved)…\nShares Steve Ditko (writer) with Doctor Strange (loved).",
-   "runtime": "145 min"
   },
   {
    "id": "tt0092067",
@@ -582,22 +518,6 @@
    ],
    "description": "Shares Zack Snyder (writer) with Man of Steel (liked), Suicide Squad (loved).\nShares Charles Roven (producer) with 12 Monkeys (loved), Oppenheimer (loved), The Dark Knight (loved)…\nStreaming on HBO Max.",
    "runtime": "242 min"
-  },
-  {
-   "id": "tt6791350",
-   "type": "movie",
-   "name": "Guardians of the Galaxy Vol. 3",
-   "poster": "https://images.metahub.space/poster/medium/tt6791350/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.9",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Science Fiction"
-   ],
-   "description": "Shares James Gunn (writer) with Peacemaker, Movie 43 (loved), Avengers: Endgame (loved)…\nShares Kevin Feige (producer) with Iron Man (loved), Iron Man 2 (loved), The Avengers (loved)…\nStreaming on Disney+.",
-   "runtime": "150 min"
   },
   {
    "id": "tt14636186",
@@ -761,7 +681,7 @@
     "Action",
     "Adventure"
    ],
-   "description": "Shares Christopher McQuarrie (writer) with Edge of Tomorrow (loved), The Usual Suspects (loved), Reacher (liked).\nShares Tom Cruise (producer) with Edge of Tomorrow (loved), Minority Report (loved), Magnolia (loved)…\nStreaming on Paramount+, YouTube TV, FXNow.",
+   "description": "Shares Christopher McQuarrie (writer) with Edge of Tomorrow (loved), The Usual Suspects (loved), Reacher (liked).\nShares Tom Cruise (producer) with Edge of Tomorrow (loved), Minority Report (loved), Magnolia (loved)…\nStreaming on Disney+, Paramount+, YouTube TV, FXNow.",
    "runtime": "147 min"
   },
   {
@@ -784,21 +704,6 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt0241527",
-   "type": "movie",
-   "name": "Harry Potter and the Philosopher's Stone",
-   "poster": "https://images.metahub.space/poster/medium/tt0241527/img",
-   "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "7.7",
-   "genres": [
-    "Adventure",
-    "Fantasy"
-   ],
-   "description": "Shares Duncan Henderson (producer) with Oblivion (loved).\nShares David Heyman (producer) with Once Upon a Time... in Hollywood (loved), Barbie (loved), Gravity (liked)…\nStreaming on HBO Max.",
-   "runtime": "152 min"
-  },
-  {
    "id": "tt26743210",
    "type": "movie",
    "name": "How to Train Your Dragon",
@@ -816,6 +721,21 @@
    "runtime": "125 min"
   },
   {
+   "id": "tt0241527",
+   "type": "movie",
+   "name": "Harry Potter and the Philosopher's Stone",
+   "poster": "https://images.metahub.space/poster/medium/tt0241527/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "7.7",
+   "genres": [
+    "Adventure",
+    "Fantasy"
+   ],
+   "description": "Shares Duncan Henderson (producer) with Oblivion (loved).\nShares David Heyman (producer) with Once Upon a Time... in Hollywood (loved), Barbie (loved), Gravity (liked)…\nStreaming on HBO Max.",
+   "runtime": "152 min"
+  },
+  {
    "id": "tt0121766",
    "type": "movie",
    "name": "Star Wars: Episode III - Revenge of the Sith",
@@ -828,7 +748,7 @@
     "Adventure",
     "Science Fiction"
    ],
-   "description": "Shares Natalie Portman (actor) with Annihilation, V for Vendetta (liked), Léon: The Professional (loved).\nShares Samuel L. Jackson (actor) with Django Unchained (loved), Pulp Fiction, The Hateful Eight (loved)…\nStreaming on Disney+, YouTube TV.",
+   "description": "Shares Natalie Portman (actor) with Annihilation, V for Vendetta (liked), Léon: The Professional (loved), Thor (liked).\nShares Samuel L. Jackson (actor) with Django Unchained (loved), Pulp Fiction, The Hateful Eight (loved)…\nStreaming on Disney+, YouTube TV.",
    "runtime": "140 min"
   },
   {
@@ -860,7 +780,7 @@
     "Animation",
     "Family"
    ],
-   "description": "Shares BD Wong (actor) with Mr. Robot (loved).\nShares Miguel Ferrer (actor) with RoboCop (loved).\nStreaming on Disney+.",
+   "description": "Shares BD Wong (actor) with Mr. Robot (loved), Jurassic Park (loved), Jurassic World: Fallen Kingdom.\nShares Miguel Ferrer (actor) with RoboCop (loved).\nStreaming on Disney+.",
    "runtime": "88 min"
   },
   {
@@ -1009,7 +929,7 @@
     "Action",
     "Adventure"
    ],
-   "description": "Shares Christopher McQuarrie (writer) with Edge of Tomorrow (loved), The Usual Suspects (loved), Reacher (liked).\nShares Tom Cruise (producer) with Edge of Tomorrow (loved), Minority Report (loved), Magnolia (loved)…\nStreaming on Paramount+.",
+   "description": "Shares Christopher McQuarrie (writer) with Edge of Tomorrow (loved), The Usual Suspects (loved), Reacher (liked).\nShares Tom Cruise (producer) with Edge of Tomorrow (loved), Minority Report (loved), Magnolia (loved)…\nStreaming on Disney+, Paramount+.",
    "runtime": "131 min"
   },
   {
@@ -1058,7 +978,7 @@
     "Adventure",
     "Science Fiction"
    ],
-   "description": "Shares James Cameron (writer) with The Terminator (loved), Terminator 2: Judgment Day (loved), Avatar (loved)…\nShares Laeta Kalogridis (writer) with Altered Carbon, Shutter Island (loved), Avatar (loved).\nStreaming on Hulu, fuboTV, YouTube TV, FXNow.",
+   "description": "Shares James Cameron (writer) with The Terminator (loved), Terminator 2: Judgment Day (loved), Avatar (loved)…\nShares Laeta Kalogridis (writer) with Altered Carbon, Shutter Island (loved), Avatar (loved).\nStreaming on Disney+, Hulu, fuboTV, YouTube TV, FXNow.",
    "runtime": "122 min"
   },
   {
@@ -1092,7 +1012,7 @@
     "Family",
     "Fantasy"
    ],
-   "description": "Shares Jay Baruchel (actor) with This Is the End (loved), Tropic Thunder (loved).\nShares Christopher Mintz-Plasse (actor) with Superbad (loved), Neighbors (loved).\nStreaming on Hulu.",
+   "description": "Shares Jay Baruchel (actor) with This Is the End (loved), Tropic Thunder (loved), How to Train Your Dragon (liked).\nShares Christopher Mintz-Plasse (actor) with Superbad (loved), Neighbors (loved), How to Train Your Dragon (liked).\nStreaming on Hulu.",
    "runtime": "22 min"
   },
   {
@@ -1552,7 +1472,7 @@
     "Adventure",
     "Science Fiction"
    ],
-   "description": "Shares J. Michael Straczynski (writer) with Sense8, World War Z (loved).\nShares J. Michael Straczynski (producer) with Sense8, World War Z (loved).",
+   "description": "Shares J. Michael Straczynski (writer) with Sense8, World War Z (loved), Thor (liked).\nShares J. Michael Straczynski (producer) with Sense8, World War Z (loved), Thor (liked).",
    "runtime": "94 min"
   },
   {
@@ -1584,7 +1504,7 @@
     "Adventure",
     "Fantasy"
    ],
-   "description": "Shares Christopher Markus (writer) with Avengers: Endgame (loved), Avengers: Infinity War (loved).\nShares Stephen McFeely (writer) with Avengers: Endgame (loved), Avengers: Infinity War (loved).\nStreaming on Disney+.",
+   "description": "Shares Christopher Markus (writer) with Avengers: Endgame (loved), Avengers: Infinity War (loved)…\nShares Stephen McFeely (writer) with Avengers: Endgame (loved), Avengers: Infinity War (loved)…\nStreaming on Disney+.",
    "runtime": "112 min"
   },
   {
@@ -1637,6 +1557,86 @@
    ],
    "description": "Shares Ian Fleming (writer) with Casino Royale (loved).\nShared genres: Action, Adventure, Thriller.\nStreaming on Prime Video.",
    "runtime": "125 min"
+  },
+  {
+   "id": "tt13521006",
+   "type": "movie",
+   "name": "Beau Is Afraid",
+   "poster": "https://images.metahub.space/poster/medium/tt13521006/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "6.6",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "description": "Tone match: surreal.\nShares Ari Aster (writer) with Bugonia (loved), Dream Scenario (loved), The Drama (liked).\nStreaming on Prime Video.",
+   "runtime": "179 min"
+  },
+  {
+   "id": "tt1872181",
+   "type": "movie",
+   "name": "The Amazing Spider-Man 2",
+   "poster": "https://images.metahub.space/poster/medium/tt1872181/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "6.6",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "description": "Shares Stan Lee (writer) with Legion (loved), Spider-Man: Into the Spider-Verse (loved), Iron Man (loved)…\nShares Steve Ditko (writer) with Doctor Strange (loved), Spider-Man: No Way Home (liked)…\nStreaming on Disney+, fuboTV, YouTube TV, FXNow.",
+   "runtime": "141 min"
+  },
+  {
+   "id": "tt0439572",
+   "type": "movie",
+   "name": "The Flash",
+   "poster": "https://images.metahub.space/poster/medium/tt0439572/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "6.6",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "description": "Shares Toby Emmerich (producer) with Barbie (loved), The Butterfly Effect (loved), Black Adam, Game Night (loved)…\nShares Walter Hamada (producer) with Black Adam, Joker (loved).\nStreaming on HBO Max, YouTube TV, Cinemax, TNT, TBS, tru TV.",
+   "runtime": "144 min"
+  },
+  {
+   "id": "tt0067756",
+   "type": "movie",
+   "name": "Silent Running",
+   "poster": "https://images.metahub.space/poster/medium/tt0067756/img",
+   "posterShape": "poster",
+   "releaseInfo": "1972",
+   "imdbRating": "6.6",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Tone match: cerebral, dystopian.\nShares Bruce Dern (actor) with Once Upon a Time... in Hollywood (loved), The Hateful Eight (loved).",
+   "runtime": "89 min"
+  },
+  {
+   "id": "tt10545296",
+   "type": "movie",
+   "name": "The Hunger Games: The Ballad of Songbirds & Snakes",
+   "poster": "https://images.metahub.space/poster/medium/tt10545296/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "6.6",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "description": "Shares Michael Arndt (writer) with Oblivion (loved).\nShares Brad Simpson (producer) with World War Z (loved).\nStreaming on Hulu, Peacock, YouTube TV, Peacock Premium+.",
+   "runtime": "157 min"
   }
  ]
 }

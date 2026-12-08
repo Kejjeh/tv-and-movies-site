@@ -208,22 +208,6 @@
    "runtime": "5 seasons, 63 episodes"
   },
   {
-   "id": "tt13309742",
-   "type": "series",
-   "name": "BLUE EYE SAMURAI",
-   "poster": "https://images.metahub.space/poster/medium/tt13309742/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "8.7",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Drama"
-   ],
-   "description": "Tone match: animation-dark.\nNarrative match: moral-injury, obsession-that-consumes, world-as-character.\nStreaming on Netflix.",
-   "runtime": "2 seasons, 14 episodes"
-  },
-  {
    "id": "tt0286486",
    "type": "series",
    "name": "The Shield",
@@ -238,6 +222,22 @@
    ],
    "description": "Tone match: antihero.\nNarrative match: failed-fathers, masculinity-in-crisis, power-demands-cruelty.\nStreaming on Prime Video, Hulu.",
    "runtime": "7 seasons, 88 episodes"
+  },
+  {
+   "id": "tt13309742",
+   "type": "series",
+   "name": "BLUE EYE SAMURAI",
+   "poster": "https://images.metahub.space/poster/medium/tt13309742/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "8.7",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Drama"
+   ],
+   "description": "Tone match: animation-dark.\nNarrative match: moral-injury, obsession-that-consumes, world-as-character.\nStreaming on Netflix.",
+   "runtime": "2 seasons, 14 episodes"
   },
   {
    "id": "tt0098936",
@@ -389,7 +389,7 @@
    "genres": [
     "Drama"
    ],
-   "description": "Shares Kevin Falls (writer) with The West Wing (loved).\nShares Joe Lawson (writer) with BoJack Horseman (loved).\nStreaming on Hulu, fuboTV, Paramount+, YouTube TV, NBC.",
+   "description": "Shares Kevin Falls (writer) with The West Wing (loved).\nShares Joe Lawson (writer) with BoJack Horseman (loved), Shameless (liked).\nStreaming on Hulu, fuboTV, Paramount+, YouTube TV, NBC.",
    "runtime": "6 seasons, 105 episodes"
   },
   {
@@ -603,7 +603,7 @@
     "Comedy",
     "Drama"
    ],
-   "description": "Shares Daisy von Scherler Mayer (director) with Mad Men, Halt and Catch Fire (loved), Bosch.\nShares Jamie Babbit (director) with Shrinking (loved), Silicon Valley (loved), It's Always Sunny in Philadelphia (loved).\nStreaming on Prime Video.",
+   "description": "Shares Daisy von Scherler Mayer (director) with Mad Men, Halt and Catch Fire (loved), Bosch, Shameless (liked).\nShares Jamie Babbit (director) with Shrinking (loved), Silicon Valley (loved), It's Always Sunny in Philadelphia (loved).\nStreaming on Prime Video.",
    "runtime": "5 seasons, 43 episodes"
   },
   {
@@ -700,21 +700,6 @@
    ],
    "description": "Tone match: dystopian.\nNarrative match: underdog-network.\nStreaming on Philo, AMC+, Kanopy, Spectrum On Demand.",
    "runtime": "13 seasons, 153 episodes"
-  },
-  {
-   "id": "tt1586680",
-   "type": "series",
-   "name": "Shameless",
-   "poster": "https://images.metahub.space/poster/medium/tt1586680/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Shares John Wells (creator) with The West Wing (loved).\nShares William H. Macy (writer) with Magnolia (loved), Thank You for Smoking (loved).\nStreaming on Netflix.",
-   "runtime": "11 seasons, 134 episodes"
   },
   {
    "id": "tt1124373",
@@ -855,21 +840,6 @@
    "runtime": "1 season, 16 episodes"
   },
   {
-   "id": "tt2017109",
-   "type": "series",
-   "name": "Banshee",
-   "poster": "https://images.metahub.space/poster/medium/tt2017109/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nNarrative match: failed-fathers, man-against-the-world, masculinity-in-crisis (+5 more).\nStreaming on Spectrum On Demand, HBO Max.",
-   "runtime": "4 seasons, 38 episodes"
-  },
-  {
    "id": "tt0925266",
    "type": "series",
    "name": "Pushing Daisies",
@@ -884,6 +854,21 @@
    ],
    "description": "Tone match: surreal.\nNarrative match: emotionally-brutal-comedy, found-family, love-as-only-weapon.",
    "runtime": "2 seasons, 22 episodes"
+  },
+  {
+   "id": "tt2017109",
+   "type": "series",
+   "name": "Banshee",
+   "poster": "https://images.metahub.space/poster/medium/tt2017109/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nNarrative match: failed-fathers, man-against-the-world, masculinity-in-crisis (+5 more).\nStreaming on Spectrum On Demand, HBO Max.",
+   "runtime": "4 seasons, 38 episodes"
   },
   {
    "id": "tt2937900",
@@ -1071,22 +1056,6 @@
    "runtime": "3 seasons, 33 episodes"
   },
   {
-   "id": "tt9174582",
-   "type": "series",
-   "name": "Brassic",
-   "poster": "https://images.metahub.space/poster/medium/tt9174582/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.4",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Shares Joseph Gilgun (creator) with Preacher (loved).\nShares Danielle Ward (writer) with The Gentlemen (loved).\nStreaming on Prime Video, fuboTV, Peacock, Peacock Premium+, Howdy.",
-   "runtime": "7 seasons, 49 episodes"
-  },
-  {
    "id": "tt0460681",
    "type": "series",
    "name": "Supernatural",
@@ -1101,6 +1070,22 @@
    ],
    "description": "Shares Eric Kripke (creator) with The Boys, Gen V, The Adjustment Bureau (loved).\nShares Eric Kripke (writer) with The Boys, Gen V, The Adjustment Bureau (loved).\nStreaming on Prime Video, Peacock, Peacock Premium+.",
    "runtime": "15 seasons, 327 episodes"
+  },
+  {
+   "id": "tt9174582",
+   "type": "series",
+   "name": "Brassic",
+   "poster": "https://images.metahub.space/poster/medium/tt9174582/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.4",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Joseph Gilgun (creator) with Preacher (loved).\nShares Danielle Ward (writer) with The Gentlemen (loved).\nStreaming on Prime Video, fuboTV, Peacock, Peacock Premium+, Howdy.",
+   "runtime": "7 seasons, 49 episodes"
   },
   {
    "id": "tt9059760",
@@ -1149,6 +1134,21 @@
    "runtime": "1 season, 335 episodes"
   },
   {
+   "id": "tt2187850",
+   "type": "series",
+   "name": "Pablo Escobar: The Drug Lord",
+   "poster": "https://images.metahub.space/poster/medium/tt2187850/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shared genres: Crime, Drama.\nStreaming on Netflix.",
+   "runtime": "1 season, 113 episodes"
+  },
+  {
    "id": "tt2303077",
    "type": "series",
    "name": "Brazil Avenue",
@@ -1164,21 +1164,6 @@
    ],
    "description": "Shared genres: Crime, Drama, Mystery.",
    "runtime": "1 season, 179 episodes"
-  },
-  {
-   "id": "tt2187850",
-   "type": "series",
-   "name": "Pablo Escobar: The Drug Lord",
-   "poster": "https://images.metahub.space/poster/medium/tt2187850/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Shared genres: Crime, Drama.\nStreaming on Netflix.",
-   "runtime": "1 season, 113 episodes"
   },
   {
    "id": "tt13433812",
@@ -1263,21 +1248,6 @@
    "runtime": "1 season, 114 episodes"
   },
   {
-   "id": "tt2183404",
-   "type": "series",
-   "name": "Rectify",
-   "poster": "https://images.metahub.space/poster/medium/tt2183404/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.3",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nNarrative match: failed-fathers, masculinity-in-crisis, moral-injury (+4 more).\nStreaming on Netflix, Philo, AMC+, Spectrum On Demand.",
-   "runtime": "4 seasons, 30 episodes"
-  },
-  {
    "id": "tt0361256",
    "type": "series",
    "name": "Wonderfalls",
@@ -1293,6 +1263,21 @@
    ],
    "description": "Tone match: surreal.\nNarrative match: found-family, only-sane-person.",
    "runtime": "1 season, 13 episodes"
+  },
+  {
+   "id": "tt2183404",
+   "type": "series",
+   "name": "Rectify",
+   "poster": "https://images.metahub.space/poster/medium/tt2183404/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.3",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nNarrative match: failed-fathers, masculinity-in-crisis, moral-injury (+4 more).\nStreaming on Netflix, Philo, AMC+, Spectrum On Demand.",
+   "runtime": "4 seasons, 30 episodes"
   },
   {
    "id": "tt3647998",
@@ -1324,6 +1309,22 @@
    ],
    "description": "Tone match: dystopian.\nNarrative match: civilization-is-a-story, empires-decline, power-demands-cruelty (+1 more).\nStreaming on HBO Max, Spectrum On Demand.",
    "runtime": "3 seasons, 26 episodes"
+  },
+  {
+   "id": "tt0362192",
+   "type": "series",
+   "name": "State of Play",
+   "poster": "https://images.metahub.space/poster/medium/tt0362192/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "8.3",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Tone match: paranoid.\nNarrative match: conspiracy-destroys-you, tradecraft.",
+   "runtime": "Miniseries, 6 episodes"
   },
   {
    "id": "tt0160904",
@@ -1371,22 +1372,6 @@
    "runtime": "5 seasons, 50 episodes"
   },
   {
-   "id": "tt0362192",
-   "type": "series",
-   "name": "State of Play",
-   "poster": "https://images.metahub.space/poster/medium/tt0362192/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.3",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Tone match: paranoid.\nNarrative match: conspiracy-destroys-you, tradecraft.",
-   "runtime": "Miniseries, 6 episodes"
-  },
-  {
    "id": "tt8694364",
    "type": "series",
    "name": "Years and Years",
@@ -1430,7 +1415,7 @@
     "Comedy",
     "Drama"
    ],
-   "description": "Tone match: antihero, surreal.\nShares Taika Waititi (creator) with The Mandalorian, Jojo Rabbit (loved).\nStreaming on Hulu.",
+   "description": "Tone match: antihero, surreal.\nShares Taika Waititi (creator) with The Mandalorian, Jojo Rabbit (loved), Thor: Ragnarok (liked).\nStreaming on Hulu.",
    "runtime": "3 seasons, 28 episodes"
   },
   {
@@ -1452,22 +1437,6 @@
    "runtime": "2 seasons, 20 episodes"
   },
   {
-   "id": "tt0187636",
-   "type": "series",
-   "name": "Farscape",
-   "poster": "https://images.metahub.space/poster/medium/tt0187636/img",
-   "posterShape": "poster",
-   "releaseInfo": "1999",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: dystopian.\nNarrative match: found-family, underdog-network.\nStreaming on Prime Video, fuboTV, Peacock, Peacock Premium+, Shout! Factory.",
-   "runtime": "4 seasons, 88 episodes"
-  },
-  {
    "id": "tt0374463",
    "type": "series",
    "name": "The Pacific",
@@ -1482,6 +1451,22 @@
    ],
    "description": "Shares Graham Yost (writer) with The Americans, Slow Horses, Silo (loved).\nShares George Pelecanos (writer) with The Wire (loved), Bosch.\nStreaming on HBO Max.",
    "runtime": "Miniseries, 10 episodes"
+  },
+  {
+   "id": "tt0187636",
+   "type": "series",
+   "name": "Farscape",
+   "poster": "https://images.metahub.space/poster/medium/tt0187636/img",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: dystopian.\nNarrative match: found-family, underdog-network.\nStreaming on Prime Video, fuboTV, Peacock, Peacock Premium+, Shout! Factory.",
+   "runtime": "4 seasons, 88 episodes"
   },
   {
    "id": "tt7222086",
@@ -1511,7 +1496,7 @@
    "genres": [
     "Drama"
    ],
-   "description": "Shares Helen Shaver (director) with Westworld (loved), Travelers, The Outer Limits, Person of Interest (loved).\nShares John Wells (director) with The West Wing (loved).\nStreaming on Netflix.",
+   "description": "Shares Helen Shaver (director) with Westworld (loved), Travelers, The Outer Limits, Person of Interest (loved).\nShares John Wells (director) with The West Wing (loved), Shameless (liked).\nStreaming on Netflix.",
    "runtime": "Miniseries, 10 episodes"
   },
   {
@@ -1558,8 +1543,24 @@
     "Crime",
     "Drama"
    ],
-   "description": "Shares Alexa Junge (writer) with The West Wing (loved).\nShares David Grossman (director) with 12 Monkeys (loved), The Expanse (loved), Buffy the Vampire Slayer, Lost (started).\nStreaming on Paramount+.",
+   "description": "Shares Alexa Junge (writer) with The West Wing (loved).\nShares David Grossman (director) with 12 Monkeys (loved), The Expanse (loved), Buffy the Vampire Slayer…\nStreaming on Paramount+.",
    "runtime": "2 seasons, 20 episodes"
+  },
+  {
+   "id": "tt2249364",
+   "type": "series",
+   "name": "Broadchurch",
+   "poster": "https://images.metahub.space/poster/medium/tt2249364/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.3",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Shares Olivia Colman (actor) with The Night Manager, The Lobster (loved), Peep Show (loved), Fleabag (started).\nShares Mike Barker (director) with The Handmaid's Tale, The Sandman, Fargo (started).\nStreaming on Britbox, BritBox.",
+   "runtime": "3 seasons, 24 episodes"
   }
  ]
 }

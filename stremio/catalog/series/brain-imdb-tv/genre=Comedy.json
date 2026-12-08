@@ -152,6 +152,22 @@
    "runtime": "10 seasons, 279 episodes"
   },
   {
+   "id": "tt3398540",
+   "type": "series",
+   "name": "Haikyu!!",
+   "poster": "https://images.metahub.space/poster/medium/tt3398540/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.7",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Yuya Horiuchi (director) with Solo Leveling (loved).\nShares Mitsuhisa Ishikawa (producer) with Attack on Titan.\nStreaming on Netflix, Hulu, Crunchyroll, Tencent Video.",
+   "runtime": "4 seasons, 85 episodes"
+  },
+  {
    "id": "tt3718778",
    "type": "series",
    "name": "Over the Garden Wall",
@@ -168,22 +184,6 @@
    ],
    "description": "Shares Vi-Dieu Nguyen (writer) with Spider-Man: Into the Spider-Verse (loved).\nShares Nate Cash (director) with SpongeBob SquarePants (loved).\nStreaming on Prime Video, Hulu.",
    "runtime": "Miniseries, 10 episodes"
-  },
-  {
-   "id": "tt3398540",
-   "type": "series",
-   "name": "Haikyu!!",
-   "poster": "https://images.metahub.space/poster/medium/tt3398540/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "8.7",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Shares Yuya Horiuchi (director) with Solo Leveling (loved).\nShares Mitsuhisa Ishikawa (producer) with Attack on Titan.\nStreaming on Netflix, Hulu, Crunchyroll, Tencent Video.",
-   "runtime": "4 seasons, 85 episodes"
   },
   {
    "id": "tt0229889",
@@ -212,7 +212,7 @@
    "genres": [
     "Comedy"
    ],
-   "description": "Tone match: surreal.\nShares John C. Reilly (creator) with Magnolia (loved), The Lobster (loved).\nStreaming on Peacock, YouTube TV, Pure Flix, Peacock Premium+.",
+   "description": "Tone match: surreal.\nShares John C. Reilly (creator) with Magnolia (loved), The Lobster (loved), Guardians of the Galaxy (liked).\nStreaming on Peacock, YouTube TV, Pure Flix, Peacock Premium+.",
    "runtime": "4 seasons, 24 episodes"
   },
   {
@@ -271,8 +271,23 @@
     "Comedy",
     "Drama"
    ],
-   "description": "Shares Daisy von Scherler Mayer (director) with Mad Men, Halt and Catch Fire (loved), Bosch.\nShares Jamie Babbit (director) with Shrinking (loved), Silicon Valley (loved), It's Always Sunny in Philadelphia (loved).\nStreaming on Prime Video.",
+   "description": "Shares Daisy von Scherler Mayer (director) with Mad Men, Halt and Catch Fire (loved), Bosch, Shameless (liked).\nShares Jamie Babbit (director) with Shrinking (loved), Silicon Valley (loved), It's Always Sunny in Philadelphia (loved).\nStreaming on Prime Video.",
    "runtime": "5 seasons, 43 episodes"
+  },
+  {
+   "id": "tt0096697",
+   "type": "series",
+   "name": "The Simpsons",
+   "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
+   "posterShape": "poster",
+   "releaseInfo": "1989",
+   "imdbRating": "8.6",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Shares Michael Ferris (writer) with The Game (loved).\nShares Seth Rogen (writer) with INVINCIBLE, The Boys, Preacher (loved), The Studio (loved), Future Man (loved), Gen V…\nStreaming on Disney+, Hulu, fuboTV, YouTube TV, FXNow, FOX One.",
+   "runtime": "38 seasons, 816 episodes"
   },
   {
    "id": "tt8050756",
@@ -291,21 +306,6 @@
    ],
    "description": "Shares Charley Feldman (writer) with X-Men '97 (loved).\nShares Grey DeLisle (actor) with INVINCIBLE, The Legend of Vox Machina (loved), Sausage Party: Foodtopia (liked).\nStreaming on Disney+.",
    "runtime": "3 seasons, 43 episodes"
-  },
-  {
-   "id": "tt0096697",
-   "type": "series",
-   "name": "The Simpsons",
-   "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
-   "posterShape": "poster",
-   "releaseInfo": "1989",
-   "imdbRating": "8.6",
-   "genres": [
-    "Animation",
-    "Comedy"
-   ],
-   "description": "Shares Michael Ferris (writer) with The Game (loved).\nShares Seth Rogen (writer) with INVINCIBLE, The Boys, Preacher (loved), The Studio (loved), Future Man (loved), Gen V…\nStreaming on Disney+, Hulu, fuboTV, YouTube TV, FXNow, FOX One.",
-   "runtime": "38 seasons, 816 episodes"
   },
   {
    "id": "tt3895150",
@@ -419,21 +419,6 @@
    ],
    "description": "Tone match: animation-dark.\nNarrative match: found-family, world-as-character.\nStreaming on Crunchyroll.",
    "runtime": "1 season, 26 episodes"
-  },
-  {
-   "id": "tt1586680",
-   "type": "series",
-   "name": "Shameless",
-   "poster": "https://images.metahub.space/poster/medium/tt1586680/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Shares John Wells (creator) with The West Wing (loved).\nShares William H. Macy (writer) with Magnolia (loved), Thank You for Smoking (loved).\nStreaming on Netflix.",
-   "runtime": "11 seasons, 134 episodes"
   },
   {
    "id": "tt5897304",
@@ -677,6 +662,21 @@
    "runtime": "4 seasons, 30 episodes"
   },
   {
+   "id": "tt2467372",
+   "type": "series",
+   "name": "Brooklyn Nine-Nine",
+   "poster": "https://images.metahub.space/poster/medium/tt2467372/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.4",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ],
+   "description": "Shares Michael Schur (creator) with Black Mirror, The Good Place (loved).\nShares Michael Schur (writer) with Black Mirror, The Good Place (loved).\nStreaming on Netflix, Peacock, Peacock Premium+.",
+   "runtime": "8 seasons, 152 episodes"
+  },
+  {
    "id": "tt1734135",
    "type": "series",
    "name": "Trollhunters: Tales of Arcadia",
@@ -695,21 +695,6 @@
    "runtime": "3 seasons, 52 episodes"
   },
   {
-   "id": "tt2467372",
-   "type": "series",
-   "name": "Brooklyn Nine-Nine",
-   "poster": "https://images.metahub.space/poster/medium/tt2467372/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.4",
-   "genres": [
-    "Comedy",
-    "Crime"
-   ],
-   "description": "Shares Michael Schur (creator) with Black Mirror, The Good Place (loved).\nShares Michael Schur (writer) with Black Mirror, The Good Place (loved).\nStreaming on Netflix, Peacock, Peacock Premium+.",
-   "runtime": "8 seasons, 152 episodes"
-  },
-  {
    "id": "tt20859904",
    "type": "series",
    "name": "Mike Judge's Beavis and Butt-Head",
@@ -722,7 +707,7 @@
     "Comedy"
    ],
    "description": "Shares Mike Judge (creator) with Common Side Effects, Silicon Valley (loved).\nShares Lew Morton (writer) with Silicon Valley (loved).\nStreaming on Netflix, fuboTV, Paramount+, Philo.",
-   "runtime": "4 seasons, 83 episodes"
+   "runtime": "4 seasons, 93 episodes"
   },
   {
    "id": "tt4189022",
@@ -910,7 +895,7 @@
     "Comedy",
     "Drama"
    ],
-   "description": "Tone match: antihero, surreal.\nShares Taika Waititi (creator) with The Mandalorian, Jojo Rabbit (loved).\nStreaming on Hulu.",
+   "description": "Tone match: antihero, surreal.\nShares Taika Waititi (creator) with The Mandalorian, Jojo Rabbit (loved), Thor: Ragnarok (liked).\nStreaming on Hulu.",
    "runtime": "3 seasons, 28 episodes"
   },
   {
@@ -932,6 +917,20 @@
    "runtime": "4 seasons, 102 episodes"
   },
   {
+   "id": "tt0460649",
+   "type": "series",
+   "name": "How I Met Your Mother",
+   "poster": "https://images.metahub.space/poster/medium/tt0460649/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "8.3",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Shares Phil Lord (writer) with Spider-Man: Into the Spider-Verse (loved), Project Hail Mary (loved)…\nShares Joe Kelly (writer) with Ted Lasso (loved).\nStreaming on Disney+, Hulu, YouTube TV, USA Network.",
+   "runtime": "9 seasons, 208 episodes"
+  },
+  {
    "id": "tt0094582",
    "type": "series",
    "name": "The Wonder Years",
@@ -948,20 +947,6 @@
    "runtime": "6 seasons, 115 episodes"
   },
   {
-   "id": "tt0460649",
-   "type": "series",
-   "name": "How I Met Your Mother",
-   "poster": "https://images.metahub.space/poster/medium/tt0460649/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "8.3",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Shares Phil Lord (writer) with Spider-Man: Into the Spider-Verse (loved), Project Hail Mary (loved)…\nShares Joe Kelly (writer) with Ted Lasso (loved).\nStreaming on Disney+, Hulu, YouTube TV, USA Network.",
-   "runtime": "9 seasons, 208 episodes"
-  },
-  {
    "id": "tt9054904",
    "type": "series",
    "name": "Why Women Kill",
@@ -974,7 +959,7 @@
     "Crime",
     "Drama"
    ],
-   "description": "Shares Alexa Junge (writer) with The West Wing (loved).\nShares David Grossman (director) with 12 Monkeys (loved), The Expanse (loved), Buffy the Vampire Slayer, Lost (started).\nStreaming on Paramount+.",
+   "description": "Shares Alexa Junge (writer) with The West Wing (loved).\nShares David Grossman (director) with 12 Monkeys (loved), The Expanse (loved), Buffy the Vampire Slayer…\nStreaming on Paramount+.",
    "runtime": "2 seasons, 20 episodes"
   },
   {
@@ -1134,7 +1119,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Shares Howard Overman (writer) with Future Man (loved).\nShares Iain B. MacDonald (director) with Preacher (loved).\nStreaming on Prime Video, BritBox.",
+   "description": "Shares Howard Overman (writer) with Future Man (loved).\nShares Iain B. MacDonald (director) with Preacher (loved), Shameless (liked).\nStreaming on Prime Video, BritBox.",
    "runtime": "8 seasons, 48 episodes"
   },
   {
@@ -1178,7 +1163,7 @@
    "genres": [
     "Comedy"
    ],
-   "description": "Shares Jamie Foxx (actor) with Django Unchained (loved), Baby Driver (loved), Collateral (loved).\nShares Jim Carrey (actor) with Eternal Sunshine of the Spotless Mind (loved).",
+   "description": "Shares Jamie Foxx (actor) with Django Unchained (loved), Baby Driver (loved), Collateral (loved)…\nShares Jim Carrey (actor) with Eternal Sunshine of the Spotless Mind (loved).",
    "runtime": "5 seasons, 128 episodes"
   },
   {
@@ -1366,6 +1351,21 @@
    "runtime": "6 seasons, 264 episodes"
   },
   {
+   "id": "tt0865409",
+   "type": "series",
+   "name": "Frisky Dingo",
+   "poster": "https://images.metahub.space/poster/medium/tt0865409/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "8.1",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Shares Rachael Harris (actor) with The Hangover (loved).\nShares Killer Mike (actor) with The Eric Andre Show (loved).",
+   "runtime": "2 seasons, 25 episodes"
+  },
+  {
    "id": "tt0165598",
    "type": "series",
    "name": "That '70s Show",
@@ -1380,21 +1380,6 @@
    ],
    "description": "Shares Matt Witten (writer) with House (loved).\nShares Kurtwood Smith (actor) with Patriot, RoboCop (loved).\nStreaming on Peacock, Peacock Premium+.",
    "runtime": "8 seasons, 200 episodes"
-  },
-  {
-   "id": "tt0865409",
-   "type": "series",
-   "name": "Frisky Dingo",
-   "poster": "https://images.metahub.space/poster/medium/tt0865409/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "8.1",
-   "genres": [
-    "Animation",
-    "Comedy"
-   ],
-   "description": "Shares Rachael Harris (actor) with The Hangover (loved).\nShares Killer Mike (actor) with The Eric Andre Show (loved).",
-   "runtime": "2 seasons, 25 episodes"
   },
   {
    "id": "tt0092400",
@@ -1504,7 +1489,7 @@
     "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Tone match: surreal.\nShares Walter Hill (writer) with Prometheus (loved), Alien (loved).\nStreaming on Philo, AMC+, Shudder, Spectrum On Demand.",
+   "description": "Tone match: surreal.\nShares Walter Hill (writer) with Prometheus (loved), Alien (loved), Aliens (liked).\nStreaming on Philo, AMC+, Shudder, Spectrum On Demand.",
    "runtime": "7 seasons, 81 episodes"
   },
   {
@@ -1551,8 +1536,24 @@
     "Crime",
     "Drama"
    ],
-   "description": "Shares Mark Gordon (producer) with Source Code (loved), Saving Private Ryan (loved)…\nShares Greg Beeman (director) with Heroes (loved).\nStreaming on Disney+, Hulu, fuboTV, Philo, YouTube TV.",
+   "description": "Shares Mary Trahan (writer) with Nikita (loved).\nShares Mark Gordon (producer) with Source Code (loved), Saving Private Ryan (loved)…\nStreaming on Disney+, Hulu, fuboTV, Philo, YouTube TV.",
    "runtime": "9 seasons, 145 episodes"
+  },
+  {
+   "id": "tt6257970",
+   "type": "series",
+   "name": "The End of the F***ing World",
+   "poster": "https://images.metahub.space/poster/medium/tt6257970/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "8.0",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Destiny Ekaragha (director) with Ted Lasso (loved).\nShares Wunmi Mosaku (actor) with Scavengers Reign (loved), Lovecraft Country (loved), Loki (loved).",
+   "runtime": "2 seasons, 16 episodes"
   }
  ]
 }

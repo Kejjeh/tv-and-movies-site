@@ -273,21 +273,6 @@
    "runtime": "5 seasons, 154 episodes"
   },
   {
-   "id": "tt0098800",
-   "type": "series",
-   "name": "The Fresh Prince of Bel-Air",
-   "poster": "https://images.metahub.space/poster/medium/tt0098800/img",
-   "posterShape": "poster",
-   "releaseInfo": "1990",
-   "imdbRating": "7.9",
-   "genres": [
-    "Comedy",
-    "Family"
-   ],
-   "description": "Shares Will Smith (writer) with Suicide Squad (loved).\nShares Matt Tarses (writer) with Bad Monkey (loved).\nStreaming on Hulu.",
-   "runtime": "6 seasons, 148 episodes"
-  },
-  {
    "id": "tt2758770",
    "type": "series",
    "name": "Star vs. the Forces of Evil",
@@ -304,6 +289,21 @@
    ],
    "description": "Shares Zeus Cervas (writer) with SpongeBob SquarePants (loved).\nShares Todd Casey (writer) with The Legend of Vox Machina (loved).\nStreaming on Disney+.",
    "runtime": "4 seasons, 140 episodes"
+  },
+  {
+   "id": "tt0098800",
+   "type": "series",
+   "name": "The Fresh Prince of Bel-Air",
+   "poster": "https://images.metahub.space/poster/medium/tt0098800/img",
+   "posterShape": "poster",
+   "releaseInfo": "1990",
+   "imdbRating": "7.9",
+   "genres": [
+    "Comedy",
+    "Family"
+   ],
+   "description": "Shares Will Smith (writer) with Suicide Squad (loved).\nShares Matt Tarses (writer) with Bad Monkey (loved).\nStreaming on Hulu.",
+   "runtime": "6 seasons, 148 episodes"
   },
   {
    "id": "tt3825904",
@@ -440,22 +440,6 @@
    "runtime": "5 seasons, 186 episodes"
   },
   {
-   "id": "tt0071007",
-   "type": "series",
-   "name": "Little House on the Prairie",
-   "poster": "https://images.metahub.space/poster/medium/tt0071007/img",
-   "posterShape": "poster",
-   "releaseInfo": "1974",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama",
-    "Family",
-    "Western"
-   ],
-   "description": "Shares Lawrence Konner (writer) with The Sopranos (started).\nShared genres: Drama, Family, Western.\nStreaming on Prime Video, Peacock, Philo, Peacock Premium+.",
-   "runtime": "9 seasons, 200 episodes"
-  },
-  {
    "id": "tt0760437",
    "type": "series",
    "name": "Ben 10",
@@ -474,6 +458,22 @@
    "runtime": "4 seasons, 52 episodes"
   },
   {
+   "id": "tt0071007",
+   "type": "series",
+   "name": "Little House on the Prairie",
+   "poster": "https://images.metahub.space/poster/medium/tt0071007/img",
+   "posterShape": "poster",
+   "releaseInfo": "1974",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Family",
+    "Western"
+   ],
+   "description": "Shares Lawrence Konner (writer) with The Sopranos (started).\nShared genres: Drama, Family, Western.\nStreaming on Prime Video, Peacock, Philo, Peacock Premium+.",
+   "runtime": "9 seasons, 200 episodes"
+  },
+  {
    "id": "tt10436228",
    "type": "series",
    "name": "Jurassic World Camp Cretaceous",
@@ -487,7 +487,7 @@
     "Family",
     "Kids"
    ],
-   "description": "Shares Steven Spielberg (producer) with Minority Report (loved), Saving Private Ryan (loved)…\nShares Sean Giambrone (actor) with Solar Opposites (loved).\nStreaming on Netflix.",
+   "description": "Shares Steven Spielberg (producer) with Minority Report (loved), Saving Private Ryan (loved)…\nShares Zack Stentz (creator) with Fringe, Thor (liked).\nStreaming on Netflix.",
    "runtime": "5 seasons, 49 episodes"
   },
   {
@@ -598,7 +598,7 @@
     "Family",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Shares Albert Kim (creator) with Pantheon (loved).\nShares Albert Kim (writer) with Pantheon (loved).\nStreaming on Netflix.",
+   "description": "Shares Albert Kim (creator) with Pantheon (loved), Nikita (loved).\nShares Albert Kim (writer) with Pantheon (loved), Nikita (loved).\nStreaming on Netflix.",
    "runtime": "2 seasons, 15 episodes"
   },
   {
@@ -662,7 +662,7 @@
     "Family",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Shares Henry Winkler (director) with Barry (loved).\nShares David Grossman (director) with 12 Monkeys (loved), The Expanse (loved), Buffy the Vampire Slayer, Lost (started).\nStreaming on Hulu, Paramount+.",
+   "description": "Shares Henry Winkler (director) with Barry (loved).\nShares David Grossman (director) with 12 Monkeys (loved), The Expanse (loved), Buffy the Vampire Slayer…\nStreaming on Hulu, Paramount+.",
    "runtime": "7 seasons, 163 episodes"
   },
   {

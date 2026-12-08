@@ -1,21 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt0247902",
-   "type": "series",
-   "name": "Yu-Gi-Oh! Duel Monsters",
-   "poster": "https://images.metahub.space/poster/medium/tt0247902/img",
-   "posterShape": "poster",
-   "releaseInfo": "2000",
-   "imdbRating": "8.2",
-   "genres": [
-    "Action & Adventure",
-    "Animation"
-   ],
-   "description": "Shares Akihiko Inari (writer) with Cowboy Bebop (started).\nShares Kenjiro Tsuda (actor) with JUJUTSU KAISEN, One-Punch Man (started).\nStreaming on Prime Video, Disney+, JustWatch TV+, Crunchyroll, Retrocrush, DisneyNOW, Midnight Pulp, Kartoon Channel, RetroCrush, Cineverse.",
-   "runtime": "1 season, 224 episodes"
-  },
-  {
    "id": "tt13293588",
    "type": "series",
    "name": "Mushoku Tensei: Jobless Reincarnation",
@@ -47,22 +32,6 @@
    "runtime": "3 seasons, 25 episodes"
   },
   {
-   "id": "tt0348913",
-   "type": "series",
-   "name": "Dead Like Me",
-   "poster": "https://images.metahub.space/poster/medium/tt0348913/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.1",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: surreal.\nNarrative match: emotionally-brutal-comedy, found-family, nihilist-comedy.\nStreaming on Prime Video.",
-   "runtime": "2 seasons, 29 episodes"
-  },
-  {
    "id": "tt0914387",
    "type": "series",
    "name": "Damages",
@@ -77,6 +46,22 @@
    ],
    "description": "Tone match: antihero.\nNarrative match: corporate-hellscape, failed-fathers, obsession-that-consumes (+2 more).\nStreaming on Prime Video, Hulu.",
    "runtime": "5 seasons, 59 episodes"
+  },
+  {
+   "id": "tt0348913",
+   "type": "series",
+   "name": "Dead Like Me",
+   "poster": "https://images.metahub.space/poster/medium/tt0348913/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "8.1",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: surreal.\nNarrative match: emotionally-brutal-comedy, found-family, nihilist-comedy.\nStreaming on Prime Video.",
+   "runtime": "2 seasons, 29 episodes"
   },
   {
    "id": "tt8634332",
@@ -262,6 +247,21 @@
    "runtime": "Miniseries, 12 episodes"
   },
   {
+   "id": "tt2543328",
+   "type": "series",
+   "name": "TURN: Washington's Spies",
+   "poster": "https://images.metahub.space/poster/medium/tt2543328/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Shares Craig Silverstein (creator) with Pantheon (loved), Nikita (loved).\nShares Andrew Colville (writer) with Severance (loved), Monarch: Legacy of Monsters, Mad Men, Nikita (loved).\nStreaming on Philo, AMC+, Spectrum On Demand.",
+   "runtime": "4 seasons, 40 episodes"
+  },
+  {
    "id": "tt11761194",
    "type": "series",
    "name": "Power Book IV: Force",
@@ -275,21 +275,6 @@
    ],
    "description": "Tone match: antihero.\nShares Larysa Kondracki (director) with Legion (loved), The Americans, Better Call Saul, Halt and Catch Fire (loved).\nStreaming on Philo, Starz, Spectrum On Demand.",
    "runtime": "3 seasons, 30 episodes"
-  },
-  {
-   "id": "tt2543328",
-   "type": "series",
-   "name": "TURN: Washington's Spies",
-   "poster": "https://images.metahub.space/poster/medium/tt2543328/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Shares Craig Silverstein (creator) with Pantheon (loved).\nShares Andrew Colville (writer) with Severance (loved), Monarch: Legacy of Monsters, Mad Men.\nStreaming on Philo, AMC+, Spectrum On Demand.",
-   "runtime": "4 seasons, 40 episodes"
   },
   {
    "id": "tt4677934",
@@ -319,6 +304,22 @@
    ],
    "description": "Shares Dennis Lehane (creator) with The Wire (loved), Shutter Island (loved).\nShares Dennis Lehane (writer) with The Wire (loved), Shutter Island (loved).\nStreaming on Apple TV.",
    "runtime": "Miniseries, 6 episodes"
+  },
+  {
+   "id": "tt1520211",
+   "type": "series",
+   "name": "The Walking Dead",
+   "poster": "https://images.metahub.space/poster/medium/tt1520211/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Frank Darabont (creator) with Stranger Things, Collateral (loved).\nShares Frank Darabont (writer) with Stranger Things, Collateral (loved).\nStreaming on Netflix, Philo, AMC+, YouTube TV.",
+   "runtime": "11 seasons, 177 episodes"
   },
   {
    "id": "tt8080122",
@@ -352,22 +353,6 @@
    "runtime": "2 seasons, 10 episodes"
   },
   {
-   "id": "tt1520211",
-   "type": "series",
-   "name": "The Walking Dead",
-   "poster": "https://images.metahub.space/poster/medium/tt1520211/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.1",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Frank Darabont (creator) with Stranger Things, Collateral (loved).\nShares Frank Darabont (writer) with Stranger Things, Collateral (loved).\nStreaming on Netflix, Philo, AMC+, YouTube TV.",
-   "runtime": "11 seasons, 177 episodes"
-  },
-  {
    "id": "tt2188671",
    "type": "series",
    "name": "Bates Motel",
@@ -380,7 +365,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Shares Philip Buiser (writer) with Preacher (loved).\nShares T.J. Scott (director) with 12 Monkeys (loved).\nStreaming on Prime Video.",
+   "description": "Shares Philip Buiser (writer) with Preacher (loved), Shameless (liked).\nShares T.J. Scott (director) with 12 Monkeys (loved).\nStreaming on Prime Video.",
    "runtime": "5 seasons, 50 episodes"
   },
   {
@@ -430,6 +415,21 @@
    "runtime": "2 seasons, 17 episodes"
   },
   {
+   "id": "tt1219024",
+   "type": "series",
+   "name": "Castle",
+   "poster": "https://images.metahub.space/poster/medium/tt1219024/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Helen Shaver (director) with Westworld (loved), Travelers, The Outer Limits, Person of Interest (loved).\nShares Thomas J. Wright (director) with The Wire (loved).\nStreaming on Prime Video, Disney+, Hulu, Philo.",
+   "runtime": "8 seasons, 173 episodes"
+  },
+  {
    "id": "tt0452046",
    "type": "series",
    "name": "Criminal Minds",
@@ -460,21 +460,6 @@
    ],
    "description": "Shares Simon Kinberg (creator) with Legion (loved), The Martian (loved), Mr. & Mrs. Smith (loved)…\nShares Simon Kinberg (writer) with Legion (loved), The Martian (loved), Mr. & Mrs. Smith (loved)…\nStreaming on Disney+.",
    "runtime": "4 seasons, 69 episodes"
-  },
-  {
-   "id": "tt1219024",
-   "type": "series",
-   "name": "Castle",
-   "poster": "https://images.metahub.space/poster/medium/tt1219024/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Shares Helen Shaver (director) with Westworld (loved), Travelers, The Outer Limits, Person of Interest (loved).\nShares Thomas J. Wright (director) with The Wire (loved).\nStreaming on Prime Video, Disney+, Hulu, Philo.",
-   "runtime": "8 seasons, 173 episodes"
   },
   {
    "id": "tt8788458",
@@ -510,6 +495,21 @@
    "runtime": "6 seasons, 90 episodes"
   },
   {
+   "id": "tt3281796",
+   "type": "series",
+   "name": "Power",
+   "poster": "https://images.metahub.space/poster/medium/tt3281796/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Kari Skogland (director) with The Handmaid's Tale, The Americans, House of Cards (loved).\nShares Stefan Schwartz (director) with The Americans, The Boys, House (loved).\nStreaming on Netflix, Philo, Starz, Spectrum On Demand.",
+   "runtime": "6 seasons, 63 episodes"
+  },
+  {
    "id": "tt0203259",
    "type": "series",
    "name": "Law & Order: Special Victims Unit",
@@ -541,19 +541,19 @@
    "runtime": "14 seasons, 274 episodes"
   },
   {
-   "id": "tt3281796",
+   "id": "tt2294189",
    "type": "series",
-   "name": "Power",
-   "poster": "https://images.metahub.space/poster/medium/tt3281796/img",
+   "name": "The Fall",
+   "poster": "https://images.metahub.space/poster/medium/tt2294189/img",
    "posterShape": "poster",
-   "releaseInfo": "2014",
+   "releaseInfo": "2013",
    "imdbRating": "8.1",
    "genres": [
     "Crime",
     "Drama"
    ],
-   "description": "Shares Kari Skogland (director) with The Handmaid's Tale, The Americans, House of Cards (loved).\nShares Stefan Schwartz (director) with The Americans, The Boys, House (loved).\nStreaming on Netflix, Philo, Starz, Spectrum On Demand.",
-   "runtime": "6 seasons, 63 episodes"
+   "description": "Shares Jakob Verbruggen (director) with Dark Matter, House of Cards (loved), Black Mirror.\nShares Julian Stevens (producer) with Slow Horses, The Gentlemen (loved).\nStreaming on Prime Video, Peacock, Britbox, AMC+, BritBox, Peacock Premium+, Midnight Pulp, Cineverse.",
+   "runtime": "3 seasons, 17 episodes"
   },
   {
    "id": "tt0852863",
@@ -573,21 +573,6 @@
    "runtime": "6 seasons, 264 episodes"
   },
   {
-   "id": "tt2294189",
-   "type": "series",
-   "name": "The Fall",
-   "poster": "https://images.metahub.space/poster/medium/tt2294189/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Shares Jakob Verbruggen (director) with Dark Matter, House of Cards (loved), Black Mirror.\nShares Julian Stevens (producer) with Slow Horses, The Gentlemen (loved).\nStreaming on Prime Video, Peacock, Britbox, AMC+, BritBox, Peacock Premium+, Midnight Pulp, Cineverse.",
-   "runtime": "3 seasons, 17 episodes"
-  },
-  {
    "id": "tt8772296",
    "type": "series",
    "name": "Euphoria",
@@ -600,6 +585,21 @@
    ],
    "description": "Shares Jennifer Morrison (director) with House (loved).\nShares Kevin Turen (producer) with The Unbearable Weight of Massive Talent (loved).\nStreaming on HBO Max.",
    "runtime": "3 seasons, 24 episodes"
+  },
+  {
+   "id": "tt0865409",
+   "type": "series",
+   "name": "Frisky Dingo",
+   "poster": "https://images.metahub.space/poster/medium/tt0865409/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "8.1",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Shares Rachael Harris (actor) with The Hangover (loved).\nShares Killer Mike (actor) with The Eric Andre Show (loved).",
+   "runtime": "2 seasons, 25 episodes"
   },
   {
    "id": "tt0165598",
@@ -616,21 +616,6 @@
    ],
    "description": "Shares Matt Witten (writer) with House (loved).\nShares Kurtwood Smith (actor) with Patriot, RoboCop (loved).\nStreaming on Peacock, Peacock Premium+.",
    "runtime": "8 seasons, 200 episodes"
-  },
-  {
-   "id": "tt0865409",
-   "type": "series",
-   "name": "Frisky Dingo",
-   "poster": "https://images.metahub.space/poster/medium/tt0865409/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "8.1",
-   "genres": [
-    "Animation",
-    "Comedy"
-   ],
-   "description": "Shares Rachael Harris (actor) with The Hangover (loved).\nShares Killer Mike (actor) with The Eric Andre Show (loved).",
-   "runtime": "2 seasons, 25 episodes"
   },
   {
    "id": "tt0092400",
@@ -773,6 +758,21 @@
    ],
    "description": "Tone match: antihero.\nNarrative match: man-against-the-world, masculinity-in-crisis, moral-injury (+4 more).\nStreaming on Cinemax, Spectrum On Demand.",
    "runtime": "1 season, 8 episodes"
+  },
+  {
+   "id": "tt6474236",
+   "type": "series",
+   "name": "The Looming Tower",
+   "poster": "https://images.metahub.space/poster/medium/tt6474236/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Tone match: paranoid.\nNarrative match: complicity-by-inaction, conspiracy-destroys-you, moral-injury (+2 more).\nStreaming on Hulu.",
+   "runtime": "Miniseries, 10 episodes"
   }
  ]
 }

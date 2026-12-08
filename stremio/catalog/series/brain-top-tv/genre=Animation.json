@@ -99,6 +99,22 @@
    "runtime": "2 seasons, 40 episodes"
   },
   {
+   "id": "tt26545355",
+   "type": "series",
+   "name": "Creature Commandos",
+   "poster": "https://images.metahub.space/poster/medium/tt26545355/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: animation-dark.\nShares James Gunn (creator) with Peacemaker, Movie 43 (loved), Avengers: Endgame (loved)…\nStreaming on HBO Max.",
+   "runtime": "2 seasons, 8 episodes"
+  },
+  {
    "id": "tt2379308",
    "type": "series",
    "name": "Psycho-Pass",
@@ -114,22 +130,6 @@
    ],
    "description": "Tone match: animation-dark, paranoid.\nNarrative match: body-as-prison, conspiracy-destroys-you, corporate-hellscape (+5 more).\nStreaming on Prime Video, Crunchyroll.",
    "runtime": "3 seasons, 41 episodes"
-  },
-  {
-   "id": "tt26545355",
-   "type": "series",
-   "name": "Creature Commandos",
-   "poster": "https://images.metahub.space/poster/medium/tt26545355/img",
-   "posterShape": "poster",
-   "releaseInfo": "2024",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: animation-dark.\nShares James Gunn (creator) with Peacemaker, Movie 43 (loved), Avengers: Endgame (loved)…\nStreaming on HBO Max.",
-   "runtime": "2 seasons, 8 episodes"
   },
   {
    "id": "tt26737616",
@@ -166,22 +166,6 @@
    "runtime": "2 seasons, 52 episodes"
   },
   {
-   "id": "tt0433722",
-   "type": "series",
-   "name": "Paranoia Agent",
-   "poster": "https://images.metahub.space/poster/medium/tt0433722/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "8.0",
-   "genres": [
-    "Animation",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: animation-dark, surreal.\nNarrative match: dread-without-horror, ego-dissolution, gaslit-reality (+3 more).\nStreaming on Crunchyroll.",
-   "runtime": "1 season, 13 episodes"
-  },
-  {
    "id": "tt0434706",
    "type": "series",
    "name": "Monster",
@@ -197,6 +181,22 @@
    ],
    "description": "Tone match: animation-dark, cerebral.\nNarrative match: obsession-that-consumes, past-wont-stay-buried, puzzle-box (+1 more).\nStreaming on Netflix.",
    "runtime": "1 season, 74 episodes"
+  },
+  {
+   "id": "tt0433722",
+   "type": "series",
+   "name": "Paranoia Agent",
+   "poster": "https://images.metahub.space/poster/medium/tt0433722/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.0",
+   "genres": [
+    "Animation",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: animation-dark, surreal.\nNarrative match: dread-without-horror, ego-dissolution, gaslit-reality (+3 more).\nStreaming on Crunchyroll.",
+   "runtime": "1 season, 13 episodes"
   },
   {
    "id": "tt10168312",
@@ -430,24 +430,6 @@
    "runtime": "1 season, 26 episodes"
   },
   {
-   "id": "tt0220880",
-   "type": "series",
-   "name": "Courage the Cowardly Dog",
-   "poster": "https://images.metahub.space/poster/medium/tt0220880/img",
-   "posterShape": "poster",
-   "releaseInfo": "1999",
-   "imdbRating": "8.3",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family",
-    "Kids",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: surreal.\nShares Stephen Root (actor) with Barry (loved), No Country for Old Men, Get Out (loved), Widow's Bay (loved).",
-   "runtime": "4 seasons, 102 episodes"
-  },
-  {
    "id": "tt0465316",
    "type": "series",
    "name": "Afro Samurai",
@@ -481,6 +463,24 @@
    ],
    "description": "Tone match: animation-dark.\nNarrative match: found-family, perfect-crime-undone, underdog-network.",
    "runtime": "1 season, 13 episodes"
+  },
+  {
+   "id": "tt0220880",
+   "type": "series",
+   "name": "Courage the Cowardly Dog",
+   "poster": "https://images.metahub.space/poster/medium/tt0220880/img",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "imdbRating": "8.3",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Kids",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: surreal.\nShares Stephen Root (actor) with Barry (loved), No Country for Old Men, Get Out (loved), Widow's Bay (loved).",
+   "runtime": "4 seasons, 102 episodes"
   },
   {
    "id": "tt1942683",
@@ -614,6 +614,22 @@
    "runtime": "1 season, 20 episodes"
   },
   {
+   "id": "tt14069590",
+   "type": "series",
+   "name": "DOTA: Dragon's Blood",
+   "poster": "https://images.metahub.space/poster/medium/tt14069590/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: animation-dark.\nShares Eugene Lee (producer) with The Mighty Nein, The Legend of Vox Machina (loved).\nStreaming on Netflix.",
+   "runtime": "3 seasons, 24 episodes"
+  },
+  {
    "id": "tt1734135",
    "type": "series",
    "name": "Trollhunters: Tales of Arcadia",
@@ -679,22 +695,6 @@
    "runtime": "1 season, 26 episodes"
   },
   {
-   "id": "tt14069590",
-   "type": "series",
-   "name": "DOTA: Dragon's Blood",
-   "poster": "https://images.metahub.space/poster/medium/tt14069590/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "7.7",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: animation-dark.\nShares Eugene Lee (producer) with The Mighty Nein, The Legend of Vox Machina (loved).\nStreaming on Netflix.",
-   "runtime": "3 seasons, 24 episodes"
-  },
-  {
    "id": "tt20859904",
    "type": "series",
    "name": "Mike Judge's Beavis and Butt-Head",
@@ -707,7 +707,7 @@
     "Comedy"
    ],
    "description": "Shares Mike Judge (creator) with Common Side Effects, Silicon Valley (loved).\nShares Lew Morton (writer) with Silicon Valley (loved).\nStreaming on Netflix, fuboTV, Paramount+, Philo.",
-   "runtime": "4 seasons, 83 episodes"
+   "runtime": "4 seasons, 93 episodes"
   },
   {
    "id": "tt3742982",
@@ -776,6 +776,23 @@
    "runtime": "1 season, 10 episodes"
   },
   {
+   "id": "tt10436228",
+   "type": "series",
+   "name": "Jurassic World Camp Cretaceous",
+   "poster": "https://images.metahub.space/poster/medium/tt10436228/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Family",
+    "Kids"
+   ],
+   "description": "Shares Steven Spielberg (producer) with Minority Report (loved), Saving Private Ryan (loved)…\nShares Zack Stentz (creator) with Fringe, Thor (liked).\nStreaming on Netflix.",
+   "runtime": "5 seasons, 49 episodes"
+  },
+  {
    "id": "tt14016574",
    "type": "series",
    "name": "Krapopolis",
@@ -790,23 +807,6 @@
    ],
    "description": "Shares Rob Schrab (writer) with Rick and Morty, Solar Opposites (loved).\nShares Becky Mann (writer) with It's Always Sunny in Philadelphia (loved).\nStreaming on Hulu, YouTube TV, FOX One.",
    "runtime": "3 seasons, 58 episodes"
-  },
-  {
-   "id": "tt10436228",
-   "type": "series",
-   "name": "Jurassic World Camp Cretaceous",
-   "poster": "https://images.metahub.space/poster/medium/tt10436228/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Family",
-    "Kids"
-   ],
-   "description": "Shares Steven Spielberg (producer) with Minority Report (loved), Saving Private Ryan (loved)…\nShares Sean Giambrone (actor) with Solar Opposites (loved).\nStreaming on Netflix.",
-   "runtime": "5 seasons, 49 episodes"
   },
   {
    "id": "tt1685401",
@@ -826,22 +826,6 @@
    "runtime": "1 season, 12 episodes"
   },
   {
-   "id": "tt0315081",
-   "type": "series",
-   "name": "Tripping the Rift",
-   "poster": "https://images.metahub.space/poster/medium/tt0315081/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "6.8",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: animation-dark.\nShares Stephen Root (actor) with Barry (loved), No Country for Old Men, Get Out (loved), Widow's Bay (loved).",
-   "runtime": "3 seasons, 39 episodes"
-  },
-  {
    "id": "tt2930604",
    "type": "series",
    "name": "Star Wars Rebels",
@@ -856,6 +840,22 @@
    ],
    "description": "Shares Simon Kinberg (creator) with Legion (loved), The Martian (loved), Mr. & Mrs. Smith (loved)…\nShares Simon Kinberg (writer) with Legion (loved), The Martian (loved), Mr. & Mrs. Smith (loved)…\nStreaming on Disney+.",
    "runtime": "4 seasons, 69 episodes"
+  },
+  {
+   "id": "tt0315081",
+   "type": "series",
+   "name": "Tripping the Rift",
+   "poster": "https://images.metahub.space/poster/medium/tt0315081/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "6.8",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: animation-dark.\nShares Stephen Root (actor) with Barry (loved), No Country for Old Men, Get Out (loved), Widow's Bay (loved).",
+   "runtime": "3 seasons, 39 episodes"
   },
   {
    "id": "tt0770762",
@@ -1086,6 +1086,22 @@
    "runtime": "7 seasons, 184 episodes"
   },
   {
+   "id": "tt12708542",
+   "type": "series",
+   "name": "Star Wars: The Bad Batch",
+   "poster": "https://images.metahub.space/poster/medium/tt12708542/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Matt Michnovetz (writer) with 24 (loved).\nShares Sabir Pirzada (writer) with Person of Interest (loved), Moon Knight (loved).\nStreaming on Disney+.",
+   "runtime": "3 seasons, 47 episodes"
+  },
+  {
    "id": "tt0865409",
    "type": "series",
    "name": "Frisky Dingo",
@@ -1116,39 +1132,6 @@
    "runtime": "3 seasons, 30 episodes"
   },
   {
-   "id": "tt0115200",
-   "type": "series",
-   "name": "Hey Arnold!",
-   "poster": "https://images.metahub.space/poster/medium/tt0115200/img",
-   "posterShape": "poster",
-   "releaseInfo": "1996",
-   "imdbRating": "7.6",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Drama",
-    "Family"
-   ],
-   "description": "Shares Derek Drymon (director) with SpongeBob SquarePants (loved).\nShares Chris Headrick (director) with SpongeBob SquarePants (loved).\nStreaming on Paramount+.",
-   "runtime": "5 seasons, 186 episodes"
-  },
-  {
-   "id": "tt12708542",
-   "type": "series",
-   "name": "Star Wars: The Bad Batch",
-   "poster": "https://images.metahub.space/poster/medium/tt12708542/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Matt Michnovetz (writer) with 24 (loved).\nShares Sabir Pirzada (writer) with Person of Interest (loved), Moon Knight (loved).\nStreaming on Disney+.",
-   "runtime": "3 seasons, 47 episodes"
-  },
-  {
    "id": "tt0458290",
    "type": "series",
    "name": "Star Wars: The Clone Wars",
@@ -1165,6 +1148,23 @@
    ],
    "description": "Shares Craig W. Van Sickle (writer) with 24 (loved).\nShares Steven Long Mitchell (writer) with 24 (loved).\nStreaming on Disney+.",
    "runtime": "7 seasons, 133 episodes"
+  },
+  {
+   "id": "tt0115200",
+   "type": "series",
+   "name": "Hey Arnold!",
+   "poster": "https://images.metahub.space/poster/medium/tt0115200/img",
+   "posterShape": "poster",
+   "releaseInfo": "1996",
+   "imdbRating": "7.6",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Drama",
+    "Family"
+   ],
+   "description": "Shares Derek Drymon (director) with SpongeBob SquarePants (loved).\nShares Chris Headrick (director) with SpongeBob SquarePants (loved).\nStreaming on Paramount+.",
+   "runtime": "5 seasons, 186 episodes"
   },
   {
    "id": "tt0103584",
@@ -1184,24 +1184,6 @@
    "runtime": "5 seasons, 76 episodes"
   },
   {
-   "id": "tt2758770",
-   "type": "series",
-   "name": "Star vs. the Forces of Evil",
-   "poster": "https://images.metahub.space/poster/medium/tt2758770/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "7.9",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy",
-    "Family",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Zeus Cervas (writer) with SpongeBob SquarePants (loved).\nShares Todd Casey (writer) with The Legend of Vox Machina (loved).\nStreaming on Disney+.",
-   "runtime": "4 seasons, 140 episodes"
-  },
-  {
    "id": "tt1695360",
    "type": "series",
    "name": "The Legend of Korra",
@@ -1216,24 +1198,6 @@
    ],
    "description": "Shares Joaquim Dos Santos (director) with Project Hail Mary (loved), Spider-Man: Across the Spider-Verse (loved).\nShares Joaquim Dos Santos (producer) with Project Hail Mary (loved), Spider-Man: Across the Spider-Verse (loved).\nStreaming on Paramount+.",
    "runtime": "4 seasons, 52 episodes"
-  },
-  {
-   "id": "tt3718778",
-   "type": "series",
-   "name": "Over the Garden Wall",
-   "poster": "https://images.metahub.space/poster/medium/tt3718778/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "8.7",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Vi-Dieu Nguyen (writer) with Spider-Man: Into the Spider-Verse (loved).\nShares Nate Cash (director) with SpongeBob SquarePants (loved).\nStreaming on Prime Video, Hulu.",
-   "runtime": "Miniseries, 10 episodes"
   },
   {
    "id": "tt7131720",
@@ -1251,6 +1215,24 @@
    ],
    "description": "Shares Shigeru Murakoshi (writer) with Solo Leveling (loved).\nShares Yasuko Kobayashi (writer) with Death Note, Attack on Titan.\nStreaming on Netflix.",
    "runtime": "2 seasons, 24 episodes"
+  },
+  {
+   "id": "tt2758770",
+   "type": "series",
+   "name": "Star vs. the Forces of Evil",
+   "poster": "https://images.metahub.space/poster/medium/tt2758770/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Zeus Cervas (writer) with SpongeBob SquarePants (loved).\nShares Todd Casey (writer) with The Legend of Vox Machina (loved).\nStreaming on Disney+.",
+   "runtime": "4 seasons, 140 episodes"
   },
   {
    "id": "tt7658402",
@@ -1286,22 +1268,22 @@
    "runtime": "4 seasons, 85 episodes"
   },
   {
-   "id": "tt8050756",
+   "id": "tt3718778",
    "type": "series",
-   "name": "The Owl House",
-   "poster": "https://images.metahub.space/poster/medium/tt8050756/img",
+   "name": "Over the Garden Wall",
+   "poster": "https://images.metahub.space/poster/medium/tt3718778/img",
    "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "8.6",
+   "releaseInfo": "2014",
+   "imdbRating": "8.7",
    "genres": [
-    "Action & Adventure",
     "Animation",
     "Comedy",
     "Family",
+    "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Shares Charley Feldman (writer) with X-Men '97 (loved).\nShares Grey DeLisle (actor) with INVINCIBLE, The Legend of Vox Machina (loved), Sausage Party: Foodtopia (liked).\nStreaming on Disney+.",
-   "runtime": "3 seasons, 43 episodes"
+   "description": "Shares Vi-Dieu Nguyen (writer) with Spider-Man: Into the Spider-Verse (loved).\nShares Nate Cash (director) with SpongeBob SquarePants (loved).\nStreaming on Prime Video, Hulu.",
+   "runtime": "Miniseries, 10 episodes"
   },
   {
    "id": "tt0149460",
@@ -1335,6 +1317,24 @@
    "runtime": "38 seasons, 816 episodes"
   },
   {
+   "id": "tt8050756",
+   "type": "series",
+   "name": "The Owl House",
+   "poster": "https://images.metahub.space/poster/medium/tt8050756/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Charley Feldman (writer) with X-Men '97 (loved).\nShares Grey DeLisle (actor) with INVINCIBLE, The Legend of Vox Machina (loved), Sausage Party: Foodtopia (liked).\nStreaming on Disney+.",
+   "runtime": "3 seasons, 43 episodes"
+  },
+  {
    "id": "tt0182621",
    "type": "series",
    "name": "The PJs",
@@ -1346,7 +1346,7 @@
     "Animation",
     "Comedy"
    ],
-   "description": "Shares Bobby Gaylor (writer) with SpongeBob SquarePants (loved).\nShares Jonathan Goldstein (writer) with Game Night (loved).\nStreaming on fuboTV.",
+   "description": "Shares Bobby Gaylor (writer) with SpongeBob SquarePants (loved).\nShares Jonathan Goldstein (writer) with Game Night (loved), Spider-Man: Homecoming (liked).\nStreaming on fuboTV.",
    "runtime": "3 seasons, 43 episodes"
   },
   {
@@ -1364,24 +1364,6 @@
    ],
    "description": "Shares David Slack (writer) with Person of Interest (loved).\nShares Ron Perlman (actor) with The Capture, Pacific Rim (loved), Drive (loved), Don't Look Up (loved).\nStreaming on Prime Video.",
    "runtime": "5 seasons, 65 episodes"
-  },
-  {
-   "id": "tt1660055",
-   "type": "series",
-   "name": "Scooby-Doo! Mystery Incorporated",
-   "poster": "https://images.metahub.space/poster/medium/tt1660055/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.2",
-   "genres": [
-    "Animation",
-    "Family",
-    "Kids",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Grey DeLisle (actor) with INVINCIBLE, The Legend of Vox Machina (loved), Sausage Party: Foodtopia (liked).\nShares Gary Cole (actor) with Pineapple Express (loved).\nStreaming on Netflix.",
-   "runtime": "2 seasons, 52 episodes"
   },
   {
    "id": "tt3895150",
@@ -1446,6 +1428,24 @@
    "runtime": "5 seasons, 65 episodes"
   },
   {
+   "id": "tt1660055",
+   "type": "series",
+   "name": "Scooby-Doo! Mystery Incorporated",
+   "poster": "https://images.metahub.space/poster/medium/tt1660055/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.2",
+   "genres": [
+    "Animation",
+    "Family",
+    "Kids",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Grey DeLisle (actor) with INVINCIBLE, The Legend of Vox Machina (loved), Sausage Party: Foodtopia (liked).\nShares Gary Cole (actor) with Pineapple Express (loved).\nStreaming on Netflix.",
+   "runtime": "2 seasons, 52 episodes"
+  },
+  {
    "id": "tt8993398",
    "type": "series",
    "name": "Rascal Does Not Dream of Bunny Girl Senpai",
@@ -1475,23 +1475,6 @@
    ],
    "description": "Shares Shigeru Murakoshi (writer) with Solo Leveling (loved).\nShares Junya Enoki (actor) with JUJUTSU KAISEN.\nStreaming on Crunchyroll.",
    "runtime": "2 seasons, 24 episodes"
-  },
-  {
-   "id": "tt0130417",
-   "type": "series",
-   "name": "The Tom and Jerry Show",
-   "poster": "https://images.metahub.space/poster/medium/tt0130417/img",
-   "posterShape": "poster",
-   "releaseInfo": "1975",
-   "imdbRating": "7.8",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family",
-    "Kids"
-   ],
-   "description": "Shared genres: Animation, Comedy, Family.",
-   "runtime": "1 season, 48 episodes"
   },
   {
    "id": "tt2250192",
@@ -1592,21 +1575,6 @@
    "runtime": "16 seasons, 313 episodes"
   },
   {
-   "id": "tt11448214",
-   "type": "series",
-   "name": "Rent-a-Girlfriend",
-   "poster": "https://images.metahub.space/poster/medium/tt11448214/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "6.6",
-   "genres": [
-    "Animation",
-    "Comedy"
-   ],
-   "description": "Shares Ken Ando (director) with Attack on Titan, Neon Genesis Evangelion.\nShares Toshihiro Maeda (producer) with JUJUTSU KAISEN, Attack on Titan.\nStreaming on Crunchyroll.",
-   "runtime": "1 season, 60 episodes"
-  },
-  {
    "id": "tt9679542",
    "type": "series",
    "name": "Dr. STONE",
@@ -1622,6 +1590,38 @@
    ],
    "description": "Shares Makoto Furukawa (actor) with Lazarus, Solo Leveling (loved), One-Punch Man (started).\nShares Tomoko Hiramuki (director) with Steins;Gate, Attack on Titan.\nStreaming on Netflix, Hulu, Crunchyroll, Tencent Video.",
    "runtime": "4 seasons, 94 episodes"
+  },
+  {
+   "id": "tt11448214",
+   "type": "series",
+   "name": "Rent-a-Girlfriend",
+   "poster": "https://images.metahub.space/poster/medium/tt11448214/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "6.6",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Shares Ken Ando (director) with Attack on Titan, Neon Genesis Evangelion.\nShares Toshihiro Maeda (producer) with JUJUTSU KAISEN, Attack on Titan.\nStreaming on Crunchyroll.",
+   "runtime": "1 season, 60 episodes"
+  },
+  {
+   "id": "tt0130417",
+   "type": "series",
+   "name": "The Tom and Jerry Show",
+   "poster": "https://images.metahub.space/poster/medium/tt0130417/img",
+   "posterShape": "poster",
+   "releaseInfo": "1975",
+   "imdbRating": "7.8",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Kids"
+   ],
+   "description": "Shared genres: Animation, Comedy, Family.",
+   "runtime": "1 season, 48 episodes"
   },
   {
    "id": "tt1710308",

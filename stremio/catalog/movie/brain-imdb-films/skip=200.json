@@ -1,80 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt2576852",
-   "type": "movie",
-   "name": "The Tale of The Princess Kaguya",
-   "poster": "https://images.metahub.space/poster/medium/tt2576852/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.0",
-   "genres": [
-    "Animation",
-    "Drama",
-    "Fantasy"
-   ],
-   "description": "Shared genres: Animation, Drama, Fantasy.\nStreaming on HBO Max.",
-   "runtime": "137 min"
-  },
-  {
-   "id": "tt0140888",
-   "type": "movie",
-   "name": "Central Station",
-   "poster": "https://images.metahub.space/poster/medium/tt0140888/img",
-   "posterShape": "poster",
-   "releaseInfo": "1998",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Shared genres: Drama.",
-   "runtime": "111 min"
-  },
-  {
-   "id": "tt3612616",
-   "type": "movie",
-   "name": "Mommy",
-   "poster": "https://images.metahub.space/poster/medium/tt3612616/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Shared genres: Drama.\nStreaming on Lionsgate+.",
-   "runtime": "138 min"
-  },
-  {
-   "id": "tt0053198",
-   "type": "movie",
-   "name": "The 400 Blows",
-   "poster": "https://images.metahub.space/poster/medium/tt0053198/img",
-   "posterShape": "poster",
-   "releaseInfo": "1959",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Shared genres: Drama.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "99 min"
-  },
-  {
-   "id": "tt0796366",
-   "type": "movie",
-   "name": "Star Trek",
-   "poster": "https://images.metahub.space/poster/medium/tt0796366/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "7.9",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Science Fiction"
-   ],
-   "description": "Shares Alex Kurtzman (writer) with Fringe, The Man Who Fell to Earth (loved), Cowboys & Aliens (loved)…\nShares Roberto Orci (writer) with Fringe, Cowboys & Aliens (loved), Now You See Me (loved).\nStreaming on Paramount+.",
-   "runtime": "127 min"
-  },
-  {
    "id": "tt0074119",
    "type": "movie",
    "name": "All the President's Men",
@@ -105,22 +31,6 @@
    ],
    "description": "Shares Zack Snyder (writer) with Man of Steel (liked), Suicide Squad (loved).\nShares Charles Roven (producer) with 12 Monkeys (loved), Oppenheimer (loved), The Dark Knight (loved)…\nStreaming on HBO Max.",
    "runtime": "242 min"
-  },
-  {
-   "id": "tt6791350",
-   "type": "movie",
-   "name": "Guardians of the Galaxy Vol. 3",
-   "poster": "https://images.metahub.space/poster/medium/tt6791350/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.9",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Science Fiction"
-   ],
-   "description": "Shares James Gunn (writer) with Peacemaker, Movie 43 (loved), Avengers: Endgame (loved)…\nShares Kevin Feige (producer) with Iron Man (loved), Iron Man 2 (loved), The Avengers (loved)…\nStreaming on Disney+.",
-   "runtime": "150 min"
   },
   {
    "id": "tt0113568",
@@ -187,21 +97,6 @@
    "runtime": "107 min"
   },
   {
-   "id": "tt0304141",
-   "type": "movie",
-   "name": "Harry Potter and the Prisoner of Azkaban",
-   "poster": "https://images.metahub.space/poster/medium/tt0304141/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "7.9",
-   "genres": [
-    "Adventure",
-    "Fantasy"
-   ],
-   "description": "Shares Callum McDougall (producer) with Skyfall (loved), Spectre (loved), 1917 (loved), Casino Royale (loved).\nShares David Heyman (producer) with Once Upon a Time... in Hollywood (loved), Barbie (loved), Gravity (liked)…\nStreaming on HBO Max.",
-   "runtime": "141 min"
-  },
-  {
    "id": "tt1727824",
    "type": "movie",
    "name": "Bohemian Rhapsody",
@@ -215,6 +110,21 @@
    ],
    "description": "Shares Anthony McCarten (writer) with Darkest Hour (loved).\nShares Arnon Milchan (producer) with The Lighthouse, Gone Girl (loved), Heat (loved), Fight Club…\nStreaming on YouTube TV.",
    "runtime": "135 min"
+  },
+  {
+   "id": "tt0304141",
+   "type": "movie",
+   "name": "Harry Potter and the Prisoner of Azkaban",
+   "poster": "https://images.metahub.space/poster/medium/tt0304141/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "7.9",
+   "genres": [
+    "Adventure",
+    "Fantasy"
+   ],
+   "description": "Shares Callum McDougall (producer) with Skyfall (loved), Spectre (loved), 1917 (loved), Casino Royale (loved).\nShares David Heyman (producer) with Once Upon a Time... in Hollywood (loved), Barbie (loved), Gravity (liked)…\nStreaming on HBO Max.",
+   "runtime": "141 min"
   },
   {
    "id": "tt3544112",
@@ -625,7 +535,7 @@
     "Animation",
     "Fantasy"
    ],
-   "description": "Shares Hiroshi Seko (writer) with JUJUTSU KAISEN, Attack on Titan.\nShares Makoto Kimura (producer) with JUJUTSU KAISEN, Attack on Titan.\nStreaming on Netflix, Prime Video, Hulu, Crunchyroll.",
+   "description": "Shares Hiroshi Seko (writer) with JUJUTSU KAISEN, Attack on Titan.\nShares Makoto Kimura (producer) with JUJUTSU KAISEN, Attack on Titan.\nStreaming on Netflix, Prime Video, Disney+, Hulu, Crunchyroll.",
    "runtime": "105 min"
   },
   {
@@ -645,6 +555,22 @@
    "runtime": "111 min"
   },
   {
+   "id": "tt23736044",
+   "type": "movie",
+   "name": "Monster",
+   "poster": "https://images.metahub.space/poster/medium/tt23736044/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Shares Minami Ichikawa (producer) with Godzilla Minus One (loved).\nShares Kenji Yamada (producer) with Godzilla Minus One (loved).\nStreaming on MUBI.",
+   "runtime": "125 min"
+  },
+  {
    "id": "tt0327597",
    "type": "movie",
    "name": "Coraline",
@@ -660,22 +586,6 @@
    ],
    "description": "Shares Dakota Fanning (actor) with Once Upon a Time... in Hollywood (loved), War of the Worlds (loved).\nShares Ian McShane (actor) with John Wick: Chapter 3 - Parabellum (loved), John Wick: Chapter 4 (loved).\nStreaming on HBO Max.",
    "runtime": "100 min"
-  },
-  {
-   "id": "tt23736044",
-   "type": "movie",
-   "name": "Monster",
-   "poster": "https://images.metahub.space/poster/medium/tt23736044/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.8",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Shares Minami Ichikawa (producer) with Godzilla Minus One (loved).\nShares Kenji Yamada (producer) with Godzilla Minus One (loved).\nStreaming on MUBI.",
-   "runtime": "125 min"
   },
   {
    "id": "tt5726616",
@@ -726,6 +636,21 @@
    "runtime": "45 min"
   },
   {
+   "id": "tt16277242",
+   "type": "movie",
+   "name": "Society of the Snow",
+   "poster": "https://images.metahub.space/poster/medium/tt16277242/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Shares J. A. Bayona (writer) with Jurassic World: Fallen Kingdom.\nShares Belén Atienza (producer) with Jurassic World: Fallen Kingdom.\nStreaming on Netflix.",
+   "runtime": "143 min"
+  },
+  {
    "id": "tt0060474",
    "type": "movie",
    "name": "Don't Look Now... We're Being Shot At!",
@@ -739,6 +664,22 @@
    ],
    "description": "Shared genres: Comedy, War.\nStreaming on France Channel.",
    "runtime": "132 min"
+  },
+  {
+   "id": "tt0110877",
+   "type": "movie",
+   "name": "The Postman",
+   "poster": "https://images.metahub.space/poster/medium/tt0110877/img",
+   "posterShape": "poster",
+   "releaseInfo": "1994",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "description": "Shared genres: Comedy, Drama, Romance.",
+   "runtime": "114 min"
   },
   {
    "id": "tt4772188",
@@ -758,35 +699,102 @@
    "runtime": "85 min"
   },
   {
-   "id": "tt16277242",
+   "id": "tt0090756",
    "type": "movie",
-   "name": "Society of the Snow",
-   "poster": "https://images.metahub.space/poster/medium/tt16277242/img",
+   "name": "Blue Velvet",
+   "poster": "https://images.metahub.space/poster/medium/tt0090756/img",
    "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.8",
+   "releaseInfo": "1986",
+   "imdbRating": "7.7",
    "genres": [
-    "Drama",
-    "History"
+    "Crime",
+    "Mystery",
+    "Thriller"
    ],
-   "description": "Shared genres: Drama, History.\nStreaming on Netflix.",
-   "runtime": "143 min"
+   "description": "Tone match: surreal.\nNarrative match: dread-without-horror, gaslit-reality, return-of-the-repressed (+1 more).",
+   "runtime": "120 min"
   },
   {
-   "id": "tt0110877",
+   "id": "tt1408101",
    "type": "movie",
-   "name": "The Postman",
-   "poster": "https://images.metahub.space/poster/medium/tt0110877/img",
+   "name": "Star Trek Into Darkness",
+   "poster": "https://images.metahub.space/poster/medium/tt1408101/img",
    "posterShape": "poster",
-   "releaseInfo": "1994",
-   "imdbRating": "7.8",
+   "releaseInfo": "2013",
+   "imdbRating": "7.7",
    "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "description": "Shares Alex Kurtzman (writer) with Fringe, The Man Who Fell to Earth (loved), Cowboys & Aliens (loved)…\nShares Roberto Orci (writer) with Fringe, Cowboys & Aliens (loved), Now You See Me (loved).\nStreaming on Paramount+.",
+   "runtime": "132 min"
+  },
+  {
+   "id": "tt4912910",
+   "type": "movie",
+   "name": "Mission: Impossible - Fallout",
+   "poster": "https://images.metahub.space/poster/medium/tt4912910/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Adventure"
+   ],
+   "description": "Shares Christopher McQuarrie (writer) with Edge of Tomorrow (loved), The Usual Suspects (loved), Reacher (liked).\nShares Tom Cruise (producer) with Edge of Tomorrow (loved), Minority Report (loved), Magnolia (loved)…\nStreaming on Disney+, Paramount+, YouTube TV, FXNow.",
+   "runtime": "147 min"
+  },
+  {
+   "id": "tt0851578",
+   "type": "movie",
+   "name": "Paprika",
+   "poster": "https://images.metahub.space/poster/medium/tt0851578/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "7.7",
+   "genres": [
+    "Animation",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Tone match: animation-dark, surreal.\nNarrative match: ego-dissolution, gaslit-reality, memory-as-weapon (+1 more).\nStreaming on Sony Pictures Core.",
+   "runtime": "90 min"
+  },
+  {
+   "id": "tt0452039",
+   "type": "movie",
+   "name": "Mind Game",
+   "poster": "https://images.metahub.space/poster/medium/tt0452039/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "7.7",
+   "genres": [
+    "Adventure",
+    "Animation",
     "Comedy",
     "Drama",
+    "Fantasy",
     "Romance"
    ],
-   "description": "Shared genres: Comedy, Drama, Romance.",
-   "runtime": "114 min"
+   "description": "Tone match: animation-dark, surreal.\nNarrative match: ego-dissolution, gaslit-reality, simulation (+1 more).\nStreaming on HBO Max.",
+   "runtime": "103 min"
+  },
+  {
+   "id": "tt0328107",
+   "type": "movie",
+   "name": "Man on Fire",
+   "poster": "https://images.metahub.space/poster/medium/tt0328107/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shares Brian Helgeland (writer) with Legend (loved).\nShares Arnon Milchan (producer) with The Lighthouse, Gone Girl (loved), Heat (loved), Fight Club…\nStreaming on YouTube TV, Starz.",
+   "runtime": "146 min"
   }
  ]
 }

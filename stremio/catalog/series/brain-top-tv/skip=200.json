@@ -1,6 +1,38 @@
 {
  "metas": [
   {
+   "id": "tt1520211",
+   "type": "series",
+   "name": "The Walking Dead",
+   "poster": "https://images.metahub.space/poster/medium/tt1520211/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Frank Darabont (creator) with Stranger Things, Collateral (loved).\nShares Frank Darabont (writer) with Stranger Things, Collateral (loved).\nStreaming on Netflix, Philo, AMC+, YouTube TV.",
+   "runtime": "11 seasons, 177 episodes"
+  },
+  {
+   "id": "tt5614844",
+   "type": "series",
+   "name": "Marvel's Cloak & Dagger",
+   "poster": "https://images.metahub.space/poster/medium/tt5614844/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "6.6",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Joe Pokaski (creator) with Monarch: Legacy of Monsters, Heroes (loved).\nShares Joe Pokaski (writer) with Monarch: Legacy of Monsters, Heroes (loved).\nStreaming on Disney+.",
+   "runtime": "2 seasons, 20 episodes"
+  },
+  {
    "id": "tt8080122",
    "type": "series",
    "name": "Godfather of Harlem",
@@ -16,18 +48,20 @@
    "runtime": "4 seasons, 40 episodes"
   },
   {
-   "id": "tt0108757",
+   "id": "tt5171438",
    "type": "series",
-   "name": "ER",
-   "poster": "https://images.metahub.space/poster/medium/tt0108757/img",
+   "name": "Star Trek: Discovery",
+   "poster": "https://images.metahub.space/poster/medium/tt5171438/img",
    "posterShape": "poster",
-   "releaseInfo": "1994",
-   "imdbRating": "7.9",
+   "releaseInfo": "2017",
+   "imdbRating": "6.9",
    "genres": [
-    "Drama"
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
    ],
-   "description": "Shares Michael Crichton (creator) with Westworld (loved).\nShares Michael Crichton (writer) with Westworld (loved).\nStreaming on Hulu, HBO Max.",
-   "runtime": "15 seasons, 331 episodes"
+   "description": "Shares Alex Kurtzman (creator) with Fringe, The Man Who Fell to Earth (loved), Cowboys & Aliens (loved)…\nShares Bryan Fuller (creator) with Hannibal (loved), Heroes (loved).\nStreaming on Paramount+.",
+   "runtime": "5 seasons, 65 episodes"
   },
   {
    "id": "tt0162065",
@@ -45,35 +79,20 @@
    "runtime": "5 seasons, 110 episodes"
   },
   {
-   "id": "tt2647544",
+   "id": "tt1196946",
    "type": "series",
-   "name": "Sleepy Hollow",
-   "poster": "https://images.metahub.space/poster/medium/tt2647544/img",
+   "name": "The Mentalist",
+   "poster": "https://images.metahub.space/poster/medium/tt1196946/img",
    "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "7.3",
+   "releaseInfo": "2008",
+   "imdbRating": "8.2",
    "genres": [
+    "Crime",
     "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
+    "Mystery"
    ],
-   "description": "Shares Alex Kurtzman (creator) with Fringe, The Man Who Fell to Earth (loved), Cowboys & Aliens (loved)…\nShares Roberto Orci (creator) with Fringe, Cowboys & Aliens (loved), Now You See Me (loved).\nStreaming on Disney+, Hulu.",
-   "runtime": "4 seasons, 62 episodes"
-  },
-  {
-   "id": "tt4326894",
-   "type": "series",
-   "name": "F is for Family",
-   "poster": "https://images.metahub.space/poster/medium/tt4326894/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.0",
-   "genres": [
-    "Animation",
-    "Comedy"
-   ],
-   "description": "Tone match: animation-dark.\nShares Vince Vaughn (producer) with True Detective (loved), Bad Monkey (loved), Mr. & Mrs. Smith (loved).\nStreaming on Netflix.",
-   "runtime": "5 seasons, 44 episodes"
+   "description": "Shares Ashley Gable (writer) with Buffy the Vampire Slayer, Person of Interest (loved).\nShares John Mankiewicz (writer) with Bosch, House of Cards (loved), House (loved).\nStreaming on Hulu.",
+   "runtime": "7 seasons, 151 episodes"
   },
   {
    "id": "tt1355642",
@@ -93,18 +112,20 @@
    "runtime": "1 season, 64 episodes"
   },
   {
-   "id": "tt0112084",
+   "id": "tt24053860",
    "type": "series",
-   "name": "Mr. Show with Bob and David",
-   "poster": "https://images.metahub.space/poster/medium/tt0112084/img",
+   "name": "The Day of the Jackal",
+   "poster": "https://images.metahub.space/poster/medium/tt24053860/img",
    "posterShape": "poster",
-   "releaseInfo": "1995",
-   "imdbRating": "8.4",
+   "releaseInfo": "2024",
+   "imdbRating": "8.1",
    "genres": [
-    "Comedy"
+    "Action & Adventure",
+    "Drama",
+    "Mystery"
    ],
-   "description": "Shares David Cross (creator) with Eternal Sunshine of the Spotless Mind (loved), President Curtis (started).\nShares David Cross (writer) with Eternal Sunshine of the Spotless Mind (loved), President Curtis (started).\nStreaming on HBO Max.",
-   "runtime": "4 seasons, 30 episodes"
+   "description": "Shares Eddie Redmayne (producer) with The Trial of the Chicago 7 (loved), Jupiter Ascending.\nShares Brian Kirk (director) with Game of Thrones (loved), Citadel (liked).\nStreaming on Peacock, Peacock Premium+.",
+   "runtime": "2 seasons, 10 episodes"
   },
   {
    "id": "tt5897304",
@@ -124,6 +145,37 @@
    "runtime": "3 seasons, 37 episodes"
   },
   {
+   "id": "tt0118421",
+   "type": "series",
+   "name": "Oz",
+   "poster": "https://images.metahub.space/poster/medium/tt0118421/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "8.7",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Sean Whitesell (writer) with House (loved).\nShares Steve Buscemi (director) with The Big Lebowski, Reservoir Dogs (loved), The Sopranos (started)…\nStreaming on HBO Max.",
+   "runtime": "6 seasons, 56 episodes"
+  },
+  {
+   "id": "tt3749900",
+   "type": "series",
+   "name": "Gotham",
+   "poster": "https://images.metahub.space/poster/medium/tt3749900/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "7.8",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Danny Cannon (writer) with Nikita (loved), Shameless (liked).\nShares Denise Thé (writer) with Westworld (loved), Person of Interest (loved).",
+   "runtime": "5 seasons, 100 episodes"
+  },
+  {
    "id": "tt5580540",
    "type": "series",
    "name": "Santa Clarita Diet",
@@ -140,51 +192,18 @@
    "runtime": "3 seasons, 30 episodes"
   },
   {
-   "id": "tt0118421",
+   "id": "tt0112084",
    "type": "series",
-   "name": "Oz",
-   "poster": "https://images.metahub.space/poster/medium/tt0118421/img",
+   "name": "Mr. Show with Bob and David",
+   "poster": "https://images.metahub.space/poster/medium/tt0112084/img",
    "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "8.7",
+   "releaseInfo": "1995",
+   "imdbRating": "8.4",
    "genres": [
-    "Crime",
-    "Drama"
+    "Comedy"
    ],
-   "description": "Shares Sean Whitesell (writer) with House (loved).\nShares Steve Buscemi (director) with The Big Lebowski, Reservoir Dogs (loved), The Sopranos (started)…\nStreaming on HBO Max.",
-   "runtime": "6 seasons, 56 episodes"
-  },
-  {
-   "id": "tt1196946",
-   "type": "series",
-   "name": "The Mentalist",
-   "poster": "https://images.metahub.space/poster/medium/tt1196946/img",
-   "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "8.2",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Shares Ashley Gable (writer) with Buffy the Vampire Slayer, Person of Interest (loved).\nShares John Mankiewicz (writer) with Bosch, House of Cards (loved), House (loved).\nStreaming on Hulu.",
-   "runtime": "7 seasons, 151 episodes"
-  },
-  {
-   "id": "tt24053860",
-   "type": "series",
-   "name": "The Day of the Jackal",
-   "poster": "https://images.metahub.space/poster/medium/tt24053860/img",
-   "posterShape": "poster",
-   "releaseInfo": "2024",
-   "imdbRating": "8.1",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Shares Eddie Redmayne (producer) with The Trial of the Chicago 7 (loved), Jupiter Ascending.\nShares Brian Kirk (director) with Game of Thrones (loved), Citadel (liked).\nStreaming on Peacock, Peacock Premium+.",
-   "runtime": "2 seasons, 10 episodes"
+   "description": "Shares David Cross (creator) with Eternal Sunshine of the Spotless Mind (loved), President Curtis (started).\nShares David Cross (writer) with Eternal Sunshine of the Spotless Mind (loved), President Curtis (started).\nStreaming on HBO Max.",
+   "runtime": "4 seasons, 30 episodes"
   },
   {
    "id": "tt2402137",
@@ -201,38 +220,6 @@
    ],
    "description": "Shares Howard Gordon (creator) with Homeland, The Beast in Me, Buffy the Vampire Slayer, 24 (loved).\nShares Mark Bomback (writer) with Dawn of the Planet of the Apes (loved).",
    "runtime": "2 seasons, 20 episodes"
-  },
-  {
-   "id": "tt1520211",
-   "type": "series",
-   "name": "The Walking Dead",
-   "poster": "https://images.metahub.space/poster/medium/tt1520211/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.1",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Frank Darabont (creator) with Stranger Things, Collateral (loved).\nShares Frank Darabont (writer) with Stranger Things, Collateral (loved).\nStreaming on Netflix, Philo, AMC+, YouTube TV.",
-   "runtime": "11 seasons, 177 episodes"
-  },
-  {
-   "id": "tt5171438",
-   "type": "series",
-   "name": "Star Trek: Discovery",
-   "poster": "https://images.metahub.space/poster/medium/tt5171438/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "6.9",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Alex Kurtzman (creator) with Fringe, The Man Who Fell to Earth (loved), Cowboys & Aliens (loved)…\nShares Bryan Fuller (creator) with Hannibal (loved), Heroes (loved).\nStreaming on Paramount+.",
-   "runtime": "5 seasons, 65 episodes"
   },
   {
    "id": "tt15574312",
@@ -262,8 +249,51 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Shares Philip Buiser (writer) with Preacher (loved).\nShares T.J. Scott (director) with 12 Monkeys (loved).\nStreaming on Prime Video.",
+   "description": "Shares Philip Buiser (writer) with Preacher (loved), Shameless (liked).\nShares T.J. Scott (director) with 12 Monkeys (loved).\nStreaming on Prime Video.",
    "runtime": "5 seasons, 50 episodes"
+  },
+  {
+   "id": "tt1439629",
+   "type": "series",
+   "name": "Community",
+   "poster": "https://images.metahub.space/poster/medium/tt1439629/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Shares Annie Mebane (writer) with Shrinking (loved), Bad Monkey (loved).\nShares Mark Stegemann (writer) with Preacher (loved).\nStreaming on Hulu, Peacock, Philo, Peacock Premium+.",
+   "runtime": "6 seasons, 110 episodes"
+  },
+  {
+   "id": "tt6470478",
+   "type": "series",
+   "name": "The Good Doctor",
+   "poster": "https://images.metahub.space/poster/medium/tt6470478/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Shares David Shore (creator) with The Outer Limits, House (loved).\nShares David Hoselton (writer) with House (loved).\nStreaming on Hulu.",
+   "runtime": "7 seasons, 126 episodes"
+  },
+  {
+   "id": "tt5180504",
+   "type": "series",
+   "name": "The Witcher",
+   "poster": "https://images.metahub.space/poster/medium/tt5180504/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Lauren Schmidt Hissrich (creator) with The West Wing (loved).\nShares Lauren Schmidt Hissrich (writer) with The West Wing (loved).\nStreaming on Netflix.",
+   "runtime": "4 seasons, 32 episodes"
   },
   {
    "id": "tt1358522",
@@ -282,35 +312,6 @@
    "runtime": "6 seasons, 81 episodes"
   },
   {
-   "id": "tt5180504",
-   "type": "series",
-   "name": "The Witcher",
-   "poster": "https://images.metahub.space/poster/medium/tt5180504/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Lauren Schmidt Hissrich (creator) with The West Wing (loved).\nShares Lauren Schmidt Hissrich (writer) with The West Wing (loved).\nStreaming on Netflix.",
-   "runtime": "4 seasons, 32 episodes"
-  },
-  {
-   "id": "tt1439629",
-   "type": "series",
-   "name": "Community",
-   "poster": "https://images.metahub.space/poster/medium/tt1439629/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Shares Annie Mebane (writer) with Shrinking (loved), Bad Monkey (loved).\nShares Mark Stegemann (writer) with Preacher (loved).\nStreaming on Hulu, Peacock, Philo, Peacock Premium+.",
-   "runtime": "6 seasons, 110 episodes"
-  },
-  {
    "id": "tt14153236",
    "type": "series",
    "name": "Terminator Zero",
@@ -327,20 +328,6 @@
    "runtime": "1 season, 8 episodes"
   },
   {
-   "id": "tt6470478",
-   "type": "series",
-   "name": "The Good Doctor",
-   "poster": "https://images.metahub.space/poster/medium/tt6470478/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Shares David Shore (creator) with The Outer Limits, House (loved).\nShares David Hoselton (writer) with House (loved).\nStreaming on Hulu.",
-   "runtime": "7 seasons, 126 episodes"
-  },
-  {
    "id": "tt26598805",
    "type": "series",
    "name": "Nocturne",
@@ -354,67 +341,6 @@
    ],
    "description": "Shares John Hlavin (writer) with The Man Who Fell to Earth (loved).\nShares Allen Coulter (director) with For All Mankind, House of Cards (loved), The Sopranos (started).\nStreaming on Apple TV.",
    "runtime": "1 season, 10 episodes"
-  },
-  {
-   "id": "tt0844441",
-   "type": "series",
-   "name": "True Blood",
-   "poster": "https://images.metahub.space/poster/medium/tt0844441/img",
-   "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "7.9",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Alan Ball (creator) with American Beauty (loved).\nShares Alan Ball (writer) with American Beauty (loved).\nStreaming on Hulu, HBO Max.",
-   "runtime": "7 seasons, 80 episodes"
-  },
-  {
-   "id": "tt0367279",
-   "type": "series",
-   "name": "Arrested Development",
-   "poster": "https://images.metahub.space/poster/medium/tt0367279/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.6",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Shares Ron Weiner (writer) with Silicon Valley (loved).\nShares Karey Dornetto (writer) with Fallout, Common Side Effects, Portlandia (loved).\nStreaming on Netflix.",
-   "runtime": "5 seasons, 84 episodes"
-  },
-  {
-   "id": "tt0185906",
-   "type": "series",
-   "name": "Band of Brothers",
-   "poster": "https://images.metahub.space/poster/medium/tt0185906/img",
-   "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "9.4",
-   "genres": [
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Shares Tom Hanks (writer) with Charlie Wilson's War (loved), Saving Private Ryan (loved), Asteroid City (loved)…\nShares Graham Yost (writer) with The Americans, Slow Horses, Silo (loved).\nStreaming on HBO Max.",
-   "runtime": "Miniseries, 10 episodes"
-  },
-  {
-   "id": "tt0409630",
-   "type": "series",
-   "name": "Texhnolyze",
-   "poster": "https://images.metahub.space/poster/medium/tt0409630/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "7.5",
-   "genres": [
-    "Animation",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: animation-dark, cerebral, dystopian.\nShares Noboru Takagi (writer) with Attack on Titan.",
-   "runtime": "1 season, 20 episodes"
   },
   {
    "id": "tt1600194",
@@ -433,6 +359,67 @@
    "runtime": "10 seasons, 240 episodes"
   },
   {
+   "id": "tt0844441",
+   "type": "series",
+   "name": "True Blood",
+   "poster": "https://images.metahub.space/poster/medium/tt0844441/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Alan Ball (creator) with American Beauty (loved).\nShares Alan Ball (writer) with American Beauty (loved).\nStreaming on Hulu, HBO Max.",
+   "runtime": "7 seasons, 80 episodes"
+  },
+  {
+   "id": "tt0185906",
+   "type": "series",
+   "name": "Band of Brothers",
+   "poster": "https://images.metahub.space/poster/medium/tt0185906/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "9.4",
+   "genres": [
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Shares Tom Hanks (writer) with Charlie Wilson's War (loved), Saving Private Ryan (loved), Asteroid City (loved)…\nShares Graham Yost (writer) with The Americans, Slow Horses, Silo (loved).\nStreaming on HBO Max.",
+   "runtime": "Miniseries, 10 episodes"
+  },
+  {
+   "id": "tt0367279",
+   "type": "series",
+   "name": "Arrested Development",
+   "poster": "https://images.metahub.space/poster/medium/tt0367279/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Shares Ron Weiner (writer) with Silicon Valley (loved).\nShares Karey Dornetto (writer) with Fallout, Common Side Effects, Portlandia (loved).\nStreaming on Netflix.",
+   "runtime": "5 seasons, 84 episodes"
+  },
+  {
+   "id": "tt0409630",
+   "type": "series",
+   "name": "Texhnolyze",
+   "poster": "https://images.metahub.space/poster/medium/tt0409630/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "7.5",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: animation-dark, cerebral, dystopian.\nShares Noboru Takagi (writer) with Attack on Titan.",
+   "runtime": "1 season, 20 episodes"
+  },
+  {
    "id": "tt8362852",
    "type": "series",
    "name": "Swamp Thing",
@@ -447,6 +434,98 @@
    ],
    "description": "Shares Mark Verheiden (creator) with Battlestar Galactica, Heroes (loved).\nShares Mark Verheiden (writer) with Battlestar Galactica, Heroes (loved).",
    "runtime": "1 season, 10 episodes"
+  },
+  {
+   "id": "tt1851040",
+   "type": "series",
+   "name": "Powers",
+   "poster": "https://images.metahub.space/poster/medium/tt1851040/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "6.6",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Brian Michael Bendis (creator) with Spider-Man: Into the Spider-Verse (loved)…\nShares Remi Aubuchon (writer) with 24 (loved), Silo (loved).",
+   "runtime": "2 seasons, 20 episodes"
+  },
+  {
+   "id": "tt2467372",
+   "type": "series",
+   "name": "Brooklyn Nine-Nine",
+   "poster": "https://images.metahub.space/poster/medium/tt2467372/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.4",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ],
+   "description": "Shares Michael Schur (creator) with Black Mirror, The Good Place (loved).\nShares Michael Schur (writer) with Black Mirror, The Good Place (loved).\nStreaming on Netflix, Peacock, Peacock Premium+.",
+   "runtime": "8 seasons, 152 episodes"
+  },
+  {
+   "id": "tt2235759",
+   "type": "series",
+   "name": "The Great",
+   "poster": "https://images.metahub.space/poster/medium/tt2235759/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.1",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Elle Fanning (producer) with Super 8 (loved).\nShares Sheree Folkson (director) with 12 Monkeys (loved).\nStreaming on Hulu, The Great Courses.",
+   "runtime": "3 seasons, 30 episodes"
+  },
+  {
+   "id": "tt0118379",
+   "type": "series",
+   "name": "La Femme Nikita",
+   "poster": "https://images.metahub.space/poster/medium/tt0118379/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action & Adventure",
+    "Drama"
+   ],
+   "description": "Shares Robert Cochran (creator) with 24 (loved).\nShares Joel Surnow (creator) with 24 (loved).\nStreaming on Howdy.",
+   "runtime": "5 seasons, 96 episodes"
+  },
+  {
+   "id": "tt1074206",
+   "type": "series",
+   "name": "The Passage",
+   "poster": "https://images.metahub.space/poster/medium/tt1074206/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.2",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Daniel T. Thomsen (writer) with Westworld (loved).\nShares Kate Erickson (writer) with Mr. Robot (loved).",
+   "runtime": "1 season, 10 episodes"
+  },
+  {
+   "id": "tt14069590",
+   "type": "series",
+   "name": "DOTA: Dragon's Blood",
+   "poster": "https://images.metahub.space/poster/medium/tt14069590/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: animation-dark.\nShares Eugene Lee (producer) with The Mighty Nein, The Legend of Vox Machina (loved).\nStreaming on Netflix.",
+   "runtime": "3 seasons, 24 episodes"
   },
   {
    "id": "tt1734135",
@@ -467,64 +546,37 @@
    "runtime": "3 seasons, 52 episodes"
   },
   {
-   "id": "tt2235759",
+   "id": "tt8388390",
    "type": "series",
-   "name": "The Great",
-   "poster": "https://images.metahub.space/poster/medium/tt2235759/img",
+   "name": "Chucky",
+   "poster": "https://images.metahub.space/poster/medium/tt8388390/img",
    "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "8.1",
+   "releaseInfo": "2021",
+   "imdbRating": "7.2",
    "genres": [
     "Comedy",
-    "Drama"
+    "Crime",
+    "Mystery"
    ],
-   "description": "Shares Elle Fanning (producer) with Super 8 (loved).\nShares Sheree Folkson (director) with 12 Monkeys (loved).\nStreaming on Hulu, The Great Courses.",
-   "runtime": "3 seasons, 30 episodes"
+   "description": "Shares Don Mancini (creator) with Hannibal (loved).\nShares Don Mancini (writer) with Hannibal (loved).\nStreaming on Prime Video, Peacock, Spectrum On Demand, Peacock Premium+.",
+   "runtime": "3 seasons, 24 episodes"
   },
   {
-   "id": "tt2467372",
+   "id": "tt5164196",
    "type": "series",
-   "name": "Brooklyn Nine-Nine",
-   "poster": "https://images.metahub.space/poster/medium/tt2467372/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.4",
-   "genres": [
-    "Comedy",
-    "Crime"
-   ],
-   "description": "Shares Michael Schur (creator) with Black Mirror, The Good Place (loved).\nShares Michael Schur (writer) with Black Mirror, The Good Place (loved).\nStreaming on Netflix, Peacock, Peacock Premium+.",
-   "runtime": "8 seasons, 152 episodes"
-  },
-  {
-   "id": "tt0118379",
-   "type": "series",
-   "name": "La Femme Nikita",
-   "poster": "https://images.metahub.space/poster/medium/tt0118379/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action & Adventure",
-    "Drama"
-   ],
-   "description": "Shares Robert Cochran (creator) with 24 (loved).\nShares Joel Surnow (creator) with 24 (loved).\nStreaming on Howdy.",
-   "runtime": "5 seasons, 96 episodes"
-  },
-  {
-   "id": "tt4304864",
-   "type": "series",
-   "name": "Divorce",
-   "poster": "https://images.metahub.space/poster/medium/tt4304864/img",
+   "name": "Lethal Weapon",
+   "poster": "https://images.metahub.space/poster/medium/tt5164196/img",
    "posterShape": "poster",
    "releaseInfo": "2016",
-   "imdbRating": "6.8",
+   "imdbRating": "7.8",
    "genres": [
+    "Action & Adventure",
     "Comedy",
+    "Crime",
     "Drama"
    ],
-   "description": "Shares Sharon Horgan (creator) with The Unbearable Weight of Massive Talent (loved), Game Night (loved).\nShares Sharon Horgan (writer) with The Unbearable Weight of Massive Talent (loved), Game Night (loved).\nStreaming on HBO Max.",
-   "runtime": "3 seasons, 24 episodes"
+   "description": "Shares Shane Black (writer) with The Nice Guys (loved).\nShares Carlos Jacott (writer) with Being John Malkovich (loved).\nStreaming on Prime Video.",
+   "runtime": "3 seasons, 55 episodes"
   },
   {
    "id": "tt13616990",
@@ -543,35 +595,19 @@
    "runtime": "1 season, 12 episodes"
   },
   {
-   "id": "tt0439100",
+   "id": "tt4304864",
    "type": "series",
-   "name": "Weeds",
-   "poster": "https://images.metahub.space/poster/medium/tt0439100/img",
+   "name": "Divorce",
+   "poster": "https://images.metahub.space/poster/medium/tt4304864/img",
    "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "7.9",
+   "releaseInfo": "2016",
+   "imdbRating": "6.8",
    "genres": [
     "Comedy",
-    "Crime",
     "Drama"
    ],
-   "description": "Shares Shawn Schepps (writer) with The Terminator (loved).\nShares Ron Fitzgerald (writer) with Westworld (loved).\nStreaming on Paramount+, Lionsgate+, MovieSphere+.",
-   "runtime": "8 seasons, 102 episodes"
-  },
-  {
-   "id": "tt1851040",
-   "type": "series",
-   "name": "Powers",
-   "poster": "https://images.metahub.space/poster/medium/tt1851040/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "6.6",
-   "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Brian Michael Bendis (creator) with Spider-Man: Into the Spider-Verse (loved)…\nShares Remi Aubuchon (writer) with 24 (loved), Silo (loved).",
-   "runtime": "2 seasons, 20 episodes"
+   "description": "Shares Sharon Horgan (creator) with The Unbearable Weight of Massive Talent (loved), Game Night (loved).\nShares Sharon Horgan (writer) with The Unbearable Weight of Massive Talent (loved), Game Night (loved).\nStreaming on HBO Max.",
+   "runtime": "3 seasons, 24 episodes"
   },
   {
    "id": "tt31938062",
@@ -588,20 +624,35 @@
    "runtime": "3 seasons, 40 episodes"
   },
   {
-   "id": "tt1074206",
+   "id": "tt0439100",
    "type": "series",
-   "name": "The Passage",
-   "poster": "https://images.metahub.space/poster/medium/tt1074206/img",
+   "name": "Weeds",
+   "poster": "https://images.metahub.space/poster/medium/tt0439100/img",
    "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "7.2",
+   "releaseInfo": "2005",
+   "imdbRating": "7.9",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Shawn Schepps (writer) with The Terminator (loved).\nShares Ron Fitzgerald (writer) with Westworld (loved).\nStreaming on Paramount+, Lionsgate+, MovieSphere+.",
+   "runtime": "8 seasons, 102 episodes"
+  },
+  {
+   "id": "tt5645432",
+   "type": "series",
+   "name": "The Old Man",
+   "poster": "https://images.metahub.space/poster/medium/tt5645432/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "7.5",
    "genres": [
     "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
+    "Drama"
    ],
-   "description": "Shares Daniel T. Thomsen (writer) with Westworld (loved).\nShares Kate Erickson (writer) with Mr. Robot (loved).",
-   "runtime": "1 season, 10 episodes"
+   "description": "Shares Craig Silverstein (writer) with Pantheon (loved), Nikita (loved).\nShares Jeff Bridges (producer) with The Big Lebowski, Iron Man (loved).\nStreaming on Hulu.",
+   "runtime": "2 seasons, 15 episodes"
   },
   {
    "id": "tt1486217",
@@ -618,6 +669,22 @@
    ],
    "description": "Tone match: animation-dark.\nShares Mehar Sethi (writer) with BoJack Horseman (loved), It's Always Sunny in Philadelphia (loved).\nStreaming on Hulu.",
    "runtime": "14 seasons, 140 episodes"
+  },
+  {
+   "id": "tt0106179",
+   "type": "series",
+   "name": "The X-Files",
+   "poster": "https://images.metahub.space/poster/medium/tt0106179/img",
+   "posterShape": "poster",
+   "releaseInfo": "1993",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Gillian Anderson (writer) with Hannibal (loved), Animals (loved).\nShares Frank Spotnitz (writer) with The Man in the High Castle (loved).\nStreaming on Disney+, Hulu.",
+   "runtime": "11 seasons, 218 episodes"
   },
   {
    "id": "tt0816398",
@@ -664,37 +731,6 @@
    "runtime": "Miniseries, 5 episodes"
   },
   {
-   "id": "tt10062292",
-   "type": "series",
-   "name": "Never Have I Ever",
-   "poster": "https://images.metahub.space/poster/medium/tt10062292/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "7.8",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Shares Mindy Kaling (creator) with This Is the End (loved).\nShares Mindy Kaling (writer) with This Is the End (loved).\nStreaming on Netflix.",
-   "runtime": "4 seasons, 40 episodes"
-  },
-  {
-   "id": "tt14069590",
-   "type": "series",
-   "name": "DOTA: Dragon's Blood",
-   "poster": "https://images.metahub.space/poster/medium/tt14069590/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "7.7",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: animation-dark.\nShares Eugene Lee (producer) with The Mighty Nein, The Legend of Vox Machina (loved).\nStreaming on Netflix.",
-   "runtime": "3 seasons, 24 episodes"
-  },
-  {
    "id": "tt4524056",
    "type": "series",
    "name": "Locked Up",
@@ -708,53 +744,6 @@
    ],
    "description": "Shares Álex Pina (creator) with Money Heist (loved).\nShares Esther Martínez Lobato (creator) with Money Heist (loved).\nStreaming on Netflix, Discovery+.",
    "runtime": "4 seasons, 40 episodes"
-  },
-  {
-   "id": "tt0106179",
-   "type": "series",
-   "name": "The X-Files",
-   "poster": "https://images.metahub.space/poster/medium/tt0106179/img",
-   "posterShape": "poster",
-   "releaseInfo": "1993",
-   "imdbRating": "8.6",
-   "genres": [
-    "Crime",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Gillian Anderson (writer) with Hannibal (loved), Animals (loved).\nShares Frank Spotnitz (writer) with The Man in the High Castle (loved).\nStreaming on Disney+, Hulu.",
-   "runtime": "11 seasons, 218 episodes"
-  },
-  {
-   "id": "tt2649356",
-   "type": "series",
-   "name": "Sharp Objects",
-   "poster": "https://images.metahub.space/poster/medium/tt2649356/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "8.0",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Shares Alex Metcalf (writer) with MINDHUNTER (loved).\nShares Gillian Flynn (writer) with Gone Girl (loved).\nStreaming on HBO Max.",
-   "runtime": "Miniseries, 8 episodes"
-  },
-  {
-   "id": "tt31438328",
-   "type": "series",
-   "name": "This City Is Ours",
-   "poster": "https://images.metahub.space/poster/medium/tt31438328/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "7.8",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Shares Stephen Butchard (creator) with The Last Kingdom (loved).\nShares Stephen Butchard (writer) with The Last Kingdom (loved).\nStreaming on Philo, AMC+, Spectrum On Demand.",
-   "runtime": "2 seasons, 16 episodes"
   },
   {
    "id": "tt4354880",
@@ -771,6 +760,21 @@
    ],
    "description": "Shares Dennis Lehane (writer) with The Wire (loved), Shutter Island (loved).\nShares Dennis Lehane (producer) with The Wire (loved), Shutter Island (loved).",
    "runtime": "3 seasons, 30 episodes"
+  },
+  {
+   "id": "tt10062292",
+   "type": "series",
+   "name": "Never Have I Ever",
+   "poster": "https://images.metahub.space/poster/medium/tt10062292/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Mindy Kaling (creator) with This Is the End (loved).\nShares Mindy Kaling (writer) with This Is the End (loved).\nStreaming on Netflix.",
+   "runtime": "4 seasons, 40 episodes"
   }
  ]
 }

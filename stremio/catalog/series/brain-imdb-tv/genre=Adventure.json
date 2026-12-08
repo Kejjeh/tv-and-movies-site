@@ -168,22 +168,6 @@
    "runtime": "9 seasons, 291 episodes"
   },
   {
-   "id": "tt13309742",
-   "type": "series",
-   "name": "BLUE EYE SAMURAI",
-   "poster": "https://images.metahub.space/poster/medium/tt13309742/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "8.7",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Drama"
-   ],
-   "description": "Tone match: animation-dark.\nNarrative match: moral-injury, obsession-that-consumes, world-as-character.\nStreaming on Netflix.",
-   "runtime": "2 seasons, 14 episodes"
-  },
-  {
    "id": "tt0286486",
    "type": "series",
    "name": "The Shield",
@@ -198,6 +182,22 @@
    ],
    "description": "Tone match: antihero.\nNarrative match: failed-fathers, masculinity-in-crisis, power-demands-cruelty.\nStreaming on Prime Video, Hulu.",
    "runtime": "7 seasons, 88 episodes"
+  },
+  {
+   "id": "tt13309742",
+   "type": "series",
+   "name": "BLUE EYE SAMURAI",
+   "poster": "https://images.metahub.space/poster/medium/tt13309742/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "8.7",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Drama"
+   ],
+   "description": "Tone match: animation-dark.\nNarrative match: moral-injury, obsession-that-consumes, world-as-character.\nStreaming on Netflix.",
+   "runtime": "2 seasons, 14 episodes"
   },
   {
    "id": "tt0384766",
@@ -625,21 +625,6 @@
    "runtime": "5 seasons, 76 episodes"
   },
   {
-   "id": "tt0112175",
-   "type": "series",
-   "name": "Spider-Man",
-   "poster": "https://images.metahub.space/poster/medium/tt0112175/img",
-   "posterShape": "poster",
-   "releaseInfo": "1994",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action & Adventure",
-    "Animation"
-   ],
-   "description": "Shares Stan Lee (writer) with Legion (loved), Spider-Man: Into the Spider-Verse (loved), Iron Man (loved)…\nShares Avi Arad (writer) with Spider-Man: Into the Spider-Verse (loved), Iron Man (loved), The Avengers (loved)…\nStreaming on Disney+.",
-   "runtime": "5 seasons, 65 episodes"
-  },
-  {
    "id": "tt7221388",
    "type": "series",
    "name": "Cobra Kai",
@@ -654,6 +639,21 @@
    ],
    "description": "Shares Bill Posley (writer) with Shrinking (loved).\nShares Will Smith (producer) with Suicide Squad (loved).\nStreaming on Netflix.",
    "runtime": "6 seasons, 65 episodes"
+  },
+  {
+   "id": "tt0112175",
+   "type": "series",
+   "name": "Spider-Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0112175/img",
+   "posterShape": "poster",
+   "releaseInfo": "1994",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action & Adventure",
+    "Animation"
+   ],
+   "description": "Shares Stan Lee (writer) with Legion (loved), Spider-Man: Into the Spider-Verse (loved), Iron Man (loved)…\nShares Avi Arad (writer) with Spider-Man: Into the Spider-Verse (loved), Iron Man (loved), The Avengers (loved)…\nStreaming on Disney+.",
+   "runtime": "5 seasons, 65 episodes"
   },
   {
    "id": "tt13433812",
@@ -788,22 +788,6 @@
    "runtime": "2 seasons, 20 episodes"
   },
   {
-   "id": "tt0187636",
-   "type": "series",
-   "name": "Farscape",
-   "poster": "https://images.metahub.space/poster/medium/tt0187636/img",
-   "posterShape": "poster",
-   "releaseInfo": "1999",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: dystopian.\nNarrative match: found-family, underdog-network.\nStreaming on Prime Video, fuboTV, Peacock, Peacock Premium+, Shout! Factory.",
-   "runtime": "4 seasons, 88 episodes"
-  },
-  {
    "id": "tt0374463",
    "type": "series",
    "name": "The Pacific",
@@ -818,6 +802,22 @@
    ],
    "description": "Shares Graham Yost (writer) with The Americans, Slow Horses, Silo (loved).\nShares George Pelecanos (writer) with The Wire (loved), Bosch.\nStreaming on HBO Max.",
    "runtime": "Miniseries, 10 episodes"
+  },
+  {
+   "id": "tt0187636",
+   "type": "series",
+   "name": "Farscape",
+   "poster": "https://images.metahub.space/poster/medium/tt0187636/img",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: dystopian.\nNarrative match: found-family, underdog-network.\nStreaming on Prime Video, fuboTV, Peacock, Peacock Premium+, Shout! Factory.",
+   "runtime": "4 seasons, 88 episodes"
   },
   {
    "id": "tt7222086",
@@ -1160,22 +1160,6 @@
    "runtime": "5 seasons, 100 episodes"
   },
   {
-   "id": "tt24053860",
-   "type": "series",
-   "name": "The Day of the Jackal",
-   "poster": "https://images.metahub.space/poster/medium/tt24053860/img",
-   "posterShape": "poster",
-   "releaseInfo": "2024",
-   "imdbRating": "8.1",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Shares Eddie Redmayne (producer) with The Trial of the Chicago 7 (loved), Jupiter Ascending.\nShares Brian Kirk (director) with Game of Thrones (loved), Citadel (liked).\nStreaming on Peacock, Peacock Premium+.",
-   "runtime": "2 seasons, 10 episodes"
-  },
-  {
    "id": "tt1520211",
    "type": "series",
    "name": "The Walking Dead",
@@ -1190,6 +1174,22 @@
    ],
    "description": "Shares Frank Darabont (creator) with Stranger Things, Collateral (loved).\nShares Frank Darabont (writer) with Stranger Things, Collateral (loved).\nStreaming on Netflix, Philo, AMC+, YouTube TV.",
    "runtime": "11 seasons, 177 episodes"
+  },
+  {
+   "id": "tt24053860",
+   "type": "series",
+   "name": "The Day of the Jackal",
+   "poster": "https://images.metahub.space/poster/medium/tt24053860/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Shares Eddie Redmayne (producer) with The Trial of the Chicago 7 (loved), Jupiter Ascending.\nShares Brian Kirk (director) with Game of Thrones (loved), Citadel (liked).\nStreaming on Peacock, Peacock Premium+.",
+   "runtime": "2 seasons, 10 episodes"
   },
   {
    "id": "tt18923754",
@@ -1356,6 +1356,22 @@
    "runtime": "2 seasons, 29 episodes"
   },
   {
+   "id": "tt3865236",
+   "type": "series",
+   "name": "Into the Badlands",
+   "poster": "https://images.metahub.space/poster/medium/tt3865236/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Michael R. Perry (writer) with Altered Carbon, House (loved).\nShares Michael Taylor (writer) with Battlestar Galactica, Pantheon (loved).\nStreaming on Philo, AMC+, Spectrum On Demand.",
+   "runtime": "3 seasons, 32 episodes"
+  },
+  {
    "id": "tt11743610",
    "type": "series",
    "name": "The Terminal List",
@@ -1371,20 +1387,20 @@
    "runtime": "2 seasons, 16 episodes"
   },
   {
-   "id": "tt3865236",
+   "id": "tt6473344",
    "type": "series",
-   "name": "Into the Badlands",
-   "poster": "https://images.metahub.space/poster/medium/tt3865236/img",
+   "name": "SEAL Team",
+   "poster": "https://images.metahub.space/poster/medium/tt6473344/img",
    "posterShape": "poster",
-   "releaseInfo": "2015",
+   "releaseInfo": "2017",
    "imdbRating": "7.9",
    "genres": [
     "Action & Adventure",
     "Drama",
-    "Sci-Fi & Fantasy"
+    "War & Politics"
    ],
-   "description": "Shares Michael R. Perry (writer) with Altered Carbon, House (loved).\nShares Michael Taylor (writer) with Battlestar Galactica, Pantheon (loved).\nStreaming on Philo, AMC+, Spectrum On Demand.",
-   "runtime": "3 seasons, 32 episodes"
+   "description": "Shares Duppy Demetrius (writer) with 24 (loved).\nShares John Dahl (director) with Battlestar Galactica, For All Mankind, The Americans, Homeland, Breaking Bad…\nStreaming on Netflix, Paramount+, Wonder Project.",
+   "runtime": "7 seasons, 112 episodes"
   },
   {
    "id": "tt1199099",
@@ -1419,22 +1435,6 @@
    ],
    "description": "Shares Zeus Cervas (writer) with SpongeBob SquarePants (loved).\nShares Todd Casey (writer) with The Legend of Vox Machina (loved).\nStreaming on Disney+.",
    "runtime": "4 seasons, 140 episodes"
-  },
-  {
-   "id": "tt6473344",
-   "type": "series",
-   "name": "SEAL Team",
-   "poster": "https://images.metahub.space/poster/medium/tt6473344/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "7.9",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Shares Duppy Demetrius (writer) with 24 (loved).\nShares John Dahl (director) with Battlestar Galactica, For All Mankind, The Americans, Homeland, Breaking Bad…\nStreaming on Netflix, Paramount+, Wonder Project.",
-   "runtime": "7 seasons, 112 episodes"
   },
   {
    "id": "tt0112178",
@@ -1552,22 +1552,6 @@
    "runtime": "4 seasons, 130 episodes"
   },
   {
-   "id": "tt10795658",
-   "type": "series",
-   "name": "Alice in Borderland",
-   "poster": "https://images.metahub.space/poster/medium/tt10795658/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Tone match: cerebral, dystopian.\nNarrative match: man-against-the-world, puzzle-box, time-as-prison.\nStreaming on Netflix.",
-   "runtime": "3 seasons, 22 episodes"
-  },
-  {
    "id": "tt26545355",
    "type": "series",
    "name": "Creature Commandos",
@@ -1582,6 +1566,22 @@
    ],
    "description": "Tone match: animation-dark.\nShares James Gunn (creator) with Peacemaker, Movie 43 (loved), Avengers: Endgame (loved)…\nStreaming on HBO Max.",
    "runtime": "2 seasons, 8 episodes"
+  },
+  {
+   "id": "tt10795658",
+   "type": "series",
+   "name": "Alice in Borderland",
+   "poster": "https://images.metahub.space/poster/medium/tt10795658/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Tone match: cerebral, dystopian.\nNarrative match: man-against-the-world, puzzle-box, time-as-prison.\nStreaming on Netflix.",
+   "runtime": "3 seasons, 22 episodes"
   },
   {
    "id": "tt5180504",
@@ -1599,22 +1599,6 @@
    "runtime": "4 seasons, 32 episodes"
   },
   {
-   "id": "tt1312171",
-   "type": "series",
-   "name": "The Umbrella Academy",
-   "poster": "https://images.metahub.space/poster/medium/tt1312171/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Steve Blackman (creator) with Legion (loved), Altered Carbon, Fargo (started).\nShares Jeremy Slater (writer) with Moon Knight (loved).\nStreaming on Netflix.",
-   "runtime": "4 seasons, 36 episodes"
-  },
-  {
    "id": "tt5164196",
    "type": "series",
    "name": "Lethal Weapon",
@@ -1630,6 +1614,22 @@
    ],
    "description": "Shares Shane Black (writer) with The Nice Guys (loved).\nShares Carlos Jacott (writer) with Being John Malkovich (loved).\nStreaming on Prime Video.",
    "runtime": "3 seasons, 55 episodes"
+  },
+  {
+   "id": "tt1312171",
+   "type": "series",
+   "name": "The Umbrella Academy",
+   "poster": "https://images.metahub.space/poster/medium/tt1312171/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Steve Blackman (creator) with Legion (loved), Altered Carbon, Fargo (started).\nShares Jeremy Slater (writer) with Moon Knight (loved).\nStreaming on Netflix.",
+   "runtime": "4 seasons, 36 episodes"
   }
  ]
 }

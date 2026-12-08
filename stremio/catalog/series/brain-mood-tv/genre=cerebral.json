@@ -141,6 +141,20 @@
    "runtime": "2 seasons, 15 episodes"
   },
   {
+   "id": "tt1554369",
+   "type": "series",
+   "name": "The Booth at the End",
+   "poster": "https://images.metahub.space/poster/medium/tt1554369/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Tone match: cerebral.\nNarrative match: gaslit-reality, puzzle-box, simulation (+1 more).",
+   "runtime": "2 seasons, 10 episodes"
+  },
+  {
    "id": "tt2234222",
    "type": "series",
    "name": "Orphan Black",
@@ -154,36 +168,6 @@
    ],
    "description": "Tone match: cerebral, paranoid.\nNarrative match: body-as-prison, conspiracy-destroys-you, puzzle-box (+1 more).\nStreaming on HBO Max, Peacock, AMC+, Peacock Premium+.",
    "runtime": "5 seasons, 50 episodes"
-  },
-  {
-   "id": "tt1954347",
-   "type": "series",
-   "name": "Continuum",
-   "poster": "https://images.metahub.space/poster/medium/tt1954347/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "7.6",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: cerebral.\nNarrative match: conspiracy-destroys-you, puzzle-box, revolution-last-resort (+2 more).\nStreaming on Prime Video, Peacock, Peacock Premium+, Shout! Factory, Howdy.",
-   "runtime": "4 seasons, 42 episodes"
-  },
-  {
-   "id": "tt1554369",
-   "type": "series",
-   "name": "The Booth at the End",
-   "poster": "https://images.metahub.space/poster/medium/tt1554369/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Tone match: cerebral.\nNarrative match: gaslit-reality, puzzle-box, simulation (+1 more).",
-   "runtime": "2 seasons, 10 episodes"
   },
   {
    "id": "tt9327706",
@@ -200,6 +184,22 @@
    ],
    "description": "Tone match: cerebral.\nNarrative match: puzzle-box.\nStreaming on Apple TV.",
    "runtime": "Miniseries, 9 episodes"
+  },
+  {
+   "id": "tt1954347",
+   "type": "series",
+   "name": "Continuum",
+   "poster": "https://images.metahub.space/poster/medium/tt1954347/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: cerebral.\nNarrative match: conspiracy-destroys-you, puzzle-box, revolution-last-resort (+2 more).\nStreaming on Prime Video, Peacock, Peacock Premium+, Shout! Factory, Howdy.",
+   "runtime": "4 seasons, 42 episodes"
   },
   {
    "id": "tt3230780",
@@ -246,7 +246,7 @@
     "Mystery"
    ],
    "description": "Tone match: cerebral, paranoid.\nNarrative match: dread-without-horror, gaslit-reality, past-wont-stay-buried (+5 more).\nStreaming on Prime Video.",
-   "runtime": "3 seasons, 12 episodes"
+   "runtime": "3 seasons, 16 episodes"
   },
   {
    "id": "tt0478942",

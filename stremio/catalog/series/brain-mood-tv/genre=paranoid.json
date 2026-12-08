@@ -107,6 +107,22 @@
    "runtime": "Miniseries, 8 episodes"
   },
   {
+   "id": "tt0362192",
+   "type": "series",
+   "name": "State of Play",
+   "poster": "https://images.metahub.space/poster/medium/tt0362192/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "8.3",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Tone match: paranoid.\nNarrative match: conspiracy-destroys-you, tradecraft.",
+   "runtime": "Miniseries, 6 episodes"
+  },
+  {
    "id": "tt7161312",
    "type": "series",
    "name": "Informer",
@@ -231,22 +247,6 @@
    "runtime": "5 seasons, 50 episodes"
   },
   {
-   "id": "tt0362192",
-   "type": "series",
-   "name": "State of Play",
-   "poster": "https://images.metahub.space/poster/medium/tt0362192/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.3",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Tone match: paranoid.\nNarrative match: conspiracy-destroys-you, tradecraft.",
-   "runtime": "Miniseries, 6 episodes"
-  },
-  {
    "id": "tt8332438",
    "type": "series",
    "name": "ZeroZeroZero",
@@ -338,7 +338,7 @@
     "Mystery"
    ],
    "description": "Tone match: cerebral, paranoid.\nNarrative match: dread-without-horror, gaslit-reality, past-wont-stay-buried (+5 more).\nStreaming on Prime Video.",
-   "runtime": "3 seasons, 12 episodes"
+   "runtime": "3 seasons, 16 episodes"
   },
   {
    "id": "tt4565380",

@@ -111,21 +111,19 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
-   "id": "tt0096633",
+   "id": "tt2543328",
    "type": "series",
-   "name": "Legend of the Galactic Heroes",
-   "poster": "https://images.metahub.space/poster/medium/tt0096633/img",
+   "name": "TURN: Washington's Spies",
+   "poster": "https://images.metahub.space/poster/medium/tt2543328/img",
    "posterShape": "poster",
-   "releaseInfo": "1988",
-   "imdbRating": "9.0",
+   "releaseInfo": "2014",
+   "imdbRating": "8.1",
    "genres": [
-    "Animation",
     "Drama",
-    "Sci-Fi & Fantasy",
     "War & Politics"
    ],
-   "description": "Tone match: animation-dark, dystopian.\nNarrative match: civilization-is-a-story, empires-decline, revolution-last-resort.",
-   "runtime": "4 seasons, 110 episodes"
+   "description": "Shares Craig Silverstein (creator) with Pantheon (loved), Nikita (loved).\nShares Andrew Colville (writer) with Severance (loved), Monarch: Legacy of Monsters, Mad Men, Nikita (loved).\nStreaming on Philo, AMC+, Spectrum On Demand.",
+   "runtime": "4 seasons, 40 episodes"
   },
   {
    "id": "tt0374463",
@@ -144,19 +142,21 @@
    "runtime": "Miniseries, 10 episodes"
   },
   {
-   "id": "tt2543328",
+   "id": "tt0096633",
    "type": "series",
-   "name": "TURN: Washington's Spies",
-   "poster": "https://images.metahub.space/poster/medium/tt2543328/img",
+   "name": "Legend of the Galactic Heroes",
+   "poster": "https://images.metahub.space/poster/medium/tt0096633/img",
    "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "8.1",
+   "releaseInfo": "1988",
+   "imdbRating": "9.0",
    "genres": [
+    "Animation",
     "Drama",
+    "Sci-Fi & Fantasy",
     "War & Politics"
    ],
-   "description": "Shares Craig Silverstein (creator) with Pantheon (loved).\nShares Andrew Colville (writer) with Severance (loved), Monarch: Legacy of Monsters, Mad Men.\nStreaming on Philo, AMC+, Spectrum On Demand.",
-   "runtime": "4 seasons, 40 episodes"
+   "description": "Tone match: animation-dark, dystopian.\nNarrative match: civilization-is-a-story, empires-decline, revolution-last-resort.",
+   "runtime": "4 seasons, 110 episodes"
   },
   {
    "id": "tt10233448",
@@ -255,6 +255,22 @@
    "runtime": "Miniseries, 8 episodes"
   },
   {
+   "id": "tt6473344",
+   "type": "series",
+   "name": "SEAL Team",
+   "poster": "https://images.metahub.space/poster/medium/tt6473344/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Shares Duppy Demetrius (writer) with 24 (loved).\nShares John Dahl (director) with Battlestar Galactica, For All Mankind, The Americans, Homeland, Breaking Bad…\nStreaming on Netflix, Paramount+, Wonder Project.",
+   "runtime": "7 seasons, 112 episodes"
+  },
+  {
    "id": "tt0458290",
    "type": "series",
    "name": "Star Wars: The Clone Wars",
@@ -271,22 +287,6 @@
    ],
    "description": "Shares Craig W. Van Sickle (writer) with 24 (loved).\nShares Steven Long Mitchell (writer) with 24 (loved).\nStreaming on Disney+.",
    "runtime": "7 seasons, 133 episodes"
-  },
-  {
-   "id": "tt6473344",
-   "type": "series",
-   "name": "SEAL Team",
-   "poster": "https://images.metahub.space/poster/medium/tt6473344/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "7.9",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Shares Duppy Demetrius (writer) with 24 (loved).\nShares John Dahl (director) with Battlestar Galactica, For All Mankind, The Americans, Homeland, Breaking Bad…\nStreaming on Netflix, Paramount+, Wonder Project.",
-   "runtime": "7 seasons, 112 episodes"
   },
   {
    "id": "tt7078180",

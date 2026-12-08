@@ -33,21 +33,6 @@
    "runtime": "Miniseries, 10 episodes"
   },
   {
-   "id": "tt0979432",
-   "type": "series",
-   "name": "Boardwalk Empire",
-   "poster": "https://images.metahub.space/poster/medium/tt0979432/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.6",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nNarrative match: civilization-is-a-story, empires-decline, failed-fathers (+3 more).\nStreaming on HBO Max.",
-   "runtime": "5 seasons, 56 episodes"
-  },
-  {
    "id": "tt0948538",
    "type": "series",
    "name": "Journeyman",
@@ -63,20 +48,19 @@
    "runtime": "1 season, 13 episodes"
   },
   {
-   "id": "tt0348914",
+   "id": "tt0979432",
    "type": "series",
-   "name": "Deadwood",
-   "poster": "https://images.metahub.space/poster/medium/tt0348914/img",
+   "name": "Boardwalk Empire",
+   "poster": "https://images.metahub.space/poster/medium/tt0979432/img",
    "posterShape": "poster",
-   "releaseInfo": "2004",
+   "releaseInfo": "2010",
    "imdbRating": "8.6",
    "genres": [
     "Crime",
-    "Drama",
-    "Western"
+    "Drama"
    ],
-   "description": "Tone match: antihero.\nNarrative match: civilization-is-a-story, empires-decline, past-wont-stay-buried (+2 more).\nStreaming on HBO Max.",
-   "runtime": "3 seasons, 36 episodes"
+   "description": "Tone match: antihero.\nNarrative match: civilization-is-a-story, empires-decline, failed-fathers (+3 more).\nStreaming on HBO Max.",
+   "runtime": "5 seasons, 56 episodes"
   },
   {
    "id": "tt1135300",
@@ -93,6 +77,22 @@
    ],
    "description": "Tone match: cerebral, dystopian.\nNarrative match: conspiracy-destroys-you, forbidden-knowledge, gaslit-reality (+3 more).",
    "runtime": "2 seasons, 25 episodes"
+  },
+  {
+   "id": "tt0348914",
+   "type": "series",
+   "name": "Deadwood",
+   "poster": "https://images.metahub.space/poster/medium/tt0348914/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Western"
+   ],
+   "description": "Tone match: antihero.\nNarrative match: civilization-is-a-story, empires-decline, past-wont-stay-buried (+2 more).\nStreaming on HBO Max.",
+   "runtime": "3 seasons, 36 episodes"
   },
   {
    "id": "tt1839683",
@@ -157,21 +157,6 @@
    "runtime": "2 seasons, 16 episodes"
   },
   {
-   "id": "tt2017109",
-   "type": "series",
-   "name": "Banshee",
-   "poster": "https://images.metahub.space/poster/medium/tt2017109/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nNarrative match: failed-fathers, man-against-the-world, masculinity-in-crisis (+5 more).\nStreaming on Spectrum On Demand, HBO Max.",
-   "runtime": "4 seasons, 38 episodes"
-  },
-  {
    "id": "tt0925266",
    "type": "series",
    "name": "Pushing Daisies",
@@ -188,6 +173,21 @@
    "runtime": "2 seasons, 22 episodes"
   },
   {
+   "id": "tt2017109",
+   "type": "series",
+   "name": "Banshee",
+   "poster": "https://images.metahub.space/poster/medium/tt2017109/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nNarrative match: failed-fathers, man-against-the-world, masculinity-in-crisis (+5 more).\nStreaming on Spectrum On Demand, HBO Max.",
+   "runtime": "4 seasons, 38 episodes"
+  },
+  {
    "id": "tt4998350",
    "type": "series",
    "name": "The Deuce",
@@ -201,6 +201,21 @@
    ],
    "description": "Tone match: antihero.\nNarrative match: empires-decline, masculinity-in-crisis, power-demands-cruelty (+2 more).\nStreaming on HBO Max.",
    "runtime": "3 seasons, 25 episodes"
+  },
+  {
+   "id": "tt0488352",
+   "type": "series",
+   "name": "The Company",
+   "poster": "https://images.metahub.space/poster/medium/tt0488352/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action & Adventure",
+    "Drama"
+   ],
+   "description": "Tone match: paranoid.\nNarrative match: conspiracy-destroys-you, tradecraft.",
+   "runtime": "1 season, 3 episodes"
   },
   {
    "id": "tt6128254",
@@ -219,35 +234,37 @@
    "runtime": "2 seasons, 20 episodes"
   },
   {
-   "id": "tt0488352",
+   "id": "tt0361256",
    "type": "series",
-   "name": "The Company",
-   "poster": "https://images.metahub.space/poster/medium/tt0488352/img",
+   "name": "Wonderfalls",
+   "poster": "https://images.metahub.space/poster/medium/tt0361256/img",
    "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "7.7",
-   "genres": [
-    "Action & Adventure",
-    "Drama"
-   ],
-   "description": "Tone match: paranoid.\nNarrative match: conspiracy-destroys-you, tradecraft.",
-   "runtime": "1 season, 3 episodes"
-  },
-  {
-   "id": "tt0348913",
-   "type": "series",
-   "name": "Dead Like Me",
-   "poster": "https://images.metahub.space/poster/medium/tt0348913/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.1",
+   "releaseInfo": "2004",
+   "imdbRating": "8.3",
    "genres": [
     "Comedy",
     "Drama",
+    "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Tone match: surreal.\nNarrative match: emotionally-brutal-comedy, found-family, nihilist-comedy.\nStreaming on Prime Video.",
-   "runtime": "2 seasons, 29 episodes"
+   "description": "Tone match: surreal.\nNarrative match: found-family, only-sane-person.",
+   "runtime": "1 season, 13 episodes"
+  },
+  {
+   "id": "tt0914387",
+   "type": "series",
+   "name": "Damages",
+   "poster": "https://images.metahub.space/poster/medium/tt0914387/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Tone match: antihero.\nNarrative match: corporate-hellscape, failed-fathers, obsession-that-consumes (+2 more).\nStreaming on Prime Video, Hulu.",
+   "runtime": "5 seasons, 59 episodes"
   },
   {
    "id": "tt2980696",
@@ -266,20 +283,35 @@
    "runtime": "1 season, 8 episodes"
   },
   {
-   "id": "tt0914387",
+   "id": "tt0348913",
    "type": "series",
-   "name": "Damages",
-   "poster": "https://images.metahub.space/poster/medium/tt0914387/img",
+   "name": "Dead Like Me",
+   "poster": "https://images.metahub.space/poster/medium/tt0348913/img",
    "posterShape": "poster",
-   "releaseInfo": "2007",
+   "releaseInfo": "2003",
    "imdbRating": "8.1",
    "genres": [
-    "Crime",
+    "Comedy",
     "Drama",
-    "Mystery"
+    "Sci-Fi & Fantasy"
    ],
-   "description": "Tone match: antihero.\nNarrative match: corporate-hellscape, failed-fathers, obsession-that-consumes (+2 more).\nStreaming on Prime Video, Hulu.",
-   "runtime": "5 seasons, 59 episodes"
+   "description": "Tone match: surreal.\nNarrative match: emotionally-brutal-comedy, found-family, nihilist-comedy.\nStreaming on Prime Video.",
+   "runtime": "2 seasons, 29 episodes"
+  },
+  {
+   "id": "tt15435876",
+   "type": "series",
+   "name": "The Penguin",
+   "poster": "https://images.metahub.space/poster/medium/tt15435876/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero, paranoid.\nShares Nick Towne (writer) with Preacher (loved).\nStreaming on HBO Max, Spectrum On Demand.",
+   "runtime": "Miniseries, 8 episodes"
   },
   {
    "id": "tt1255913",
@@ -299,21 +331,6 @@
    "runtime": "3 seasons, 24 episodes"
   },
   {
-   "id": "tt15435876",
-   "type": "series",
-   "name": "The Penguin",
-   "poster": "https://images.metahub.space/poster/medium/tt15435876/img",
-   "posterShape": "poster",
-   "releaseInfo": "2024",
-   "imdbRating": "8.6",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero, paranoid.\nShares Nick Towne (writer) with Preacher (loved).\nStreaming on HBO Max, Spectrum On Demand.",
-   "runtime": "Miniseries, 8 episodes"
-  },
-  {
    "id": "tt2183404",
    "type": "series",
    "name": "Rectify",
@@ -327,23 +344,6 @@
    ],
    "description": "Tone match: antihero.\nNarrative match: failed-fathers, masculinity-in-crisis, moral-injury (+4 more).\nStreaming on Netflix, Philo, AMC+, Spectrum On Demand.",
    "runtime": "4 seasons, 30 episodes"
-  },
-  {
-   "id": "tt0361256",
-   "type": "series",
-   "name": "Wonderfalls",
-   "poster": "https://images.metahub.space/poster/medium/tt0361256/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "8.3",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: surreal.\nNarrative match: found-family, only-sane-person.",
-   "runtime": "1 season, 13 episodes"
   },
   {
    "id": "tt8634332",
@@ -376,6 +376,21 @@
    "runtime": "Miniseries, 10 episodes"
   },
   {
+   "id": "tt2887954",
+   "type": "series",
+   "name": "Tokyo Vice",
+   "poster": "https://images.metahub.space/poster/medium/tt2887954/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nNarrative match: empires-decline, failed-fathers, man-against-the-world (+8 more).\nStreaming on HBO Max.",
+   "runtime": "2 seasons, 18 episodes"
+  },
+  {
    "id": "tt0248654",
    "type": "series",
    "name": "Six Feet Under",
@@ -403,21 +418,6 @@
    ],
    "description": "Tone match: antihero, paranoid.\nNarrative match: failed-fathers, man-against-the-world, masculinity-in-crisis (+4 more).\nStreaming on fuboTV, Peacock, Peacock Premium+.",
    "runtime": "1 season, 8 episodes"
-  },
-  {
-   "id": "tt2887954",
-   "type": "series",
-   "name": "Tokyo Vice",
-   "poster": "https://images.metahub.space/poster/medium/tt2887954/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nNarrative match: empires-decline, failed-fathers, man-against-the-world (+8 more).\nStreaming on HBO Max.",
-   "runtime": "2 seasons, 18 episodes"
   },
   {
    "id": "tt11198330",
@@ -483,6 +483,38 @@
    "runtime": "3 seasons, 28 episodes"
   },
   {
+   "id": "tt0286486",
+   "type": "series",
+   "name": "The Shield",
+   "poster": "https://images.metahub.space/poster/medium/tt0286486/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "8.7",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nNarrative match: failed-fathers, masculinity-in-crisis, power-demands-cruelty.\nStreaming on Prime Video, Hulu.",
+   "runtime": "7 seasons, 88 episodes"
+  },
+  {
+   "id": "tt0362192",
+   "type": "series",
+   "name": "State of Play",
+   "poster": "https://images.metahub.space/poster/medium/tt0362192/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "8.3",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Tone match: paranoid.\nNarrative match: conspiracy-destroys-you, tradecraft.",
+   "runtime": "Miniseries, 6 episodes"
+  },
+  {
    "id": "tt7161312",
    "type": "series",
    "name": "Informer",
@@ -526,22 +558,6 @@
    ],
    "description": "Tone match: animation-dark.\nNarrative match: moral-injury, obsession-that-consumes, world-as-character.\nStreaming on Netflix.",
    "runtime": "2 seasons, 14 episodes"
-  },
-  {
-   "id": "tt0286486",
-   "type": "series",
-   "name": "The Shield",
-   "poster": "https://images.metahub.space/poster/medium/tt0286486/img",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "imdbRating": "8.7",
-   "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nNarrative match: failed-fathers, masculinity-in-crisis, power-demands-cruelty.\nStreaming on Prime Video, Hulu.",
-   "runtime": "7 seasons, 88 episodes"
   },
   {
    "id": "tt2548418",
@@ -622,6 +638,22 @@
    "runtime": "3 seasons, 24 episodes"
   },
   {
+   "id": "tt0160904",
+   "type": "series",
+   "name": "Spooks",
+   "poster": "https://images.metahub.space/poster/medium/tt0160904/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: paranoid.\nNarrative match: conspiracy-destroys-you, system-grinds-you-down, tradecraft.\nStreaming on Prime Video, Peacock, Britbox, BritBox, Peacock Premium+.",
+   "runtime": "10 seasons, 86 episodes"
+  },
+  {
    "id": "tt8912384",
    "type": "series",
    "name": "Perpetual Grace LTD",
@@ -637,20 +669,19 @@
    "runtime": "1 season, 10 episodes"
   },
   {
-   "id": "tt0160904",
+   "id": "tt0098936",
    "type": "series",
-   "name": "Spooks",
-   "poster": "https://images.metahub.space/poster/medium/tt0160904/img",
+   "name": "Twin Peaks",
+   "poster": "https://images.metahub.space/poster/medium/tt0098936/img",
    "posterShape": "poster",
-   "releaseInfo": "2002",
-   "imdbRating": "8.3",
+   "releaseInfo": "1990",
+   "imdbRating": "8.7",
    "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Drama"
+    "Drama",
+    "Mystery"
    ],
-   "description": "Tone match: paranoid.\nNarrative match: conspiracy-destroys-you, system-grinds-you-down, tradecraft.\nStreaming on Prime Video, Peacock, Britbox, BritBox, Peacock Premium+.",
-   "runtime": "10 seasons, 86 episodes"
+   "description": "Tone match: surreal.\nNarrative match: dread-without-horror, found-family, gaslit-reality (+5 more).\nStreaming on Paramount+, MUBI.",
+   "runtime": "3 seasons, 48 episodes"
   },
   {
    "id": "tt6510950",
@@ -684,21 +715,6 @@
    "runtime": "2 seasons, 16 episodes"
   },
   {
-   "id": "tt0098936",
-   "type": "series",
-   "name": "Twin Peaks",
-   "poster": "https://images.metahub.space/poster/medium/tt0098936/img",
-   "posterShape": "poster",
-   "releaseInfo": "1990",
-   "imdbRating": "8.7",
-   "genres": [
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Tone match: surreal.\nNarrative match: dread-without-horror, found-family, gaslit-reality (+5 more).\nStreaming on Paramount+, MUBI.",
-   "runtime": "3 seasons, 48 episodes"
-  },
-  {
    "id": "tt0384766",
    "type": "series",
    "name": "Rome",
@@ -712,6 +728,22 @@
    ],
    "description": "Tone match: antihero.\nNarrative match: civilization-is-a-story, empires-decline, power-demands-cruelty (+1 more).\nStreaming on HBO Max.",
    "runtime": "2 seasons, 22 episodes"
+  },
+  {
+   "id": "tt1898069",
+   "type": "series",
+   "name": "American Gods",
+   "poster": "https://images.metahub.space/poster/medium/tt1898069/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: surreal.\nShares Bryan Fuller (creator) with Hannibal (loved), Heroes (loved).\nStreaming on Prime Video.",
+   "runtime": "3 seasons, 26 episodes"
   },
   {
    "id": "tt9170108",
@@ -741,22 +773,6 @@
    ],
    "description": "Tone match: surreal.\nNarrative match: civilization-is-a-story, empires-decline, power-demands-cruelty.\nStreaming on HBO Max.",
    "runtime": "Miniseries, 10 episodes"
-  },
-  {
-   "id": "tt1898069",
-   "type": "series",
-   "name": "American Gods",
-   "poster": "https://images.metahub.space/poster/medium/tt1898069/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: surreal.\nShares Bryan Fuller (creator) with Hannibal (loved), Heroes (loved).\nStreaming on Prime Video.",
-   "runtime": "3 seasons, 26 episodes"
   },
   {
    "id": "tt16358384",
@@ -838,6 +854,20 @@
    "runtime": "2 seasons, 29 episodes"
   },
   {
+   "id": "tt1554369",
+   "type": "series",
+   "name": "The Booth at the End",
+   "poster": "https://images.metahub.space/poster/medium/tt1554369/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Tone match: cerebral.\nNarrative match: gaslit-reality, puzzle-box, simulation (+1 more).",
+   "runtime": "2 seasons, 10 episodes"
+  },
+  {
    "id": "tt5460226",
    "type": "series",
    "name": "Search Party",
@@ -869,20 +899,20 @@
    "runtime": "5 seasons, 50 episodes"
   },
   {
-   "id": "tt0362192",
+   "id": "tt9327706",
    "type": "series",
-   "name": "State of Play",
-   "poster": "https://images.metahub.space/poster/medium/tt0362192/img",
+   "name": "Calls",
+   "poster": "https://images.metahub.space/poster/medium/tt9327706/img",
    "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.3",
+   "releaseInfo": "2021",
+   "imdbRating": "7.7",
    "genres": [
-    "Crime",
     "Drama",
-    "Mystery"
+    "Mystery",
+    "Sci-Fi & Fantasy"
    ],
-   "description": "Tone match: paranoid.\nNarrative match: conspiracy-destroys-you, tradecraft.",
-   "runtime": "Miniseries, 6 episodes"
+   "description": "Tone match: cerebral.\nNarrative match: puzzle-box.\nStreaming on Apple TV.",
+   "runtime": "Miniseries, 9 episodes"
   },
   {
    "id": "tt1954347",
@@ -901,36 +931,6 @@
    "runtime": "4 seasons, 42 episodes"
   },
   {
-   "id": "tt1554369",
-   "type": "series",
-   "name": "The Booth at the End",
-   "poster": "https://images.metahub.space/poster/medium/tt1554369/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Tone match: cerebral.\nNarrative match: gaslit-reality, puzzle-box, simulation (+1 more).",
-   "runtime": "2 seasons, 10 episodes"
-  },
-  {
-   "id": "tt9327706",
-   "type": "series",
-   "name": "Calls",
-   "poster": "https://images.metahub.space/poster/medium/tt9327706/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "7.7",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: cerebral.\nNarrative match: puzzle-box.\nStreaming on Apple TV.",
-   "runtime": "Miniseries, 9 episodes"
-  },
-  {
    "id": "tt8694364",
    "type": "series",
    "name": "Years and Years",
@@ -947,20 +947,6 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
-   "id": "tt7157248",
-   "type": "series",
-   "name": "The New Pope",
-   "poster": "https://images.metahub.space/poster/medium/tt7157248/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Tone match: surreal.\nNarrative match: civilization-is-a-story, empires-decline, power-demands-cruelty.\nStreaming on HBO Max.",
-   "runtime": "Miniseries, 9 episodes"
-  },
-  {
    "id": "tt8332438",
    "type": "series",
    "name": "ZeroZeroZero",
@@ -974,6 +960,20 @@
    ],
    "description": "Tone match: paranoid.\nNarrative match: conspiracy-destroys-you, moral-injury, perfect-crime-undone (+2 more).",
    "runtime": "Miniseries, 8 episodes"
+  },
+  {
+   "id": "tt7157248",
+   "type": "series",
+   "name": "The New Pope",
+   "poster": "https://images.metahub.space/poster/medium/tt7157248/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Tone match: surreal.\nNarrative match: civilization-is-a-story, empires-decline, power-demands-cruelty.\nStreaming on HBO Max.",
+   "runtime": "Miniseries, 9 episodes"
   },
   {
    "id": "tt33204697",
@@ -1041,21 +1041,6 @@
    "runtime": "5 seasons, 47 episodes"
   },
   {
-   "id": "tt3230780",
-   "type": "series",
-   "name": "The Returned",
-   "poster": "https://images.metahub.space/poster/medium/tt3230780/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "7.0",
-   "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: cerebral, surreal.\nShares Regina Corrado (writer) with Mayor of Kingstown (loved).",
-   "runtime": "1 season, 10 episodes"
-  },
-  {
    "id": "tt31806037",
    "type": "series",
    "name": "Adolescence",
@@ -1069,6 +1054,21 @@
    ],
    "description": "Tone match: antihero, paranoid.\nShares Stephen Graham (creator) with The Irishman, Snatch (loved).\nStreaming on Netflix.",
    "runtime": "Miniseries, 4 episodes"
+  },
+  {
+   "id": "tt3230780",
+   "type": "series",
+   "name": "The Returned",
+   "poster": "https://images.metahub.space/poster/medium/tt3230780/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.0",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: cerebral, surreal.\nShares Regina Corrado (writer) with Mayor of Kingstown (loved).",
+   "runtime": "1 season, 10 episodes"
   },
   {
    "id": "tt2452242",
@@ -1100,6 +1100,21 @@
    ],
    "description": "Tone match: dystopian.\nNarrative match: love-as-only-weapon, nature-reasserts-itself, regular-people-stepping-up.\nStreaming on Netflix.",
    "runtime": "3 seasons, 24 episodes"
+  },
+  {
+   "id": "tt5574490",
+   "type": "series",
+   "name": "Animal Kingdom",
+   "poster": "https://images.metahub.space/poster/medium/tt5574490/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.2",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nShares Jonathan Lisco (creator) with Halt and Catch Fire (loved).\nStreaming on Netflix, Prime Video, Xive TV Documentaries.",
+   "runtime": "6 seasons, 75 episodes"
   },
   {
    "id": "tt0485301",
@@ -1164,20 +1179,6 @@
    "runtime": "1 season, 10 episodes"
   },
   {
-   "id": "tt4574708",
-   "type": "series",
-   "name": "W/ Bob & David",
-   "poster": "https://images.metahub.space/poster/medium/tt4574708/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "7.3",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Tone match: surreal.\nShares David Cross (creator) with Eternal Sunshine of the Spotless Mind (loved), President Curtis (started).\nStreaming on Netflix.",
-   "runtime": "1 season, 5 episodes"
-  },
-  {
    "id": "tt2674806",
    "type": "series",
    "name": "Inside No. 9",
@@ -1194,6 +1195,20 @@
    ],
    "description": "Tone match: surreal.\nNarrative match: dread-without-horror, emotionally-brutal-comedy, nihilist-comedy (+1 more).",
    "runtime": "9 seasons, 53 episodes"
+  },
+  {
+   "id": "tt4574708",
+   "type": "series",
+   "name": "W/ Bob & David",
+   "poster": "https://images.metahub.space/poster/medium/tt4574708/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.3",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Tone match: surreal.\nShares David Cross (creator) with Eternal Sunshine of the Spotless Mind (loved), President Curtis (started).\nStreaming on Netflix.",
+   "runtime": "1 season, 5 episodes"
   },
   {
    "id": "tt19244304",
@@ -1240,7 +1255,7 @@
     "Mystery"
    ],
    "description": "Tone match: cerebral, paranoid.\nNarrative match: dread-without-horror, gaslit-reality, past-wont-stay-buried (+5 more).\nStreaming on Prime Video.",
-   "runtime": "3 seasons, 12 episodes"
+   "runtime": "3 seasons, 16 episodes"
   },
   {
    "id": "tt10332508",
@@ -1290,19 +1305,20 @@
    "runtime": "Miniseries, 8 episodes"
   },
   {
-   "id": "tt5574490",
+   "id": "tt0105946",
    "type": "series",
-   "name": "Animal Kingdom",
-   "poster": "https://images.metahub.space/poster/medium/tt5574490/img",
+   "name": "Babylon 5",
+   "poster": "https://images.metahub.space/poster/medium/tt0105946/img",
    "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.2",
+   "releaseInfo": "1994",
+   "imdbRating": "8.4",
    "genres": [
-    "Crime",
-    "Drama"
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
    ],
-   "description": "Tone match: antihero.\nShares Jonathan Lisco (creator) with Halt and Catch Fire (loved).\nStreaming on Netflix, Prime Video, Xive TV Documentaries.",
-   "runtime": "6 seasons, 75 episodes"
+   "description": "Tone match: dystopian.\nNarrative match: civilization-is-a-story, found-family, revolution-last-resort (+2 more).",
+   "runtime": "5 seasons, 110 episodes"
   },
   {
    "id": "tt1865718",
@@ -1321,22 +1337,6 @@
    ],
    "description": "Tone match: surreal.\nShares Alex Hirsch (creator) with Spider-Man: Into the Spider-Verse (loved).\nStreaming on Disney+.",
    "runtime": "2 seasons, 40 episodes"
-  },
-  {
-   "id": "tt0105946",
-   "type": "series",
-   "name": "Babylon 5",
-   "poster": "https://images.metahub.space/poster/medium/tt0105946/img",
-   "posterShape": "poster",
-   "releaseInfo": "1994",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: dystopian.\nNarrative match: civilization-is-a-story, found-family, revolution-last-resort (+2 more).",
-   "runtime": "5 seasons, 110 episodes"
   },
   {
    "id": "tt4565380",
@@ -1387,21 +1387,6 @@
    "runtime": "4 seasons, 32 episodes"
   },
   {
-   "id": "tt4192998",
-   "type": "series",
-   "name": "Occupied",
-   "poster": "https://images.metahub.space/poster/medium/tt4192998/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Tone match: dystopian, paranoid.\nNarrative match: revolution-last-resort.\nStreaming on Prime Video.",
-   "runtime": "3 seasons, 24 episodes"
-  },
-  {
    "id": "tt1286039",
    "type": "series",
    "name": "Stargate Universe",
@@ -1416,6 +1401,21 @@
    ],
    "description": "Tone match: dystopian.\nNarrative match: found-family, underdog-network.\nStreaming on Prime Video.",
    "runtime": "2 seasons, 40 episodes"
+  },
+  {
+   "id": "tt4192998",
+   "type": "series",
+   "name": "Occupied",
+   "poster": "https://images.metahub.space/poster/medium/tt4192998/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Tone match: dystopian, paranoid.\nNarrative match: revolution-last-resort.\nStreaming on Prime Video.",
+   "runtime": "3 seasons, 24 episodes"
   },
   {
    "id": "tt0108906",
@@ -1449,20 +1449,6 @@
    "runtime": "3 seasons, 26 episodes"
   },
   {
-   "id": "tt1657563",
-   "type": "series",
-   "name": "Check It Out! with Dr. Steve Brule",
-   "poster": "https://images.metahub.space/poster/medium/tt1657563/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.6",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Tone match: surreal.\nShares John C. Reilly (creator) with Magnolia (loved), The Lobster (loved).\nStreaming on Peacock, YouTube TV, Pure Flix, Peacock Premium+.",
-   "runtime": "4 seasons, 24 episodes"
-  },
-  {
    "id": "tt0397150",
    "type": "series",
    "name": "Garth Marenghi's Darkplace",
@@ -1480,6 +1466,36 @@
    "runtime": "1 season, 6 episodes"
   },
   {
+   "id": "tt1657563",
+   "type": "series",
+   "name": "Check It Out! with Dr. Steve Brule",
+   "poster": "https://images.metahub.space/poster/medium/tt1657563/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Tone match: surreal.\nShares John C. Reilly (creator) with Magnolia (loved), The Lobster (loved), Guardians of the Galaxy (liked).\nStreaming on Peacock, YouTube TV, Pure Flix, Peacock Premium+.",
+   "runtime": "4 seasons, 24 episodes"
+  },
+  {
+   "id": "tt26545355",
+   "type": "series",
+   "name": "Creature Commandos",
+   "poster": "https://images.metahub.space/poster/medium/tt26545355/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: animation-dark.\nShares James Gunn (creator) with Peacemaker, Movie 43 (loved), Avengers: Endgame (loved)…\nStreaming on HBO Max.",
+   "runtime": "2 seasons, 8 episodes"
+  },
+  {
    "id": "tt14164730",
    "type": "series",
    "name": "Dexter: New Blood",
@@ -1491,7 +1507,7 @@
     "Crime",
     "Drama"
    ],
-   "description": "Tone match: antihero.\nShares Bill Carraro (producer) with Blade Runner 2049, Lovecraft Country (loved), The Adjustment Bureau (loved)…\nStreaming on fuboTV, Paramount+, Spectrum On Demand, HBO Max.",
+   "description": "Tone match: antihero.\nShares Bill Carraro (producer) with Blade Runner 2049, Lovecraft Country (loved), The Adjustment Bureau (loved)…\nStreaming on fuboTV, Paramount+, Spectrum On Demand.",
    "runtime": "Miniseries, 10 episodes"
   },
   {
@@ -1541,22 +1557,6 @@
    ],
    "description": "Shares Joss Whedon (creator) with Buffy the Vampire Slayer, The Avengers (loved), Firefly (started)…\nShares Joss Whedon (writer) with Buffy the Vampire Slayer, The Avengers (loved), Firefly (started)…",
    "runtime": "1 season, 6 episodes"
-  },
-  {
-   "id": "tt0061287",
-   "type": "series",
-   "name": "The Prisoner",
-   "poster": "https://images.metahub.space/poster/medium/tt0061287/img",
-   "posterShape": "poster",
-   "releaseInfo": "1967",
-   "imdbRating": "8.5",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: cerebral, surreal.\nNarrative match: puzzle-box, simulation, time-as-prison.\nStreaming on Prime Video, fuboTV, Night Flight+, Shout! Factory.",
-   "runtime": "1 season, 17 episodes"
   }
  ]
 }
