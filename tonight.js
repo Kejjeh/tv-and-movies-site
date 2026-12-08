@@ -236,6 +236,7 @@
         <div class="t-ep">${epLabel(c.next)}${c.next.name ? ` · “${esc(c.next.name)}”` : ""}${c.next.runtime ? ` · ${c.next.runtime} min` : ""}</div>
         <ul class="t-reasons">${c.reasons.map(r => `<li>${esc(r)}</li>`).join("")}</ul>
         ${c.warnings.map(w => `<p class="t-warn">⚠ ${esc(w)}</p>`).join("")}
+        <div class="t-fam" data-fam="tv:${c.tmdbId}"></div>
         ${previouslyOnHtml(c)}
         <button class="auth-btn" data-watched="${c.tmdbId}|${c.next.season}|${c.next.episode}">Mark watched</button>
       </article>`);
@@ -245,6 +246,7 @@
         ${posterSlot(f.tmdbId, "movie", f.name)}
         <h3>${esc(f.name)}${filmBrain && filmBrain.year ? ` (${filmBrain.year})` : ""}</h3>
         <div class="t-ep">Film night instead?${filmBrain && filmBrain.imdb_rating ? ` · IMDb ${filmBrain.imdb_rating}` : ""}</div>
+        <div class="t-fam" data-fam="movie:${f.tmdbId}"></div>
       </article>` : "";
     const empty = L.cards.length ? "" : `<p class="empty">${st.rotation.length
       ? "Nothing due tonight — you're caught up or already watched tonight's episodes."
@@ -255,6 +257,20 @@
     if (film) order.splice(f.promoted ? Math.min(1, order.length) : order.length, 0, film);
     el.innerHTML = `<h2>Tonight's lineup</h2>` + order.join("") + empty;
     mountPosters(el);
+    mountFamily(el);
+  }
+
+  /* ---------- Screen family: "Elsewhere" badges ----------
+   * Each card leaves a <div data-fam="kind:id"> slot; the badge row (built by
+   * family.js with textContent) fills it once links.json has loaded. */
+  function mountFamily(root) {
+    const G = global.FamilyGlue, F = global.Family;
+    if (!G || !F || !root) return;
+    for (const slot of root.querySelectorAll("[data-fam]")) {
+      const k = F.parseKey(slot.dataset.fam);
+      const row = k ? G.badgeRow(document, { kind: k.kind, tmdb_id: k.id }) : null;
+      slot.replaceChildren(...(row ? [row] : []));
+    }
   }
 
   /* ---------- "Previously on…" (previously-on.js) ----------
@@ -313,7 +329,7 @@
         <h3>Fill your rotation</h3>
         <p class="t-dim">${active ? `${active} active; the plan is ${global.RotationPicks.PLANNED}.` : `Nothing in rotation yet; the plan is ${global.RotationPicks.PLANNED} shows.`} These fit best:</p>
         <ul>${fill.map(p => `<li><strong>${esc(p.t.name)}</strong> <span class="t-dim">${esc(p.why)}</span>
-          <button class="auth-btn" data-add="${p.t.tmdb_id}">Add</button></li>`).join("")}</ul>
+          <button class="auth-btn" data-add="${p.t.tmdb_id}">Add</button><div class="t-fam" data-fam="tv:${Number(p.t.tmdb_id)}"></div></li>`).join("")}</ul>
         ${fill.length > 1 ? `<button class="auth-btn" id="t-fill-all" data-ids="${fill.map(p => p.t.tmdb_id).join(",")}">Add all ${fill.length}</button>` : ""}
       </div>` : "";
     const options = DATA.titles.filter(t => t.kind === "tv" && !inRot.has(t.tmdb_id))
@@ -332,6 +348,7 @@
         <button class="auth-btn" id="t-add-btn">Add</button>
       </div>
       <p class="t-dim">“Next up” is the episode you'll watch next. Leave it empty to start from episode 1, or to let Trakt say where you are.</p>`;
+    mountFamily(el);
   }
 
   /* ---------- actions ---------- */
@@ -478,6 +495,7 @@
     document.addEventListener("click", onClick);
     document.addEventListener("change", onChange);
     document.addEventListener("toggle", onPrevToggle, true);   // toggle doesn't bubble
+    if (global.FamilyGlue) global.FamilyGlue.onLinks(() => mountFamily(document));
     const kept = localStore.get(CHECKIN_STORE);
     if (kept && Date.now() - kept.at < CHECKIN_KEEP_HOURS * 3600e3) { st.checkin = kept.checkin; st.shortOnly = !!kept.shortOnly; }
     try { await loadData(); } catch (e) { status(`Couldn't load data.json: ${e.message || e}`, "error"); return; }

@@ -1038,3 +1038,7 @@ main.confirm-layout { display: block; }
 .save-anywhere { margin-top: 1.5rem; font-size: 0.85rem; color: var(--text-dim); }
 .save-anywhere summary { cursor: pointer; }
 .save-anywhere a { display: inline-block; cursor: grab; }
+
+/* For you: "N of your top 20 aren't on your services" (app.js renderServicesNudge). */
+.services-nudge p { margin: 0 0 1rem; font-size: 0.88rem; color: var(--text-dim); }
+.services-nudge a { color: var(--accent); }

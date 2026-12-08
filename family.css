@@ -30,7 +30,34 @@
 .family-bar a { color: var(--fam-dim); text-decoration: none; padding: 0.15rem 0; }
 .family-bar a:hover { color: var(--fam-text); }
 .family-bar a.current { color: var(--fam-accent); }
-@media (max-width: 760px) { .family-bar { padding: 0.35rem 1rem; overflow-x: auto; flex-wrap: nowrap; } }
+/* The Find box at the end of the family bar. */
+.family-find { position: relative; margin-left: auto; }
+.family-find-btn {
+  background: transparent; color: var(--fam-dim); font: inherit; cursor: pointer;
+  border: 1px solid var(--fam-border-strong); border-radius: 999px; padding: 0.05rem 0.7rem;
+}
+.family-find-btn:hover, .family-find-btn[aria-expanded="true"] { color: var(--fam-text); border-color: var(--fam-text); }
+.family-find-panel {
+  position: absolute; right: 0; top: calc(100% + 0.35rem); z-index: 1000; width: min(22rem, 90vw);
+  background: var(--fam-surface); border: 1px solid var(--fam-border-strong); border-radius: 10px;
+  padding: 0.5rem; box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+}
+.family-find-panel[hidden] { display: none; }
+.family-find-panel input {
+  width: 100%; box-sizing: border-box; padding: 0.45rem 0.7rem; font: 0.9rem var(--fam-body); color: var(--fam-text);
+  background: var(--fam-bg); border: 1px solid var(--fam-border-strong); border-radius: 8px;
+}
+.family-find-panel input:focus { outline: 2px solid var(--fam-accent); outline-offset: 1px; }
+.family-find-results { list-style: none; margin: 0.4rem 0 0; padding: 0; max-height: 60vh; overflow-y: auto; }
+.family-find-results a { display: block; padding: 0.3rem 0.5rem; border-radius: 6px; color: var(--fam-text); font-size: 0.88rem; }
+.family-find-results a:hover, .family-find-results a:focus { background: var(--fam-surface-2); color: var(--fam-accent); }
+.family-find-meta, .family-find-note { color: var(--fam-dim); font-size: 0.78rem; }
+.family-find-note { padding: 0.3rem 0.5rem; }
+@media (max-width: 760px) {
+  .family-bar { padding: 0.35rem 1rem; overflow-x: auto; flex-wrap: nowrap; }
+  .family-find { position: static; }
+  .family-find-panel { position: fixed; left: 0.5rem; right: 0.5rem; width: auto; top: 2.4rem; }
+}
 
 /* "Elsewhere:" badges on a title card: labels side by side, never a score. */
 .family-badges { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.3rem 0.45rem; margin-top: 0.5rem; font-size: 0.8rem; }

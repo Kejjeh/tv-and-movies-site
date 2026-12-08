@@ -66,6 +66,7 @@ const state = {
   time: 0,            // 0 = any length; else minutes (film, or one episode)
   moodOnly: false,    // mood chips as a strict filter instead of a ranking nudge
   myServices: false,  // only titles streaming on QuickFilters.MY_SERVICES
+  service: QuickFilters.serviceFromQuery(location.search),  // ?service=Netflix (from the stream planner)
   mode: "recs",       // "recs" | "anti" | "together" — anti flips sort to ascending (blind spots);
                       // together ranks by the lower of your and their score (together.js)
   partner: null,      // together: {label, fmt, rows} — this browser only (Together.load)
@@ -103,8 +104,20 @@ async function load() {
     render();
   };
   const svc = document.getElementById("on-my-services");
-  svc.textContent = `On ${QuickFilters.MY_SERVICES.join(" / ")}`;
+  svc.textContent = `On ${QuickFilters.servicesLabel()}`;
   svc.onclick = () => { state.myServices = !state.myServices; svc.classList.toggle("active", state.myServices); render(); };
+  const one = document.getElementById("service-filter");
+  if (state.service) {
+    one.hidden = false;
+    one.textContent = `Only ${state.service[0]} \u2715`;
+    one.title = "Opened from the stream planner. Click to show every service again.";
+    one.onclick = () => {
+      state.service = null;
+      one.hidden = true;
+      history.replaceState(null, "", location.pathname + location.hash);
+      render();
+    };
+  }
   buildModeChips();
   bindControls();
   setSubtitle();
@@ -494,7 +507,7 @@ function renderArrivals(profile, params) {
   const ranked = fresh.map(t => ({ t, s: scoreCandidate(t, profile, [], params).score }))
     .sort((a, b) => b.s - a.s).slice(0, 8);
   const fmt = d => new Date(d + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
-  el.innerHTML = `<h2 class="arrivals-h">New on ${escapeHtml(QuickFilters.MY_SERVICES.join(" / "))}</h2>` +
+  el.innerHTML = `<h2 class="arrivals-h">New on ${escapeHtml(QuickFilters.servicesLabel())}</h2>` +
     `<ul class="arrivals-list">${ranked.map(({ t }) => {
       const a = QuickFilters.newOnMyServices(t)[0];
       return `<li><strong>${escapeHtml(t.name)}</strong>${t.year ? ` (${t.year})` : ""}` +
@@ -737,6 +750,25 @@ function syncPressed() {
     b.setAttribute("aria-pressed", String(b.classList.contains("active"))));
 }
 
+// "14 of your top 20 aren't on Apple TV. HBO Max carries 6 of them." with a
+// link to the stream planner. Hidden when there's nothing to say, or when a
+// service filter is already on. Built with textContent.
+function renderServicesNudge(ranked) {
+  const el = document.getElementById("services-nudge");
+  if (!el) return;
+  const n = ranked ? QuickFilters.servicesNudge(ranked) : null;
+  if (!n || n.missing === 0) { el.hidden = true; el.replaceChildren(); return; }
+  el.hidden = false;
+  const p = document.createElement("p");
+  p.textContent = `${n.missing} of your top ${n.total} picks aren't on ${QuickFilters.servicesLabel()}.` +
+    (n.best ? ` ${n.best.name} carries ${n.best.count} of them. ` : " ");
+  const a = document.createElement("a");
+  a.href = "/stream-planner/";
+  a.textContent = "Compare services in the planner \u2192";
+  p.appendChild(a);
+  el.replaceChildren(p);
+}
+
 function render() {
   if (!DATA) return;
   syncPressed();
@@ -748,6 +780,7 @@ function render() {
   cands = cands.filter(t => t.imdb_rating === null || t.imdb_rating >= state.minRating);
   cands = cands.filter(t => QuickFilters.fitsTime(t, state.time));
   if (state.myServices) cands = cands.filter(t => QuickFilters.onMyServices(t));
+  if (state.service) cands = cands.filter(t => QuickFilters.onMyServices(t, state.service));
   const onlyChip = document.getElementById("mood-only");
   if (onlyChip) onlyChip.hidden = state.mood.size === 0;
   if (state.moodOnly && state.mood.size > 0) {
@@ -802,6 +835,7 @@ function render() {
   }
   const top = recs.slice(0, state.topN);
   renderDecide(top);
+  renderServicesNudge(state.mode === "recs" && !state.myServices && !state.service ? recs.map(r => r.title) : null);
 
   const container = document.getElementById("results");
   container.innerHTML = "";

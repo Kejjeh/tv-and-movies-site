@@ -73,3 +73,6 @@ details.st-box > summary h2 { margin: 0; }
 .t-prev summary { cursor: pointer; color: var(--text-dim); }
 .t-prev-body { margin-top: 0.4rem; padding-left: 0.6rem; border-left: 2px solid var(--border); }
 .t-prev-ep { margin: 0 0 0.5rem; }
+.t-fam:empty { display: none; }
+.t-fam .family-badges { margin-top: 0.4rem; }
+.t-fill li .t-fam { flex-basis: 100%; }
