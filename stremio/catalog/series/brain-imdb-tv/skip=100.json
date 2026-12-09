@@ -1,1576 +1,1526 @@
 {
  "metas": [
   {
-   "id": "tt2401256",
+   "id": "tt0758745",
    "type": "series",
-   "name": "The Night Of",
-   "poster": "https://images.metahub.space/poster/medium/tt2401256/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Shares Steven Zaillian (creator) with Moneyball (loved), The Irishman, American Gangster (loved)…\nShares Richard Price (creator) with The Wire (loved).\nStreaming on HBO Max, Pure Flix.",
-   "runtime": "Miniseries, 8 episodes"
-  },
-  {
-   "id": "tt0105946",
-   "type": "series",
-   "name": "Babylon 5",
-   "poster": "https://images.metahub.space/poster/medium/tt0105946/img",
-   "posterShape": "poster",
-   "releaseInfo": "1994",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: dystopian.\nNarrative match: civilization-is-a-story, found-family, revolution-last-resort (+2 more).",
-   "runtime": "5 seasons, 110 episodes"
-  },
-  {
-   "id": "tt0478942",
-   "type": "series",
-   "name": "Life on Mars",
-   "poster": "https://images.metahub.space/poster/medium/tt0478942/img",
+   "name": "Friday Night Lights",
+   "poster": "https://images.metahub.space/poster/medium/tt0758745/img",
    "posterShape": "poster",
    "releaseInfo": "2006",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: cerebral.\nNarrative match: memory-as-weapon, past-wont-stay-buried, prodigal-son (+4 more).\nStreaming on Prime Video, BritBox.",
-   "runtime": "2 seasons, 16 episodes"
-  },
-  {
-   "id": "tt0118480",
-   "type": "series",
-   "name": "Stargate SG-1",
-   "poster": "https://images.metahub.space/poster/medium/tt0118480/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: dystopian.\nNarrative match: found-family, underdog-network.\nStreaming on Netflix, Prime Video, fuboTV, MGM+, Philo, YouTube TV, Spectrum On Demand.",
-   "runtime": "10 seasons, 214 episodes"
-  },
-  {
-   "id": "tt5249462",
-   "type": "series",
-   "name": "ERASED",
-   "poster": "https://images.metahub.space/poster/medium/tt5249462/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.4",
-   "genres": [
-    "Animation",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Tone match: animation-dark, cerebral.\nNarrative match: love-as-only-weapon, memory-as-weapon, past-wont-stay-buried (+4 more).\nStreaming on Hulu, Crunchyroll.",
-   "runtime": "Miniseries, 12 episodes"
-  },
-  {
-   "id": "tt14134550",
-   "type": "series",
-   "name": "ODDTAXI",
-   "poster": "https://images.metahub.space/poster/medium/tt14134550/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.4",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Crime",
-    "Mystery"
-   ],
-   "description": "Tone match: animation-dark.\nNarrative match: emotionally-brutal-comedy, nihilist-comedy.\nStreaming on Crunchyroll.",
-   "runtime": "1 season, 13 episodes"
-  },
-  {
-   "id": "tt8398600",
-   "type": "series",
-   "name": "After Life",
-   "poster": "https://images.metahub.space/poster/medium/tt8398600/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.4",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Tone match: antihero, surreal.\nShares Tony Way (actor) with Edge of Tomorrow (loved).\nStreaming on Netflix.",
-   "runtime": "3 seasons, 18 episodes"
-  },
-  {
-   "id": "tt10155688",
-   "type": "series",
-   "name": "Mare of Easttown",
-   "poster": "https://images.metahub.space/poster/medium/tt10155688/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Shares Kate Winslet (producer) with Eternal Sunshine of the Spotless Mind (loved), Avatar: The Way of Water (loved)…\nShares Gavin O'Connor (producer) with The Americans, The Accountant (loved).\nStreaming on HBO Max.",
-   "runtime": "Miniseries, 7 episodes"
-  },
-  {
-   "id": "tt5675620",
-   "type": "series",
-   "name": "Marvel's The Punisher",
-   "poster": "https://images.metahub.space/poster/medium/tt5675620/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Shares Steve Lightfoot (creator) with Narcos, Hannibal (loved).\nShares Steve Lightfoot (writer) with Narcos, Hannibal (loved).\nStreaming on Disney+.",
-   "runtime": "2 seasons, 26 episodes"
-  },
-  {
-   "id": "tt1942683",
-   "type": "series",
-   "name": "The Amazing World of Gumball",
-   "poster": "https://images.metahub.space/poster/medium/tt1942683/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "8.4",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: surreal.\nShared genres: Animation, Comedy, Family, Sci-Fi & Fantasy.\nStreaming on Hulu.",
-   "runtime": "6 seasons, 240 episodes"
-  },
-  {
-   "id": "tt14168162",
-   "type": "series",
-   "name": "Bosch: Legacy",
-   "poster": "https://images.metahub.space/poster/medium/tt14168162/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Shares Eric Overmyer (creator) with The Man in the High Castle (loved), The Wire (loved), Bosch.\nShares Titus Welliver (writer) with Bosch, The Town (loved).\nStreaming on Prime Video.",
-   "runtime": "3 seasons, 30 episodes"
-  },
-  {
-   "id": "tt0112084",
-   "type": "series",
-   "name": "Mr. Show with Bob and David",
-   "poster": "https://images.metahub.space/poster/medium/tt0112084/img",
-   "posterShape": "poster",
-   "releaseInfo": "1995",
-   "imdbRating": "8.4",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Shares David Cross (creator) with Eternal Sunshine of the Spotless Mind (loved), President Curtis (started).\nShares David Cross (writer) with Eternal Sunshine of the Spotless Mind (loved), President Curtis (started).\nStreaming on HBO Max.",
-   "runtime": "4 seasons, 30 episodes"
-  },
-  {
-   "id": "tt2467372",
-   "type": "series",
-   "name": "Brooklyn Nine-Nine",
-   "poster": "https://images.metahub.space/poster/medium/tt2467372/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.4",
-   "genres": [
-    "Comedy",
-    "Crime"
-   ],
-   "description": "Shares Michael Schur (creator) with Black Mirror, The Good Place (loved).\nShares Michael Schur (writer) with Black Mirror, The Good Place (loved).\nStreaming on Netflix, Peacock, Peacock Premium+.",
-   "runtime": "8 seasons, 152 episodes"
-  },
-  {
-   "id": "tt1734135",
-   "type": "series",
-   "name": "Trollhunters: Tales of Arcadia",
-   "poster": "https://images.metahub.space/poster/medium/tt1734135/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy",
-    "Family",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Guillermo del Toro (creator) with Pacific Rim (loved).\nShares Guillermo del Toro (writer) with Pacific Rim (loved).\nStreaming on Netflix.",
-   "runtime": "3 seasons, 52 episodes"
-  },
-  {
-   "id": "tt20859904",
-   "type": "series",
-   "name": "Mike Judge's Beavis and Butt-Head",
-   "poster": "https://images.metahub.space/poster/medium/tt20859904/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "8.4",
-   "genres": [
-    "Animation",
-    "Comedy"
-   ],
-   "description": "Shares Mike Judge (creator) with Common Side Effects, Silicon Valley (loved).\nShares Lew Morton (writer) with Silicon Valley (loved).\nStreaming on Netflix, fuboTV, Paramount+, Philo.",
-   "runtime": "4 seasons, 93 episodes"
-  },
-  {
-   "id": "tt3920596",
-   "type": "series",
-   "name": "Big Little Lies",
-   "poster": "https://images.metahub.space/poster/medium/tt3920596/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "8.4",
+   "imdbRating": "8.7",
    "genres": [
     "Drama"
    ],
-   "description": "Shares Reese Witherspoon (producer) with Gone Girl (loved), American Psycho (loved).\nShares Barbara A. Hall (producer) with This Is the End (loved).\nStreaming on HBO Max.",
-   "runtime": "2 seasons, 14 episodes"
-  },
-  {
-   "id": "tt4189022",
-   "type": "series",
-   "name": "Ash vs Evil Dead",
-   "poster": "https://images.metahub.space/poster/medium/tt4189022/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action & Adventure",
-    "Comedy",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Sam Raimi (creator) with Doctor Strange in the Multiverse of Madness (loved).\nShares Tom Spezialy (creator) with The Leftovers (loved), Watchmen.\nStreaming on Philo, Starz, Spectrum On Demand, MovieSphere+.",
-   "runtime": "3 seasons, 30 episodes"
-  },
-  {
-   "id": "tt0491738",
-   "type": "series",
-   "name": "Psych",
-   "poster": "https://images.metahub.space/poster/medium/tt0491738/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "8.4",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Shares Carlos Jacott (writer) with Being John Malkovich (loved).\nShares Josh Bycel (writer) with Solar Opposites (loved).\nStreaming on Prime Video, Peacock, Philo, Peacock Premium+.",
-   "runtime": "8 seasons, 120 episodes"
-  },
-  {
-   "id": "tt1442449",
-   "type": "series",
-   "name": "Spartacus",
-   "poster": "https://images.metahub.space/poster/medium/tt1442449/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.4",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Shares Misha Green (writer) with Lovecraft Country (loved), Heroes (loved).\nShares John Fawcett (director) with The Man in the High Castle (loved).\nStreaming on Philo, Starz, Spectrum On Demand.",
-   "runtime": "3 seasons, 33 episodes"
-  },
-  {
-   "id": "tt0460681",
-   "type": "series",
-   "name": "Supernatural",
-   "poster": "https://images.metahub.space/poster/medium/tt0460681/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "8.4",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Eric Kripke (creator) with The Boys, Gen V, The Adjustment Bureau (loved).\nShares Eric Kripke (writer) with The Boys, Gen V, The Adjustment Bureau (loved).\nStreaming on Prime Video, Peacock, Peacock Premium+.",
-   "runtime": "15 seasons, 327 episodes"
-  },
-  {
-   "id": "tt0096626",
-   "type": "series",
-   "name": "The Kids in the Hall",
-   "poster": "https://images.metahub.space/poster/medium/tt0096626/img",
-   "posterShape": "poster",
-   "releaseInfo": "1989",
-   "imdbRating": "8.4",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Shares Scott Thompson (creator) with Hannibal (loved).\nShares Scott Thompson (writer) with Hannibal (loved).\nStreaming on fuboTV, Peacock, Peacock Premium+, Howdy.",
-   "runtime": "5 seasons, 110 episodes"
-  },
-  {
-   "id": "tt9174582",
-   "type": "series",
-   "name": "Brassic",
-   "poster": "https://images.metahub.space/poster/medium/tt9174582/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.4",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Shares Joseph Gilgun (creator) with Preacher (loved).\nShares Danielle Ward (writer) with The Gentlemen (loved).\nStreaming on Prime Video, fuboTV, Peacock, Peacock Premium+, Howdy.",
-   "runtime": "7 seasons, 49 episodes"
-  },
-  {
-   "id": "tt0103584",
-   "type": "series",
-   "name": "X-Men",
-   "poster": "https://images.metahub.space/poster/medium/tt0103584/img",
-   "posterShape": "poster",
-   "releaseInfo": "1992",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Kids",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Eric Lewald (creator) with X-Men '97 (loved).\nShares Eric Lewald (writer) with X-Men '97 (loved).\nStreaming on Disney+.",
+   "description": "Shares Brian Grazer (creator) with American Gangster (loved), 24 (loved), Cowboys & Aliens (loved).\nShares Peter Berg (creator) with The Leftovers (loved), Collateral (loved).\nStreaming on Prime Video, Disney+, Paramount+.",
    "runtime": "5 seasons, 76 episodes"
   },
   {
-   "id": "tt0450357",
+   "id": "tt0118421",
    "type": "series",
-   "name": "Wonder Showzen",
-   "poster": "https://images.metahub.space/poster/medium/tt0450357/img",
+   "name": "Oz",
+   "poster": "https://images.metahub.space/poster/medium/tt0118421/img",
    "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "8.4",
+   "releaseInfo": "1997",
+   "imdbRating": "8.7",
    "genres": [
-    "Comedy"
-   ],
-   "description": "Shares David Cross (actor) with Eternal Sunshine of the Spotless Mind (loved), President Curtis (started).\nShared genres: Comedy.\nStreaming on Paramount+.",
-   "runtime": "2 seasons, 16 episodes"
-  },
-  {
-   "id": "tt9059760",
-   "type": "series",
-   "name": "Normal People",
-   "poster": "https://images.metahub.space/poster/medium/tt9059760/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "8.4",
-   "genres": [
+    "Crime",
     "Drama"
    ],
-   "description": "Shares Andrew Lowe (producer) with Bugonia (loved), The Lobster (loved).\nShares Ed Guiney (producer) with Bugonia (loved), The Lobster (loved).\nStreaming on Hulu.",
-   "runtime": "Miniseries, 12 episodes"
+   "description": "Shares Sean Whitesell (writer) with House (loved).\nShares Steve Buscemi (director) with The Big Lebowski, Reservoir Dogs (loved), The Sopranos (started)…\nStreaming on HBO Max.",
+   "runtime": "6 seasons, 56 episodes"
   },
   {
-   "id": "tt7221388",
+   "id": "tt0193676",
    "type": "series",
-   "name": "Cobra Kai",
-   "poster": "https://images.metahub.space/poster/medium/tt7221388/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action & Adventure",
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Shares Bill Posley (writer) with Shrinking (loved).\nShares Will Smith (producer) with Suicide Squad (loved).\nStreaming on Netflix.",
-   "runtime": "6 seasons, 65 episodes"
-  },
-  {
-   "id": "tt0112175",
-   "type": "series",
-   "name": "Spider-Man",
-   "poster": "https://images.metahub.space/poster/medium/tt0112175/img",
-   "posterShape": "poster",
-   "releaseInfo": "1994",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action & Adventure",
-    "Animation"
-   ],
-   "description": "Shares Stan Lee (writer) with Legion (loved), Spider-Man: Into the Spider-Verse (loved), Iron Man (loved)…\nShares Avi Arad (writer) with Spider-Man: Into the Spider-Verse (loved), Iron Man (loved), The Avengers (loved)…\nStreaming on Disney+.",
-   "runtime": "5 seasons, 65 episodes"
-  },
-  {
-   "id": "tt0233127",
-   "type": "series",
-   "name": "Yo soy Betty, la fea",
-   "poster": "https://images.metahub.space/poster/medium/tt0233127/img",
+   "name": "Freaks and Geeks",
+   "poster": "https://images.metahub.space/poster/medium/tt0193676/img",
    "posterShape": "poster",
    "releaseInfo": "1999",
-   "imdbRating": "8.4",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Soap"
-   ],
-   "description": "Shared genres: Comedy, Drama.\nStreaming on Peacock, Peacock Premium+.",
-   "runtime": "1 season, 335 episodes"
-  },
-  {
-   "id": "tt2187850",
-   "type": "series",
-   "name": "Pablo Escobar: The Drug Lord",
-   "poster": "https://images.metahub.space/poster/medium/tt2187850/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Shared genres: Crime, Drama.\nStreaming on Netflix.",
-   "runtime": "1 season, 113 episodes"
-  },
-  {
-   "id": "tt2303077",
-   "type": "series",
-   "name": "Brazil Avenue",
-   "poster": "https://images.metahub.space/poster/medium/tt2303077/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery",
-    "Soap"
-   ],
-   "description": "Shared genres: Crime, Drama, Mystery.",
-   "runtime": "1 season, 179 episodes"
-  },
-  {
-   "id": "tt13433812",
-   "type": "series",
-   "name": "Vincenzo",
-   "poster": "https://images.metahub.space/poster/medium/tt13433812/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action & Adventure",
-    "Comedy",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Shared genres: Action & Adventure, Comedy, Crime, Drama.\nStreaming on Netflix.",
-   "runtime": "1 season, 20 episodes"
-  },
-  {
-   "id": "tt34809853",
-   "type": "series",
-   "name": "Teach You a Lesson",
-   "poster": "https://images.metahub.space/poster/medium/tt34809853/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action & Adventure",
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Shared genres: Action & Adventure, Comedy, Drama.\nStreaming on Netflix.",
-   "runtime": "Miniseries, 10 episodes"
-  },
-  {
-   "id": "tt7078180",
-   "type": "series",
-   "name": "Violet Evergarden",
-   "poster": "https://images.metahub.space/poster/medium/tt7078180/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "8.4",
-   "genres": [
-    "Animation",
-    "Drama",
-    "Sci-Fi & Fantasy",
-    "War & Politics"
-   ],
-   "description": "Shares Yoko Kogawa (producer) with Attack on Titan.\nShares Takehito Koyasu (actor) with Attack on Titan.\nStreaming on Netflix.",
-   "runtime": "1 season, 13 episodes"
-  },
-  {
-   "id": "tt0060028",
-   "type": "series",
-   "name": "Star Trek",
-   "poster": "https://images.metahub.space/poster/medium/tt0060028/img",
-   "posterShape": "poster",
-   "releaseInfo": "1966",
-   "imdbRating": "8.4",
-   "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Jerome Bixby (writer) with The Man from Earth (loved).\nShares Richard Matheson (writer) with The Outer Limits.\nStreaming on Paramount+.",
-   "runtime": "3 seasons, 79 episodes"
-  },
-  {
-   "id": "tt0401747",
-   "type": "series",
-   "name": "Red vs. Blue",
-   "poster": "https://images.metahub.space/poster/medium/tt0401747/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.4",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shared genres: Animation, Comedy, Sci-Fi & Fantasy.\nStreaming on Prime Video, Peacock, Peacock Premium+.",
-   "runtime": "19 seasons, 351 episodes"
-  },
-  {
-   "id": "tt0409591",
-   "type": "series",
-   "name": "Naruto",
-   "poster": "https://images.metahub.space/poster/medium/tt0409591/img",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Yukio Okazaki (director) with Death Note.\nShares Matsuo Asami (director) with Attack on Titan.\nStreaming on Netflix, Prime Video, Disney+, Hulu, Crunchyroll.",
-   "runtime": "4 seasons, 220 episodes"
-  },
-  {
-   "id": "tt0161952",
-   "type": "series",
-   "name": "Saint Seiya",
-   "poster": "https://images.metahub.space/poster/medium/tt0161952/img",
-   "posterShape": "poster",
-   "releaseInfo": "1986",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shared genres: Action & Adventure, Animation, Drama, Sci-Fi & Fantasy.\nStreaming on Crunchyroll.",
-   "runtime": "1 season, 114 episodes"
-  },
-  {
-   "id": "tt0361256",
-   "type": "series",
-   "name": "Wonderfalls",
-   "poster": "https://images.metahub.space/poster/medium/tt0361256/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "8.3",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: surreal.\nNarrative match: found-family, only-sane-person.",
-   "runtime": "1 season, 13 episodes"
-  },
-  {
-   "id": "tt2183404",
-   "type": "series",
-   "name": "Rectify",
-   "poster": "https://images.metahub.space/poster/medium/tt2183404/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.3",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nNarrative match: failed-fathers, masculinity-in-crisis, moral-injury (+4 more).\nStreaming on Netflix, Philo, AMC+, Spectrum On Demand.",
-   "runtime": "4 seasons, 30 episodes"
-  },
-  {
-   "id": "tt3647998",
-   "type": "series",
-   "name": "Taboo",
-   "poster": "https://images.metahub.space/poster/medium/tt3647998/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Tone match: antihero, paranoid.\nNarrative match: failed-fathers, man-against-the-world, masculinity-in-crisis (+4 more).\nStreaming on fuboTV, Peacock, Peacock Premium+.",
-   "runtime": "1 season, 8 episodes"
-  },
-  {
-   "id": "tt11198330",
-   "type": "series",
-   "name": "House of the Dragon",
-   "poster": "https://images.metahub.space/poster/medium/tt11198330/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: dystopian.\nNarrative match: civilization-is-a-story, empires-decline, power-demands-cruelty (+1 more).\nStreaming on HBO Max, Spectrum On Demand.",
-   "runtime": "3 seasons, 26 episodes"
-  },
-  {
-   "id": "tt0362192",
-   "type": "series",
-   "name": "State of Play",
-   "poster": "https://images.metahub.space/poster/medium/tt0362192/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.3",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Tone match: paranoid.\nNarrative match: conspiracy-destroys-you, tradecraft.",
-   "runtime": "Miniseries, 6 episodes"
-  },
-  {
-   "id": "tt0160904",
-   "type": "series",
-   "name": "Spooks",
-   "poster": "https://images.metahub.space/poster/medium/tt0160904/img",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: paranoid.\nNarrative match: conspiracy-destroys-you, system-grinds-you-down, tradecraft.\nStreaming on Prime Video, Peacock, Britbox, BritBox, Peacock Premium+.",
-   "runtime": "10 seasons, 86 episodes"
-  },
-  {
-   "id": "tt3655448",
-   "type": "series",
-   "name": "The Young Pope",
-   "poster": "https://images.metahub.space/poster/medium/tt3655448/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Tone match: surreal.\nNarrative match: civilization-is-a-story, empires-decline, power-demands-cruelty.\nStreaming on HBO Max.",
-   "runtime": "Miniseries, 10 episodes"
-  },
-  {
-   "id": "tt2234222",
-   "type": "series",
-   "name": "Orphan Black",
-   "poster": "https://images.metahub.space/poster/medium/tt2234222/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: cerebral, paranoid.\nNarrative match: body-as-prison, conspiracy-destroys-you, puzzle-box (+1 more).\nStreaming on HBO Max, Peacock, AMC+, Peacock Premium+.",
-   "runtime": "5 seasons, 50 episodes"
-  },
-  {
-   "id": "tt8694364",
-   "type": "series",
-   "name": "Years and Years",
-   "poster": "https://images.metahub.space/poster/medium/tt8694364/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy",
-    "War & Politics"
-   ],
-   "description": "Tone match: dystopian.\nNarrative match: civilization-is-a-story, complicity-by-inaction, conspiracy-destroys-you (+4 more).\nStreaming on HBO Max.",
-   "runtime": "Miniseries, 6 episodes"
-  },
-  {
-   "id": "tt4565380",
-   "type": "series",
-   "name": "Fauda",
-   "poster": "https://images.metahub.space/poster/medium/tt4565380/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Tone match: paranoid.\nNarrative match: complicity-by-inaction, moral-injury, radicalization-arc (+1 more).\nStreaming on Netflix.",
-   "runtime": "5 seasons, 59 episodes"
-  },
-  {
-   "id": "tt13623580",
-   "type": "series",
-   "name": "Reservation Dogs",
-   "poster": "https://images.metahub.space/poster/medium/tt13623580/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.3",
+   "imdbRating": "8.7",
    "genres": [
     "Comedy",
     "Drama"
    ],
-   "description": "Tone match: antihero, surreal.\nShares Taika Waititi (creator) with The Mandalorian, Jojo Rabbit (loved), Thor: Ragnarok (liked).\nStreaming on Hulu.",
-   "runtime": "3 seasons, 28 episodes"
+   "description": "Shares Judd Apatow (writer) with Pineapple Express (loved), Superbad (loved).\nShares Lesli Linka Glatter (director) with The Leftovers (loved), Homeland, Mad Men, The West Wing (loved)…\nStreaming on Prime Video, Paramount+.",
+   "runtime": "1 season, 18 episodes"
   },
   {
-   "id": "tt12590266",
+   "id": "tt1606375",
    "type": "series",
-   "name": "Cyberpunk: Edgerunners",
-   "poster": "https://images.metahub.space/poster/medium/tt12590266/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Crime",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: animation-dark, dystopian.\nNarrative match: radicalization-arc, revolution-last-resort.\nStreaming on Netflix.",
-   "runtime": "2 seasons, 20 episodes"
-  },
-  {
-   "id": "tt0374463",
-   "type": "series",
-   "name": "The Pacific",
-   "poster": "https://images.metahub.space/poster/medium/tt0374463/img",
+   "name": "Downton Abbey",
+   "poster": "https://images.metahub.space/poster/medium/tt1606375/img",
    "posterShape": "poster",
    "releaseInfo": "2010",
-   "imdbRating": "8.3",
+   "imdbRating": "8.7",
    "genres": [
-    "Action & Adventure",
-    "Drama",
-    "War & Politics"
+    "Drama"
    ],
-   "description": "Shares Graham Yost (writer) with The Americans, Slow Horses, Silo (loved).\nShares George Pelecanos (writer) with The Wire (loved), Bosch.\nStreaming on HBO Max.",
-   "runtime": "Miniseries, 10 episodes"
+   "description": "Shares David Evans (director) with Preacher (loved).\nShares Jeremy Webb (director) with Legion (loved), Altered Carbon, The Last of Us.\nStreaming on Prime Video, Peacock, Britbox, PBS, BritBox, PBS Masterpiece, Peacock Premium+, WETA+.",
+   "runtime": "6 seasons, 47 episodes"
   },
   {
-   "id": "tt0187636",
+   "id": "tt5555260",
    "type": "series",
-   "name": "Farscape",
-   "poster": "https://images.metahub.space/poster/medium/tt0187636/img",
+   "name": "This Is Us",
+   "poster": "https://images.metahub.space/poster/medium/tt5555260/img",
    "posterShape": "poster",
-   "releaseInfo": "1999",
-   "imdbRating": "8.3",
+   "releaseInfo": "2016",
+   "imdbRating": "8.7",
    "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
+    "Drama"
    ],
-   "description": "Tone match: dystopian.\nNarrative match: found-family, underdog-network.\nStreaming on Prime Video, fuboTV, Peacock, Peacock Premium+, Shout! Factory.",
-   "runtime": "4 seasons, 88 episodes"
+   "description": "Shares Kevin Falls (writer) with The West Wing (loved).\nShares Joe Lawson (writer) with BoJack Horseman (loved), Shameless (liked).\nStreaming on Hulu, fuboTV, Paramount+, YouTube TV, NBC.",
+   "runtime": "6 seasons, 105 episodes"
   },
   {
-   "id": "tt7222086",
+   "id": "tt10801534",
    "type": "series",
-   "name": "Made in Abyss",
-   "poster": "https://images.metahub.space/poster/medium/tt7222086/img",
+   "name": "How To with John Wilson",
+   "poster": "https://images.metahub.space/poster/medium/tt10801534/img",
    "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "8.3",
+   "releaseInfo": "2020",
+   "imdbRating": "8.7",
+   "genres": [
+    "Comedy",
+    "Documentary"
+   ],
+   "description": "Shares Maggie Gyllenhaal (actor) with The Dark Knight (loved), Donnie Darko (loved).\nShares Kyle MacLachlan (actor) with Fallout, Dune (loved), Portlandia (loved).\nStreaming on HBO Max.",
+   "runtime": "3 seasons, 18 episodes"
+  },
+  {
+   "id": "tt5712554",
+   "type": "series",
+   "name": "The Grand Tour",
+   "poster": "https://images.metahub.space/poster/medium/tt5712554/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.7",
+   "genres": [
+    "Comedy",
+    "Reality",
+    "Talk"
+   ],
+   "description": "Shares Charlize Theron (actor) with Mad Max: Fury Road (loved), MINDHUNTER (loved), Prometheus (loved)…\nShares Jeremy Renner (actor) with Arrival, The Bourne Legacy (loved), The Avengers (loved), Mayor of Kingstown (loved)…\nStreaming on Prime Video.",
+   "runtime": "6 seasons, 45 episodes"
+  },
+  {
+   "id": "tt6025022",
+   "type": "series",
+   "name": "Justice League Unlimited",
+   "poster": "https://images.metahub.space/poster/medium/tt6025022/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.7",
    "genres": [
     "Action & Adventure",
     "Animation",
-    "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Tone match: animation-dark, dystopian.\nNarrative match: body-as-prison, forbidden-knowledge, love-as-only-weapon (+2 more).\nStreaming on HiDive, Hidive.",
-   "runtime": "2 seasons, 25 episodes"
+   "description": "Shares Warren Ellis (writer) with Castlevania (loved).\nShares Geoff Johns (writer) with Black Adam, Suicide Squad (loved).\nStreaming on HBO Max.",
+   "runtime": "3 seasons, 39 episodes"
   },
   {
-   "id": "tt0220880",
+   "id": "tt3398540",
    "type": "series",
-   "name": "Courage the Cowardly Dog",
-   "poster": "https://images.metahub.space/poster/medium/tt0220880/img",
+   "name": "Haikyu!!",
+   "poster": "https://images.metahub.space/poster/medium/tt3398540/img",
    "posterShape": "poster",
-   "releaseInfo": "1999",
-   "imdbRating": "8.3",
+   "releaseInfo": "2014",
+   "imdbRating": "8.7",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Yuya Horiuchi (director) with Solo Leveling (loved).\nShares Mitsuhisa Ishikawa (producer) with Attack on Titan.\nStreaming on Netflix, Hulu, Crunchyroll, Tencent Video.",
+   "runtime": "4 seasons, 85 episodes"
+  },
+  {
+   "id": "tt3718778",
+   "type": "series",
+   "name": "Over the Garden Wall",
+   "poster": "https://images.metahub.space/poster/medium/tt3718778/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.7",
    "genres": [
     "Animation",
     "Comedy",
     "Family",
-    "Kids",
+    "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Tone match: surreal.\nShares Stephen Root (actor) with Barry (loved), No Country for Old Men, Get Out (loved), Widow's Bay (loved).",
-   "runtime": "4 seasons, 102 episodes"
-  },
-  {
-   "id": "tt13616990",
-   "type": "series",
-   "name": "Chainsaw Man",
-   "poster": "https://images.metahub.space/poster/medium/tt13616990/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: animation-dark.\nShares Hiroshi Seko (writer) with JUJUTSU KAISEN, Attack on Titan.\nStreaming on Hulu, Crunchyroll.",
-   "runtime": "1 season, 12 episodes"
-  },
-  {
-   "id": "tt11337908",
-   "type": "series",
-   "name": "Maid",
-   "poster": "https://images.metahub.space/poster/medium/tt11337908/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Shares Helen Shaver (director) with Westworld (loved), Travelers, The Outer Limits, Person of Interest (loved).\nShares John Wells (director) with The West Wing (loved), Shameless (liked).\nStreaming on Netflix.",
+   "description": "Shares Vi-Dieu Nguyen (writer) with Spider-Man: Into the Spider-Verse (loved).\nShares Nate Cash (director) with SpongeBob SquarePants (loved).\nStreaming on Prime Video, Hulu.",
    "runtime": "Miniseries, 10 episodes"
   },
   {
-   "id": "tt0460649",
+   "id": "tt7094780",
    "type": "series",
-   "name": "How I Met Your Mother",
-   "poster": "https://images.metahub.space/poster/medium/tt0460649/img",
+   "name": "Mr. Sunshine",
+   "poster": "https://images.metahub.space/poster/medium/tt7094780/img",
    "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "8.3",
+   "releaseInfo": "2018",
+   "imdbRating": "8.7",
    "genres": [
-    "Comedy"
+    "Drama"
    ],
-   "description": "Shares Phil Lord (writer) with Spider-Man: Into the Spider-Verse (loved), Project Hail Mary (loved)…\nShares Joe Kelly (writer) with Ted Lasso (loved).\nStreaming on Disney+, Hulu, YouTube TV, USA Network.",
-   "runtime": "9 seasons, 208 episodes"
+   "description": "Shares Lee Byung-hun (actor) with Squid Game (loved).\nShared genres: Drama.\nStreaming on Netflix.",
+   "runtime": "1 season, 24 episodes"
   },
   {
-   "id": "tt0094582",
+   "id": "tt36988358",
    "type": "series",
-   "name": "The Wonder Years",
-   "poster": "https://images.metahub.space/poster/medium/tt0094582/img",
+   "name": "Takopi's Original Sin",
+   "poster": "https://images.metahub.space/poster/medium/tt36988358/img",
    "posterShape": "poster",
-   "releaseInfo": "1988",
-   "imdbRating": "8.3",
+   "releaseInfo": "2025",
+   "imdbRating": "8.7",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Reina Ueda (actor) with Solo Leveling (loved).\nShares Shinya Iino (writer) with JUJUTSU KAISEN.\nStreaming on Crunchyroll.",
+   "runtime": "1 season, 6 episodes"
+  },
+  {
+   "id": "tt0229889",
+   "type": "series",
+   "name": "El Chavo del Ocho",
+   "poster": "https://images.metahub.space/poster/medium/tt0229889/img",
+   "posterShape": "poster",
+   "releaseInfo": "1973",
+   "imdbRating": "8.7",
    "genres": [
     "Comedy",
     "Drama",
     "Family"
    ],
-   "description": "Shares Arlene Sanford (director) with The West Wing (loved).\nShares Thomas Schlamme (director) with The Americans, Snowfall, House of Cards (loved), The West Wing (loved).\nStreaming on Hulu.",
-   "runtime": "6 seasons, 115 episodes"
+   "description": "Shared genres: Comedy, Drama, Family.\nStreaming on ViX.",
+   "runtime": "7 seasons, 314 episodes"
   },
   {
-   "id": "tt3006802",
+   "id": "tt3212600",
    "type": "series",
-   "name": "Outlander",
-   "poster": "https://images.metahub.space/poster/medium/tt3006802/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Shannon Goss (writer) with Shōgun (loved).\nShares Jennifer Yale (writer) with Legion (loved), Your Friends & Neighbors.\nStreaming on Netflix, Philo, Starz, Spectrum On Demand.",
-   "runtime": "8 seasons, 101 episodes"
-  },
-  {
-   "id": "tt11737520",
-   "type": "series",
-   "name": "ONE PIECE",
-   "poster": "https://images.metahub.space/poster/medium/tt11737520/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Lukas Ettlin (director) with Counterpart (loved), For All Mankind.\nShares Christoph Schrewe (director) with Mr. Robot (loved), Mayor of Kingstown (loved).\nStreaming on Netflix.",
-   "runtime": "3 seasons, 17 episodes"
-  },
-  {
-   "id": "tt9054904",
-   "type": "series",
-   "name": "Why Women Kill",
-   "poster": "https://images.metahub.space/poster/medium/tt9054904/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.3",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Shares Alexa Junge (writer) with The West Wing (loved).\nShares David Grossman (director) with 12 Monkeys (loved), The Expanse (loved), Buffy the Vampire Slayer…\nStreaming on Paramount+.",
-   "runtime": "2 seasons, 20 episodes"
-  },
-  {
-   "id": "tt1695360",
-   "type": "series",
-   "name": "The Legend of Korra",
-   "poster": "https://images.metahub.space/poster/medium/tt1695360/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Joaquim Dos Santos (director) with Project Hail Mary (loved), Spider-Man: Across the Spider-Verse (loved).\nShares Joaquim Dos Santos (producer) with Project Hail Mary (loved), Spider-Man: Across the Spider-Verse (loved).\nStreaming on Paramount+.",
-   "runtime": "4 seasons, 52 episodes"
-  },
-  {
-   "id": "tt7658402",
-   "type": "series",
-   "name": "Harley Quinn",
-   "poster": "https://images.metahub.space/poster/medium/tt7658402/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Adam Stein (writer) with It's Always Sunny in Philadelphia (loved).\nShares Jane Becker (writer) with Rick and Morty, Ted Lasso (loved).\nStreaming on HBO Max.",
-   "runtime": "5 seasons, 57 episodes"
-  },
-  {
-   "id": "tt2249364",
-   "type": "series",
-   "name": "Broadchurch",
-   "poster": "https://images.metahub.space/poster/medium/tt2249364/img",
+   "name": "Mahabharat",
+   "poster": "https://images.metahub.space/poster/medium/tt3212600/img",
    "posterShape": "poster",
    "releaseInfo": "2013",
-   "imdbRating": "8.3",
+   "imdbRating": "8.7",
    "genres": [
-    "Crime",
     "Drama",
-    "Mystery"
+    "Family"
    ],
-   "description": "Shares Olivia Colman (actor) with The Night Manager, The Lobster (loved), Peep Show (loved), Fleabag (started).\nShares Mike Barker (director) with The Handmaid's Tale, The Sandman, Fargo (started).\nStreaming on Britbox, BritBox.",
-   "runtime": "3 seasons, 24 episodes"
+   "description": "Shared genres: Drama, Family.\nStreaming on Hulu.",
+   "runtime": "28 seasons, 267 episodes"
   },
   {
-   "id": "tt6611916",
+   "id": "tt10850932",
    "type": "series",
-   "name": "Kingdom",
-   "poster": "https://images.metahub.space/poster/medium/tt6611916/img",
+   "name": "Crash Landing on You",
+   "poster": "https://images.metahub.space/poster/medium/tt10850932/img",
    "posterShape": "poster",
    "releaseInfo": "2019",
-   "imdbRating": "8.3",
+   "imdbRating": "8.7",
    "genres": [
-    "Drama",
-    "Mystery"
+    "Comedy",
+    "Drama"
    ],
-   "description": "Shares Bae Doona (actor) with Sense8.\nShared genres: Drama, Mystery.\nStreaming on Netflix.",
-   "runtime": "2 seasons, 12 episodes"
+   "description": "Shared genres: Comedy, Drama.\nStreaming on Netflix.",
+   "runtime": "1 season, 16 episodes"
   },
   {
-   "id": "tt0341281",
+   "id": "tt14650074",
    "type": "series",
-   "name": "Amor Real",
-   "poster": "https://images.metahub.space/poster/medium/tt0341281/img",
+   "name": "Dhindora",
+   "poster": "https://images.metahub.space/poster/medium/tt14650074/img",
    "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.3",
+   "releaseInfo": "2021",
+   "imdbRating": "8.7",
    "genres": [
-    "Drama",
-    "Soap"
+    "Comedy",
+    "Drama"
    ],
-   "description": "Shared genres: Drama.\nStreaming on ViX.",
-   "runtime": "1 season, 95 episodes"
-  },
-  {
-   "id": "tt0434665",
-   "type": "series",
-   "name": "Bleach",
-   "poster": "https://images.metahub.space/poster/medium/tt0434665/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Yuzuru Tachikawa (director) with Steins;Gate, Attack on Titan.\nShares Tomoko Hiramuki (director) with Steins;Gate, Attack on Titan.\nStreaming on Disney+, Hulu.",
-   "runtime": "2 seasons, 416 episodes"
-  },
-  {
-   "id": "tt4644488",
-   "type": "series",
-   "name": "Dragon Ball Super",
-   "poster": "https://images.metahub.space/poster/medium/tt4644488/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Hiroshi Yamaguchi (writer) with Neon Genesis Evangelion.\nShares Aya Hirano (actor) with Death Note.\nStreaming on Crunchyroll.",
-   "runtime": "1 season, 131 episodes"
-  },
-  {
-   "id": "tt8101850",
-   "type": "series",
-   "name": "Undone",
-   "poster": "https://images.metahub.space/poster/medium/tt8101850/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.2",
-   "genres": [
-    "Animation",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: cerebral, surreal.\nNarrative match: body-as-prison, ego-dissolution, gaslit-reality (+4 more).\nStreaming on Prime Video.",
+   "description": "Shared genres: Comedy, Drama.\nStreaming on Netflix.",
    "runtime": "2 seasons, 16 episodes"
   },
   {
-   "id": "tt0319969",
+   "id": "tt11769304",
    "type": "series",
-   "name": "Carnivàle",
-   "poster": "https://images.metahub.space/poster/medium/tt0319969/img",
+   "name": "Hospital Playlist",
+   "poster": "https://images.metahub.space/poster/medium/tt11769304/img",
    "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.2",
+   "releaseInfo": "2020",
+   "imdbRating": "8.7",
    "genres": [
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
+    "Comedy",
+    "Drama"
    ],
-   "description": "Tone match: dystopian, surreal.\nNarrative match: dread-without-horror, found-family, return-of-the-repressed (+1 more).\nStreaming on HBO Max.",
+   "description": "Shared genres: Comedy, Drama.\nStreaming on Netflix.",
    "runtime": "2 seasons, 24 episodes"
   },
   {
-   "id": "tt11639414",
+   "id": "tt4269716",
    "type": "series",
-   "name": "The Midnight Gospel",
-   "poster": "https://images.metahub.space/poster/medium/tt11639414/img",
+   "name": "Shadows",
+   "poster": "https://images.metahub.space/poster/medium/tt4269716/img",
    "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "8.2",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: animation-dark, surreal.\nNarrative match: emotionally-brutal-comedy, nihilist-comedy.\nStreaming on Netflix.",
-   "runtime": "1 season, 8 episodes"
-  },
-  {
-   "id": "tt11815682",
-   "type": "series",
-   "name": "Hacks",
-   "poster": "https://images.metahub.space/poster/medium/tt11815682/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nShares Jen Statsky (creator) with The Good Place (loved).\nStreaming on HBO Max.",
-   "runtime": "5 seasons, 47 episodes"
-  },
-  {
-   "id": "tt5574490",
-   "type": "series",
-   "name": "Animal Kingdom",
-   "poster": "https://images.metahub.space/poster/medium/tt5574490/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.2",
+   "releaseInfo": "2014",
+   "imdbRating": "8.7",
    "genres": [
     "Crime",
     "Drama"
    ],
-   "description": "Tone match: antihero.\nShares Jonathan Lisco (creator) with Halt and Catch Fire (loved).\nStreaming on Netflix, Prime Video, Xive TV Documentaries.",
-   "runtime": "6 seasons, 75 episodes"
+   "description": "Shared genres: Crime, Drama.\nStreaming on HBO Max.",
+   "runtime": "3 seasons, 21 episodes"
   },
   {
-   "id": "tt0108906",
+   "id": "tt0086661",
    "type": "series",
-   "name": "The Kingdom",
-   "poster": "https://images.metahub.space/poster/medium/tt0108906/img",
+   "name": "Sherlock Holmes",
+   "poster": "https://images.metahub.space/poster/medium/tt0086661/img",
    "posterShape": "poster",
-   "releaseInfo": "1994",
-   "imdbRating": "8.2",
+   "releaseInfo": "1984",
+   "imdbRating": "8.7",
    "genres": [
-    "Comedy",
+    "Crime",
     "Drama",
     "Mystery"
    ],
-   "description": "Tone match: surreal.\nNarrative match: dread-without-horror, gaslit-reality, puzzle-box (+3 more).\nStreaming on MUBI.",
-   "runtime": "3 seasons, 13 episodes"
+   "description": "Shared genres: Crime, Drama, Mystery.\nStreaming on Prime Video, Britbox, BritBox, Best tv ever, Shout! Factory.",
+   "runtime": "7 seasons, 41 episodes"
   },
   {
-   "id": "tt4136774",
+   "id": "tt35495073",
    "type": "series",
-   "name": "The Ministry of Time",
-   "poster": "https://images.metahub.space/poster/medium/tt4136774/img",
+   "name": "Heated Rivalry",
+   "poster": "https://images.metahub.space/poster/medium/tt35495073/img",
    "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.2",
+   "releaseInfo": "2025",
+   "imdbRating": "8.7",
    "genres": [
-    "Action & Adventure",
     "Drama"
    ],
-   "description": "Tone match: cerebral.\nNarrative match: time-as-redemption.\nStreaming on ViX.",
-   "runtime": "4 seasons, 42 episodes"
+   "description": "Shared genres: Drama.\nStreaming on HBO Max.",
+   "runtime": "1 season, 6 episodes"
   },
   {
-   "id": "tt9458304",
+   "id": "tt0988818",
    "type": "series",
-   "name": "Dororo",
-   "poster": "https://images.metahub.space/poster/medium/tt9458304/img",
+   "name": "Gintama",
+   "poster": "https://images.metahub.space/poster/medium/tt0988818/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "8.7",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Akira Ishida (actor) with Solo Leveling (loved).\nShares Masaomi Ando (director) with JUJUTSU KAISEN.\nStreaming on Netflix, Hulu, Crunchyroll.",
+   "runtime": "11 seasons, 367 episodes"
+  },
+  {
+   "id": "tt9471962",
+   "type": "series",
+   "name": "Halka",
+   "poster": "https://images.metahub.space/poster/medium/tt9471962/img",
    "posterShape": "poster",
    "releaseInfo": "2019",
-   "imdbRating": "8.2",
+   "imdbRating": "8.7",
    "genres": [
     "Action & Adventure",
-    "Animation"
+    "Crime",
+    "Drama"
    ],
-   "description": "Tone match: animation-dark.\nNarrative match: failed-fathers, moral-injury, world-as-character.\nStreaming on Prime Video, Hulu, HiDive, Hidive.",
-   "runtime": "1 season, 24 episodes"
+   "description": "Shared genres: Action & Adventure, Crime, Drama.\nStreaming on FILMBOX+ Now.",
+   "runtime": "1 season, 19 episodes"
   },
   {
-   "id": "tt3358020",
+   "id": "tt10554898",
    "type": "series",
-   "name": "Parasyte -the maxim-",
-   "poster": "https://images.metahub.space/poster/medium/tt3358020/img",
+   "name": "The Untamed",
+   "poster": "https://images.metahub.space/poster/medium/tt10554898/img",
    "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "8.2",
+   "releaseInfo": "2019",
+   "imdbRating": "8.7",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Shared genres: Action & Adventure, Drama, Mystery.\nStreaming on Netflix, Prime Video, Tencent Video.",
+   "runtime": "1 season, 50 episodes"
+  },
+  {
+   "id": "tt0988824",
+   "type": "series",
+   "name": "Naruto Shippūden",
+   "poster": "https://images.metahub.space/poster/medium/tt0988824/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "8.7",
    "genres": [
     "Action & Adventure",
     "Animation",
-    "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Tone match: animation-dark, dystopian.\nNarrative match: body-as-prison, forbidden-knowledge, nature-reasserts-itself.\nStreaming on HiDive, Hidive.",
-   "runtime": "1 season, 24 episodes"
+   "description": "Shares Akira Ishida (actor) with Solo Leveling (loved).\nShares Hiroyuki Tsuchiya (director) with Steins;Gate, Death Note.\nStreaming on Disney+, Hulu, Crunchyroll.",
+   "runtime": "20 seasons, 500 episodes"
   },
   {
-   "id": "tt2628232",
+   "id": "tt20859920",
    "type": "series",
-   "name": "Penny Dreadful",
-   "poster": "https://images.metahub.space/poster/medium/tt2628232/img",
+   "name": "Alchemy of Souls",
+   "poster": "https://images.metahub.space/poster/medium/tt20859920/img",
    "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "8.2",
+   "releaseInfo": "2022",
+   "imdbRating": "8.7",
    "genres": [
     "Action & Adventure",
     "Drama",
     "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Shares John Logan (creator) with Gladiator (loved), Skyfall (loved), Spectre (loved).\nShares John Logan (writer) with Gladiator (loved), Skyfall (loved), Spectre (loved).\nStreaming on fuboTV, Paramount+.",
-   "runtime": "3 seasons, 27 episodes"
+   "description": "Shared genres: Action & Adventure, Drama, Mystery, Sci-Fi & Fantasy.\nStreaming on Netflix.",
+   "runtime": "2 seasons, 30 episodes"
   },
   {
-   "id": "tt0083505",
+   "id": "tt1628033",
    "type": "series",
-   "name": "The Young Ones",
-   "poster": "https://images.metahub.space/poster/medium/tt0083505/img",
+   "name": "Top Gear",
+   "poster": "https://images.metahub.space/poster/medium/tt1628033/img",
    "posterShape": "poster",
-   "releaseInfo": "1982",
-   "imdbRating": "8.2",
+   "releaseInfo": "2002",
+   "imdbRating": "8.7",
    "genres": [
-    "Comedy"
+    "Reality",
+    "Talk"
    ],
-   "description": "Tone match: surreal.\nShared genres: Comedy.",
-   "runtime": "2 seasons, 12 episodes"
+   "description": "Shares Edward Bazalgette (director) with The Last Kingdom (loved).\nStreaming on Prime Video, Peacock, AMC+, HISTORY Vault, Peacock Premium+, Xive TV Documentaries.",
+   "runtime": "34 seasons, 218 episodes"
   },
   {
-   "id": "tt1334722",
+   "id": "tt11992526",
    "type": "series",
-   "name": "Baccano!",
-   "poster": "https://images.metahub.space/poster/medium/tt1334722/img",
+   "name": "Harga",
+   "poster": "https://images.metahub.space/poster/medium/tt11992526/img",
    "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "8.2",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy",
-    "Crime",
-    "Mystery"
-   ],
-   "description": "Tone match: animation-dark.\nNarrative match: found-family, perfect-crime-undone, underdog-network.",
-   "runtime": "1 season, 13 episodes"
+   "releaseInfo": "2021",
+   "imdbRating": "8.7",
+   "runtime": "2 seasons, 40 episodes"
   },
   {
-   "id": "tt1196946",
+   "id": "tt0979432",
    "type": "series",
-   "name": "The Mentalist",
-   "poster": "https://images.metahub.space/poster/medium/tt1196946/img",
+   "name": "Boardwalk Empire",
+   "poster": "https://images.metahub.space/poster/medium/tt0979432/img",
    "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "8.2",
+   "releaseInfo": "2010",
+   "imdbRating": "8.6",
    "genres": [
     "Crime",
-    "Drama",
-    "Mystery"
+    "Drama"
    ],
-   "description": "Shares Ashley Gable (writer) with Buffy the Vampire Slayer, Person of Interest (loved).\nShares John Mankiewicz (writer) with Bosch, House of Cards (loved), House (loved).\nStreaming on Hulu.",
-   "runtime": "7 seasons, 151 episodes"
+   "description": "Tone match: antihero.\nNarrative match: civilization-is-a-story, empires-decline, failed-fathers (+3 more).\nStreaming on HBO Max.",
+   "runtime": "5 seasons, 56 episodes"
   },
   {
-   "id": "tt1358522",
+   "id": "tt0348914",
    "type": "series",
-   "name": "White Collar",
-   "poster": "https://images.metahub.space/poster/medium/tt1358522/img",
+   "name": "Deadwood",
+   "poster": "https://images.metahub.space/poster/medium/tt0348914/img",
    "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "8.2",
+   "releaseInfo": "2004",
+   "imdbRating": "8.6",
    "genres": [
     "Crime",
     "Drama",
-    "Mystery"
+    "Western"
    ],
-   "description": "Shares Mark Lafferty (writer) with Halt and Catch Fire (loved).\nShares Mark Goffman (writer) with The West Wing (loved).\nStreaming on Disney+, Hulu.",
-   "runtime": "6 seasons, 81 episodes"
-  },
-  {
-   "id": "tt1480684",
-   "type": "series",
-   "name": "The League",
-   "poster": "https://images.metahub.space/poster/medium/tt1480684/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Shares Seth Rogen (writer) with INVINCIBLE, The Boys, Preacher (loved), The Studio (loved), Future Man (loved), Gen V…\nShares Nick Kroll (writer) with Sausage Party (loved).\nStreaming on Hulu.",
-   "runtime": "7 seasons, 84 episodes"
-  },
-  {
-   "id": "tt6317068",
-   "type": "series",
-   "name": "Final Space",
-   "poster": "https://images.metahub.space/poster/medium/tt6317068/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "8.2",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Cameron Squires (writer) with Gen V, WandaVision (loved).\nShares Fred Armisen (actor) with Portlandia (loved).",
+   "description": "Tone match: antihero.\nNarrative match: civilization-is-a-story, empires-decline, past-wont-stay-buried (+2 more).\nStreaming on HBO Max.",
    "runtime": "3 seasons, 36 episodes"
   },
   {
-   "id": "tt6315640",
+   "id": "tt1489428",
    "type": "series",
-   "name": "Atypical",
-   "poster": "https://images.metahub.space/poster/medium/tt6315640/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Shares Annie Mebane (writer) with Shrinking (loved), Bad Monkey (loved).\nShares Jennifer Jason Leigh (producer) with Annihilation, Synecdoche, New York (loved), The Hateful Eight (loved)…\nStreaming on Netflix.",
-   "runtime": "4 seasons, 38 episodes"
-  },
-  {
-   "id": "tt0379632",
-   "type": "series",
-   "name": "Hustle",
-   "poster": "https://images.metahub.space/poster/medium/tt0379632/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Shares Howard Overman (writer) with Future Man (loved).\nShares Iain B. MacDonald (director) with Preacher (loved), Shameless (liked).\nStreaming on Prime Video, BritBox.",
-   "runtime": "8 seasons, 48 episodes"
-  },
-  {
-   "id": "tt2632424",
-   "type": "series",
-   "name": "The Originals",
-   "poster": "https://images.metahub.space/poster/medium/tt2632424/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.2",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Beau DeMayo (writer) with X-Men '97 (loved), Moon Knight (loved).\nShares K.C. Perry (writer) with Severance (loved).\nStreaming on Prime Video, Peacock, Peacock Premium+.",
-   "runtime": "5 seasons, 92 episodes"
-  },
-  {
-   "id": "tt10970762",
-   "type": "series",
-   "name": "The Testaments",
-   "poster": "https://images.metahub.space/poster/medium/tt10970762/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "8.2",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Shares Gianna Sobol (writer) with Counterpart (loved).\nShares Ann Dowd (producer) with The Leftovers (loved), The Handmaid's Tale.\nStreaming on Disney+, Hulu.",
-   "runtime": "2 seasons, 10 episodes"
-  },
-  {
-   "id": "tt0238784",
-   "type": "series",
-   "name": "Gilmore Girls",
-   "poster": "https://images.metahub.space/poster/medium/tt0238784/img",
-   "posterShape": "poster",
-   "releaseInfo": "2000",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Shares Jane Espenson (writer) with Battlestar Galactica, Fallout, Foundation, Game of Thrones (loved)…\nShares Arlene Sanford (director) with The West Wing (loved).\nStreaming on Prime Video, Disney+, Hulu.",
-   "runtime": "7 seasons, 153 episodes"
-  },
-  {
-   "id": "tt0840196",
-   "type": "series",
-   "name": "Skins",
-   "poster": "https://images.metahub.space/poster/medium/tt0840196/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Shares Daniel Kaluuya (writer) with Sicario (loved), Get Out (loved), Nope (loved)…\nShares Benjamin Caron (director) with Andor (loved).\nStreaming on Hulu.",
-   "runtime": "7 seasons, 61 episodes"
-  },
-  {
-   "id": "tt0098830",
-   "type": "series",
-   "name": "In Living Color",
-   "poster": "https://images.metahub.space/poster/medium/tt0098830/img",
-   "posterShape": "poster",
-   "releaseInfo": "1990",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Shares Jamie Foxx (actor) with Django Unchained (loved), Baby Driver (loved), Collateral (loved)…\nShares Jim Carrey (actor) with Eternal Sunshine of the Spotless Mind (loved).",
-   "runtime": "5 seasons, 128 episodes"
-  },
-  {
-   "id": "tt7767422",
-   "type": "series",
-   "name": "Sex Education",
-   "poster": "https://images.metahub.space/poster/medium/tt7767422/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Shares Kate Herron (director) with The Last of Us, Loki (loved).\nShares Gillian Anderson (actor) with Hannibal (loved), Animals (loved).\nStreaming on Netflix.",
-   "runtime": "4 seasons, 32 episodes"
-  },
-  {
-   "id": "tt6922826",
-   "type": "series",
-   "name": "Once",
-   "poster": "https://images.metahub.space/poster/medium/tt6922826/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy",
-    "Family",
-    "Soap"
-   ],
-   "description": "Shared genres: Comedy, Family.\nStreaming on Disney+.",
-   "runtime": "3 seasons, 220 episodes"
-  },
-  {
-   "id": "tt1660055",
-   "type": "series",
-   "name": "Scooby-Doo! Mystery Incorporated",
-   "poster": "https://images.metahub.space/poster/medium/tt1660055/img",
+   "name": "Justified",
+   "poster": "https://images.metahub.space/poster/medium/tt1489428/img",
    "posterShape": "poster",
    "releaseInfo": "2010",
-   "imdbRating": "8.2",
+   "imdbRating": "8.6",
    "genres": [
-    "Animation",
-    "Family",
-    "Kids",
-    "Mystery",
-    "Sci-Fi & Fantasy"
+    "Crime",
+    "Drama"
    ],
-   "description": "Shares Grey DeLisle (actor) with INVINCIBLE, The Legend of Vox Machina (loved), Sausage Party: Foodtopia (liked).\nShares Gary Cole (actor) with Pineapple Express (loved).\nStreaming on Netflix.",
-   "runtime": "2 seasons, 52 episodes"
+   "description": "Tone match: antihero.\nNarrative match: empires-decline, failed-fathers, man-against-the-world (+6 more).\nStreaming on Hulu.",
+   "runtime": "6 seasons, 78 episodes"
   },
   {
-   "id": "tt13706018",
+   "id": "tt15435876",
    "type": "series",
-   "name": "SPY x FAMILY",
-   "poster": "https://images.metahub.space/poster/medium/tt13706018/img",
+   "name": "The Penguin",
+   "poster": "https://images.metahub.space/poster/medium/tt15435876/img",
    "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "8.2",
+   "releaseInfo": "2024",
+   "imdbRating": "8.6",
    "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy"
+    "Crime",
+    "Drama"
    ],
-   "description": "Shares Ichiro Okouchi (writer) with Devilman Crybaby.\nShares George Wada (producer) with Attack on Titan.\nStreaming on Netflix, Hulu, Crunchyroll.",
-   "runtime": "3 seasons, 50 episodes"
+   "description": "Tone match: antihero, paranoid.\nShares Nick Towne (writer) with Preacher (loved).\nStreaming on HBO Max, Spectrum On Demand.",
+   "runtime": "Miniseries, 8 episodes"
   },
   {
-   "id": "tt1561755",
+   "id": "tt10332508",
    "type": "series",
-   "name": "Bob's Burgers",
-   "poster": "https://images.metahub.space/poster/medium/tt1561755/img",
+   "name": "Primal",
+   "poster": "https://images.metahub.space/poster/medium/tt10332508/img",
    "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "8.2",
-   "genres": [
-    "Animation",
-    "Comedy"
-   ],
-   "description": "Shares Anthony Chun (director) with Rick and Morty, Solar Opposites (loved)…\nShares John Rice (director) with Rick and Morty.\nStreaming on Disney+, Hulu, fuboTV, YouTube TV, FXNow, Adult Swim, FOX One.",
-   "runtime": "16 seasons, 313 episodes"
-  },
-  {
-   "id": "tt14664414",
-   "type": "series",
-   "name": "Young Royals",
-   "poster": "https://images.metahub.space/poster/medium/tt14664414/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.2",
-   "genres": [
-    "Drama",
-    "Soap"
-   ],
-   "description": "Shares Edvin Ryding (actor) with 28 Years Later (loved).\nShared genres: Drama.\nStreaming on Netflix.",
-   "runtime": "3 seasons, 18 episodes"
-  },
-  {
-   "id": "tt0197159",
-   "type": "series",
-   "name": "Home Movies",
-   "poster": "https://images.metahub.space/poster/medium/tt0197159/img",
-   "posterShape": "poster",
-   "releaseInfo": "1999",
-   "imdbRating": "8.2",
-   "genres": [
-    "Animation",
-    "Comedy"
-   ],
-   "description": "Shared genres: Animation, Comedy.\nStreaming on HBO Max, YouTube TV, Adult Swim.",
-   "runtime": "4 seasons, 52 episodes"
-  },
-  {
-   "id": "tt5626028",
-   "type": "series",
-   "name": "My Hero Academia",
-   "poster": "https://images.metahub.space/poster/medium/tt5626028/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.2",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Hiroyuki Fujita (producer) with Attack on Titan.\nShares Yosuke Imai (producer) with Attack on Titan.\nStreaming on Netflix, Disney+, Hulu, Crunchyroll, Rakuten Viki, Tencent Video.",
-   "runtime": "8 seasons, 170 episodes"
-  },
-  {
-   "id": "tt7441658",
-   "type": "series",
-   "name": "Black Clover",
-   "poster": "https://images.metahub.space/poster/medium/tt7441658/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "8.2",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Hironori Tanaka (director) with JUJUTSU KAISEN.\nShares Naoki Matsuura (director) with Attack on Titan.",
-   "runtime": "2 seasons, 196 episodes"
-  },
-  {
-   "id": "tt0247902",
-   "type": "series",
-   "name": "Yu-Gi-Oh! Duel Monsters",
-   "poster": "https://images.metahub.space/poster/medium/tt0247902/img",
-   "posterShape": "poster",
-   "releaseInfo": "2000",
-   "imdbRating": "8.2",
+   "releaseInfo": "2019",
+   "imdbRating": "8.6",
    "genres": [
     "Action & Adventure",
     "Animation"
    ],
-   "description": "Shares Akihiko Inari (writer) with Cowboy Bebop (started).\nShares Kenjiro Tsuda (actor) with JUJUTSU KAISEN, One-Punch Man (started).\nStreaming on Prime Video, Disney+, JustWatch TV+, Crunchyroll, Retrocrush, DisneyNOW, Midnight Pulp, Kartoon Channel, RetroCrush, Cineverse.",
-   "runtime": "1 season, 224 episodes"
+   "description": "Tone match: animation-dark.\nNarrative match: nature-reasserts-itself.\nStreaming on HBO Max, YouTube TV, Adult Swim.",
+   "runtime": "4 seasons, 30 episodes"
+  },
+  {
+   "id": "tt1657563",
+   "type": "series",
+   "name": "Check It Out! with Dr. Steve Brule",
+   "poster": "https://images.metahub.space/poster/medium/tt1657563/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Tone match: surreal.\nShares John C. Reilly (creator) with Magnolia (loved), The Lobster (loved), Guardians of the Galaxy (liked).\nStreaming on Peacock, YouTube TV, Pure Flix, Peacock Premium+.",
+   "runtime": "4 seasons, 24 episodes"
+  },
+  {
+   "id": "tt2049116",
+   "type": "series",
+   "name": "Gomorrah",
+   "poster": "https://images.metahub.space/poster/medium/tt2049116/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: antihero.\nNarrative match: empires-decline, moral-injury, power-demands-cruelty (+2 more).\nStreaming on HBO Max.",
+   "runtime": "5 seasons, 58 episodes"
+  },
+  {
+   "id": "tt13991232",
+   "type": "series",
+   "name": "1883",
+   "poster": "https://images.metahub.space/poster/medium/tt13991232/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Shares Taylor Sheridan (creator) with Landman, Sicario (loved), Mayor of Kingstown (loved), Lioness (liked).\nShares Taylor Sheridan (writer) with Landman, Sicario (loved), Mayor of Kingstown (loved), Lioness (liked).\nStreaming on Paramount+.",
+   "runtime": "Miniseries, 10 episodes"
+  },
+  {
+   "id": "tt1266020",
+   "type": "series",
+   "name": "Parks and Recreation",
+   "poster": "https://images.metahub.space/poster/medium/tt1266020/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Shares Michael Schur (creator) with Black Mirror, The Good Place (loved).\nShares Nick Offerman (writer) with Devs, Civil War (loved), 22 Jump Street (loved), We're the Millers (loved).\nStreaming on Disney+, Peacock, Peacock Premium+.",
+   "runtime": "7 seasons, 122 episodes"
+  },
+  {
+   "id": "tt0129690",
+   "type": "series",
+   "name": "I'm Alan Partridge",
+   "poster": "https://images.metahub.space/poster/medium/tt0129690/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Shares Steve Coogan (creator) with The Other Guys (loved).\nShares Armando Iannucci (creator) with The Death of Stalin (loved).",
+   "runtime": "2 seasons, 12 episodes"
+  },
+  {
+   "id": "tt4236770",
+   "type": "series",
+   "name": "Yellowstone",
+   "poster": "https://images.metahub.space/poster/medium/tt4236770/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Shares Taylor Sheridan (creator) with Landman, Sicario (loved), Mayor of Kingstown (loved), Lioness (liked).\nShares Taylor Sheridan (writer) with Landman, Sicario (loved), Mayor of Kingstown (loved), Lioness (liked).\nStreaming on fuboTV, Peacock, Philo, YouTube TV, Peacock Premium+.",
+   "runtime": "5 seasons, 53 episodes"
+  },
+  {
+   "id": "tt3322312",
+   "type": "series",
+   "name": "Marvel's Daredevil",
+   "poster": "https://images.metahub.space/poster/medium/tt3322312/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Drew Goddard (creator) with Buffy the Vampire Slayer, World War Z (loved), The Good Place (loved)…\nShares Stan Lee (writer) with Legion (loved), Spider-Man: Into the Spider-Verse (loved), Iron Man (loved)…\nStreaming on Disney+.",
+   "runtime": "3 seasons, 39 episodes"
+  },
+  {
+   "id": "tt0773262",
+   "type": "series",
+   "name": "Dexter",
+   "poster": "https://images.metahub.space/poster/medium/tt0773262/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Shares Manny Coto (writer) with The Outer Limits, 24 (loved).\nShares Chip Johannessen (writer) with Homeland, 24 (loved).\nStreaming on fuboTV, Paramount+.",
+   "runtime": "8 seasons, 96 episodes"
+  },
+  {
+   "id": "tt0367279",
+   "type": "series",
+   "name": "Arrested Development",
+   "poster": "https://images.metahub.space/poster/medium/tt0367279/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Shares Ron Weiner (writer) with Silicon Valley (loved).\nShares Karey Dornetto (writer) with Fallout, Common Side Effects, Portlandia (loved).\nStreaming on Netflix.",
+   "runtime": "5 seasons, 84 episodes"
+  },
+  {
+   "id": "tt1486217",
+   "type": "series",
+   "name": "Archer",
+   "poster": "https://images.metahub.space/poster/medium/tt1486217/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Tone match: animation-dark.\nShares Mehar Sethi (writer) with BoJack Horseman (loved), It's Always Sunny in Philadelphia (loved).\nStreaming on Hulu.",
+   "runtime": "14 seasons, 140 episodes"
+  },
+  {
+   "id": "tt0106179",
+   "type": "series",
+   "name": "The X-Files",
+   "poster": "https://images.metahub.space/poster/medium/tt0106179/img",
+   "posterShape": "poster",
+   "releaseInfo": "1993",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Gillian Anderson (writer) with Hannibal (loved), Animals (loved).\nShares Frank Spotnitz (writer) with The Man in the High Castle (loved).\nStreaming on Disney+, Hulu.",
+   "runtime": "11 seasons, 218 episodes"
+  },
+  {
+   "id": "tt0096639",
+   "type": "series",
+   "name": "Lonesome Dove",
+   "poster": "https://images.metahub.space/poster/medium/tt0096639/img",
+   "posterShape": "poster",
+   "releaseInfo": "1989",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Shares Steve Buscemi (actor) with The Big Lebowski, Reservoir Dogs (loved), The Sopranos (started), Portlandia (loved)…\nShares Danny Glover (actor) with Sorry to Bother You (loved), The Royal Tenenbaums (liked), 2012 (loved).\nStreaming on Prime Video, fuboTV, Peacock, UP Faith & Family, Peacock Premium+, Shout! Factory.",
+   "runtime": "Miniseries, 4 episodes"
+  },
+  {
+   "id": "tt5421602",
+   "type": "series",
+   "name": "Anne with an E",
+   "poster": "https://images.metahub.space/poster/medium/tt5421602/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama",
+    "Family"
+   ],
+   "description": "Shares Jane Maggs (writer) with The Man Who Fell to Earth (loved).\nShares Helen Shaver (director) with Westworld (loved), Travelers, The Outer Limits, Person of Interest (loved).\nStreaming on Netflix.",
+   "runtime": "3 seasons, 27 episodes"
+  },
+  {
+   "id": "tt9174558",
+   "type": "series",
+   "name": "Dopesick",
+   "poster": "https://images.metahub.space/poster/medium/tt9174558/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Michael Keaton (producer) with The Other Guys (loved), Spider-Man: Homecoming (liked).\nShares Danny Strong (creator) with The Hunger Games: Mockingjay - Part 2 (liked).\nStreaming on Disney+, Hulu.",
+   "runtime": "Miniseries, 8 episodes"
+  },
+  {
+   "id": "tt13111040",
+   "type": "series",
+   "name": "The Offer",
+   "poster": "https://images.metahub.space/poster/medium/tt13111040/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Shares Adam Arkin (director) with The Americans, Succession (loved), Billions (liked), Fargo (started)…\nShares Miles Teller (producer) with Whiplash (loved), Divergent (liked).\nStreaming on Paramount+.",
+   "runtime": "Miniseries, 10 episodes"
+  },
+  {
+   "id": "tt9140342",
+   "type": "series",
+   "name": "It's a Sin",
+   "poster": "https://images.metahub.space/poster/medium/tt9140342/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Peter Hoar (director) with Altered Carbon, The Last of Us, The Last Kingdom (loved).\nShares Peter Hoar (producer) with Altered Carbon, The Last of Us, The Last Kingdom (loved).\nStreaming on HBO Max.",
+   "runtime": "Miniseries, 5 episodes"
+  },
+  {
+   "id": "tt4786824",
+   "type": "series",
+   "name": "The Crown",
+   "poster": "https://images.metahub.space/poster/medium/tt4786824/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Shares Philip Martin (director) with The Agency (loved).\nShares Benjamin Caron (director) with Andor (loved).\nStreaming on Netflix.",
+   "runtime": "6 seasons, 60 episodes"
+  },
+  {
+   "id": "tt5788792",
+   "type": "series",
+   "name": "The Marvelous Mrs. Maisel",
+   "poster": "https://images.metahub.space/poster/medium/tt5788792/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Daisy von Scherler Mayer (director) with Mad Men, Halt and Catch Fire (loved), Bosch, Shameless (liked).\nShares Jamie Babbit (director) with Shrinking (loved), Silicon Valley (loved), It's Always Sunny in Philadelphia (loved).\nStreaming on Prime Video.",
+   "runtime": "5 seasons, 43 episodes"
+  },
+  {
+   "id": "tt0380136",
+   "type": "series",
+   "name": "QI",
+   "poster": "https://images.metahub.space/poster/medium/tt0380136/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy",
+    "Talk"
+   ],
+   "description": "Shares Stephen Fry (actor) with V for Vendetta (liked), Sherlock Holmes: A Game of Shadows (loved).\nShares David Mitchell (actor) with Peep Show (loved).\nStreaming on BritBox.",
+   "runtime": "24 seasons, 372 episodes"
+  },
+  {
+   "id": "tt0111958",
+   "type": "series",
+   "name": "Father Ted",
+   "poster": "https://images.metahub.space/poster/medium/tt0111958/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Shares Declan Lowney (director) with Ted Lasso (loved).\nShares Pat Shortt (actor) with The Banshees of Inisherin (loved).\nStreaming on Prime Video, Britbox, Howdy.",
+   "runtime": "3 seasons, 24 episodes"
+  },
+  {
+   "id": "tt11165358",
+   "type": "series",
+   "name": "Adventure Time: Distant Lands",
+   "poster": "https://images.metahub.space/poster/medium/tt11165358/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Jack Pendarvis (writer) with SpongeBob SquarePants (loved).\nShares Charley Feldman (writer) with X-Men '97 (loved).\nStreaming on Hulu, HBO Max.",
+   "runtime": "Miniseries, 4 episodes"
+  },
+  {
+   "id": "tt2701582",
+   "type": "series",
+   "name": "Endeavour",
+   "poster": "https://images.metahub.space/poster/medium/tt2701582/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Shares Edward Bazalgette (director) with The Last Kingdom (loved).\nShares Edward Bazalgette (producer) with The Last Kingdom (loved).\nStreaming on Prime Video, PBS, PBS Masterpiece, Thirteen, WETA+.",
+   "runtime": "9 seasons, 35 episodes"
+  },
+  {
+   "id": "tt4082744",
+   "type": "series",
+   "name": "Detectorists",
+   "poster": "https://images.metahub.space/poster/medium/tt4082744/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Shares Toby Jones (actor) with Tinker Tailor Soldier Spy (loved), The Hunger Games (liked)…\nShares Aimee-Ffion Edwards (actor) with Slow Horses.\nStreaming on fuboTV, Acorn TV, AcornTV, Spectrum On Demand.",
+   "runtime": "3 seasons, 18 episodes"
+  },
+  {
+   "id": "tt0096697",
+   "type": "series",
+   "name": "The Simpsons",
+   "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
+   "posterShape": "poster",
+   "releaseInfo": "1989",
+   "imdbRating": "8.6",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Shares Michael Ferris (writer) with The Game (loved).\nShares Seth Rogen (writer) with INVINCIBLE, The Boys, Preacher (loved), The Studio (loved), Future Man (loved), Gen V…\nStreaming on Disney+, Hulu, fuboTV, YouTube TV, FXNow, FOX One.",
+   "runtime": "38 seasons, 816 episodes"
+  },
+  {
+   "id": "tt15248880",
+   "type": "series",
+   "name": "Adventure Time: Fionna and Cake",
+   "poster": "https://images.metahub.space/poster/medium/tt15248880/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Jack Pendarvis (writer) with SpongeBob SquarePants (loved).\nShares Fred Seibert (producer) with Castlevania (loved), Castlevania: Nocturne (loved).\nStreaming on HBO Max.",
+   "runtime": "2 seasons, 20 episodes"
+  },
+  {
+   "id": "tt8050756",
+   "type": "series",
+   "name": "The Owl House",
+   "poster": "https://images.metahub.space/poster/medium/tt8050756/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Charley Feldman (writer) with X-Men '97 (loved).\nShares Grey DeLisle (actor) with INVINCIBLE, The Legend of Vox Machina (loved), Sausage Party: Foodtopia (liked).\nStreaming on Disney+.",
+   "runtime": "3 seasons, 43 episodes"
+  },
+  {
+   "id": "tt10383046",
+   "type": "series",
+   "name": "Veneno",
+   "poster": "https://images.metahub.space/poster/medium/tt10383046/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Shares Alex Rodrigo (director) with Money Heist (loved).\nShares Sonia Martínez (producer) with Money Heist (loved).\nStreaming on HBO Max.",
+   "runtime": "Miniseries, 8 episodes"
+  },
+  {
+   "id": "tt0118273",
+   "type": "series",
+   "name": "Brass Eye",
+   "poster": "https://images.metahub.space/poster/medium/tt0118273/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Shares Gina McKee (actor) with Bodyguard.\nShares Doon Mackichan (actor) with Good Omens.",
+   "runtime": "1 season, 6 episodes"
+  },
+  {
+   "id": "tt3895150",
+   "type": "series",
+   "name": "Your Lie in April",
+   "poster": "https://images.metahub.space/poster/medium/tt3895150/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.6",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Atsuhiro Iwakami (producer) with Devilman Crybaby.\nShares Takuya Matsushita (producer) with Attack on Titan.\nStreaming on Netflix, Hulu, Crunchyroll.",
+   "runtime": "1 season, 22 episodes"
+  },
+  {
+   "id": "tt7278862",
+   "type": "series",
+   "name": "My Brilliant Friend",
+   "poster": "https://images.metahub.space/poster/medium/tt7278862/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Shares Mario Gianani (producer) with Conclave (loved).\nShares Jennifer Schuur (producer) with Hannibal (loved).\nStreaming on HBO Max.",
+   "runtime": "4 seasons, 34 episodes"
+  },
+  {
+   "id": "tt10590066",
+   "type": "series",
+   "name": "All Creatures Great & Small",
+   "poster": "https://images.metahub.space/poster/medium/tt10590066/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Andy Hay (director) with The Last Kingdom (loved).\nShares Samuel West (actor) with Darkest Hour (loved).\nStreaming on PBS Masterpiece, Thirteen, WETA+.",
+   "runtime": "7 seasons, 49 episodes"
+  },
+  {
+   "id": "tt0094525",
+   "type": "series",
+   "name": "Agatha Christie's Poirot",
+   "poster": "https://images.metahub.space/poster/medium/tt0094525/img",
+   "posterShape": "poster",
+   "releaseInfo": "1989",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Shares Philip Martin (director) with The Agency (loved).\nShares David Moore (director) with The Last Kingdom (loved).\nStreaming on Hulu, Britbox, PBS, Acorn TV, BritBox, PBS Masterpiece, AcornTV, Spectrum On Demand, Thirteen, WETA+.",
+   "runtime": "13 seasons, 70 episodes"
+  },
+  {
+   "id": "tt0403778",
+   "type": "series",
+   "name": "Long Way Round",
+   "poster": "https://images.metahub.space/poster/medium/tt0403778/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.6",
+   "genres": [
+    "Documentary",
+    "Reality"
+   ],
+   "description": "Shares Ewan McGregor (creator) with Black Hawk Down (loved).\nShares Ewan McGregor (producer) with Black Hawk Down (loved).\nStreaming on Apple TV.",
+   "runtime": "Miniseries, 7 episodes"
+  },
+  {
+   "id": "tt0421291",
+   "type": "series",
+   "name": "The European Side",
+   "poster": "https://images.metahub.space/poster/medium/tt0421291/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy",
+    "Family"
+   ],
+   "description": "Shared genres: Comedy, Family.",
+   "runtime": "6 seasons, 190 episodes"
+  },
+  {
+   "id": "tt1983079",
+   "type": "series",
+   "name": "Call the Midwife",
+   "poster": "https://images.metahub.space/poster/medium/tt1983079/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Shares Hugh Warren (producer) with The Gentlemen (loved).\nShares Pippa Harris (producer) with 1917 (loved).\nStreaming on Netflix.",
+   "runtime": "15 seasons, 117 episodes"
+  },
+  {
+   "id": "tt7562112",
+   "type": "series",
+   "name": "POSE",
+   "poster": "https://images.metahub.space/poster/medium/tt7562112/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Shares Brad Simpson (producer) with World War Z (loved).\nShares Nina Jacobson (producer) with The Hunger Games: Mockingjay - Part 2 (liked), The Hunger Games (liked).\nStreaming on Hulu.",
+   "runtime": "3 seasons, 26 episodes"
+  },
+  {
+   "id": "tt2311418",
+   "type": "series",
+   "name": "İşler Güçler",
+   "poster": "https://images.metahub.space/poster/medium/tt2311418/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Shared genres: Comedy.",
+   "runtime": "1 season, 41 episodes"
+  },
+  {
+   "id": "tt0075537",
+   "type": "series",
+   "name": "Mind Your Language",
+   "poster": "https://images.metahub.space/poster/medium/tt0075537/img",
+   "posterShape": "poster",
+   "releaseInfo": "1977",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Shared genres: Comedy.",
+   "runtime": "4 seasons, 42 episodes"
+  },
+  {
+   "id": "tt0096657",
+   "type": "series",
+   "name": "Mr. Bean",
+   "poster": "https://images.metahub.space/poster/medium/tt0096657/img",
+   "posterShape": "poster",
+   "releaseInfo": "1990",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Shared genres: Comedy.\nStreaming on Prime Video, Britbox, BritBox, Wonder Project.",
+   "runtime": "1 season, 14 episodes"
+  },
+  {
+   "id": "tt4156586",
+   "type": "series",
+   "name": "Permanent Roommates",
+   "poster": "https://images.metahub.space/poster/medium/tt4156586/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Shared genres: Comedy.\nStreaming on Prime Video.",
+   "runtime": "3 seasons, 17 episodes"
+  },
+  {
+   "id": "tt31862849",
+   "type": "series",
+   "name": "Very Parivarik",
+   "poster": "https://images.metahub.space/poster/medium/tt31862849/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Shared genres: Comedy.",
+   "runtime": "2 seasons, 20 episodes"
+  },
+  {
+   "id": "tt0417373",
+   "type": "series",
+   "name": "The Venture Bros.",
+   "poster": "https://images.metahub.space/poster/medium/tt0417373/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Juno John Lee (director) with Pantheon (loved).\nShares Keith Crofford (producer) with Rick and Morty.\nStreaming on YouTube TV.",
+   "runtime": "7 seasons, 81 episodes"
+  },
+  {
+   "id": "tt2433738",
+   "type": "series",
+   "name": "Wentworth",
+   "poster": "https://images.metahub.space/poster/medium/tt2433738/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Amanda Crittenden (producer) with The Leftovers (loved).\nShared genres: Crime, Drama.\nStreaming on Prime Video.",
+   "runtime": "9 seasons, 100 episodes"
+  },
+  {
+   "id": "tt3671754",
+   "type": "series",
+   "name": "Kardeş Payı",
+   "poster": "https://images.metahub.space/poster/medium/tt3671754/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+   ],
+   "description": "Shared genres: Comedy, Drama, Family.",
+   "runtime": "2 seasons, 35 episodes"
+  },
+  {
+   "id": "tt1733785",
+   "type": "series",
+   "name": "The Bridge",
+   "poster": "https://images.metahub.space/poster/medium/tt1733785/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Shares Kim Bodnia (actor) with F1 (loved).\nShares Charlotte Sieling (director) with The Americans, Homeland.\nStreaming on MZ Choice, Mhz Choice, Howdy.",
+   "runtime": "4 seasons, 38 episodes"
+  },
+  {
+   "id": "tt0088727",
+   "type": "series",
+   "name": "Anne of Green Gables",
+   "poster": "https://images.metahub.space/poster/medium/tt0088727/img",
+   "posterShape": "poster",
+   "releaseInfo": "1985",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama",
+    "Family"
+   ],
+   "description": "Shared genres: Drama, Family.",
+   "runtime": "Miniseries, 2 episodes"
+  },
+  {
+   "id": "tt1641384",
+   "type": "series",
+   "name": "Young Justice",
+   "poster": "https://images.metahub.space/poster/medium/tt1641384/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Mae Catt (writer) with The Legend of Vox Machina (loved).\nShares Jay Oliva (director) with Man of Steel (liked), Ant-Man (liked), Deadpool (loved).\nStreaming on HBO Max.",
+   "runtime": "4 seasons, 98 episodes"
+  },
+  {
+   "id": "tt0310455",
+   "type": "series",
+   "name": "Foyle's War",
+   "poster": "https://images.metahub.space/poster/medium/tt0310455/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "War & Politics"
+   ],
+   "description": "Shares Andy Hay (director) with The Last Kingdom (loved).\nShares Jeremy Swift (actor) with Ted Lasso (loved).\nStreaming on Acorn TV, AcornTV, Spectrum On Demand.",
+   "runtime": "9 seasons, 28 episodes"
+  },
+  {
+   "id": "tt1710308",
+   "type": "series",
+   "name": "Regular Show",
+   "poster": "https://images.metahub.space/poster/medium/tt1710308/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Kent Osborne (writer) with SpongeBob SquarePants (loved).\nShares Bill Oakley (writer) with Portlandia (loved).\nStreaming on Hulu, YouTube TV.",
+   "runtime": "8 seasons, 245 episodes"
+  },
+  {
+   "id": "tt15295490",
+   "type": "series",
+   "name": "Campus Diaries",
+   "poster": "https://images.metahub.space/poster/medium/tt15295490/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shared genres: Comedy, Drama.",
+   "runtime": "2 seasons, 22 episodes"
+  },
+  {
+   "id": "tt4580372",
+   "type": "series",
+   "name": "Merlí",
+   "poster": "https://images.metahub.space/poster/medium/tt4580372/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shared genres: Comedy, Drama.",
+   "runtime": "3 seasons, 40 episodes"
+  },
+  {
+   "id": "tt18249282",
+   "type": "series",
+   "name": "Shoresy",
+   "poster": "https://images.metahub.space/poster/medium/tt18249282/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shared genres: Comedy, Drama.\nStreaming on Hulu.",
+   "runtime": "5 seasons, 30 episodes"
+  },
+  {
+   "id": "tt26743760",
+   "type": "series",
+   "name": "The Apothecary Diaries",
+   "poster": "https://images.metahub.space/poster/medium/tt26743760/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "8.6",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Shares Katsuji Morishita (producer) with Attack on Titan.\nShares Katsuhiro Takei (producer) with JUJUTSU KAISEN.\nStreaming on Netflix, Hulu, Crunchyroll.",
+   "runtime": "1 season, 60 episodes"
+  },
+  {
+   "id": "tt13634792",
+   "type": "series",
+   "name": "Mouse",
+   "poster": "https://images.metahub.space/poster/medium/tt13634792/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Mystery"
+   ],
+   "description": "Shared genres: Crime, Mystery.\nStreaming on Prime Video, Rakuten Viki.",
+   "runtime": "1 season, 20 episodes"
+  },
+  {
+   "id": "tt0090509",
+   "type": "series",
+   "name": "The Return of Sherlock Holmes",
+   "poster": "https://images.metahub.space/poster/medium/tt0090509/img",
+   "posterShape": "poster",
+   "releaseInfo": "1986",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Shared genres: Crime, Drama, Mystery.\nStreaming on Prime Video.",
+   "runtime": "1 season, 13 episodes"
+  },
+  {
+   "id": "tt2359704",
+   "type": "series",
+   "name": "JoJo's Bizarre Adventure",
+   "poster": "https://images.metahub.space/poster/medium/tt2359704/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Toru Hamasaki (director) with Solo Leveling (loved).\nShares Daisuke Hirakawa (actor) with Solo Leveling (loved).\nStreaming on Netflix, Prime Video, Hulu, Crunchyroll.",
+   "runtime": "6 seasons, 202 episodes"
+  },
+  {
+   "id": "tt6385540",
+   "type": "series",
+   "name": "Hilda",
+   "poster": "https://images.metahub.space/poster/medium/tt6385540/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Nina Sosanya (actor) with Good Omens.\nShares Bella Ramsey (actor) with The Last of Us.\nStreaming on Netflix.",
+   "runtime": "3 seasons, 34 episodes"
+  },
+  {
+   "id": "tt0094517",
+   "type": "series",
+   "name": "Mystery Science Theater 3000",
+   "poster": "https://images.metahub.space/poster/medium/tt0094517/img",
+   "posterShape": "poster",
+   "releaseInfo": "1989",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shared genres: Comedy, Sci-Fi & Fantasy.\nStreaming on fuboTV, Peacock, Peacock Premium+.",
+   "runtime": "10 seasons, 176 episodes"
+  },
+  {
+   "id": "tt1534360",
+   "type": "series",
+   "name": "Ezel",
+   "poster": "https://images.metahub.space/poster/medium/tt1534360/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shared genres: Action & Adventure, Crime, Drama.",
+   "runtime": "2 seasons, 71 episodes"
+  },
+  {
+   "id": "tt0426719",
+   "type": "series",
+   "name": "Hunter x Hunter",
+   "poster": "https://images.metahub.space/poster/medium/tt0426719/img",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Ryota Yamaguchi (writer) with Cowboy Bebop (started).\nShared genres: Action & Adventure, Animation, Comedy, Drama, Sci-Fi & Fantasy.",
+   "runtime": "1 season, 62 episodes"
+  },
+  {
+   "id": "tt0080306",
+   "type": "series",
+   "name": "Yes Minister",
+   "poster": "https://images.metahub.space/poster/medium/tt0080306/img",
+   "posterShape": "poster",
+   "releaseInfo": "1980",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy",
+    "War & Politics"
+   ],
+   "description": "Shared genres: Comedy, War & Politics.\nStreaming on Britbox, BritBox.",
+   "runtime": "3 seasons, 21 episodes"
+  },
+  {
+   "id": "tt0086831",
+   "type": "series",
+   "name": "Yes, Prime Minister",
+   "poster": "https://images.metahub.space/poster/medium/tt0086831/img",
+   "posterShape": "poster",
+   "releaseInfo": "1986",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy",
+    "War & Politics"
+   ],
+   "description": "Shared genres: Comedy, War & Politics.\nStreaming on Britbox.",
+   "runtime": "2 seasons, 16 episodes"
+  },
+  {
+   "id": "tt0203082",
+   "type": "series",
+   "name": "Rurouni Kenshin: Trust & Betrayal",
+   "poster": "https://images.metahub.space/poster/medium/tt0203082/img",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Drama"
+   ],
+   "description": "Shares Tomokazu Seki (actor) with Steins;Gate, JUJUTSU KAISEN, Neon Genesis Evangelion.\nShared genres: Action & Adventure, Animation, Drama.",
+   "runtime": "1 season, 4 episodes"
+  },
+  {
+   "id": "tt9103932",
+   "type": "series",
+   "name": "Greatest Events of World War II in Colour",
+   "poster": "https://images.metahub.space/poster/medium/tt9103932/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.6",
+   "genres": [
+    "Documentary",
+    "War & Politics"
+   ],
+   "description": "Shares Derek Jacobi (actor) with Gladiator (loved), Murder on the Orient Express (liked).\nShared genres: War & Politics.\nStreaming on Netflix.",
+   "runtime": "1 season, 10 episodes"
+  },
+  {
+   "id": "tt9544034",
+   "type": "series",
+   "name": "The Family Man",
+   "poster": "https://images.metahub.space/poster/medium/tt9544034/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action & Adventure",
+    "Drama"
+   ],
+   "description": "Shared genres: Action & Adventure, Drama.\nStreaming on Prime Video.",
+   "runtime": "3 seasons, 26 episodes"
+  },
+  {
+   "id": "tt5320412",
+   "type": "series",
+   "name": "Scarlet Heart: Ryeo",
+   "poster": "https://images.metahub.space/poster/medium/tt5320412/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy",
+    "War & Politics"
+   ],
+   "description": "Shared genres: Drama, Sci-Fi & Fantasy, War & Politics.\nStreaming on Rakuten Viki.",
+   "runtime": "1 season, 20 episodes"
+  },
+  {
+   "id": "tt1494191",
+   "type": "series",
+   "name": "Oliver Stone's Untold History of the United States",
+   "poster": "https://images.metahub.space/poster/medium/tt1494191/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.6",
+   "genres": [
+    "Documentary",
+    "War & Politics"
+   ],
+   "description": "Shared genres: War & Politics.\nStreaming on JustWatch TV+.",
+   "runtime": "1 season, 10 episodes"
+  },
+  {
+   "id": "tt1513168",
+   "type": "series",
+   "name": "Through the Wormhole",
+   "poster": "https://images.metahub.space/poster/medium/tt1513168/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.6",
+   "genres": [
+    "Documentary"
+   ],
+   "description": "Shares Morgan Freeman (producer) with Se7en (loved), The Dark Knight (loved), The Dark Knight Rises (loved)…\nShares Morgan Freeman (actor) with Se7en (loved), The Dark Knight (loved), The Dark Knight Rises (loved)…\nStreaming on Philo, Science Channel.",
+   "runtime": "8 seasons, 62 episodes"
   }
  ]
 }

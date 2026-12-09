@@ -884,6 +884,39 @@
    "runtime": "5 seasons, 50 episodes"
   },
   {
+   "id": "tt4093826",
+   "type": "series",
+   "name": "Twin Peaks (2017)",
+   "poster": "https://images.metahub.space/poster/medium/tt4093826/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "8.5",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares David Lynch (creator) with Dune (loved).\nShares Laura Dern (actor) with Jurassic Park (loved).\nStreaming on Paramount+, MUBI.",
+   "runtime": "1 season, 18 episodes"
+  },
+  {
+   "id": "tt4834232",
+   "type": "series",
+   "name": "Critical Role",
+   "poster": "https://images.metahub.space/poster/medium/tt4834232/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "9.0",
+   "genres": [
+    "Action & Adventure",
+    "Comedy",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Ashley Johnson (creator) with The Mighty Nein, The Legend of Vox Machina (loved).\nShares Taliesin Jaffe (creator) with The Mighty Nein, The Legend of Vox Machina (loved).",
+   "runtime": "4 seasons, 424 episodes"
+  },
+  {
    "id": "tt9327706",
    "type": "series",
    "name": "Calls",
@@ -1100,6 +1133,36 @@
    "runtime": "5 seasons, 50 episodes"
   },
   {
+   "id": "tt0485842",
+   "type": "series",
+   "name": "Studio 60 on the Sunset Strip",
+   "poster": "https://images.metahub.space/poster/medium/tt0485842/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "8.3",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Aaron Sorkin (creator) with The West Wing (loved), The Social Network (loved), The Newsroom (loved)…\nShares Aaron Sorkin (writer) with The West Wing (loved), The Social Network (loved), The Newsroom (loved)…",
+   "runtime": "1 season, 22 episodes"
+  },
+  {
+   "id": "tt18335752",
+   "type": "series",
+   "name": "1923",
+   "poster": "https://images.metahub.space/poster/medium/tt18335752/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Shares Taylor Sheridan (creator) with Landman, Sicario (loved), Mayor of Kingstown (loved), Lioness (liked).\nShares Taylor Sheridan (writer) with Landman, Sicario (loved), Mayor of Kingstown (loved), Lioness (liked).\nStreaming on Paramount+.",
+   "runtime": "2 seasons, 15 episodes"
+  },
+  {
    "id": "tt13623608",
    "type": "series",
    "name": "The Curse",
@@ -1194,6 +1257,21 @@
    ],
    "description": "Tone match: surreal.\nNarrative match: emotionally-brutal-comedy, masculinity-in-crisis, nihilist-comedy (+1 more).",
    "runtime": "4 seasons, 49 episodes"
+  },
+  {
+   "id": "tt5516154",
+   "type": "series",
+   "name": "Godless",
+   "poster": "https://images.metahub.space/poster/medium/tt5516154/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "8.2",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Shares Scott Frank (creator) with Dept. Q, The Queen's Gambit, Minority Report (loved), Shameless (liked).\nShares Scott Frank (writer) with Dept. Q, The Queen's Gambit, Minority Report (loved), Shameless (liked).\nStreaming on Netflix.",
+   "runtime": "Miniseries, 7 episodes"
   },
   {
    "id": "tt2401256",
@@ -1338,6 +1416,37 @@
    "runtime": "3 seasons, 26 episodes"
   },
   {
+   "id": "tt9174536",
+   "type": "series",
+   "name": "The Comey Rule",
+   "poster": "https://images.metahub.space/poster/medium/tt9174536/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Shares Billy Ray (writer) with Animals (loved), The Hunger Games (liked).\nShares Shane Salerno (producer) with Avatar: The Way of Water (loved).",
+   "runtime": "Miniseries, 2 episodes"
+  },
+  {
+   "id": "tt2492296",
+   "type": "series",
+   "name": "Show Me a Hero",
+   "poster": "https://images.metahub.space/poster/medium/tt2492296/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.9",
+   "genres": [
+    "Crime",
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Shares David Simon (writer) with The Wire (loved).\nShares William F. Zorzi (writer) with The Wire (loved).\nStreaming on HBO Max.",
+   "runtime": "Miniseries, 6 episodes"
+  },
+  {
    "id": "tt14164730",
    "type": "series",
    "name": "Dexter: New Blood",
@@ -1445,110 +1554,6 @@
    ],
    "description": "Tone match: antihero.\nNarrative match: empires-decline, moral-injury, power-demands-cruelty (+2 more).\nStreaming on HBO Max.",
    "runtime": "5 seasons, 58 episodes"
-  },
-  {
-   "id": "tt4136774",
-   "type": "series",
-   "name": "The Ministry of Time",
-   "poster": "https://images.metahub.space/poster/medium/tt4136774/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.2",
-   "genres": [
-    "Action & Adventure",
-    "Drama"
-   ],
-   "description": "Tone match: cerebral.\nNarrative match: time-as-redemption.\nStreaming on ViX.",
-   "runtime": "4 seasons, 42 episodes"
-  },
-  {
-   "id": "tt13623580",
-   "type": "series",
-   "name": "Reservation Dogs",
-   "poster": "https://images.metahub.space/poster/medium/tt13623580/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.3",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Tone match: antihero, surreal.\nShares Taika Waititi (creator) with The Mandalorian, Jojo Rabbit (loved), Thor: Ragnarok (liked).\nStreaming on Hulu.",
-   "runtime": "3 seasons, 28 episodes"
-  },
-  {
-   "id": "tt8332130",
-   "type": "series",
-   "name": "Beforeigners",
-   "poster": "https://images.metahub.space/poster/medium/tt8332130/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "7.7",
-   "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: cerebral.\nNarrative match: past-wont-stay-buried, prodigal-son, puzzle-box (+2 more).",
-   "runtime": "2 seasons, 12 episodes"
-  },
-  {
-   "id": "tt5011816",
-   "type": "series",
-   "name": "Sneaky Pete",
-   "poster": "https://images.metahub.space/poster/medium/tt5011816/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.0",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Shares Bryan Cranston (creator) with Breaking Bad, The Studio (loved), Asteroid City (loved), Drive (loved).\nShares David Shore (creator) with The Outer Limits, House (loved).\nStreaming on Prime Video.",
-   "runtime": "3 seasons, 30 episodes"
-  },
-  {
-   "id": "tt8518136",
-   "type": "series",
-   "name": "Dickinson",
-   "poster": "https://images.metahub.space/poster/medium/tt8518136/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "7.6",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Tone match: surreal.\nShares David Gordon Green (director) with Pineapple Express (loved).\nStreaming on Apple TV.",
-   "runtime": "3 seasons, 30 episodes"
-  },
-  {
-   "id": "tt13991232",
-   "type": "series",
-   "name": "1883",
-   "poster": "https://images.metahub.space/poster/medium/tt13991232/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.6",
-   "genres": [
-    "Drama",
-    "Western"
-   ],
-   "description": "Shares Taylor Sheridan (creator) with Landman, Sicario (loved), Mayor of Kingstown (loved), Lioness (liked).\nShares Taylor Sheridan (writer) with Landman, Sicario (loved), Mayor of Kingstown (loved), Lioness (liked).\nStreaming on Paramount+.",
-   "runtime": "Miniseries, 10 episodes"
-  },
-  {
-   "id": "tt11204260",
-   "type": "series",
-   "name": "I May Destroy You",
-   "poster": "https://images.metahub.space/poster/medium/tt11204260/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Tone match: antihero, surreal.\nShares Philip Clarke (producer) with Peep Show (loved).\nStreaming on HBO Max, Spectrum On Demand.",
-   "runtime": "Miniseries, 12 episodes"
   }
  ]
 }

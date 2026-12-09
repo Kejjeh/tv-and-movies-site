@@ -95,6 +95,39 @@
    "runtime": "97 min"
   },
   {
+   "id": "tt5463162",
+   "type": "movie",
+   "name": "Deadpool 2",
+   "poster": "https://images.metahub.space/poster/medium/tt5463162/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "description": "Shares Rhett Reese (writer) with Deadpool (loved), Deadpool & Wolverine (loved), Zombieland (loved).\nShares Ryan Reynolds (writer) with Deadpool (loved), Deadpool & Wolverine (loved).\nStreaming on Disney+, HBO Max.",
+   "runtime": "120 min"
+  },
+  {
+   "id": "tt0432283",
+   "type": "movie",
+   "name": "Fantastic Mr. Fox",
+   "poster": "https://images.metahub.space/poster/medium/tt0432283/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "7.9",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family"
+   ],
+   "description": "Shares Wes Anderson (writer) with The Grand Budapest Hotel (loved), The French Dispatch of the Liberty…\nShares Noah Baumbach (writer) with Barbie (loved).\nStreaming on Disney+.",
+   "runtime": "87 min"
+  },
+  {
    "id": "tt0362270",
    "type": "movie",
    "name": "The Life Aquatic with Steve Zissou",
@@ -109,6 +142,52 @@
    ],
    "description": "Shares Wes Anderson (writer) with The Grand Budapest Hotel (loved), The French Dispatch of the Liberty…\nShares Noah Baumbach (writer) with Barbie (loved).",
    "runtime": "119 min"
+  },
+  {
+   "id": "tt1748122",
+   "type": "movie",
+   "name": "Moonrise Kingdom",
+   "poster": "https://images.metahub.space/poster/medium/tt1748122/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "7.7",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "description": "Shares Wes Anderson (writer) with The Grand Budapest Hotel (loved), The French Dispatch of the Liberty…\nShares Roman Coppola (writer) with The French Dispatch of the Liberty, Kansas Evening Sun (loved), Asteroid City (loved).",
+   "runtime": "94 min"
+  },
+  {
+   "id": "tt5104604",
+   "type": "movie",
+   "name": "Isle of Dogs",
+   "poster": "https://images.metahub.space/poster/medium/tt5104604/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "7.8",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Shares Wes Anderson (writer) with The Grand Budapest Hotel (loved), The French Dispatch of the Liberty…\nShares Jason Schwartzman (writer) with The French Dispatch of the Liberty, Kansas Evening Sun (loved)…\nStreaming on Disney+, HBO Max, Cinemax.",
+   "runtime": "101 min"
+  },
+  {
+   "id": "tt0151804",
+   "type": "movie",
+   "name": "Office Space",
+   "poster": "https://images.metahub.space/poster/medium/tt0151804/img",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Shares Mike Judge (writer) with Common Side Effects, Silicon Valley (loved).\nShares Mike Judge (director) with Common Side Effects, Silicon Valley (loved).\nStreaming on Paramount+.",
+   "runtime": "90 min"
   },
   {
    "id": "tt28014327",
@@ -140,6 +219,21 @@
    ],
    "description": "Tone match: surreal.\nShares Jamie Foxx (producer) with Django Unchained (loved), Baby Driver (loved), Collateral (loved)…\nStreaming on Netflix.",
    "runtime": "122 min"
+  },
+  {
+   "id": "tt0118749",
+   "type": "movie",
+   "name": "Boogie Nights",
+   "poster": "https://images.metahub.space/poster/medium/tt0118749/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "7.9",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Paul Thomas Anderson (writer) with There Will Be Blood, Magnolia (loved), One Battle After Another (loved).\nShares Paul Thomas Anderson (director) with There Will Be Blood, Magnolia (loved), One Battle After Another (loved).",
+   "runtime": "156 min"
   },
   {
    "id": "tt1341338",
@@ -195,6 +289,55 @@
    "runtime": "103 min"
   },
   {
+   "id": "tt0128445",
+   "type": "movie",
+   "name": "Rushmore",
+   "poster": "https://images.metahub.space/poster/medium/tt0128445/img",
+   "posterShape": "poster",
+   "releaseInfo": "1998",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Owen Wilson (writer) with The Royal Tenenbaums (liked), Loki (loved).\nShares Wes Anderson (writer) with The Grand Budapest Hotel (loved), The French Dispatch of the Liberty…",
+   "runtime": "93 min"
+  },
+  {
+   "id": "tt14230458",
+   "type": "movie",
+   "name": "Poor Things",
+   "poster": "https://images.metahub.space/poster/medium/tt14230458/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.7",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Science Fiction"
+   ],
+   "description": "Shares Andrew Lowe (producer) with Bugonia (loved), The Lobster (loved).\nShares Ed Guiney (producer) with Bugonia (loved), The Lobster (loved).\nStreaming on Disney+, Hulu.",
+   "runtime": "141 min"
+  },
+  {
+   "id": "tt1490017",
+   "type": "movie",
+   "name": "The Lego Movie",
+   "poster": "https://images.metahub.space/poster/medium/tt1490017/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "7.7",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ],
+   "description": "Shares Phil Lord (writer) with Spider-Man: Into the Spider-Verse (loved), Project Hail Mary (loved)…\nShares Christopher Miller (writer) with Spider-Man: Into the Spider-Verse (loved), Project Hail Mary (loved)…\nStreaming on Paramount+.",
+   "runtime": "100 min"
+  },
+  {
    "id": "tt14257582",
    "type": "movie",
    "name": "Wolfs",
@@ -242,6 +385,146 @@
    "runtime": "129 min"
   },
   {
+   "id": "tt0425112",
+   "type": "movie",
+   "name": "Hot Fuzz",
+   "poster": "https://images.metahub.space/poster/medium/tt0425112/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ],
+   "description": "Shares Edgar Wright (writer) with Baby Driver (loved), Ant-Man (liked), Scott Pilgrim vs. the World (loved).\nShares Tim Bevan (producer) with Tinker Tailor Soldier Spy (loved), O Brother, Where Art Thou? (loved)…\nStreaming on Starz.",
+   "runtime": "121 min"
+  },
+  {
+   "id": "tt0120789",
+   "type": "movie",
+   "name": "Pleasantville",
+   "poster": "https://images.metahub.space/poster/medium/tt0120789/img",
+   "posterShape": "poster",
+   "releaseInfo": "1998",
+   "imdbRating": "7.5",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy"
+   ],
+   "description": "Shares Steven Soderbergh (producer) with Michael Clayton (loved), Ocean's Eleven (loved), Ocean's Twelve (loved).\nShares Michael De Luca (producer) with The Social Network (loved), Moneyball (loved), Magnolia (loved), Shōgun (loved)…",
+   "runtime": "124 min"
+  },
+  {
+   "id": "tt3416742",
+   "type": "movie",
+   "name": "What We Do in the Shadows",
+   "poster": "https://images.metahub.space/poster/medium/tt3416742/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Horror"
+   ],
+   "description": "Shares Taika Waititi (writer) with The Mandalorian, Jojo Rabbit (loved), Thor: Ragnarok (liked).\nShares Jemaine Clement (writer) with Avatar: The Way of Water (loved).",
+   "runtime": "86 min"
+  },
+  {
+   "id": "tt0072431",
+   "type": "movie",
+   "name": "Young Frankenstein",
+   "poster": "https://images.metahub.space/poster/medium/tt0072431/img",
+   "posterShape": "poster",
+   "releaseInfo": "1974",
+   "imdbRating": "8.0",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Shares Gene Wilder (writer) with Blazing Saddles (loved).\nShares Mel Brooks (writer) with Blazing Saddles (loved).",
+   "runtime": "106 min"
+  },
+  {
+   "id": "tt31450459",
+   "type": "movie",
+   "name": "Digger",
+   "poster": "https://images.metahub.space/poster/medium/tt31450459/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "7.5",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Shares Jez Butterworth (writer) with MobLand, Edge of Tomorrow (loved), Spectre (loved), The Agency (loved).\nShares Tom Cruise (producer) with Edge of Tomorrow (loved), Minority Report (loved), Magnolia (loved)…",
+   "runtime": "129 min"
+  },
+  {
+   "id": "tt15799564",
+   "type": "movie",
+   "name": "Wild Horse Nine",
+   "poster": "https://images.metahub.space/poster/medium/tt15799564/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "8.1",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Thriller"
+   ],
+   "description": "Shares Martin McDonagh (writer) with In Bruges (loved), The Banshees of Inisherin (loved).\nShares Graham Broadbent (producer) with In Bruges (loved), The Banshees of Inisherin (loved).",
+   "runtime": "117 min"
+  },
+  {
+   "id": "tt0449059",
+   "type": "movie",
+   "name": "Little Miss Sunshine",
+   "poster": "https://images.metahub.space/poster/medium/tt0449059/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Michael Arndt (writer) with Oblivion (loved).\nShares Peter Saraf (producer) with Adaptation. (loved).",
+   "runtime": "102 min"
+  },
+  {
+   "id": "tt0101410",
+   "type": "movie",
+   "name": "Barton Fink",
+   "poster": "https://images.metahub.space/poster/medium/tt0101410/img",
+   "posterShape": "poster",
+   "releaseInfo": "1991",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shares Joel Coen (writer) with No Country for Old Men, O Brother, Where Art Thou? (loved), The Big Lebowski…\nShares Ethan Coen (writer) with No Country for Old Men, O Brother, Where Art Thou? (loved), The Big Lebowski…",
+   "runtime": "117 min"
+  },
+  {
+   "id": "tt1045658",
+   "type": "movie",
+   "name": "Silver Linings Playbook",
+   "poster": "https://images.metahub.space/poster/medium/tt1045658/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "7.7",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "description": "Shares Bob Weinstein (producer) with Inglourious Basterds (loved), Django Unchained (loved), Pulp Fiction…\nShares Jonathan Gordon (producer) with The Adjustment Bureau (loved).\nStreaming on YouTube TV, Lionsgate+.",
+   "runtime": "122 min"
+  },
+  {
    "id": "tt3553976",
    "type": "movie",
    "name": "Captain Fantastic",
@@ -255,6 +538,21 @@
    ],
    "description": "Shares Matt Ross (writer) with Silicon Valley (loved), Twelve Monkeys (loved), American Psycho (loved).\nShares Monica Levinson (producer) with The Trial of the Chicago 7 (loved).\nStreaming on JustWatch TV+.",
    "runtime": "119 min"
+  },
+  {
+   "id": "tt1306980",
+   "type": "movie",
+   "name": "50/50",
+   "poster": "https://images.metahub.space/poster/medium/tt1306980/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Seth Rogen (producer) with INVINCIBLE, The Boys, Preacher (loved), The Studio (loved), Future Man (loved)…\nShares Nathan Kahane (producer) with This Is the End (loved), Neighbors (loved).\nStreaming on Lionsgate+.",
+   "runtime": "100 min"
   },
   {
    "id": "tt0109830",
@@ -273,6 +571,22 @@
    "runtime": "142 min"
   },
   {
+   "id": "tt5083738",
+   "type": "movie",
+   "name": "The Favourite",
+   "poster": "https://images.metahub.space/poster/medium/tt5083738/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "7.5",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "History"
+   ],
+   "description": "Shares Andrew Lowe (producer) with Bugonia (loved), The Lobster (loved).\nShares Ed Guiney (producer) with Bugonia (loved), The Lobster (loved).",
+   "runtime": "120 min"
+  },
+  {
    "id": "tt0095705",
    "type": "movie",
    "name": "The Naked Gun: From the Files of Police Squad!",
@@ -286,6 +600,22 @@
    ],
    "description": "Shares Jerry Zucker (writer) with Airplane! (loved).\nShares Jim Abrahams (writer) with Airplane! (loved).\nStreaming on fuboTV, Paramount+.",
    "runtime": "86 min"
+  },
+  {
+   "id": "tt0089218",
+   "type": "movie",
+   "name": "The Goonies",
+   "poster": "https://images.metahub.space/poster/medium/tt0089218/img",
+   "posterShape": "poster",
+   "releaseInfo": "1985",
+   "imdbRating": "7.7",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Family"
+   ],
+   "description": "Shares Steven Spielberg (writer) with Minority Report (loved), Saving Private Ryan (loved), War of the Worlds (loved)…\nShares Steven Spielberg (producer) with Minority Report (loved), Saving Private Ryan (loved)…\nStreaming on HBO Max.",
+   "runtime": "114 min"
   },
   {
    "id": "tt2404463",
@@ -302,6 +632,37 @@
    ],
    "description": "Shares Katie Dippold (writer) with Widow's Bay (loved).\nShares Jenno Topping (producer) with Dawn of the Planet of the Apes (loved), Backrooms (loved), Man on Fire (liked).\nStreaming on Netflix.",
    "runtime": "117 min"
+  },
+  {
+   "id": "tt0327137",
+   "type": "movie",
+   "name": "Secondhand Lions",
+   "poster": "https://images.metahub.space/poster/medium/tt0327137/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "7.5",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+   ],
+   "description": "Shares Tim McCanlies (writer) with The Iron Giant (loved).\nShares Toby Emmerich (producer) with Barbie (loved), The Butterfly Effect (loved), Black Adam, Game Night (loved)…",
+   "runtime": "111 min"
+  },
+  {
+   "id": "tt0088846",
+   "type": "movie",
+   "name": "Brazil",
+   "poster": "https://images.metahub.space/poster/medium/tt0088846/img",
+   "posterShape": "poster",
+   "releaseInfo": "1985",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Science Fiction"
+   ],
+   "description": "Shares Terry Gilliam (writer) with Twelve Monkeys (loved), Fear and Loathing in Las Vegas (loved).\nShares Terry Gilliam (director) with Twelve Monkeys (loved), Fear and Loathing in Las Vegas (loved).",
+   "runtime": "143 min"
   },
   {
    "id": "tt0387808",
@@ -335,6 +696,38 @@
    "runtime": "92 min"
   },
   {
+   "id": "tt5462602",
+   "type": "movie",
+   "name": "The Big Sick",
+   "poster": "https://images.metahub.space/poster/medium/tt5462602/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.5",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "description": "Shares Kumail Nanjiani (writer) with Silicon Valley (loved), Eternals (liked), Portlandia (loved).\nShares Judd Apatow (producer) with Pineapple Express (loved), Superbad (loved).\nStreaming on Prime Video.",
+   "runtime": "120 min"
+  },
+  {
+   "id": "tt0314331",
+   "type": "movie",
+   "name": "Love Actually",
+   "poster": "https://images.metahub.space/poster/medium/tt0314331/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "7.5",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "description": "Shares Tim Bevan (producer) with Tinker Tailor Soldier Spy (loved), O Brother, Where Art Thou? (loved)…\nShares Eric Fellner (producer) with Tinker Tailor Soldier Spy (loved), O Brother, Where Art Thou? (loved)…\nStreaming on Netflix, Peacock, Starz, Peacock Premium+.",
+   "runtime": "135 min"
+  },
+  {
    "id": "tt3104988",
    "type": "movie",
    "name": "Crazy Rich Asians",
@@ -366,6 +759,36 @@
    "runtime": "15 min"
   },
   {
+   "id": "tt0340377",
+   "type": "movie",
+   "name": "The Station Agent",
+   "poster": "https://images.metahub.space/poster/medium/tt0340377/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Tom McCarthy (writer) with 2012 (loved).\nShares Tom McCarthy (director) with 2012 (loved).",
+   "runtime": "88 min"
+  },
+  {
+   "id": "tt0365748",
+   "type": "movie",
+   "name": "Shaun of the Dead",
+   "poster": "https://images.metahub.space/poster/medium/tt0365748/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Horror"
+   ],
+   "description": "Shares Edgar Wright (writer) with Baby Driver (loved), Ant-Man (liked), Scott Pilgrim vs. the World (loved).\nShares Tim Bevan (producer) with Tinker Tailor Soldier Spy (loved), O Brother, Where Art Thou? (loved)…\nStreaming on Starz.",
+   "runtime": "99 min"
+  },
+  {
    "id": "tt0266915",
    "type": "movie",
    "name": "Rush Hour 2",
@@ -380,6 +803,21 @@
    ],
    "description": "Shares Jeff Nathanson (writer) with Catch Me If You Can (loved).\nShares Michael De Luca (producer) with The Social Network (loved), Moneyball (loved), Magnolia (loved), Shōgun (loved)…\nStreaming on Paramount+.",
    "runtime": "90 min"
+  },
+  {
+   "id": "tt2562232",
+   "type": "movie",
+   "name": "Birdman or (The Unexpected Virtue of Ignorance)",
+   "poster": "https://images.metahub.space/poster/medium/tt2562232/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "7.7",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Arnon Milchan (producer) with The Lighthouse, Gone Girl (loved), Heat (loved), Fight Club…\nShares James W. Skotchdopole (producer) with Fallout, Django Unchained (loved), The Peripheral.\nStreaming on HBO Max.",
+   "runtime": "120 min"
   },
   {
    "id": "tt0015324",
@@ -432,6 +870,23 @@
    "runtime": "86 min"
   },
   {
+   "id": "tt0420223",
+   "type": "movie",
+   "name": "Stranger Than Fiction",
+   "poster": "https://images.metahub.space/poster/medium/tt0420223/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "7.5",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Shares Marc Forster (director) with World War Z (loved).\nShares Joseph Drake (producer) with American Psycho (loved), Neighbors (loved)…\nStreaming on Peacock, Lionsgate+, Peacock Premium+, Howdy.",
+   "runtime": "113 min"
+  },
+  {
    "id": "tt1272878",
    "type": "movie",
    "name": "2 Guns",
@@ -448,6 +903,23 @@
    "runtime": "109 min"
   },
   {
+   "id": "tt0096438",
+   "type": "movie",
+   "name": "Who Framed Roger Rabbit",
+   "poster": "https://images.metahub.space/poster/medium/tt0096438/img",
+   "posterShape": "poster",
+   "releaseInfo": "1988",
+   "imdbRating": "7.7",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Crime",
+    "Fantasy"
+   ],
+   "description": "Shares Robert Zemeckis (director) with Flight (loved).\nShares Steven Spielberg (producer) with Minority Report (loved), Saving Private Ryan (loved)…\nStreaming on Disney+.",
+   "runtime": "104 min"
+  },
+  {
    "id": "tt0088763",
    "type": "movie",
    "name": "Back to the Future",
@@ -462,6 +934,83 @@
    ],
    "description": "Shares Robert Zemeckis (writer) with Flight (loved).\nShares Robert Zemeckis (director) with Flight (loved).",
    "runtime": "116 min"
+  },
+  {
+   "id": "tt0096874",
+   "type": "movie",
+   "name": "Back to the Future Part II",
+   "poster": "https://images.metahub.space/poster/medium/tt0096874/img",
+   "posterShape": "poster",
+   "releaseInfo": "1989",
+   "imdbRating": "7.8",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Science Fiction"
+   ],
+   "description": "Shares Robert Zemeckis (writer) with Flight (loved).\nShares Robert Zemeckis (director) with Flight (loved).",
+   "runtime": "108 min"
+  },
+  {
+   "id": "tt0099088",
+   "type": "movie",
+   "name": "Back to the Future Part III",
+   "poster": "https://images.metahub.space/poster/medium/tt0099088/img",
+   "posterShape": "poster",
+   "releaseInfo": "1990",
+   "imdbRating": "7.5",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Science Fiction"
+   ],
+   "description": "Shares Robert Zemeckis (writer) with Flight (loved).\nShares Robert Zemeckis (director) with Flight (loved).",
+   "runtime": "119 min"
+  },
+  {
+   "id": "tt7979580",
+   "type": "movie",
+   "name": "The Mitchells vs. the Machines",
+   "poster": "https://images.metahub.space/poster/medium/tt7979580/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "7.6",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Shares Phil Lord (producer) with Spider-Man: Into the Spider-Verse (loved), Project Hail Mary (loved)…\nShares Christopher Miller (producer) with Spider-Man: Into the Spider-Verse (loved), Project Hail Mary (loved)…\nStreaming on Netflix.",
+   "runtime": "110 min"
+  },
+  {
+   "id": "tt3169706",
+   "type": "movie",
+   "name": "Pride",
+   "poster": "https://images.metahub.space/poster/medium/tt3169706/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Cameron McCracken (producer) with Enemy (loved).\nShares Bill Nighy (actor) with Castlevania (loved), The Man Who Fell to Earth (loved).",
+   "runtime": "120 min"
+  },
+  {
+   "id": "tt0113677",
+   "type": "movie",
+   "name": "Living in Oblivion",
+   "poster": "https://images.metahub.space/poster/medium/tt0113677/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "7.5",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Shares Marcus Viscidi (producer) with Billions (liked), We're the Millers (loved).\nShares Steve Buscemi (actor) with The Big Lebowski, Reservoir Dogs (loved), The Sopranos (started), Portlandia (loved)…\nStreaming on Philo, Fandor, Shout! Factory, Cineverse.",
+   "runtime": "90 min"
   },
   {
    "id": "tt1821694",
@@ -511,8 +1060,88 @@
     "Science Fiction",
     "TV Movie"
    ],
-   "description": "Tone match: animation-dark.\nShares Trey Parker (writer) with Team America: World Police (liked).\nStreaming on Paramount+.",
+   "description": "Tone match: animation-dark.\nShares Trey Parker (writer) with Team America: World Police (liked).\nStreaming on HBO Max, Paramount+.",
    "runtime": "49 min"
+  },
+  {
+   "id": "tt1979376",
+   "type": "movie",
+   "name": "Toy Story 4",
+   "poster": "https://images.metahub.space/poster/medium/tt1979376/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.6",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family"
+   ],
+   "description": "Shares Andrew Stanton (writer) with Tales from the Loop, Legion (loved), For All Mankind, Better Call Saul…\nShares Andrew Stanton (producer) with Tales from the Loop, Legion (loved), For All Mankind, Better Call Saul…\nStreaming on Disney+.",
+   "runtime": "100 min"
+  },
+  {
+   "id": "tt0088258",
+   "type": "movie",
+   "name": "This Is Spinal Tap",
+   "poster": "https://images.metahub.space/poster/medium/tt0088258/img",
+   "posterShape": "poster",
+   "releaseInfo": "1984",
+   "imdbRating": "7.9",
+   "genres": [
+    "Comedy",
+    "Music"
+   ],
+   "description": "Shares Rob Reiner (writer) with The Wolf of Wall Street (loved).\nShares Rob Reiner (director) with The Wolf of Wall Street (loved).\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "82 min"
+  },
+  {
+   "id": "tt0382932",
+   "type": "movie",
+   "name": "Ratatouille",
+   "poster": "https://images.metahub.space/poster/medium/tt0382932/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "8.1",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ],
+   "description": "Shares Brad Bird (writer) with The Iron Giant (loved).\nShares Andrew Stanton (producer) with Tales from the Loop, Legion (loved), For All Mankind, Better Call Saul…\nStreaming on Disney+.",
+   "runtime": "111 min"
+  },
+  {
+   "id": "tt0109707",
+   "type": "movie",
+   "name": "Ed Wood",
+   "poster": "https://images.metahub.space/poster/medium/tt0109707/img",
+   "posterShape": "poster",
+   "releaseInfo": "1994",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "History"
+   ],
+   "description": "Shares Michael Lehmann (producer) with Snowfall, The West Wing (loved).\nShares Johnny Depp (actor) with Murder on the Orient Express (liked), Fear and Loathing in Las Vegas (loved).",
+   "runtime": "127 min"
+  },
+  {
+   "id": "tt0101889",
+   "type": "movie",
+   "name": "The Fisher King",
+   "poster": "https://images.metahub.space/poster/medium/tt0101889/img",
+   "posterShape": "poster",
+   "releaseInfo": "1991",
+   "imdbRating": "7.5",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Terry Gilliam (director) with Twelve Monkeys (loved), Fear and Loathing in Las Vegas (loved).\nShares Debra Hill (producer) with Escape from New York (loved).",
+   "runtime": "138 min"
   },
   {
    "id": "tt0978762",
@@ -564,6 +1193,38 @@
    "runtime": "103 min"
   },
   {
+   "id": "tt1560139",
+   "type": "movie",
+   "name": "Boy",
+   "poster": "https://images.metahub.space/poster/medium/tt1560139/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "7.5",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Taika Waititi (writer) with The Mandalorian, Jojo Rabbit (loved), Thor: Ragnarok (liked).\nShares Cliff Curtis (producer) with Avatar: The Way of Water (loved), Training Day (loved).",
+   "runtime": "88 min"
+  },
+  {
+   "id": "tt0093779",
+   "type": "movie",
+   "name": "The Princess Bride",
+   "poster": "https://images.metahub.space/poster/medium/tt0093779/img",
+   "posterShape": "poster",
+   "releaseInfo": "1987",
+   "imdbRating": "8.0",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Shares Rob Reiner (director) with The Wolf of Wall Street (loved).\nShares Rob Reiner (producer) with The Wolf of Wall Street (loved).\nStreaming on Hulu, Philo, AMC+, AMC.",
+   "runtime": "99 min"
+  },
+  {
    "id": "tt3544112",
    "type": "movie",
    "name": "Sing Street",
@@ -579,6 +1240,67 @@
    ],
    "description": "Shares Anthony Bregman (producer) with Synecdoche, New York (loved), Eternal Sunshine of the Spotless Mind (loved).\nShares Bob Weinstein (producer) with Inglourious Basterds (loved), Django Unchained (loved), Pulp Fiction…\nStreaming on HBO Max, Starz.",
    "runtime": "105 min"
+  },
+  {
+   "id": "tt0063462",
+   "type": "movie",
+   "name": "The Producers",
+   "poster": "https://images.metahub.space/poster/medium/tt0063462/img",
+   "posterShape": "poster",
+   "releaseInfo": "1968",
+   "imdbRating": "7.5",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Shares Mel Brooks (writer) with Blazing Saddles (loved).\nShares Mel Brooks (director) with Blazing Saddles (loved).\nStreaming on Lionsgate+.",
+   "runtime": "89 min"
+  },
+  {
+   "id": "tt5580036",
+   "type": "movie",
+   "name": "I, Tonya",
+   "poster": "https://images.metahub.space/poster/medium/tt5580036/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.5",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Margot Robbie (producer) with Once Upon a Time... in Hollywood (loved), The Wolf of Wall Street (loved)…\nShares Tom Ackerley (producer) with Barbie (loved), Saltburn (loved).",
+   "runtime": "120 min"
+  },
+  {
+   "id": "tt1605783",
+   "type": "movie",
+   "name": "Midnight in Paris",
+   "poster": "https://images.metahub.space/poster/medium/tt1605783/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Shares Owen Wilson (actor) with The Royal Tenenbaums (liked), Loki (loved).\nShares Adrien Brody (actor) with The Grand Budapest Hotel (loved), The French Dispatch of the Liberty…\nStreaming on Sony Pictures Core.",
+   "runtime": "94 min"
+  },
+  {
+   "id": "tt4698684",
+   "type": "movie",
+   "name": "Hunt for the Wilderpeople",
+   "poster": "https://images.metahub.space/poster/medium/tt4698684/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.8",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Taika Waititi (writer) with The Mandalorian, Jojo Rabbit (loved), Thor: Ragnarok (liked).\nShares Taika Waititi (director) with The Mandalorian, Jojo Rabbit (loved), Thor: Ragnarok (liked).\nStreaming on Prime Video, fuboTV, Peacock, Peacock Premium+, Shout! Factory.",
+   "runtime": "101 min"
   },
   {
    "id": "tt29355505",
@@ -629,6 +1351,102 @@
    "runtime": "134 min"
   },
   {
+   "id": "tt2582496",
+   "type": "movie",
+   "name": "Me and Earl and the Dying Girl",
+   "poster": "https://images.metahub.space/poster/medium/tt2582496/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.7",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Jeremy Dawson (producer) with The Grand Budapest Hotel (loved), The French Dispatch of the Liberty…\nShares Steven M. Rales (producer) with The Grand Budapest Hotel (loved), The French Dispatch of the Liberty…",
+   "runtime": "105 min"
+  },
+  {
+   "id": "tt0158983",
+   "type": "movie",
+   "name": "South Park: Bigger, Longer & Uncut",
+   "poster": "https://images.metahub.space/poster/medium/tt0158983/img",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "imdbRating": "7.7",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Shares Scott Rudin (producer) with Devs, Annihilation, Ex Machina, There Will Be Blood, No Country for Old Men…\nShares Isaac Hayes (actor) with Escape from New York (loved).\nStreaming on fuboTV, Paramount+.",
+   "runtime": "81 min"
+  },
+  {
+   "id": "tt0119472",
+   "type": "movie",
+   "name": "Knockin' on Heaven's Door",
+   "poster": "https://images.metahub.space/poster/medium/tt0119472/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Til Schweiger (writer) with Inglourious Basterds (loved).\nShares Til Schweiger (producer) with Inglourious Basterds (loved).",
+   "runtime": "89 min"
+  },
+  {
+   "id": "tt7405458",
+   "type": "movie",
+   "name": "A Man Called Otto",
+   "poster": "https://images.metahub.space/poster/medium/tt7405458/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "7.5",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Tom Hanks (producer) with Charlie Wilson's War (loved), Saving Private Ryan (loved), Asteroid City (loved)…\nShares Celia D. Costas (producer) with Charlie Wilson's War (loved), A Quiet Place.\nStreaming on Hulu, fuboTV, YouTube TV.",
+   "runtime": "126 min"
+  },
+  {
+   "id": "tt0071853",
+   "type": "movie",
+   "name": "Monty Python and the Holy Grail",
+   "poster": "https://images.metahub.space/poster/medium/tt0071853/img",
+   "posterShape": "poster",
+   "releaseInfo": "1975",
+   "imdbRating": "8.1",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "description": "Shares Terry Gilliam (writer) with Twelve Monkeys (loved), Fear and Loathing in Las Vegas (loved).\nShares Michael Palin (writer) with The Death of Stalin (loved).\nStreaming on Prime Video, fuboTV, Peacock, Britbox, BritBox, Peacock Premium+, Shout! Factory.",
+   "runtime": "91 min"
+  },
+  {
+   "id": "tt15339456",
+   "type": "movie",
+   "name": "Marcel the Shell with Shoes On",
+   "poster": "https://images.metahub.space/poster/medium/tt15339456/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "7.6",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Drama",
+    "Family",
+    "Fantasy"
+   ],
+   "description": "Shares Jenny Slate (writer) with Everything Everywhere All at Once (loved).\nShares Caroline Kaplan (producer) with Sorry to Bother You (loved).",
+   "runtime": "90 min"
+  },
+  {
    "id": "tt1245526",
    "type": "movie",
    "name": "RED",
@@ -647,6 +1465,70 @@
    "runtime": "111 min"
   },
   {
+   "id": "tt0106677",
+   "type": "movie",
+   "name": "Dazed and Confused",
+   "poster": "https://images.metahub.space/poster/medium/tt0106677/img",
+   "posterShape": "poster",
+   "releaseInfo": "1993",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Sean Daniel (producer) with Tombstone (loved).\nShares James Jacks (producer) with Tombstone (loved).\nStreaming on Philo, AMC+.",
+   "runtime": "102 min"
+  },
+  {
+   "id": "tt2140373",
+   "type": "movie",
+   "name": "Saving Mr. Banks",
+   "poster": "https://images.metahub.space/poster/medium/tt2140373/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "7.5",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "History"
+   ],
+   "description": "Shares Andrew Mason (producer) with The Matrix (loved), The Matrix Reloaded (loved), The Matrix Revolutions (loved).\nShares Tom Hanks (actor) with Charlie Wilson's War (loved), Saving Private Ryan (loved), Asteroid City (loved)…\nStreaming on Disney+.",
+   "runtime": "126 min"
+  },
+  {
+   "id": "tt0268380",
+   "type": "movie",
+   "name": "Ice Age",
+   "poster": "https://images.metahub.space/poster/medium/tt0268380/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "7.5",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family"
+   ],
+   "description": "Shares John Leguizamo (actor) with The Odyssey (loved), John Wick: Chapter 2 (loved), The Menu (loved).\nShares Diedrich Bader (actor) with BoJack Horseman (loved).\nStreaming on Netflix, Disney+, fuboTV.",
+   "runtime": "81 min"
+  },
+  {
+   "id": "tt0435761",
+   "type": "movie",
+   "name": "Toy Story 3",
+   "poster": "https://images.metahub.space/poster/medium/tt0435761/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.3",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ],
+   "description": "Shares Andrew Stanton (writer) with Tales from the Loop, Legion (loved), For All Mankind, Better Call Saul…\nShares Michael Arndt (writer) with Oblivion (loved).\nStreaming on Disney+.",
+   "runtime": "103 min"
+  },
+  {
    "id": "tt0114709",
    "type": "movie",
    "name": "Toy Story",
@@ -662,6 +1544,21 @@
    ],
    "description": "Shares Andrew Stanton (writer) with Tales from the Loop, Legion (loved), For All Mankind, Better Call Saul…\nShares Joss Whedon (writer) with Buffy the Vampire Slayer, The Avengers (loved), Firefly (started)…\nStreaming on Disney+.",
    "runtime": "81 min"
+  },
+  {
+   "id": "tt0108122",
+   "type": "movie",
+   "name": "Short Cuts",
+   "poster": "https://images.metahub.space/poster/medium/tt0108122/img",
+   "posterShape": "poster",
+   "releaseInfo": "1993",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Tim Robbins (actor) with War of the Worlds (loved), Silo (loved).\nShares Julianne Moore (actor) with Children of Men (loved), The Big Lebowski, Magnolia (loved)…",
+   "runtime": "188 min"
   },
   {
    "id": "tt27613895",
@@ -693,725 +1590,6 @@
    ],
    "description": "Shares Ben Browning (producer) with Conclave (loved), The Invite (liked).\nShares Glen Basner (producer) with Arrival, Conclave (loved), The Invite (liked).",
    "runtime": "101 min"
-  },
-  {
-   "id": "tt6966692",
-   "type": "movie",
-   "name": "Green Book",
-   "poster": "https://images.metahub.space/poster/medium/tt6966692/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "History"
-   ],
-   "description": "Shares Peter Farrelly (writer) with Movie 43 (loved).\nShares Peter Farrelly (director) with Movie 43 (loved).\nStreaming on Netflix.",
-   "runtime": "130 min"
-  },
-  {
-   "id": "tt0198781",
-   "type": "movie",
-   "name": "Monsters, Inc.",
-   "poster": "https://images.metahub.space/poster/medium/tt0198781/img",
-   "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "8.1",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family",
-    "Fantasy"
-   ],
-   "description": "Shares Andrew Stanton (writer) with Tales from the Loop, Legion (loved), For All Mankind, Better Call Saul…\nShares Andrew Stanton (producer) with Tales from the Loop, Legion (loved), For All Mankind, Better Call Saul…\nStreaming on Disney+.",
-   "runtime": "92 min"
-  },
-  {
-   "id": "tt3915174",
-   "type": "movie",
-   "name": "Puss in Boots: The Last Wish",
-   "poster": "https://images.metahub.space/poster/medium/tt3915174/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "7.9",
-   "genres": [
-    "Adventure",
-    "Animation",
-    "Comedy",
-    "Family",
-    "Fantasy"
-   ],
-   "description": "Shares Ray Winstone (actor) with The Departed (loved), The Gentlemen (loved).\nShares Olivia Colman (actor) with The Night Manager, The Lobster (loved), Peep Show (loved), Fleabag (started).\nStreaming on Netflix.",
-   "runtime": "103 min"
-  },
-  {
-   "id": "tt1049413",
-   "type": "movie",
-   "name": "Up",
-   "poster": "https://images.metahub.space/poster/medium/tt1049413/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "8.3",
-   "genres": [
-    "Adventure",
-    "Animation",
-    "Comedy",
-    "Family"
-   ],
-   "description": "Shares Tom McCarthy (writer) with 2012 (loved).\nShares Andrew Stanton (producer) with Tales from the Loop, Legion (loved), For All Mankind, Better Call Saul…\nStreaming on Disney+.",
-   "runtime": "96 min"
-  },
-  {
-   "id": "tt0099800",
-   "type": "movie",
-   "name": "House Party",
-   "poster": "https://images.metahub.space/poster/medium/tt0099800/img",
-   "posterShape": "poster",
-   "releaseInfo": "1990",
-   "imdbRating": "6.5",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Shares Reginald Hudlin (writer) with Django Unchained (loved).\nShares Reginald Hudlin (director) with Django Unchained (loved).",
-   "runtime": "104 min"
-  },
-  {
-   "id": "tt10172266",
-   "type": "movie",
-   "name": "Red, White & Royal Blue",
-   "poster": "https://images.metahub.space/poster/medium/tt10172266/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.0",
-   "genres": [
-    "Comedy",
-    "Romance"
-   ],
-   "description": "Shares Uma Thurman (actor) with Pulp Fiction, Gattaca (loved).\nShares Clifton Collins Jr. (actor) with Pacific Rim (loved).\nStreaming on Prime Video.",
-   "runtime": "118 min"
-  },
-  {
-   "id": "tt5164432",
-   "type": "movie",
-   "name": "Love, Simon",
-   "poster": "https://images.metahub.space/poster/medium/tt5164432/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "7.5",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance"
-   ],
-   "description": "Shares Wyck Godfrey (producer) with Babylon (loved).\nShares Jennifer Garner (actor) with Deadpool & Wolverine (loved).\nStreaming on HBO Max, Cinemax.",
-   "runtime": "110 min"
-  },
-  {
-   "id": "tt26443616",
-   "type": "movie",
-   "name": "Hoppers",
-   "poster": "https://images.metahub.space/poster/medium/tt26443616/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "7.2",
-   "genres": [
-    "Adventure",
-    "Animation",
-    "Comedy",
-    "Family",
-    "Science Fiction"
-   ],
-   "description": "Shares Kiri Hart (producer) with The Creator (loved).\nShares Dave Franco (actor) with Now You See Me (loved), 21 Jump Street (loved), Neighbors (loved).\nStreaming on Disney+.",
-   "runtime": "104 min"
-  },
-  {
-   "id": "tt2096673",
-   "type": "movie",
-   "name": "Inside Out",
-   "poster": "https://images.metahub.space/poster/medium/tt2096673/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.1",
-   "genres": [
-    "Adventure",
-    "Animation",
-    "Comedy",
-    "Drama",
-    "Family"
-   ],
-   "description": "Shares Andrew Stanton (producer) with Tales from the Loop, Legion (loved), For All Mankind, Better Call Saul…\nShares Kyle MacLachlan (actor) with Fallout, Dune (loved), Portlandia (loved).\nStreaming on Disney+.",
-   "runtime": "95 min"
-  },
-  {
-   "id": "tt1675434",
-   "type": "movie",
-   "name": "The Intouchables",
-   "poster": "https://images.metahub.space/poster/medium/tt1675434/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Shares Nicolas Duval Adassovsky (producer) with The Death of Stalin (loved).\nShares Laurent Zeitoun (producer) with The Death of Stalin (loved).\nStreaming on Lionsgate+.",
-   "runtime": "113 min"
-  },
-  {
-   "id": "tt10375624",
-   "type": "movie",
-   "name": "Voicemails for Isabelle",
-   "poster": "https://images.metahub.space/poster/medium/tt10375624/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "7.3",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance"
-   ],
-   "description": "Shares Steve Tisch (producer) with Snatch (loved), American History X (loved).\nShares Nick Offerman (actor) with Devs, Civil War (loved), 22 Jump Street (loved), We're the Millers (loved).\nStreaming on Netflix.",
-   "runtime": "119 min"
-  },
-  {
-   "id": "tt14205554",
-   "type": "movie",
-   "name": "KPop Demon Hunters",
-   "poster": "https://images.metahub.space/poster/medium/tt14205554/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "7.4",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Fantasy",
-    "Music"
-   ],
-   "description": "Shares Daniel Dae Kim (actor) with Pantheon (loved), Lost (started).\nShares Lee Byung-hun (actor) with Squid Game (loved).\nStreaming on Netflix.",
-   "runtime": "96 min"
-  },
-  {
-   "id": "tt26394837",
-   "type": "movie",
-   "name": "Code 3",
-   "poster": "https://images.metahub.space/poster/medium/tt26394837/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "7.2",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Shares Lil Rel Howery (producer) with Get Out (loved), Judas and the Black Messiah (loved).\nShares Rob Riggle (actor) with 21 Jump Street (loved).\nStreaming on Hulu.",
-   "runtime": "100 min"
-  },
-  {
-   "id": "tt0086960",
-   "type": "movie",
-   "name": "Beverly Hills Cop",
-   "poster": "https://images.metahub.space/poster/medium/tt0086960/img",
-   "posterShape": "poster",
-   "releaseInfo": "1984",
-   "imdbRating": "7.4",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Crime"
-   ],
-   "description": "Shares Jerry Bruckheimer (producer) with Black Hawk Down (loved), F1 (loved).\nShares Ronny Cox (actor) with RoboCop (loved), Total Recall (loved).\nStreaming on Paramount+.",
-   "runtime": "105 min"
-  },
-  {
-   "id": "tt21800162",
-   "type": "movie",
-   "name": "There's Still Tomorrow",
-   "poster": "https://images.metahub.space/poster/medium/tt21800162/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.7",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "History"
-   ],
-   "description": "Shares Mario Gianani (producer) with Conclave (loved).\nShares Lorenzo Gangarossa (producer) with Conclave (loved).",
-   "runtime": "118 min"
-  },
-  {
-   "id": "tt0317219",
-   "type": "movie",
-   "name": "Cars",
-   "poster": "https://images.metahub.space/poster/medium/tt0317219/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "7.3",
-   "genres": [
-    "Adventure",
-    "Animation",
-    "Comedy",
-    "Family"
-   ],
-   "description": "Shares Owen Wilson (actor) with The Royal Tenenbaums (liked), Loki (loved).\nShares Tony Shalhoub (actor) with Gattaca (loved), Too Big to Fail (loved).\nStreaming on Disney+.",
-   "runtime": "117 min"
-  },
-  {
-   "id": "tt2388725",
-   "type": "movie",
-   "name": "Paperman",
-   "poster": "https://images.metahub.space/poster/medium/tt2388725/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "8.2",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Shares Kari Wahlgren (actor) with Rick and Morty, Solar Opposites (loved).\nShared genres: Animation, Comedy, Family, Fantasy, Romance.\nStreaming on Disney+.",
-   "runtime": "7 min"
-  },
-  {
-   "id": "tt4729430",
-   "type": "movie",
-   "name": "Klaus",
-   "poster": "https://images.metahub.space/poster/medium/tt4729430/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.2",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family"
-   ],
-   "description": "Shares Jason Schwartzman (actor) with The French Dispatch of the Liberty, Kansas Evening Sun (loved)…\nShares J.K. Simmons (actor) with Counterpart (loved), INVINCIBLE, Whiplash (loved), Burn After Reading (loved)…\nStreaming on Netflix.",
-   "runtime": "97 min"
-  },
-  {
-   "id": "tt3672742",
-   "type": "movie",
-   "name": "Turbo Kid",
-   "poster": "https://images.metahub.space/poster/medium/tt3672742/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "6.7",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Science Fiction"
-   ],
-   "description": "Shares Michael Ironside (actor) with Starship Troopers (loved), Total Recall (loved), The Machinist (liked)…\nShares Catherine Nadeau (producer) with Arrival.\nStreaming on Prime Video, fuboTV.",
-   "runtime": "95 min"
-  },
-  {
-   "id": "tt0070735",
-   "type": "movie",
-   "name": "The Sting",
-   "poster": "https://images.metahub.space/poster/medium/tt0070735/img",
-   "posterShape": "poster",
-   "releaseInfo": "1973",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Shares Charles Durning (actor) with O Brother, Where Art Thou? (loved).\nShares Robert Redford (actor) with Captain America: The Winter Soldier (liked).\nStreaming on Prime Video, YouTube TV.",
-   "runtime": "129 min"
-  },
-  {
-   "id": "tt0017925",
-   "type": "movie",
-   "name": "The General",
-   "poster": "https://images.metahub.space/poster/medium/tt0017925/img",
-   "posterShape": "poster",
-   "releaseInfo": "1926",
-   "imdbRating": "8.1",
-   "genres": [
-    "Comedy",
-    "Romance",
-    "War"
-   ],
-   "description": "Shared genres: Comedy, Romance, War.\nStreaming on Prime Video, fuboTV, JustWatch TV+, MGM+, FlixFling, Cohen Media, Kino Film Collection, Artiflix.",
-   "runtime": "79 min"
-  },
-  {
-   "id": "tt0060474",
-   "type": "movie",
-   "name": "Don't Look Now... We're Being Shot At!",
-   "poster": "https://images.metahub.space/poster/medium/tt0060474/img",
-   "posterShape": "poster",
-   "releaseInfo": "1966",
-   "imdbRating": "7.8",
-   "genres": [
-    "Comedy",
-    "War"
-   ],
-   "description": "Shared genres: Comedy, War.\nStreaming on France Channel.",
-   "runtime": "132 min"
-  },
-  {
-   "id": "tt0032553",
-   "type": "movie",
-   "name": "The Great Dictator",
-   "poster": "https://images.metahub.space/poster/medium/tt0032553/img",
-   "posterShape": "poster",
-   "releaseInfo": "1940",
-   "imdbRating": "8.4",
-   "genres": [
-    "Comedy",
-    "War"
-   ],
-   "description": "Shared genres: Comedy, War.\nStreaming on Prime Video, fuboTV, HBO Max, Criterion Channel, IndieFlix Shorts.",
-   "runtime": "124 min"
-  },
-  {
-   "id": "tt0211915",
-   "type": "movie",
-   "name": "Amélie",
-   "poster": "https://images.metahub.space/poster/medium/tt0211915/img",
-   "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy",
-    "Romance"
-   ],
-   "description": "Shared genres: Comedy, Romance.",
-   "runtime": "122 min"
-  },
-  {
-   "id": "tt0045152",
-   "type": "movie",
-   "name": "Singin' in the Rain",
-   "poster": "https://images.metahub.space/poster/medium/tt0045152/img",
-   "posterShape": "poster",
-   "releaseInfo": "1952",
-   "imdbRating": "8.3",
-   "genres": [
-    "Comedy",
-    "Romance"
-   ],
-   "description": "Shared genres: Comedy, Romance.\nStreaming on HBO Max.",
-   "runtime": "103 min"
-  },
-  {
-   "id": "tt0053291",
-   "type": "movie",
-   "name": "Some Like It Hot",
-   "poster": "https://images.metahub.space/poster/medium/tt0053291/img",
-   "posterShape": "poster",
-   "releaseInfo": "1959",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Romance"
-   ],
-   "description": "Shared genres: Comedy, Crime, Romance.\nStreaming on Prime Video, YouTube TV, MGM+.",
-   "runtime": "123 min"
-  },
-  {
-   "id": "tt0271383",
-   "type": "movie",
-   "name": "A Dog's Will",
-   "poster": "https://images.metahub.space/poster/medium/tt0271383/img",
-   "posterShape": "poster",
-   "releaseInfo": "2000",
-   "imdbRating": "8.6",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Shared genres: Comedy, Drama, Fantasy, Romance.",
-   "runtime": "102 min"
-  },
-  {
-   "id": "tt0135007",
-   "type": "movie",
-   "name": "Three Men and a Leg",
-   "poster": "https://images.metahub.space/poster/medium/tt0135007/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "7.7",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Shared genres: Comedy.",
-   "runtime": "98 min"
-  },
-  {
-   "id": "tt0109424",
-   "type": "movie",
-   "name": "Chungking Express",
-   "poster": "https://images.metahub.space/poster/medium/tt0109424/img",
-   "posterShape": "poster",
-   "releaseInfo": "1994",
-   "imdbRating": "7.9",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance"
-   ],
-   "description": "Shared genres: Comedy, Drama, Romance.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "102 min"
-  },
-  {
-   "id": "tt0021749",
-   "type": "movie",
-   "name": "City Lights",
-   "poster": "https://images.metahub.space/poster/medium/tt0021749/img",
-   "posterShape": "poster",
-   "releaseInfo": "1931",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance"
-   ],
-   "description": "Shared genres: Comedy, Drama, Romance.\nStreaming on Prime Video, HBO Max, Criterion Channel.",
-   "runtime": "87 min"
-  },
-  {
-   "id": "tt0112870",
-   "type": "movie",
-   "name": "Dilwale Dulhania Le Jayenge",
-   "poster": "https://images.metahub.space/poster/medium/tt0112870/img",
-   "posterShape": "poster",
-   "releaseInfo": "1995",
-   "imdbRating": "8.0",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance"
-   ],
-   "description": "Shared genres: Comedy, Drama, Romance.\nStreaming on Netflix.",
-   "runtime": "190 min"
-  },
-  {
-   "id": "tt0027977",
-   "type": "movie",
-   "name": "Modern Times",
-   "poster": "https://images.metahub.space/poster/medium/tt0027977/img",
-   "posterShape": "poster",
-   "releaseInfo": "1936",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance"
-   ],
-   "description": "Shared genres: Comedy, Drama, Romance.\nStreaming on Prime Video, HBO Max, YouTube TV, Criterion Channel.",
-   "runtime": "87 min"
-  },
-  {
-   "id": "tt0046250",
-   "type": "movie",
-   "name": "Roman Holiday",
-   "poster": "https://images.metahub.space/poster/medium/tt0046250/img",
-   "posterShape": "poster",
-   "releaseInfo": "1953",
-   "imdbRating": "8.0",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance"
-   ],
-   "description": "Shared genres: Comedy, Drama, Romance.\nStreaming on fuboTV, MGM+, Philo.",
-   "runtime": "119 min"
-  },
-  {
-   "id": "tt0053604",
-   "type": "movie",
-   "name": "The Apartment",
-   "poster": "https://images.metahub.space/poster/medium/tt0053604/img",
-   "posterShape": "poster",
-   "releaseInfo": "1960",
-   "imdbRating": "8.3",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance"
-   ],
-   "description": "Shared genres: Comedy, Drama, Romance.\nStreaming on YouTube TV.",
-   "runtime": "126 min"
-  },
-  {
-   "id": "tt0110877",
-   "type": "movie",
-   "name": "The Postman",
-   "poster": "https://images.metahub.space/poster/medium/tt0110877/img",
-   "posterShape": "poster",
-   "releaseInfo": "1994",
-   "imdbRating": "7.8",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance"
-   ],
-   "description": "Shared genres: Comedy, Drama, Romance.",
-   "runtime": "114 min"
-  },
-  {
-   "id": "tt5074352",
-   "type": "movie",
-   "name": "Dangal",
-   "poster": "https://images.metahub.space/poster/medium/tt5074352/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.3",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Family"
-   ],
-   "description": "Shared genres: Comedy, Drama, Family.\nStreaming on Netflix.",
-   "runtime": "161 min"
-  },
-  {
-   "id": "tt3011894",
-   "type": "movie",
-   "name": "Wild Tales",
-   "poster": "https://images.metahub.space/poster/medium/tt3011894/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "8.1",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Shared genres: Comedy, Drama, Thriller.",
-   "runtime": "122 min"
-  },
-  {
-   "id": "tt0015864",
-   "type": "movie",
-   "name": "The Gold Rush",
-   "poster": "https://images.metahub.space/poster/medium/tt0015864/img",
-   "posterShape": "poster",
-   "releaseInfo": "1925",
-   "imdbRating": "8.1",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Shared genres: Adventure, Comedy, Drama.\nStreaming on Prime Video, HBO Max, Criterion Channel, History Vault, Eternal Family, FILMBOX+ Now, Artiflix.",
-   "runtime": "95 min"
-  },
-  {
-   "id": "tt14577874",
-   "type": "movie",
-   "name": "It's What's Inside",
-   "poster": "https://images.metahub.space/poster/medium/tt14577874/img",
-   "posterShape": "poster",
-   "releaseInfo": "2024",
-   "imdbRating": "6.6",
-   "genres": [
-    "Comedy",
-    "Mystery",
-    "Science Fiction"
-   ],
-   "description": "Shared genres: Comedy, Mystery, Science Fiction.\nStreaming on Netflix.",
-   "runtime": "105 min"
-  },
-  {
-   "id": "tt6969946",
-   "type": "movie",
-   "name": "In a Heartbeat",
-   "poster": "https://images.metahub.space/poster/medium/tt6969946/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "7.6",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Romance"
-   ],
-   "description": "Shared genres: Animation, Comedy, Romance.",
-   "runtime": "4 min"
-  },
-  {
-   "id": "tt0034172",
-   "type": "movie",
-   "name": "Shadow of the Thin Man",
-   "poster": "https://images.metahub.space/poster/medium/tt0034172/img",
-   "posterShape": "poster",
-   "releaseInfo": "1941",
-   "imdbRating": "7.2",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Mystery"
-   ],
-   "description": "Shared genres: Comedy, Crime, Mystery.\nStreaming on HBO Max.",
-   "runtime": "97 min"
-  },
-  {
-   "id": "tt1187043",
-   "type": "movie",
-   "name": "3 Idiots",
-   "poster": "https://images.metahub.space/poster/medium/tt1187043/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "8.4",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Shared genres: Comedy, Drama.",
-   "runtime": "171 min"
-  },
-  {
-   "id": "tt0053779",
-   "type": "movie",
-   "name": "La Dolce Vita",
-   "poster": "https://images.metahub.space/poster/medium/tt0053779/img",
-   "posterShape": "poster",
-   "releaseInfo": "1960",
-   "imdbRating": "8.0",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Shared genres: Comedy, Drama.",
-   "runtime": "174 min"
-  },
-  {
-   "id": "tt0118799",
-   "type": "movie",
-   "name": "Life Is Beautiful",
-   "poster": "https://images.metahub.space/poster/medium/tt0118799/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "8.6",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Shared genres: Comedy, Drama.\nStreaming on Paramount+.",
-   "runtime": "116 min"
-  },
-  {
-   "id": "tt0012349",
-   "type": "movie",
-   "name": "The Kid",
-   "poster": "https://images.metahub.space/poster/medium/tt0012349/img",
-   "posterShape": "poster",
-   "releaseInfo": "1921",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Shared genres: Comedy, Drama.\nStreaming on fuboTV, HBO Max, JustWatch TV+, MGM+, Philo, YouTube TV, Criterion Channel, Pure Flix, FlixFling, Great American Pure Flix, Cineverse.",
-   "runtime": "68 min"
   }
  ]
 }

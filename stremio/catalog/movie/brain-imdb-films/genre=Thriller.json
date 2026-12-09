@@ -1,6 +1,53 @@
 {
  "metas": [
   {
+   "id": "tt15176374",
+   "type": "movie",
+   "name": "UnPaarvayil",
+   "poster": "https://images.metahub.space/poster/medium/tt15176374/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "8.9",
+   "genres": [
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Shared genres: Mystery, Thriller.",
+   "runtime": "117 min"
+  },
+  {
+   "id": "tt5354160",
+   "type": "movie",
+   "name": "Mirror Game",
+   "poster": "https://images.metahub.space/poster/medium/tt5354160/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.8",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Shared genres: Crime, Mystery, Thriller.\nStreaming on Hoichoi.",
+   "runtime": "144 min"
+  },
+  {
+   "id": "tt34515768",
+   "type": "movie",
+   "name": "O.M: Operation Mole",
+   "poster": "https://images.metahub.space/poster/medium/tt34515768/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "8.7",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "description": "Shared genres: Action, Crime, Thriller.",
+   "runtime": "178 min"
+  },
+  {
    "id": "tt0054215",
    "type": "movie",
    "name": "Psycho",
@@ -15,6 +62,22 @@
    ],
    "description": "Shares Joseph Stefano (writer) with The Outer Limits.\nShared genres: Horror, Mystery, Thriller.\nStreaming on Netflix.",
    "runtime": "109 min"
+  },
+  {
+   "id": "tt0054407",
+   "type": "movie",
+   "name": "Le Trou",
+   "poster": "https://images.metahub.space/poster/medium/tt0054407/img",
+   "posterShape": "poster",
+   "releaseInfo": "1960",
+   "imdbRating": "8.5",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shared genres: Crime, Drama, Thriller.\nStreaming on Criterion Channel.",
+   "runtime": "132 min"
   },
   {
    "id": "tt0081505",
@@ -47,6 +110,117 @@
    "runtime": "137 min"
   },
   {
+   "id": "tt4987556",
+   "type": "movie",
+   "name": "Thani Oruvan",
+   "poster": "https://images.metahub.space/poster/medium/tt4987556/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action",
+    "Thriller"
+   ],
+   "description": "Shared genres: Action, Thriller.\nStreaming on Sun Nxt.",
+   "runtime": "159 min"
+  },
+  {
+   "id": "tt9900782",
+   "type": "movie",
+   "name": "Kaithi",
+   "poster": "https://images.metahub.space/poster/medium/tt9900782/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "description": "Shared genres: Action, Crime, Thriller.\nStreaming on Prime Video, Hulu.",
+   "runtime": "147 min"
+  },
+  {
+   "id": "tt0376127",
+   "type": "movie",
+   "name": "Anniyan",
+   "poster": "https://images.metahub.space/poster/medium/tt0376127/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shared genres: Action, Crime, Drama, Thriller.\nStreaming on Sun Nxt.",
+   "runtime": "181 min"
+  },
+  {
+   "id": "tt0058625",
+   "type": "movie",
+   "name": "Woman in the Dunes",
+   "poster": "https://images.metahub.space/poster/medium/tt0058625/img",
+   "posterShape": "poster",
+   "releaseInfo": "1964",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shared genres: Drama, Thriller.\nStreaming on Criterion Channel, Darkroom.",
+   "runtime": "147 min"
+  },
+  {
+   "id": "tt3417422",
+   "type": "movie",
+   "name": "Drishyam",
+   "poster": "https://images.metahub.space/poster/medium/tt3417422/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shared genres: Crime, Drama, Thriller.",
+   "runtime": "164 min"
+  },
+  {
+   "id": "tt5959980",
+   "type": "movie",
+   "name": "Vada Chennai",
+   "poster": "https://images.metahub.space/poster/medium/tt5959980/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shared genres: Crime, Drama, Thriller.\nStreaming on Hulu.",
+   "runtime": "166 min"
+  },
+  {
+   "id": "tt4991384",
+   "type": "movie",
+   "name": "Visaranai",
+   "poster": "https://images.metahub.space/poster/medium/tt4991384/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shared genres: Crime, Drama, Thriller.",
+   "runtime": "118 min"
+  },
+  {
    "id": "tt0047396",
    "type": "movie",
    "name": "Rear Window",
@@ -61,6 +235,23 @@
    ],
    "description": "Shared genres: Drama, Mystery, Thriller.\nStreaming on YouTube TV.",
    "runtime": "113 min"
+  },
+  {
+   "id": "tt12361178",
+   "type": "movie",
+   "name": "Drishyam 2",
+   "poster": "https://images.metahub.space/poster/medium/tt12361178/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Shared genres: Crime, Drama, Mystery, Thriller.\nStreaming on Prime Video.",
+   "runtime": "153 min"
   },
   {
    "id": "tt0057565",
@@ -95,6 +286,86 @@
    "runtime": "120 min"
   },
   {
+   "id": "tt2358592",
+   "type": "movie",
+   "name": "Lucia",
+   "poster": "https://images.metahub.space/poster/medium/tt2358592/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.3",
+   "genres": [
+    "Fantasy",
+    "Romance",
+    "Thriller"
+   ],
+   "description": "Shared genres: Fantasy, Romance, Thriller.\nStreaming on Sun Nxt.",
+   "runtime": "136 min"
+  },
+  {
+   "id": "tt9006564",
+   "type": "movie",
+   "name": "2018 - Everyone Is a Hero",
+   "poster": "https://images.metahub.space/poster/medium/tt9006564/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Thriller"
+   ],
+   "description": "Shared genres: Action, Adventure, Thriller.\nStreaming on Prime Video.",
+   "runtime": "150 min"
+  },
+  {
+   "id": "tt9179430",
+   "type": "movie",
+   "name": "Vikram",
+   "poster": "https://images.metahub.space/poster/medium/tt9179430/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "description": "Shared genres: Action, Crime, Thriller.",
+   "runtime": "174 min"
+  },
+  {
+   "id": "tt3394420",
+   "type": "movie",
+   "name": "Ulidavaru Kandanthe",
+   "poster": "https://images.metahub.space/poster/medium/tt3394420/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama",
+    "Romance",
+    "Thriller"
+   ],
+   "description": "Shared genres: Drama, Romance, Thriller.\nStreaming on Sun Nxt.",
+   "runtime": "154 min"
+  },
+  {
+   "id": "tt26548265",
+   "type": "movie",
+   "name": "Maharaja",
+   "poster": "https://images.metahub.space/poster/medium/tt26548265/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Shared genres: Action, Mystery, Thriller.\nStreaming on Netflix.",
+   "runtime": "141 min"
+  },
+  {
    "id": "tt0036775",
    "type": "movie",
    "name": "Double Indemnity",
@@ -108,6 +379,38 @@
    ],
    "description": "Shared genres: Crime, Thriller.",
    "runtime": "107 min"
+  },
+  {
+   "id": "tt7060344",
+   "type": "movie",
+   "name": "Ratsasan",
+   "poster": "https://images.metahub.space/poster/medium/tt7060344/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.3",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Shared genres: Crime, Mystery, Thriller.\nStreaming on Prime Video, Sun Nxt.",
+   "runtime": "170 min"
+  },
+  {
+   "id": "tt13391710",
+   "type": "movie",
+   "name": "Jana Gana Mana",
+   "poster": "https://images.metahub.space/poster/medium/tt13391710/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.3",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shared genres: Crime, Drama, Thriller.\nStreaming on Netflix.",
+   "runtime": "162 min"
   },
   {
    "id": "tt0022100",
@@ -158,6 +461,82 @@
    "runtime": "130 min"
   },
   {
+   "id": "tt0095016",
+   "type": "movie",
+   "name": "Die Hard",
+   "poster": "https://images.metahub.space/poster/medium/tt0095016/img",
+   "posterShape": "poster",
+   "releaseInfo": "1988",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action",
+    "Thriller"
+   ],
+   "description": "Shares Joel Silver (producer) with The Matrix (loved), The Matrix Reloaded (loved), The Matrix Revolutions (loved)…\nShares Bruce Willis (actor) with Looper, Pulp Fiction, Twelve Monkeys (loved).\nStreaming on Prime Video, Disney+, Hulu, fuboTV, YouTube TV, FXNow.",
+   "runtime": "132 min"
+  },
+  {
+   "id": "tt1954470",
+   "type": "movie",
+   "name": "Gangs of Wasseypur - Part 1",
+   "poster": "https://images.metahub.space/poster/medium/tt1954470/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "description": "Shares Pankaj Tripathi (actor) with Extraction (liked).\nShared genres: Action, Crime, Thriller.",
+   "runtime": "160 min"
+  },
+  {
+   "id": "tt38651971",
+   "type": "movie",
+   "name": "Gondhal",
+   "poster": "https://images.metahub.space/poster/medium/tt38651971/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "8.2",
+   "genres": [
+    "Fantasy",
+    "Thriller"
+   ],
+   "description": "Shared genres: Fantasy, Thriller.",
+   "runtime": "120 min"
+  },
+  {
+   "id": "tt10698680",
+   "type": "movie",
+   "name": "K.G.F: Chapter 2",
+   "poster": "https://images.metahub.space/poster/medium/tt10698680/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action",
+    "Thriller"
+   ],
+   "description": "Shared genres: Action, Thriller.\nStreaming on Prime Video.",
+   "runtime": "168 min"
+  },
+  {
+   "id": "tt7060460",
+   "type": "movie",
+   "name": "Theeran Adhigaaram Ondru",
+   "poster": "https://images.metahub.space/poster/medium/tt7060460/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action",
+    "Thriller"
+   ],
+   "description": "Shared genres: Action, Thriller.",
+   "runtime": "157 min"
+  },
+  {
    "id": "tt0053125",
    "type": "movie",
    "name": "North by Northwest",
@@ -171,6 +550,40 @@
    ],
    "description": "Shared genres: Adventure, Thriller.\nStreaming on YouTube TV.",
    "runtime": "137 min"
+  },
+  {
+   "id": "tt10295212",
+   "type": "movie",
+   "name": "Shershaah",
+   "poster": "https://images.metahub.space/poster/medium/tt10295212/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action",
+    "Drama",
+    "Thriller",
+    "War"
+   ],
+   "description": "Shared genres: Action, Drama, Thriller, War.\nStreaming on Prime Video.",
+   "runtime": "135 min"
+  },
+  {
+   "id": "tt6148156",
+   "type": "movie",
+   "name": "Vikram Vedha",
+   "poster": "https://images.metahub.space/poster/medium/tt6148156/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Crime",
+    "Thriller"
+   ],
+   "description": "Shared genres: Action, Adventure, Crime, Thriller.\nStreaming on Prime Video, Hulu.",
+   "runtime": "147 min"
   },
   {
    "id": "tt0052357",
@@ -189,6 +602,134 @@
    "runtime": "128 min"
   },
   {
+   "id": "tt0471571",
+   "type": "movie",
+   "name": "Athadu",
+   "poster": "https://images.metahub.space/poster/medium/tt0471571/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "description": "Shared genres: Action, Crime, Thriller.",
+   "runtime": "175 min"
+  },
+  {
+   "id": "tt33014583",
+   "type": "movie",
+   "name": "Dhurandhar",
+   "poster": "https://images.metahub.space/poster/medium/tt33014583/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "description": "Shared genres: Action, Crime, Thriller.\nStreaming on Netflix.",
+   "runtime": "214 min"
+  },
+  {
+   "id": "tt39139925",
+   "type": "movie",
+   "name": "Dhurandhar: The Revenge",
+   "poster": "https://images.metahub.space/poster/medium/tt39139925/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "description": "Shared genres: Action, Crime, Thriller.\nStreaming on Netflix.",
+   "runtime": "235 min"
+  },
+  {
+   "id": "tt3569782",
+   "type": "movie",
+   "name": "Jigarthanda",
+   "poster": "https://images.metahub.space/poster/medium/tt3569782/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Thriller"
+   ],
+   "description": "Shared genres: Comedy, Crime, Thriller.",
+   "runtime": "170 min"
+  },
+  {
+   "id": "tt2877108",
+   "type": "movie",
+   "name": "Soodhu Kavvum",
+   "poster": "https://images.metahub.space/poster/medium/tt2877108/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Thriller"
+   ],
+   "description": "Shared genres: Comedy, Crime, Thriller.",
+   "runtime": "138 min"
+  },
+  {
+   "id": "tt4430212",
+   "type": "movie",
+   "name": "Drishyam",
+   "poster": "https://images.metahub.space/poster/medium/tt4430212/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.2",
+   "genres": [
+    "Crime",
+    "Thriller"
+   ],
+   "description": "Shared genres: Crime, Thriller.",
+   "runtime": "163 min"
+  },
+  {
+   "id": "tt26458038",
+   "type": "movie",
+   "name": "Manjummel Boys",
+   "poster": "https://images.metahub.space/poster/medium/tt26458038/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "8.2",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shared genres: Adventure, Drama, Thriller.\nStreaming on Hulu, fuboTV.",
+   "runtime": "135 min"
+  },
+  {
+   "id": "tt8108198",
+   "type": "movie",
+   "name": "Andhadhun",
+   "poster": "https://images.metahub.space/poster/medium/tt8108198/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Shared genres: Comedy, Crime, Mystery, Thriller.",
+   "runtime": "139 min"
+  },
+  {
    "id": "tt0055630",
    "type": "movie",
    "name": "Yojimbo",
@@ -202,6 +743,55 @@
    ],
    "description": "Shared genres: Drama, Thriller.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "110 min"
+  },
+  {
+   "id": "tt7019942",
+   "type": "movie",
+   "name": "Super Deluxe",
+   "poster": "https://images.metahub.space/poster/medium/tt7019942/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shared genres: Comedy, Crime, Drama, Thriller.",
+   "runtime": "176 min"
+  },
+  {
+   "id": "tt15501640",
+   "type": "movie",
+   "name": "Drishyam 2",
+   "poster": "https://images.metahub.space/poster/medium/tt15501640/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.2",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Shared genres: Drama, Mystery, Thriller.\nStreaming on Prime Video.",
+   "runtime": "140 min"
+  },
+  {
+   "id": "tt15799564",
+   "type": "movie",
+   "name": "Wild Horse Nine",
+   "poster": "https://images.metahub.space/poster/medium/tt15799564/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "8.1",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Thriller"
+   ],
+   "description": "Shares Martin McDonagh (writer) with In Bruges (loved), The Banshees of Inisherin (loved).\nShares Graham Broadbent (producer) with In Bruges (loved), The Banshees of Inisherin (loved).",
+   "runtime": "117 min"
   },
   {
    "id": "tt3170832",
@@ -233,6 +823,22 @@
    ],
    "description": "Shares Bong Joon Ho (writer) with Snowpiercer, Parasite (loved), Mickey 17 (loved).\nShares Bong Joon Ho (director) with Snowpiercer, Parasite (loved), Mickey 17 (loved).",
    "runtime": "131 min"
+  },
+  {
+   "id": "tt0073195",
+   "type": "movie",
+   "name": "Jaws",
+   "poster": "https://images.metahub.space/poster/medium/tt0073195/img",
+   "posterShape": "poster",
+   "releaseInfo": "1975",
+   "imdbRating": "8.1",
+   "genres": [
+    "Adventure",
+    "Horror",
+    "Thriller"
+   ],
+   "description": "Shares Steven Spielberg (director) with Minority Report (loved), Saving Private Ryan (loved)…\nShares Jonathan Filley (actor) with Succession (loved).\nStreaming on Netflix, YouTube TV.",
+   "runtime": "124 min"
   },
   {
    "id": "tt4016934",
@@ -267,6 +873,131 @@
    "runtime": "130 min"
   },
   {
+   "id": "tt7838252",
+   "type": "movie",
+   "name": "K.G.F: Chapter 1",
+   "poster": "https://images.metahub.space/poster/medium/tt7838252/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Thriller"
+   ],
+   "description": "Shared genres: Action, Thriller.\nStreaming on Prime Video.",
+   "runtime": "156 min"
+  },
+  {
+   "id": "tt2187153",
+   "type": "movie",
+   "name": "Thuppakki",
+   "poster": "https://images.metahub.space/poster/medium/tt2187153/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Thriller"
+   ],
+   "description": "Shared genres: Action, Thriller.\nStreaming on Hulu, Sun Nxt.",
+   "runtime": "170 min"
+  },
+  {
+   "id": "tt0014429",
+   "type": "movie",
+   "name": "Safety Last!",
+   "poster": "https://images.metahub.space/poster/medium/tt0014429/img",
+   "posterShape": "poster",
+   "releaseInfo": "1923",
+   "imdbRating": "8.1",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Thriller"
+   ],
+   "description": "Shared genres: Comedy, Romance, Thriller.\nStreaming on HBO Max, Philo, Criterion Channel, Fandor.",
+   "runtime": "73 min"
+  },
+  {
+   "id": "tt15327088",
+   "type": "movie",
+   "name": "Kantara",
+   "poster": "https://images.metahub.space/poster/medium/tt15327088/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Thriller"
+   ],
+   "description": "Shared genres: Action, Adventure, Thriller.\nStreaming on Netflix, Prime Video.",
+   "runtime": "147 min"
+  },
+  {
+   "id": "tt4983780",
+   "type": "movie",
+   "name": "Maanaadu",
+   "poster": "https://images.metahub.space/poster/medium/tt4983780/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Shared genres: Action, Science Fiction, Thriller.\nStreaming on Prime Video.",
+   "runtime": "147 min"
+  },
+  {
+   "id": "tt0116630",
+   "type": "movie",
+   "name": "Indian",
+   "poster": "https://images.metahub.space/poster/medium/tt0116630/img",
+   "posterShape": "poster",
+   "releaseInfo": "1996",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shared genres: Action, Drama, Thriller.\nStreaming on Netflix, Eros Now Select.",
+   "runtime": "185 min"
+  },
+  {
+   "id": "tt11396310",
+   "type": "movie",
+   "name": "Viduthalai: Part I",
+   "poster": "https://images.metahub.space/poster/medium/tt11396310/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shared genres: Action, Drama, Thriller.\nStreaming on Prime Video.",
+   "runtime": "146 min"
+  },
+  {
+   "id": "tt10545484",
+   "type": "movie",
+   "name": "Evaru",
+   "poster": "https://images.metahub.space/poster/medium/tt10545484/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Thriller"
+   ],
+   "description": "Shared genres: Crime, Thriller.\nStreaming on Prime Video.",
+   "runtime": "118 min"
+  },
+  {
    "id": "tt0046268",
    "type": "movie",
    "name": "The Wages of Fear",
@@ -283,6 +1014,39 @@
    "runtime": "148 min"
   },
   {
+   "id": "tt4432480",
+   "type": "movie",
+   "name": "Rangi Taranga",
+   "poster": "https://images.metahub.space/poster/medium/tt4432480/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.1",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Shared genres: Horror, Mystery, Thriller.\nStreaming on Sun Nxt.",
+   "runtime": "149 min"
+  },
+  {
+   "id": "tt6380520",
+   "type": "movie",
+   "name": "Dhuruvangal Pathinaaru",
+   "poster": "https://images.metahub.space/poster/medium/tt6380520/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Shared genres: Action, Crime, Mystery, Thriller.",
+   "runtime": "106 min"
+  },
+  {
    "id": "tt0046911",
    "type": "movie",
    "name": "Diabolique",
@@ -296,6 +1060,21 @@
    ],
    "description": "Shared genres: Mystery, Thriller.\nStreaming on HBO Max, Criterion Channel, Artify.",
    "runtime": "118 min"
+  },
+  {
+   "id": "tt1821480",
+   "type": "movie",
+   "name": "Kahaani",
+   "poster": "https://images.metahub.space/poster/medium/tt1821480/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.1",
+   "genres": [
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Shared genres: Mystery, Thriller.",
+   "runtime": "122 min"
   },
   {
    "id": "tt0041959",
@@ -329,6 +1108,83 @@
    "runtime": "122 min"
   },
   {
+   "id": "tt0049902",
+   "type": "movie",
+   "name": "A Man Escaped",
+   "poster": "https://images.metahub.space/poster/medium/tt0049902/img",
+   "posterShape": "poster",
+   "releaseInfo": "1956",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shared genres: Drama, Thriller.\nStreaming on Criterion Channel.",
+   "runtime": "101 min"
+  },
+  {
+   "id": "tt1280558",
+   "type": "movie",
+   "name": "A Wednesday!",
+   "poster": "https://images.metahub.space/poster/medium/tt1280558/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shared genres: Drama, Thriller.",
+   "runtime": "103 min"
+  },
+  {
+   "id": "tt0064040",
+   "type": "movie",
+   "name": "Army of Shadows",
+   "poster": "https://images.metahub.space/poster/medium/tt0064040/img",
+   "posterShape": "poster",
+   "releaseInfo": "1969",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shared genres: Drama, Thriller.\nStreaming on Criterion Channel.",
+   "runtime": "145 min"
+  },
+  {
+   "id": "tt7822438",
+   "type": "movie",
+   "name": "Thadam",
+   "poster": "https://images.metahub.space/poster/medium/tt7822438/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Shared genres: Crime, Mystery, Thriller.\nStreaming on Sun Nxt.",
+   "runtime": "138 min"
+  },
+  {
+   "id": "tt10324144",
+   "type": "movie",
+   "name": "Article 15",
+   "poster": "https://images.metahub.space/poster/medium/tt10324144/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shared genres: Crime, Drama, Thriller.",
+   "runtime": "130 min"
+  },
+  {
    "id": "tt0046912",
    "type": "movie",
    "name": "Dial M for Murder",
@@ -343,6 +1199,86 @@
    ],
    "description": "Shared genres: Crime, Drama, Thriller.\nStreaming on IndieFlix Shorts.",
    "runtime": "105 min"
+  },
+  {
+   "id": "tt0048021",
+   "type": "movie",
+   "name": "Rififi",
+   "poster": "https://images.metahub.space/poster/medium/tt0048021/img",
+   "posterShape": "poster",
+   "releaseInfo": "1955",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shared genres: Crime, Drama, Thriller.",
+   "runtime": "118 min"
+  },
+  {
+   "id": "tt0116231",
+   "type": "movie",
+   "name": "The Bandit",
+   "poster": "https://images.metahub.space/poster/medium/tt0116231/img",
+   "posterShape": "poster",
+   "releaseInfo": "1996",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shared genres: Crime, Drama, Thriller.",
+   "runtime": "128 min"
+  },
+  {
+   "id": "tt0042041",
+   "type": "movie",
+   "name": "White Heat",
+   "poster": "https://images.metahub.space/poster/medium/tt0042041/img",
+   "posterShape": "poster",
+   "releaseInfo": "1949",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shared genres: Crime, Drama, Thriller.\nStreaming on TCM, IndieFlix Shorts.",
+   "runtime": "114 min"
+  },
+  {
+   "id": "tt0065234",
+   "type": "movie",
+   "name": "Z",
+   "poster": "https://images.metahub.space/poster/medium/tt0065234/img",
+   "posterShape": "poster",
+   "releaseInfo": "1969",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shared genres: Crime, Drama, Thriller.\nStreaming on HBO Max.",
+   "runtime": "122 min"
+  },
+  {
+   "id": "tt4934950",
+   "type": "movie",
+   "name": "Talvar",
+   "poster": "https://images.metahub.space/poster/medium/tt4934950/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Shared genres: Drama, Mystery, Thriller.\nStreaming on Netflix.",
+   "runtime": "132 min"
   },
   {
    "id": "tt0378194",
@@ -376,6 +1312,21 @@
    "runtime": "82 min"
   },
   {
+   "id": "tt0401792",
+   "type": "movie",
+   "name": "Sin City",
+   "poster": "https://images.metahub.space/poster/medium/tt0401792/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "8.0",
+   "genres": [
+    "Crime",
+    "Thriller"
+   ],
+   "description": "Shares Bob Weinstein (producer) with Inglourious Basterds (loved), Django Unchained (loved), Pulp Fiction…\nShares Harvey Weinstein (producer) with Inglourious Basterds (loved), Django Unchained (loved), Pulp Fiction…\nStreaming on MGM+.",
+   "runtime": "124 min"
+  },
+  {
    "id": "tt0010323",
    "type": "movie",
    "name": "The Cabinet of Dr. Caligari",
@@ -393,6 +1344,22 @@
    "runtime": "76 min"
   },
   {
+   "id": "tt0276919",
+   "type": "movie",
+   "name": "Dogville",
+   "poster": "https://images.metahub.space/poster/medium/tt0276919/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "8.0",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shares Patricia Clarkson (actor) with Shutter Island (loved).\nShares Stellan Skarsgård (actor) with Andor (loved), Dune (loved), Chernobyl (loved), The Avengers (loved), Thor (liked).\nStreaming on MUBI.",
+   "runtime": "178 min"
+  },
+  {
    "id": "tt2084970",
    "type": "movie",
    "name": "The Imitation Game",
@@ -408,6 +1375,148 @@
    ],
    "description": "Shares Morten Tyldum (director) with Counterpart (loved), Silo (loved).\nShares Mark Strong (actor) with The Mighty Nein, Tinker Tailor Soldier Spy (loved), 1917 (loved)…\nStreaming on Lionsgate+, Howdy.",
    "runtime": "113 min"
+  },
+  {
+   "id": "tt0947798",
+   "type": "movie",
+   "name": "Black Swan",
+   "poster": "https://images.metahub.space/poster/medium/tt0947798/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Thriller"
+   ],
+   "description": "Shares Mike Medavoy (producer) with Altered Carbon, Zodiac (loved), Shutter Island (loved).\nShares Arnold Messer (producer) with Altered Carbon, Zodiac (loved), Shutter Island (loved).\nStreaming on Disney+.",
+   "runtime": "108 min"
+  },
+  {
+   "id": "tt0450259",
+   "type": "movie",
+   "name": "Blood Diamond",
+   "poster": "https://images.metahub.space/poster/medium/tt0450259/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shares Ben Waisbren (producer) with V for Vendetta (liked), 22 Jump Street (loved).\nShares Graham King (producer) with The Departed (loved), World War Z (loved), The Town (loved).\nStreaming on Howdy.",
+   "runtime": "143 min"
+  },
+  {
+   "id": "tt0102138",
+   "type": "movie",
+   "name": "JFK",
+   "poster": "https://images.metahub.space/poster/medium/tt0102138/img",
+   "posterShape": "poster",
+   "releaseInfo": "1991",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "History",
+    "Thriller"
+   ],
+   "description": "Shares Arnon Milchan (producer) with The Lighthouse, Gone Girl (loved), Heat (loved), Fight Club…\nShares Gary Oldman (actor) with Slow Horses, Tinker Tailor Soldier Spy (loved), The Dark Knight (loved)…\nStreaming on Prime Video, Howdy.",
+   "runtime": "189 min"
+  },
+  {
+   "id": "tt0338564",
+   "type": "movie",
+   "name": "Infernal Affairs",
+   "poster": "https://images.metahub.space/poster/medium/tt0338564/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "8.0",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shares Alan Mak Siu-Fai (writer) with The Departed (loved).\nShares Felix Chong Man-Keung (writer) with The Departed (loved).\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "101 min"
+  },
+  {
+   "id": "tt21272942",
+   "type": "movie",
+   "name": "I Was a Stranger",
+   "poster": "https://images.metahub.space/poster/medium/tt21272942/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shares Chad Stahelski (producer) with John Wick (loved), John Wick: Chapter 2 (loved)…\nShares Louise Rosner-Meyer (producer) with The Big Short (loved), John Wick: Chapter 4 (loved), The Hunger Games (liked).\nStreaming on fuboTV, Paramount+, Angel Studios.",
+   "runtime": "103 min"
+  },
+  {
+   "id": "tt0072890",
+   "type": "movie",
+   "name": "Dog Day Afternoon",
+   "poster": "https://images.metahub.space/poster/medium/tt0072890/img",
+   "posterShape": "poster",
+   "releaseInfo": "1975",
+   "imdbRating": "8.0",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shares Al Pacino (actor) with Heat (loved), The Irishman.\nShares Charles Durning (actor) with O Brother, Where Art Thou? (loved).",
+   "runtime": "124 min"
+  },
+  {
+   "id": "tt5571734",
+   "type": "movie",
+   "name": "Pink",
+   "poster": "https://images.metahub.space/poster/medium/tt5571734/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shares Amitabh Bachchan (actor) with The Great Gatsby (loved).\nShared genres: Drama, Thriller.",
+   "runtime": "136 min"
+  },
+  {
+   "id": "tt0058083",
+   "type": "movie",
+   "name": "Fail Safe",
+   "poster": "https://images.metahub.space/poster/medium/tt0058083/img",
+   "posterShape": "poster",
+   "releaseInfo": "1964",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shares Dan O'Herlihy (actor) with RoboCop (loved).\nShared genres: Drama, Thriller.\nStreaming on Howdy.",
+   "runtime": "112 min"
+  },
+  {
+   "id": "tt8108268",
+   "type": "movie",
+   "name": "The Tashkent Files",
+   "poster": "https://images.metahub.space/poster/medium/tt8108268/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "History",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Shares Pankaj Tripathi (actor) with Extraction (liked).\nShared genres: Drama, History, Mystery, Thriller.",
+   "runtime": "144 min"
   },
   {
    "id": "tt0056687",
@@ -441,1164 +1550,36 @@
    "runtime": "130 min"
   },
   {
-   "id": "tt4857264",
+   "id": "tt11322920",
    "type": "movie",
-   "name": "The Invisible Guest",
-   "poster": "https://images.metahub.space/poster/medium/tt4857264/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Shares Adrián Guerra (producer) with The Night Manager.\nShared genres: Drama, Mystery, Thriller.",
-   "runtime": "107 min"
-  },
-  {
-   "id": "tt0074119",
-   "type": "movie",
-   "name": "All the President's Men",
-   "poster": "https://images.metahub.space/poster/medium/tt0074119/img",
-   "posterShape": "poster",
-   "releaseInfo": "1976",
-   "imdbRating": "7.9",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Tone match: paranoid.\nNarrative match: complicity-by-inaction, conspiracy-destroys-you, tradecraft.",
-   "runtime": "138 min"
-  },
-  {
-   "id": "tt0040746",
-   "type": "movie",
-   "name": "Rope",
-   "poster": "https://images.metahub.space/poster/medium/tt0040746/img",
-   "posterShape": "poster",
-   "releaseInfo": "1948",
-   "imdbRating": "7.9",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Tone match: antihero.\nShared genres: Crime, Drama, Thriller.\nStreaming on YouTube TV.",
-   "runtime": "81 min"
-  },
-  {
-   "id": "tt0106469",
-   "type": "movie",
-   "name": "Bound by Honor",
-   "poster": "https://images.metahub.space/poster/medium/tt0106469/img",
-   "posterShape": "poster",
-   "releaseInfo": "1993",
-   "imdbRating": "7.9",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Shares Benjamin Bratt (actor) with Doctor Strange (loved).\nShared genres: Crime, Drama, Thriller.",
-   "runtime": "190 min"
-  },
-  {
-   "id": "tt0379786",
-   "type": "movie",
-   "name": "Serenity",
-   "poster": "https://images.metahub.space/poster/medium/tt0379786/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Shares Joss Whedon (writer) with Buffy the Vampire Slayer, The Avengers (loved), Firefly (started)…\nShares Joss Whedon (director) with Buffy the Vampire Slayer, The Avengers (loved), Firefly (started)…",
-   "runtime": "119 min"
-  },
-  {
-   "id": "tt37287335",
-   "type": "movie",
-   "name": "Obsession",
-   "poster": "https://images.metahub.space/poster/medium/tt37287335/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "7.8",
-   "genres": [
-    "Horror",
-    "Thriller"
-   ],
-   "description": "Tone match: surreal.\nShares Jason Blum (producer) with Whiplash (loved), Get Out (loved), The Invisible Man (liked).\nStreaming on Netflix.",
-   "runtime": "109 min"
-  },
-  {
-   "id": "tt23736044",
-   "type": "movie",
-   "name": "Monster",
-   "poster": "https://images.metahub.space/poster/medium/tt23736044/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.8",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Shares Minami Ichikawa (producer) with Godzilla Minus One (loved).\nShares Kenji Yamada (producer) with Godzilla Minus One (loved).\nStreaming on MUBI.",
-   "runtime": "125 min"
-  },
-  {
-   "id": "tt0090756",
-   "type": "movie",
-   "name": "Blue Velvet",
-   "poster": "https://images.metahub.space/poster/medium/tt0090756/img",
-   "posterShape": "poster",
-   "releaseInfo": "1986",
-   "imdbRating": "7.7",
-   "genres": [
-    "Crime",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Tone match: surreal.\nNarrative match: dread-without-horror, gaslit-reality, return-of-the-repressed (+1 more).",
-   "runtime": "120 min"
-  },
-  {
-   "id": "tt0851578",
-   "type": "movie",
-   "name": "Paprika",
-   "poster": "https://images.metahub.space/poster/medium/tt0851578/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "7.7",
-   "genres": [
-    "Animation",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Tone match: animation-dark, surreal.\nNarrative match: ego-dissolution, gaslit-reality, memory-as-weapon (+1 more).\nStreaming on Sony Pictures Core.",
-   "runtime": "90 min"
-  },
-  {
-   "id": "tt0328107",
-   "type": "movie",
-   "name": "Man on Fire",
-   "poster": "https://images.metahub.space/poster/medium/tt0328107/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "7.7",
-   "genres": [
-    "Action",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Shares Brian Helgeland (writer) with Legend (loved).\nShares Arnon Milchan (producer) with The Lighthouse, Gone Girl (loved), Heat (loved), Fight Club…\nStreaming on YouTube TV, Starz.",
-   "runtime": "146 min"
-  },
-  {
-   "id": "tt0125659",
-   "type": "movie",
-   "name": "Open Your Eyes",
-   "poster": "https://images.metahub.space/poster/medium/tt0125659/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "7.7",
-   "genres": [
-    "Drama",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Tone match: cerebral, surreal.\nShares Penélope Cruz (actor) with Ferrari (loved), The Invite (liked).\nStreaming on Prime Video, HBO Max, Criterion Channel, Lionsgate+, BFI Player.",
-   "runtime": "117 min"
-  },
-  {
-   "id": "tt5362988",
-   "type": "movie",
-   "name": "Wind River",
-   "poster": "https://images.metahub.space/poster/medium/tt5362988/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "7.7",
-   "genres": [
-    "Crime",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Shares Taylor Sheridan (writer) with Landman, Sicario (loved), Mayor of Kingstown (loved), Lioness (liked).\nShares Bob Weinstein (producer) with Inglourious Basterds (loved), Django Unchained (loved), Pulp Fiction…\nStreaming on Netflix.",
-   "runtime": "107 min"
-  },
-  {
-   "id": "tt0119008",
-   "type": "movie",
-   "name": "Donnie Brasco",
-   "poster": "https://images.metahub.space/poster/medium/tt0119008/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "7.7",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Shares Paul Attanasio (writer) with House (loved).\nShares Mark Johnson (producer) with Breaking Bad, Better Call Saul, Halt and Catch Fire (loved)…\nStreaming on Netflix, YouTube TV, Sundance Now, Sony Pictures Core.",
-   "runtime": "127 min"
-  },
-  {
-   "id": "tt0058150",
-   "type": "movie",
-   "name": "Goldfinger",
-   "poster": "https://images.metahub.space/poster/medium/tt0058150/img",
-   "posterShape": "poster",
-   "releaseInfo": "1964",
-   "imdbRating": "7.7",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Thriller"
-   ],
-   "description": "Shares Ian Fleming (writer) with Casino Royale (loved).\nShared genres: Action, Adventure, Thriller.\nStreaming on Prime Video, fuboTV, MGM+, Philo.",
-   "runtime": "110 min"
-  },
-  {
-   "id": "tt0116922",
-   "type": "movie",
-   "name": "Lost Highway",
-   "poster": "https://images.metahub.space/poster/medium/tt0116922/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Tone match: surreal.\nNarrative match: dread-without-horror, ego-dissolution, gaslit-reality (+3 more).\nStreaming on Criterion Channel.",
-   "runtime": "134 min"
-  },
-  {
-   "id": "tt0088680",
-   "type": "movie",
-   "name": "After Hours",
-   "poster": "https://images.metahub.space/poster/medium/tt0088680/img",
-   "posterShape": "poster",
-   "releaseInfo": "1985",
-   "imdbRating": "7.6",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Tone match: surreal.\nShares Martin Scorsese (director) with Uncut Gems, GoodFellas (loved), Casino (loved), The Departed (loved)…\nStreaming on Prime Video, Howdy.",
-   "runtime": "97 min"
-  },
-  {
-   "id": "tt0144117",
-   "type": "movie",
-   "name": "The Boondock Saints",
-   "poster": "https://images.metahub.space/poster/medium/tt0144117/img",
-   "posterShape": "poster",
-   "releaseInfo": "1999",
-   "imdbRating": "7.6",
-   "genres": [
-    "Action",
-    "Crime",
-    "Thriller"
-   ],
-   "description": "Shares Robert N. Fried (producer) with Collateral (loved).\nShares Willem Dafoe (actor) with The Lighthouse, The Grand Budapest Hotel (loved)…\nStreaming on Prime Video, Hulu, Peacock, Peacock Premium+.",
-   "runtime": "108 min"
-  },
-  {
-   "id": "tt0408306",
-   "type": "movie",
-   "name": "Munich",
-   "poster": "https://images.metahub.space/poster/medium/tt0408306/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action",
-    "Drama",
-    "History",
-    "Thriller"
-   ],
-   "description": "Tone match: paranoid.\nNarrative match: complicity-by-inaction, conspiracy-destroys-you, moral-injury (+1 more).\nStreaming on Peacock, Peacock Premium+.",
-   "runtime": "164 min"
-  },
-  {
-   "id": "tt0119396",
-   "type": "movie",
-   "name": "Jackie Brown",
-   "poster": "https://images.metahub.space/poster/medium/tt0119396/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "7.5",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Tone match: antihero.\nShares Quentin Tarantino (writer) with Inglourious Basterds (loved), Once Upon a Time... in Hollywood (loved)…\nStreaming on MovieSphere+.",
-   "runtime": "154 min"
-  },
-  {
-   "id": "tt6499752",
-   "type": "movie",
-   "name": "Upgrade",
-   "poster": "https://images.metahub.space/poster/medium/tt6499752/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Shares Jason Blum (producer) with Whiplash (loved), Get Out (loved), The Invisible Man (liked).\nShares Jeanette Volturno (producer) with Whiplash (loved), Get Out (loved), The Invisible Man (liked).\nStreaming on Netflix.",
-   "runtime": "100 min"
-  },
-  {
-   "id": "tt0074860",
-   "type": "movie",
-   "name": "Marathon Man",
-   "poster": "https://images.metahub.space/poster/medium/tt0074860/img",
-   "posterShape": "poster",
-   "releaseInfo": "1976",
-   "imdbRating": "7.4",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Tone match: paranoid.\nNarrative match: conspiracy-destroys-you, moral-injury, tradecraft.\nStreaming on fuboTV, MGM+, Philo.",
-   "runtime": "126 min"
-  },
-  {
-   "id": "tt1229238",
-   "type": "movie",
-   "name": "Mission: Impossible - Ghost Protocol",
-   "poster": "https://images.metahub.space/poster/medium/tt1229238/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "7.4",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Thriller"
-   ],
-   "description": "Shares Tom Cruise (producer) with Edge of Tomorrow (loved), Minority Report (loved), Magnolia (loved)…\nShares Brad Bird (director) with The Iron Giant (loved).\nStreaming on Disney+, Paramount+.",
-   "runtime": "133 min"
-  },
-  {
-   "id": "tt0186151",
-   "type": "movie",
-   "name": "Frequency",
-   "poster": "https://images.metahub.space/poster/medium/tt0186151/img",
-   "posterShape": "poster",
-   "releaseInfo": "2000",
-   "imdbRating": "7.4",
-   "genres": [
-    "Crime",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Shares Toby Emmerich (writer) with Barbie (loved), The Butterfly Effect (loved), Black Adam, Game Night (loved)…\nShares Toby Emmerich (producer) with Barbie (loved), The Butterfly Effect (loved), Black Adam, Game Night (loved)…",
-   "runtime": "118 min"
-  },
-  {
-   "id": "tt0138704",
-   "type": "movie",
-   "name": "Pi",
-   "poster": "https://images.metahub.space/poster/medium/tt0138704/img",
-   "posterShape": "poster",
-   "releaseInfo": "1998",
-   "imdbRating": "7.3",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Tone match: paranoid, surreal.\nNarrative match: conspiracy-destroys-you, dread-without-horror, ego-dissolution (+7 more).\nStreaming on JustWatch TV+.",
-   "runtime": "84 min"
-  },
-  {
-   "id": "tt0203119",
-   "type": "movie",
-   "name": "Sexy Beast",
-   "poster": "https://images.metahub.space/poster/medium/tt0203119/img",
-   "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "7.3",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Tone match: antihero.\nShares Ben Kingsley (actor) with Shutter Island (loved), Schindler's List (loved).\nStreaming on Criterion Channel.",
-   "runtime": "89 min"
-  },
-  {
-   "id": "tt0068638",
-   "type": "movie",
-   "name": "The Getaway",
-   "poster": "https://images.metahub.space/poster/medium/tt0068638/img",
-   "posterShape": "poster",
-   "releaseInfo": "1972",
-   "imdbRating": "7.3",
-   "genres": [
-    "Action",
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Tone match: antihero.\nShares Walter Hill (writer) with Prometheus (loved), Alien (loved), Aliens (liked).\nStreaming on YouTube TV.",
-   "runtime": "123 min"
-  },
-  {
-   "id": "tt32547691",
-   "type": "movie",
-   "name": "Pressure",
-   "poster": "https://images.metahub.space/poster/medium/tt32547691/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "7.3",
-   "genres": [
-    "History",
-    "Thriller",
-    "War"
-   ],
-   "description": "Shares Tim Bevan (producer) with Tinker Tailor Soldier Spy (loved), O Brother, Where Art Thou? (loved)…\nShares Eric Fellner (producer) with Tinker Tailor Soldier Spy (loved), O Brother, Where Art Thou? (loved)…",
-   "runtime": "101 min"
-  },
-  {
-   "id": "tt0057076",
-   "type": "movie",
-   "name": "From Russia with Love",
-   "poster": "https://images.metahub.space/poster/medium/tt0057076/img",
-   "posterShape": "poster",
-   "releaseInfo": "1963",
-   "imdbRating": "7.3",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Thriller"
-   ],
-   "description": "Shares Ian Fleming (writer) with Casino Royale (loved).\nShared genres: Action, Adventure, Thriller.\nStreaming on Prime Video, fuboTV, MGM+, Philo.",
-   "runtime": "115 min"
-  },
-  {
-   "id": "tt0100935",
-   "type": "movie",
-   "name": "Wild at Heart",
-   "poster": "https://images.metahub.space/poster/medium/tt0100935/img",
-   "posterShape": "poster",
-   "releaseInfo": "1990",
-   "imdbRating": "7.2",
-   "genres": [
-    "Crime",
-    "Romance",
-    "Thriller"
-   ],
-   "description": "Tone match: surreal.\nNarrative match: dread-without-horror, gaslit-reality.\nStreaming on Criterion Channel.",
-   "runtime": "125 min"
-  },
-  {
-   "id": "tt0375912",
-   "type": "movie",
-   "name": "Layer Cake",
-   "poster": "https://images.metahub.space/poster/medium/tt0375912/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "7.2",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Tone match: antihero.\nShares Matthew Vaughn (director) with Kingsman: The Secret Service (loved), Snatch (loved)…",
-   "runtime": "105 min"
-  },
-  {
-   "id": "tt0114558",
-   "type": "movie",
-   "name": "Strange Days",
-   "poster": "https://images.metahub.space/poster/medium/tt0114558/img",
-   "posterShape": "poster",
-   "releaseInfo": "1995",
-   "imdbRating": "7.2",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Tone match: cerebral, dystopian, paranoid.\nShares James Cameron (writer) with The Terminator (loved), Terminator 2: Judgment Day (loved), Avatar (loved)…\nStreaming on Prime Video, Disney+, Hulu, Criterion Channel.",
-   "runtime": "145 min"
-  },
-  {
-   "id": "tt1179933",
-   "type": "movie",
-   "name": "10 Cloverfield Lane",
-   "poster": "https://images.metahub.space/poster/medium/tt1179933/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "7.2",
-   "genres": [
-    "Drama",
-    "Horror",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Shares Damien Chazelle (writer) with Whiplash (loved), Babylon (loved).\nShares J.J. Abrams (producer) with Westworld (loved), Fringe, Person of Interest (loved), Lovecraft Country (loved)…",
-   "runtime": "104 min"
-  },
-  {
-   "id": "tt0066769",
-   "type": "movie",
-   "name": "The Andromeda Strain",
-   "poster": "https://images.metahub.space/poster/medium/tt0066769/img",
-   "posterShape": "poster",
-   "releaseInfo": "1971",
-   "imdbRating": "7.2",
-   "genres": [
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Tone match: cerebral, paranoid.\nShared genres: Science Fiction, Thriller.",
-   "runtime": "131 min"
-  },
-  {
-   "id": "tt8368512",
-   "type": "movie",
-   "name": "The Courier",
-   "poster": "https://images.metahub.space/poster/medium/tt8368512/img",
+   "name": "Ayyappanum Koshiyum",
+   "poster": "https://images.metahub.space/poster/medium/tt11322920/img",
    "posterShape": "poster",
    "releaseInfo": "2020",
-   "imdbRating": "7.2",
-   "genres": [
-    "Drama",
-    "History",
-    "Thriller"
-   ],
-   "description": "Shares Benedict Cumberbatch (producer) with Tinker Tailor Soldier Spy (loved), 1917 (loved), Avengers: Endgame (loved)…\nShares Ben Browning (producer) with Conclave (loved), The Invite (liked).\nStreaming on Lionsgate+, Starz, Howdy.",
-   "runtime": "112 min"
-  },
-  {
-   "id": "tt0096256",
-   "type": "movie",
-   "name": "They Live",
-   "poster": "https://images.metahub.space/poster/medium/tt0096256/img",
-   "posterShape": "poster",
-   "releaseInfo": "1988",
-   "imdbRating": "7.2",
-   "genres": [
-    "Action",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Shares John Carpenter (writer) with Escape from New York (loved).\nShares Larry Franco (producer) with Escape from New York (loved), 2012 (loved).",
-   "runtime": "93 min"
-  },
-  {
-   "id": "tt0122690",
-   "type": "movie",
-   "name": "Ronin",
-   "poster": "https://images.metahub.space/poster/medium/tt0122690/img",
-   "posterShape": "poster",
-   "releaseInfo": "1998",
-   "imdbRating": "7.2",
+   "imdbRating": "8.0",
    "genres": [
     "Action",
     "Crime",
     "Thriller"
    ],
-   "description": "Shares Sean Bean (actor) with Jupiter Ascending, The Martian (loved).\nShares Robert De Niro (actor) with GoodFellas (loved), Casino (loved), Heat (loved), The Irishman, Joker (loved).\nStreaming on fuboTV, MGM+, Philo, Criterion Channel.",
-   "runtime": "122 min"
+   "description": "Shared genres: Action, Crime, Thriller.\nStreaming on Prime Video.",
+   "runtime": "177 min"
   },
   {
-   "id": "tt0055928",
+   "id": "tt0816258",
    "type": "movie",
-   "name": "Dr. No",
-   "poster": "https://images.metahub.space/poster/medium/tt0055928/img",
-   "posterShape": "poster",
-   "releaseInfo": "1962",
-   "imdbRating": "7.2",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Thriller"
-   ],
-   "description": "Shares Ian Fleming (writer) with Casino Royale (loved).\nShared genres: Action, Adventure, Thriller.\nStreaming on Prime Video, fuboTV, MGM+, Philo.",
-   "runtime": "110 min"
-  },
-  {
-   "id": "tt7160070",
-   "type": "movie",
-   "name": "Along with the Gods: The Two Worlds",
-   "poster": "https://images.metahub.space/poster/medium/tt7160070/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "7.2",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama",
-    "Fantasy",
-    "Thriller"
-   ],
-   "description": "Shares Lee Jung-jae (actor) with Squid Game (loved).\nShared genres: Action, Adventure, Drama, Fantasy, Thriller.\nStreaming on Prime Video, Rakuten Viki, AsianCrush, Hi-YAH, Midnight Pulp, Cineverse.",
-   "runtime": "139 min"
-  },
-  {
-   "id": "tt33311069",
-   "type": "movie",
-   "name": "The Furious",
-   "poster": "https://images.metahub.space/poster/medium/tt33311069/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "7.2",
-   "genres": [
-    "Action",
-    "Crime",
-    "Thriller"
-   ],
-   "description": "Shares Joe Taslim (actor) with Warrior (loved).\nShared genres: Action, Crime, Thriller.\nStreaming on Philo, Starz.",
-   "runtime": "113 min"
-  },
-  {
-   "id": "tt0071970",
-   "type": "movie",
-   "name": "The Parallax View",
-   "poster": "https://images.metahub.space/poster/medium/tt0071970/img",
-   "posterShape": "poster",
-   "releaseInfo": "1974",
-   "imdbRating": "7.1",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Tone match: paranoid.\nNarrative match: conspiracy-destroys-you, tradecraft.\nStreaming on fuboTV, MGM+, Philo.",
-   "runtime": "102 min"
-  },
-  {
-   "id": "tt5052474",
-   "type": "movie",
-   "name": "Sicario: Day of the Soldado",
-   "poster": "https://images.metahub.space/poster/medium/tt5052474/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "7.1",
-   "genres": [
-    "Action",
-    "Crime",
-    "Thriller"
-   ],
-   "description": "Shares Taylor Sheridan (writer) with Landman, Sicario (loved), Mayor of Kingstown (loved), Lioness (liked).\nShares Dariusz Wolski (director) with Prometheus (loved), The Martian (loved).\nStreaming on Starz, Sony Pictures Core.",
-   "runtime": "122 min"
-  },
-  {
-   "id": "tt7526136",
-   "type": "movie",
-   "name": "Heart of the Beast",
-   "poster": "https://images.metahub.space/poster/medium/tt7526136/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "7.1",
-   "genres": [
-    "Adventure",
-    "Thriller"
-   ],
-   "description": "Shares Brad Pitt (producer) with Outer Range, Se7en (loved), Inglourious Basterds (loved)…\nShares David Ayer (director) with End of Watch (loved), Training Day (loved), Suicide Squad (loved).",
-   "runtime": "102 min"
-  },
-  {
-   "id": "tt0453467",
-   "type": "movie",
-   "name": "Déjà Vu",
-   "poster": "https://images.metahub.space/poster/medium/tt0453467/img",
+   "name": "Pokiri",
+   "poster": "https://images.metahub.space/poster/medium/tt0816258/img",
    "posterShape": "poster",
    "releaseInfo": "2006",
-   "imdbRating": "7.1",
-   "genres": [
-    "Action",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Shares Jerry Bruckheimer (producer) with Black Hawk Down (loved), F1 (loved).\nShares Mike Stenson (producer) with Black Hawk Down (loved).",
-   "runtime": "126 min"
-  },
-  {
-   "id": "tt0480669",
-   "type": "movie",
-   "name": "Timecrimes",
-   "poster": "https://images.metahub.space/poster/medium/tt0480669/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "7.1",
-   "genres": [
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Tone match: cerebral, surreal.\nShared genres: Science Fiction, Thriller.\nStreaming on Magnolia Selects, Monsters and Nightmares.",
-   "runtime": "92 min"
-  },
-  {
-   "id": "tt1615147",
-   "type": "movie",
-   "name": "Margin Call",
-   "poster": "https://images.metahub.space/poster/medium/tt1615147/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "7.1",
-   "genres": [
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Shares Zachary Quinto (producer) with Heroes (loved).\nShares Laura Rister (producer) with Ferrari (loved).\nStreaming on Prime Video, Howdy.",
-   "runtime": "107 min"
-  },
-  {
-   "id": "tt0139809",
-   "type": "movie",
-   "name": "The Thirteenth Floor",
-   "poster": "https://images.metahub.space/poster/medium/tt0139809/img",
-   "posterShape": "poster",
-   "releaseInfo": "1999",
-   "imdbRating": "7.0",
-   "genres": [
-    "Mystery",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Tone match: cerebral.\nShares Michael Ballhaus (producer) with GoodFellas (loved), The Departed (loved).",
-   "runtime": "100 min"
-  },
-  {
-   "id": "tt0405296",
-   "type": "movie",
-   "name": "A Scanner Darkly",
-   "poster": "https://images.metahub.space/poster/medium/tt0405296/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "7.0",
-   "genres": [
-    "Animation",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Tone match: cerebral, dystopian, surreal.\nShares George Clooney (producer) with Michael Clayton (loved), O Brother, Where Art Thou? (loved)…",
-   "runtime": "100 min"
-  },
-  {
-   "id": "tt12263384",
-   "type": "movie",
-   "name": "Extraction 2",
-   "poster": "https://images.metahub.space/poster/medium/tt12263384/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.0",
+   "imdbRating": "8.0",
    "genres": [
     "Action",
     "Crime",
     "Thriller"
    ],
-   "description": "Shares Joe Russo (writer) with FROM, Citadel (liked), Avengers: Endgame (loved), Avengers: Infinity War (loved)…\nShares Christopher Markus (producer) with Avengers: Endgame (loved), Avengers: Infinity War (loved)…\nStreaming on Netflix.",
-   "runtime": "122 min"
-  },
-  {
-   "id": "tt1245526",
-   "type": "movie",
-   "name": "RED",
-   "poster": "https://images.metahub.space/poster/medium/tt1245526/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "7.0",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Crime",
-    "Thriller"
-   ],
-   "description": "Shares Bruce Willis (actor) with Looper, Pulp Fiction, Twelve Monkeys (loved).\nShares Morgan Freeman (actor) with Se7en (loved), The Dark Knight (loved), The Dark Knight Rises (loved)…\nStreaming on Prime Video, YouTube TV, Lionsgate+.",
-   "runtime": "111 min"
-  },
-  {
-   "id": "tt0076752",
-   "type": "movie",
-   "name": "The Spy Who Loved Me",
-   "poster": "https://images.metahub.space/poster/medium/tt0076752/img",
-   "posterShape": "poster",
-   "releaseInfo": "1977",
-   "imdbRating": "7.0",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Thriller"
-   ],
-   "description": "Shares Ian Fleming (writer) with Casino Royale (loved).\nShared genres: Action, Adventure, Thriller.\nStreaming on Prime Video, fuboTV, MGM+, Philo.",
-   "runtime": "125 min"
-  },
-  {
-   "id": "tt0134847",
-   "type": "movie",
-   "name": "Pitch Black",
-   "poster": "https://images.metahub.space/poster/medium/tt0134847/img",
-   "posterShape": "poster",
-   "releaseInfo": "2000",
-   "imdbRating": "7.0",
-   "genres": [
-    "Action",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Shares Vin Diesel (actor) with The Iron Giant (loved), Saving Private Ryan (loved), Guardians of the Galaxy (liked)…\nShares Keith David (actor) with Nope (loved), Mr. & Mrs. Smith (loved), The Nice Guys (loved)…",
-   "runtime": "108 min"
-  },
-  {
-   "id": "tt0097243",
-   "type": "movie",
-   "name": "A Dry White Season",
-   "poster": "https://images.metahub.space/poster/medium/tt0097243/img",
-   "posterShape": "poster",
-   "releaseInfo": "1989",
-   "imdbRating": "7.0",
-   "genres": [
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Shares Paula Weinstein (producer) with Too Big to Fail (loved).\nShares Donald Sutherland (actor) with Ad Astra, The Hunger Games: Mockingjay - Part 2 (liked), The Hunger Games (liked).\nStreaming on fuboTV, MGM+, Philo.",
-   "runtime": "107 min"
-  },
-  {
-   "id": "tt10208198",
-   "type": "movie",
-   "name": "The Gangster, the Cop, the Devil",
-   "poster": "https://images.metahub.space/poster/medium/tt10208198/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "7.0",
-   "genres": [
-    "Action",
-    "Crime",
-    "Thriller"
-   ],
-   "description": "Shares Sylvester Stallone (producer) with Guardians of the Galaxy Vol. 2 (liked).\nShares Don Lee (actor) with Eternals (liked).\nStreaming on Prime Video, Peacock, Rakuten Viki, Hi-YAH, Peacock Premium+.",
-   "runtime": "110 min"
-  },
-  {
-   "id": "tt34610311",
-   "type": "movie",
-   "name": "The Shadow's Edge",
-   "poster": "https://images.metahub.space/poster/medium/tt34610311/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "7.0",
-   "genres": [
-    "Action",
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Shared genres: Action, Crime, Drama, Thriller.",
-   "runtime": "142 min"
-  },
-  {
-   "id": "tt0317919",
-   "type": "movie",
-   "name": "Mission: Impossible III",
-   "poster": "https://images.metahub.space/poster/medium/tt0317919/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "6.9",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Thriller"
-   ],
-   "description": "Shares J.J. Abrams (writer) with Westworld (loved), Fringe, Person of Interest (loved), Lovecraft Country (loved)…\nShares Alex Kurtzman (writer) with Fringe, The Man Who Fell to Earth (loved), Cowboys & Aliens (loved)…\nStreaming on Disney+, Paramount+.",
-   "runtime": "126 min"
-  },
-  {
-   "id": "tt1924429",
-   "type": "movie",
-   "name": "Trance",
-   "poster": "https://images.metahub.space/poster/medium/tt1924429/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "6.9",
-   "genres": [
-    "Crime",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Shares Tessa Ross (producer) with Ex Machina, The Lobster (loved), In Bruges (loved), Conclave (loved).\nShares Danny Boyle (director) with 28 Years Later (loved), 28 Days Later (loved).\nStreaming on Disney+, Cinemax.",
-   "runtime": "101 min"
-  },
-  {
-   "id": "tt0460829",
-   "type": "movie",
-   "name": "Inland Empire",
-   "poster": "https://images.metahub.space/poster/medium/tt0460829/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "6.8",
-   "genres": [
-    "Drama",
-    "Fantasy",
-    "Horror",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Tone match: surreal.\nNarrative match: dread-without-horror, ego-dissolution, gaslit-reality (+4 more).\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "180 min"
-  },
-  {
-   "id": "tt0120907",
-   "type": "movie",
-   "name": "eXistenZ",
-   "poster": "https://images.metahub.space/poster/medium/tt0120907/img",
-   "posterShape": "poster",
-   "releaseInfo": "1999",
-   "imdbRating": "6.8",
-   "genres": [
-    "Action",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Tone match: cerebral, surreal.\nShares Ian Holm (actor) with Alien (loved).\nStreaming on Howdy.",
-   "runtime": "97 min"
-  },
-  {
-   "id": "tt0399201",
-   "type": "movie",
-   "name": "The Island",
-   "poster": "https://images.metahub.space/poster/medium/tt0399201/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "6.8",
-   "genres": [
-    "Action",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Shares Alex Kurtzman (writer) with Fringe, The Man Who Fell to Earth (loved), Cowboys & Aliens (loved)…\nShares Roberto Orci (writer) with Fringe, Cowboys & Aliens (loved), Now You See Me (loved).",
-   "runtime": "136 min"
-  },
-  {
-   "id": "tt1037705",
-   "type": "movie",
-   "name": "The Book of Eli",
-   "poster": "https://images.metahub.space/poster/medium/tt1037705/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "6.8",
-   "genres": [
-    "Action",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Shares Gary Whitta (writer) with Rogue One: A Star Wars Story (loved).\nShares Joel Silver (producer) with The Matrix (loved), The Matrix Reloaded (loved), The Matrix Revolutions (loved)…\nStreaming on YouTube TV.",
-   "runtime": "118 min"
-  },
-  {
-   "id": "tt0463854",
-   "type": "movie",
-   "name": "28 Weeks Later",
-   "poster": "https://images.metahub.space/poster/medium/tt0463854/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "6.8",
-   "genres": [
-    "Horror",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Shares Danny Boyle (producer) with 28 Years Later (loved), 28 Days Later (loved).\nShares Andrew Macdonald (producer) with Devs, Annihilation, Ex Machina, Civil War (loved), Warfare (loved)…\nStreaming on Disney+, Paramount+.",
-   "runtime": "99 min"
-  },
-  {
-   "id": "tt1536537",
-   "type": "movie",
-   "name": "What Happened to Monday",
-   "poster": "https://images.metahub.space/poster/medium/tt1536537/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "6.8",
-   "genres": [
-    "Action",
-    "Mystery",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Shares Raffaella De Laurentiis (producer) with Dune (loved).\nShares Philippe Rousselet (producer) with Source Code (loved).\nStreaming on Netflix.",
-   "runtime": "123 min"
-  },
-  {
-   "id": "tt1772264",
-   "type": "movie",
-   "name": "Stonehearst Asylum",
-   "poster": "https://images.metahub.space/poster/medium/tt1772264/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "6.8",
-   "genres": [
-    "Horror",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Shares Brad Anderson (director) with Fringe, The Man in the High Castle (loved), The Wire (loved), Peacemaker…\nShares Mark Gill (producer) with Mr. Nobody (loved).\nStreaming on Prime Video, fuboTV, Shout! Factory, Howdy.",
-   "runtime": "112 min"
-  },
-  {
-   "id": "tt0062512",
-   "type": "movie",
-   "name": "You Only Live Twice",
-   "poster": "https://images.metahub.space/poster/medium/tt0062512/img",
-   "posterShape": "poster",
-   "releaseInfo": "1967",
-   "imdbRating": "6.8",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Thriller"
-   ],
-   "description": "Shares Ian Fleming (writer) with Casino Royale (loved).\nShares Donald Pleasence (actor) with Escape from New York (loved).\nStreaming on Prime Video.",
-   "runtime": "117 min"
-  },
-  {
-   "id": "tt1136617",
-   "type": "movie",
-   "name": "The Killer",
-   "poster": "https://images.metahub.space/poster/medium/tt1136617/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "6.7",
-   "genres": [
-    "Crime",
-    "Thriller"
-   ],
-   "description": "Tone match: antihero.\nShares Andrew Kevin Walker (writer) with Se7en (loved), Love, Death & Robots (loved).\nStreaming on Netflix.",
-   "runtime": "118 min"
-  },
-  {
-   "id": "tt1637688",
-   "type": "movie",
-   "name": "In Time",
-   "poster": "https://images.metahub.space/poster/medium/tt1637688/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "6.7",
-   "genres": [
-    "Action",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Shares Andrew Niccol (writer) with Gattaca (loved).\nShares Arnon Milchan (producer) with The Lighthouse, Gone Girl (loved), Heat (loved), Fight Club…\nStreaming on YouTube TV.",
-   "runtime": "109 min"
-  },
-  {
-   "id": "tt0089869",
-   "type": "movie",
-   "name": "The Quiet Earth",
-   "poster": "https://images.metahub.space/poster/medium/tt0089869/img",
-   "posterShape": "poster",
-   "releaseInfo": "1985",
-   "imdbRating": "6.7",
-   "genres": [
-    "Drama",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Tone match: dystopian, surreal.\nShares Lee Tamahori (director) with The Sopranos (started), Billions (liked).\nStreaming on Prime Video, JustWatch TV+, MUBI, Midnight Pulp, Cineverse.",
-   "runtime": "91 min"
-  },
-  {
-   "id": "tt0070328",
-   "type": "movie",
-   "name": "Live and Let Die",
-   "poster": "https://images.metahub.space/poster/medium/tt0070328/img",
-   "posterShape": "poster",
-   "releaseInfo": "1973",
-   "imdbRating": "6.7",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Thriller"
-   ],
-   "description": "Shares Ian Fleming (writer) with Casino Royale (loved).\nShares Yaphet Kotto (actor) with Alien (loved).\nStreaming on Prime Video.",
-   "runtime": "121 min"
-  },
-  {
-   "id": "tt1188729",
-   "type": "movie",
-   "name": "Pandorum",
-   "poster": "https://images.metahub.space/poster/medium/tt1188729/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "6.7",
-   "genres": [
-    "Action",
-    "Horror",
-    "Mystery",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Shares Dave Morrison (producer) with Oblivion (loved).\nShares Dennis Quaid (actor) with Movie 43 (loved).\nStreaming on MovieSphere+.",
-   "runtime": "108 min"
-  },
-  {
-   "id": "tt0071807",
-   "type": "movie",
-   "name": "The Man with the Golden Gun",
-   "poster": "https://images.metahub.space/poster/medium/tt0071807/img",
-   "posterShape": "poster",
-   "releaseInfo": "1974",
-   "imdbRating": "6.7",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Thriller"
-   ],
-   "description": "Shares Ian Fleming (writer) with Casino Royale (loved).\nShared genres: Action, Adventure, Thriller.\nStreaming on Prime Video.",
-   "runtime": "125 min"
-  },
-  {
-   "id": "tt39390497",
-   "type": "movie",
-   "name": "Facing El Chapo",
-   "poster": "https://images.metahub.space/poster/medium/tt39390497/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "6.7",
-   "genres": [
-    "Action",
-    "Crime",
-    "Thriller"
-   ],
-   "description": "Shared genres: Action, Crime, Thriller.\nStreaming on Netflix.",
-   "runtime": "91 min"
-  },
-  {
-   "id": "tt2199571",
-   "type": "movie",
-   "name": "Run All Night",
-   "poster": "https://images.metahub.space/poster/medium/tt2199571/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "6.6",
-   "genres": [
-    "Action",
-    "Crime",
-    "Thriller"
-   ],
-   "description": "Shares Michael Tadross (producer) with Sherlock Holmes (loved).\nShares Roy Lee (producer) with The Departed (loved).",
-   "runtime": "114 min"
+   "description": "Shared genres: Action, Crime, Thriller.\nStreaming on Hulu.",
+   "runtime": "163 min"
   }
  ]
 }

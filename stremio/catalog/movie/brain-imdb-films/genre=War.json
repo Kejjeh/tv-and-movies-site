@@ -1,6 +1,21 @@
 {
  "metas": [
   {
+   "id": "tt0116860",
+   "type": "movie",
+   "name": "Pretty Village, Pretty Flame",
+   "poster": "https://images.metahub.space/poster/medium/tt0116860/img",
+   "posterShape": "poster",
+   "releaseInfo": "1996",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Shared genres: Drama, War.",
+   "runtime": "130 min"
+  },
+  {
    "id": "tt0095327",
    "type": "movie",
    "name": "Grave of the Fireflies",
@@ -30,6 +45,37 @@
    ],
    "description": "Shares Henning Molfenter (producer) with The Grand Budapest Hotel (loved), The French Dispatch of the Liberty…\nShares Adrien Brody (actor) with The Grand Budapest Hotel (loved), The French Dispatch of the Liberty…\nStreaming on Peacock, Lionsgate+, Peacock Premium+, Howdy.",
    "runtime": "150 min"
+  },
+  {
+   "id": "tt24082438",
+   "type": "movie",
+   "name": "20 Days in Mariupol",
+   "poster": "https://images.metahub.space/poster/medium/tt24082438/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "8.5",
+   "genres": [
+    "Documentary",
+    "War"
+   ],
+   "description": "Shared genres: War.\nStreaming on PBS Documentaries.",
+   "runtime": "94 min"
+  },
+  {
+   "id": "tt0053114",
+   "type": "movie",
+   "name": "The Human Condition I: No Greater Love",
+   "poster": "https://images.metahub.space/poster/medium/tt0053114/img",
+   "posterShape": "poster",
+   "releaseInfo": "1959",
+   "imdbRating": "8.5",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shared genres: Drama, History, War.\nStreaming on Criterion Channel.",
+   "runtime": "204 min"
   },
   {
    "id": "tt0050825",
@@ -144,6 +190,86 @@
    "runtime": "178 min"
   },
   {
+   "id": "tt0063794",
+   "type": "movie",
+   "name": "War and Peace",
+   "poster": "https://images.metahub.space/poster/medium/tt0063794/img",
+   "posterShape": "poster",
+   "releaseInfo": "1968",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama",
+    "History",
+    "Romance",
+    "War"
+   ],
+   "description": "Shared genres: Drama, History, Romance, War.",
+   "runtime": "422 min"
+  },
+  {
+   "id": "tt0050634",
+   "type": "movie",
+   "name": "The Cranes Are Flying",
+   "poster": "https://images.metahub.space/poster/medium/tt0050634/img",
+   "posterShape": "poster",
+   "releaseInfo": "1957",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama",
+    "Romance",
+    "War"
+   ],
+   "description": "Shared genres: Drama, Romance, War.\nStreaming on Criterion Channel.",
+   "runtime": "97 min"
+  },
+  {
+   "id": "tt0110081",
+   "type": "movie",
+   "name": "To Live",
+   "poster": "https://images.metahub.space/poster/medium/tt0110081/img",
+   "posterShape": "poster",
+   "releaseInfo": "1994",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama",
+    "Romance",
+    "War"
+   ],
+   "description": "Shared genres: Drama, Romance, War.",
+   "runtime": "133 min"
+  },
+  {
+   "id": "tt0312859",
+   "type": "movie",
+   "name": "Kannathil Muthamittal",
+   "poster": "https://images.metahub.space/poster/medium/tt0312859/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Shared genres: Drama, War.",
+   "runtime": "137 min"
+  },
+  {
+   "id": "tt0457430",
+   "type": "movie",
+   "name": "Pan's Labyrinth",
+   "poster": "https://images.metahub.space/poster/medium/tt0457430/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "8.2",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "War"
+   ],
+   "description": "Shares Guillermo del Toro (writer) with Pacific Rim (loved).\nShares Guillermo del Toro (director) with Pacific Rim (loved).",
+   "runtime": "118 min"
+  },
+  {
    "id": "tt0057115",
    "type": "movie",
    "name": "The Great Escape",
@@ -158,6 +284,70 @@
    ],
    "description": "Shares James Clavell (writer) with Shōgun (loved).\nShares James Clavell (producer) with Shōgun (loved).\nStreaming on fuboTV, MGM+, YouTube TV, History Vault.",
    "runtime": "173 min"
+  },
+  {
+   "id": "tt7905466",
+   "type": "movie",
+   "name": "They Shall Not Grow Old",
+   "poster": "https://images.metahub.space/poster/medium/tt7905466/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.2",
+   "genres": [
+    "Documentary",
+    "History",
+    "War"
+   ],
+   "description": "Shares Tessa Ross (producer) with Ex Machina, The Lobster (loved), In Bruges (loved), Conclave (loved).\nShares Peter Jackson (writer) with District 9.",
+   "runtime": "99 min"
+  },
+  {
+   "id": "tt0081059",
+   "type": "movie",
+   "name": "Lion of the Desert",
+   "poster": "https://images.metahub.space/poster/medium/tt0081059/img",
+   "posterShape": "poster",
+   "releaseInfo": "1981",
+   "imdbRating": "8.2",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shares Oliver Reed (actor) with Gladiator (loved).\nShared genres: Drama, History, War.",
+   "runtime": "173 min"
+  },
+  {
+   "id": "tt6316138",
+   "type": "movie",
+   "name": "Ayla: The Daughter of War",
+   "poster": "https://images.metahub.space/poster/medium/tt6316138/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "8.2",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shared genres: Drama, History, War.",
+   "runtime": "124 min"
+  },
+  {
+   "id": "tt0052600",
+   "type": "movie",
+   "name": "Ballad of a Soldier",
+   "poster": "https://images.metahub.space/poster/medium/tt0052600/img",
+   "posterShape": "poster",
+   "releaseInfo": "1959",
+   "imdbRating": "8.2",
+   "genres": [
+    "Drama",
+    "Romance",
+    "War"
+   ],
+   "description": "Shared genres: Drama, Romance, War.\nStreaming on Criterion Channel.",
+   "runtime": "89 min"
   },
   {
    "id": "tt0031381",
@@ -176,6 +366,69 @@
    "runtime": "238 min"
   },
   {
+   "id": "tt10295212",
+   "type": "movie",
+   "name": "Shershaah",
+   "poster": "https://images.metahub.space/poster/medium/tt10295212/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action",
+    "Drama",
+    "Thriller",
+    "War"
+   ],
+   "description": "Shared genres: Action, Drama, Thriller, War.\nStreaming on Prime Video.",
+   "runtime": "135 min"
+  },
+  {
+   "id": "tt8291224",
+   "type": "movie",
+   "name": "Uri: The Surgical Strike",
+   "poster": "https://images.metahub.space/poster/medium/tt8291224/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action",
+    "Drama",
+    "War"
+   ],
+   "description": "Shared genres: Action, Drama, War.",
+   "runtime": "138 min"
+  },
+  {
+   "id": "tt0075404",
+   "type": "movie",
+   "name": "The Ascent",
+   "poster": "https://images.metahub.space/poster/medium/tt0075404/img",
+   "posterShape": "poster",
+   "releaseInfo": "1977",
+   "imdbRating": "8.2",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Shared genres: Drama, War.\nStreaming on Criterion Channel.",
+   "runtime": "110 min"
+  },
+  {
+   "id": "tt0059527",
+   "type": "movie",
+   "name": "The Shop on Main Street",
+   "poster": "https://images.metahub.space/poster/medium/tt0059527/img",
+   "posterShape": "poster",
+   "releaseInfo": "1965",
+   "imdbRating": "8.2",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Shared genres: Drama, War.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "128 min"
+  },
+  {
    "id": "tt2119532",
    "type": "movie",
    "name": "Hacksaw Ridge",
@@ -190,6 +443,22 @@
    ],
    "description": "Shares Lawrence Bender (producer) with Inglourious Basterds (loved), Pulp Fiction, Reservoir Dogs (loved).\nShares Brian Oliver (producer) with Legend (loved).\nStreaming on Angel Studios, Lionsgate+.",
    "runtime": "139 min"
+  },
+  {
+   "id": "tt0395169",
+   "type": "movie",
+   "name": "Hotel Rwanda",
+   "poster": "https://images.metahub.space/poster/medium/tt0395169/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shares Hal Sadoff (producer) with The Nice Guys (loved).\nShares Nick Nolte (actor) with Tropic Thunder (loved).\nStreaming on Prime Video.",
+   "runtime": "122 min"
   },
   {
    "id": "tt0077416",
@@ -207,6 +476,52 @@
    "runtime": "183 min"
   },
   {
+   "id": "tt3455224",
+   "type": "movie",
+   "name": "Virunga",
+   "poster": "https://images.metahub.space/poster/medium/tt3455224/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.1",
+   "genres": [
+    "Documentary",
+    "War"
+   ],
+   "description": "Shares Leonardo DiCaprio (producer) with Inception (loved), Once Upon a Time... in Hollywood (loved)…\nShared genres: War.\nStreaming on Netflix.",
+   "runtime": "101 min"
+  },
+  {
+   "id": "tt0035446",
+   "type": "movie",
+   "name": "To Be or Not to Be",
+   "poster": "https://images.metahub.space/poster/medium/tt0035446/img",
+   "posterShape": "poster",
+   "releaseInfo": "1942",
+   "imdbRating": "8.1",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "War"
+   ],
+   "description": "Shares Robert Stack (actor) with Airplane! (loved).\nShared genres: Comedy, Romance, War.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "99 min"
+  },
+  {
+   "id": "tt35511966",
+   "type": "movie",
+   "name": "LA BOLA NEGRA",
+   "poster": "https://images.metahub.space/poster/medium/tt35511966/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Shares Penélope Cruz (actor) with Ferrari (loved), The Invite (liked).\nShares Glenn Close (actor) with Tehran.\nStreaming on Netflix.",
+   "runtime": "159 min"
+  },
+  {
    "id": "tt0017925",
    "type": "movie",
    "name": "The General",
@@ -221,6 +536,132 @@
    ],
    "description": "Shared genres: Comedy, Romance, War.\nStreaming on Prime Video, fuboTV, JustWatch TV+, MGM+, FlixFling, Cohen Media, Kino Film Collection, Artiflix.",
    "runtime": "79 min"
+  },
+  {
+   "id": "tt0058946",
+   "type": "movie",
+   "name": "The Battle of Algiers",
+   "poster": "https://images.metahub.space/poster/medium/tt0058946/img",
+   "posterShape": "poster",
+   "releaseInfo": "1966",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shared genres: Drama, History, War.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "122 min"
+  },
+  {
+   "id": "tt0050212",
+   "type": "movie",
+   "name": "The Bridge on the River Kwai",
+   "poster": "https://images.metahub.space/poster/medium/tt0050212/img",
+   "posterShape": "poster",
+   "releaseInfo": "1957",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shared genres: Drama, History, War.",
+   "runtime": "162 min"
+  },
+  {
+   "id": "tt0036868",
+   "type": "movie",
+   "name": "The Best Years of Our Lives",
+   "poster": "https://images.metahub.space/poster/medium/tt0036868/img",
+   "posterShape": "poster",
+   "releaseInfo": "1946",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "Romance",
+    "War"
+   ],
+   "description": "Shared genres: Drama, Romance, War.\nStreaming on Prime Video, YouTube TV.",
+   "runtime": "171 min"
+  },
+  {
+   "id": "tt27118357",
+   "type": "movie",
+   "name": "Amaran",
+   "poster": "https://images.metahub.space/poster/medium/tt27118357/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "War"
+   ],
+   "description": "Shared genres: Action, Adventure, Drama, War.\nStreaming on Netflix.",
+   "runtime": "169 min"
+  },
+  {
+   "id": "tt0020629",
+   "type": "movie",
+   "name": "All Quiet on the Western Front",
+   "poster": "https://images.metahub.space/poster/medium/tt0020629/img",
+   "posterShape": "poster",
+   "releaseInfo": "1930",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Shared genres: Drama, War.\nStreaming on fuboTV, JustWatch TV+.",
+   "runtime": "133 min"
+  },
+  {
+   "id": "tt2991224",
+   "type": "movie",
+   "name": "Tangerines",
+   "poster": "https://images.metahub.space/poster/medium/tt2991224/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Shared genres: Drama, War.\nStreaming on Prime Video.",
+   "runtime": "87 min"
+  },
+  {
+   "id": "tt5813916",
+   "type": "movie",
+   "name": "The Mountain II",
+   "poster": "https://images.metahub.space/poster/medium/tt5813916/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Shared genres: Drama, War.\nStreaming on Prime Video.",
+   "runtime": "135 min"
+  },
+  {
+   "id": "tt0091763",
+   "type": "movie",
+   "name": "Platoon",
+   "poster": "https://images.metahub.space/poster/medium/tt0091763/img",
+   "posterShape": "poster",
+   "releaseInfo": "1986",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Drama",
+    "War"
+   ],
+   "description": "Shares Derek Gibson (producer) with The Terminator (loved).\nShares John Daly (producer) with The Terminator (loved).\nStreaming on Prime Video, fuboTV, MGM+, Philo.",
+   "runtime": "120 min"
   },
   {
    "id": "tt2084970",
@@ -240,6 +681,197 @@
    "runtime": "113 min"
   },
   {
+   "id": "tt8633462",
+   "type": "movie",
+   "name": "Quo Vadis, Aida?",
+   "poster": "https://images.metahub.space/poster/medium/tt8633462/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shares Jasmila Žbanić (writer) with The Last of Us.\nShares Jasmila Žbanić (director) with The Last of Us.\nStreaming on Klassiki.",
+   "runtime": "104 min"
+  },
+  {
+   "id": "tt0063611",
+   "type": "movie",
+   "name": "Shame",
+   "poster": "https://images.metahub.space/poster/medium/tt0063611/img",
+   "posterShape": "poster",
+   "releaseInfo": "1968",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Shares Max von Sydow (actor) with Minority Report (loved), Shutter Island (loved).\nShared genres: Drama, War.\nStreaming on Criterion Channel.",
+   "runtime": "104 min"
+  },
+  {
+   "id": "tt0386064",
+   "type": "movie",
+   "name": "Tae Guk Gi: The Brotherhood of War",
+   "poster": "https://images.metahub.space/poster/medium/tt0386064/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shares Jeong Tae-sung (producer) with Snowpiercer.\nShared genres: Action, Adventure, Drama, History, War.",
+   "runtime": "148 min"
+  },
+  {
+   "id": "tt10554232",
+   "type": "movie",
+   "name": "Dara of Jasenovac",
+   "poster": "https://images.metahub.space/poster/medium/tt10554232/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shared genres: Drama, History, War.",
+   "runtime": "130 min"
+  },
+  {
+   "id": "tt11555492",
+   "type": "movie",
+   "name": "Farha",
+   "poster": "https://images.metahub.space/poster/medium/tt11555492/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shared genres: Drama, History, War.",
+   "runtime": "92 min"
+  },
+  {
+   "id": "tt0028950",
+   "type": "movie",
+   "name": "Grand Illusion",
+   "poster": "https://images.metahub.space/poster/medium/tt0028950/img",
+   "posterShape": "poster",
+   "releaseInfo": "1937",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shared genres: Drama, History, War.\nStreaming on Darkroom.",
+   "runtime": "114 min"
+  },
+  {
+   "id": "tt0118751",
+   "type": "movie",
+   "name": "Border",
+   "poster": "https://images.metahub.space/poster/medium/tt0118751/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shared genres: Action, Drama, History, War.",
+   "runtime": "176 min"
+  },
+  {
+   "id": "tt0036112",
+   "type": "movie",
+   "name": "The Life and Death of Colonel Blimp",
+   "poster": "https://images.metahub.space/poster/medium/tt0036112/img",
+   "posterShape": "poster",
+   "releaseInfo": "1943",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Romance",
+    "War"
+   ],
+   "description": "Shared genres: Drama, Romance, War.\nStreaming on HBO Max, Criterion Channel, Artiflix.",
+   "runtime": "163 min"
+  },
+  {
+   "id": "tt1171701",
+   "type": "movie",
+   "name": "The Breath",
+   "poster": "https://images.metahub.space/poster/medium/tt1171701/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Drama",
+    "War"
+   ],
+   "description": "Shared genres: Action, Drama, War.\nStreaming on Prime Video.",
+   "runtime": "128 min"
+  },
+  {
+   "id": "tt0092593",
+   "type": "movie",
+   "name": "Au Revoir les Enfants",
+   "poster": "https://images.metahub.space/poster/medium/tt0092593/img",
+   "posterShape": "poster",
+   "releaseInfo": "1987",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Shared genres: Drama, War.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "105 min"
+  },
+  {
+   "id": "tt0043686",
+   "type": "movie",
+   "name": "Forbidden Games",
+   "poster": "https://images.metahub.space/poster/medium/tt0043686/img",
+   "posterShape": "poster",
+   "releaseInfo": "1952",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Shared genres: Drama, War.\nStreaming on Darkroom.",
+   "runtime": "87 min"
+  },
+  {
+   "id": "tt0056111",
+   "type": "movie",
+   "name": "Ivan's Childhood",
+   "poster": "https://images.metahub.space/poster/medium/tt0056111/img",
+   "posterShape": "poster",
+   "releaseInfo": "1962",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Shared genres: Drama, War.\nStreaming on Criterion Channel.",
+   "runtime": "95 min"
+  },
+  {
    "id": "tt0038890",
    "type": "movie",
    "name": "Rome, Open City",
@@ -255,6 +887,343 @@
    "runtime": "104 min"
   },
   {
+   "id": "tt0114787",
+   "type": "movie",
+   "name": "Underground",
+   "poster": "https://images.metahub.space/poster/medium/tt0114787/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "8.0",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "War"
+   ],
+   "description": "Shared genres: Comedy, Drama, War.\nStreaming on Kino Film Collection.",
+   "runtime": "170 min"
+  },
+  {
+   "id": "tt0085218",
+   "type": "movie",
+   "name": "Barefoot Gen",
+   "poster": "https://images.metahub.space/poster/medium/tt0085218/img",
+   "posterShape": "poster",
+   "releaseInfo": "1983",
+   "imdbRating": "8.0",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Drama",
+    "War"
+   ],
+   "description": "Shared genres: Adventure, Animation, Drama, War.\nStreaming on JustWatch TV+, RetroCrush.",
+   "runtime": "83 min"
+  },
+  {
+   "id": "tt1185616",
+   "type": "movie",
+   "name": "Waltz with Bashir",
+   "poster": "https://images.metahub.space/poster/medium/tt1185616/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "8.0",
+   "genres": [
+    "Animation",
+    "Documentary",
+    "Drama",
+    "War"
+   ],
+   "description": "Shared genres: Animation, Drama, War.",
+   "runtime": "90 min"
+  },
+  {
+   "id": "tt0066206",
+   "type": "movie",
+   "name": "Patton",
+   "poster": "https://images.metahub.space/poster/medium/tt0066206/img",
+   "posterShape": "poster",
+   "releaseInfo": "1970",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shares George C. Scott (actor) with Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (loved).\nShared genres: Drama, History, War.",
+   "runtime": "172 min"
+  },
+  {
+   "id": "tt0059113",
+   "type": "movie",
+   "name": "Doctor Zhivago",
+   "poster": "https://images.metahub.space/poster/medium/tt0059113/img",
+   "posterShape": "poster",
+   "releaseInfo": "1965",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Romance",
+    "War"
+   ],
+   "description": "Shares Adrienne Corri (actor) with A Clockwork Orange (loved).\nShared genres: Drama, Romance, War.",
+   "runtime": "200 min"
+  },
+  {
+   "id": "tt0046359",
+   "type": "movie",
+   "name": "Stalag 17",
+   "poster": "https://images.metahub.space/poster/medium/tt0046359/img",
+   "posterShape": "poster",
+   "releaseInfo": "1953",
+   "imdbRating": "7.9",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "War"
+   ],
+   "description": "Shares Peter Graves (actor) with Airplane! (loved).\nShared genres: Comedy, Drama, War.\nStreaming on MGM+.",
+   "runtime": "120 min"
+  },
+  {
+   "id": "tt0283509",
+   "type": "movie",
+   "name": "No Man's Land",
+   "poster": "https://images.metahub.space/poster/medium/tt0283509/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action",
+    "History",
+    "War"
+   ],
+   "description": "Shared genres: Action, History, War.\nStreaming on fuboTV, MGM+, Philo.",
+   "runtime": "98 min"
+  },
+  {
+   "id": "tt0015648",
+   "type": "movie",
+   "name": "Battleship Potemkin",
+   "poster": "https://images.metahub.space/poster/medium/tt0015648/img",
+   "posterShape": "poster",
+   "releaseInfo": "1925",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shared genres: Drama, History, War.\nStreaming on HBO Max, JustWatch TV+, Brew, YouTube TV, Criterion Channel, FlixFling, Klassiki, Kino Film Collection.",
+   "runtime": "75 min"
+  },
+  {
+   "id": "tt0080979",
+   "type": "movie",
+   "name": "Kagemusha",
+   "poster": "https://images.metahub.space/poster/medium/tt0080979/img",
+   "posterShape": "poster",
+   "releaseInfo": "1980",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action",
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shared genres: Action, Drama, History, War.",
+   "runtime": "180 min"
+  },
+  {
+   "id": "tt0097441",
+   "type": "movie",
+   "name": "Glory",
+   "poster": "https://images.metahub.space/poster/medium/tt0097441/img",
+   "posterShape": "poster",
+   "releaseInfo": "1989",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shares Kevin Jarre (writer) with Tombstone (loved).\nShares Morgan Freeman (actor) with Se7en (loved), The Dark Knight (loved), The Dark Knight Rises (loved)…\nStreaming on Netflix, Sony Pictures Core.",
+   "runtime": "122 min"
+  },
+  {
+   "id": "tt0325710",
+   "type": "movie",
+   "name": "The Last Samurai",
+   "poster": "https://images.metahub.space/poster/medium/tt0325710/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Drama",
+    "War"
+   ],
+   "description": "Shares John Logan (writer) with Gladiator (loved), Skyfall (loved), Spectre (loved).\nShares Tom Cruise (producer) with Edge of Tomorrow (loved), Minority Report (loved), Magnolia (loved)…\nStreaming on Apple TV.",
+   "runtime": "154 min"
+  },
+  {
+   "id": "tt0498380",
+   "type": "movie",
+   "name": "Letters from Iwo Jima",
+   "poster": "https://images.metahub.space/poster/medium/tt0498380/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Drama",
+    "War"
+   ],
+   "description": "Shares Paul Haggis (writer) with Casino Royale (loved).\nShares Paul Haggis (producer) with Casino Royale (loved).",
+   "runtime": "141 min"
+  },
+  {
+   "id": "tt1016150",
+   "type": "movie",
+   "name": "All Quiet on the Western Front",
+   "poster": "https://images.metahub.space/poster/medium/tt1016150/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Shares Edward Berger (writer) with Conclave (loved).\nShares Daniel Brühl (producer) with Inglourious Basterds (loved).\nStreaming on Netflix.",
+   "runtime": "147 min"
+  },
+  {
+   "id": "tt0110882",
+   "type": "movie",
+   "name": "Before the Rain",
+   "poster": "https://images.metahub.space/poster/medium/tt0110882/img",
+   "posterShape": "poster",
+   "releaseInfo": "1994",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Shares Milcho Manchevski (writer) with The Wire (loved).\nShares Milcho Manchevski (director) with The Wire (loved).\nStreaming on Criterion Channel.",
+   "runtime": "113 min"
+  },
+  {
+   "id": "tt0087553",
+   "type": "movie",
+   "name": "The Killing Fields",
+   "poster": "https://images.metahub.space/poster/medium/tt0087553/img",
+   "posterShape": "poster",
+   "releaseInfo": "1984",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shares John Malkovich (actor) with Burn After Reading (loved), Being John Malkovich (loved).\nShares Sam Waterston (actor) with The Newsroom (loved).\nStreaming on Prime Video.",
+   "runtime": "142 min"
+  },
+  {
+   "id": "tt0323013",
+   "type": "movie",
+   "name": "Lakshya",
+   "poster": "https://images.metahub.space/poster/medium/tt0323013/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Drama",
+    "Romance",
+    "War"
+   ],
+   "description": "Shares Om Puri (actor) with Charlie Wilson's War (loved).\nShares Amitabh Bachchan (actor) with The Great Gatsby (loved).\nStreaming on Netflix.",
+   "runtime": "186 min"
+  },
+  {
+   "id": "tt3841424",
+   "type": "movie",
+   "name": "Land of Mine",
+   "poster": "https://images.metahub.space/poster/medium/tt3841424/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shares Louis Hofmann (actor) with Dark (loved).\nShares Roland Møller (actor) with Citadel (liked).",
+   "runtime": "100 min"
+  },
+  {
+   "id": "tt0067277",
+   "type": "movie",
+   "name": "Johnny Got His Gun",
+   "poster": "https://images.metahub.space/poster/medium/tt0067277/img",
+   "posterShape": "poster",
+   "releaseInfo": "1971",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Shares Jason Robards (actor) with Magnolia (loved).\nShares Donald Sutherland (actor) with Ad Astra, The Hunger Games: Mockingjay - Part 2 (liked), The Hunger Games (liked).\nStreaming on Prime Video.",
+   "runtime": "112 min"
+  },
+  {
+   "id": "tt4769824",
+   "type": "movie",
+   "name": "In This Corner of the World",
+   "poster": "https://images.metahub.space/poster/medium/tt4769824/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.8",
+   "genres": [
+    "Animation",
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shares Masao Maruyama (producer) with Death Note.\nShares Megumi Han (actor) with Devilman Crybaby.\nStreaming on Prime Video, Crunchyroll.",
+   "runtime": "130 min"
+  },
+  {
+   "id": "tt0059825",
+   "type": "movie",
+   "name": "The Train",
+   "poster": "https://images.metahub.space/poster/medium/tt0059825/img",
+   "posterShape": "poster",
+   "releaseInfo": "1964",
+   "imdbRating": "7.8",
+   "genres": [
+    "Thriller",
+    "War"
+   ],
+   "description": "Shared genres: Thriller, War.\nStreaming on Prime Video, MGM+.",
+   "runtime": "133 min"
+  },
+  {
+   "id": "tt0037382",
+   "type": "movie",
+   "name": "To Have and Have Not",
+   "poster": "https://images.metahub.space/poster/medium/tt0037382/img",
+   "posterShape": "poster",
+   "releaseInfo": "1945",
+   "imdbRating": "7.8",
+   "genres": [
+    "Adventure",
+    "Romance",
+    "War"
+   ],
+   "description": "Shared genres: Adventure, Romance, War.",
+   "runtime": "100 min"
+  },
+  {
    "id": "tt0060474",
    "type": "movie",
    "name": "Don't Look Now... We're Being Shot At!",
@@ -268,6 +1237,260 @@
    ],
    "description": "Shared genres: Comedy, War.\nStreaming on France Channel.",
    "runtime": "132 min"
+  },
+  {
+   "id": "tt0080310",
+   "type": "movie",
+   "name": "Breaker Morant",
+   "poster": "https://images.metahub.space/poster/medium/tt0080310/img",
+   "posterShape": "poster",
+   "releaseInfo": "1980",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shared genres: Drama, History, War.\nStreaming on Prime Video, HBO Max, Criterion Channel, Shout! Factory.",
+   "runtime": "107 min"
+  },
+  {
+   "id": "tt0059274",
+   "type": "movie",
+   "name": "The Hill",
+   "poster": "https://images.metahub.space/poster/medium/tt0059274/img",
+   "posterShape": "poster",
+   "releaseInfo": "1965",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Shared genres: Drama, War.\nStreaming on TCM.",
+   "runtime": "123 min"
+  },
+  {
+   "id": "tt0092965",
+   "type": "movie",
+   "name": "Empire of the Sun",
+   "poster": "https://images.metahub.space/poster/medium/tt0092965/img",
+   "posterShape": "poster",
+   "releaseInfo": "1987",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shares Steven Spielberg (director) with Minority Report (loved), Saving Private Ryan (loved)…\nShares Steven Spielberg (producer) with Minority Report (loved), Saving Private Ryan (loved)…",
+   "runtime": "153 min"
+  },
+  {
+   "id": "tt0914798",
+   "type": "movie",
+   "name": "The Boy in the Striped Pyjamas",
+   "poster": "https://images.metahub.space/poster/medium/tt0914798/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shares David Heyman (producer) with Once Upon a Time... in Hollywood (loved), Barbie (loved), Gravity (liked)…\nShares David Thewlis (actor) with Legend (loved).",
+   "runtime": "94 min"
+  },
+  {
+   "id": "tt1365050",
+   "type": "movie",
+   "name": "Beasts of No Nation",
+   "poster": "https://images.metahub.space/poster/medium/tt1365050/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Shares Cary Joji Fukunaga (writer) with True Detective (loved), No Time to Die (loved).\nShares Idris Elba (producer) with Hijack, Prometheus (loved), Pacific Rim (loved), Thor: Ragnarok (liked), Thor (liked).\nStreaming on Netflix.",
+   "runtime": "137 min"
+  },
+  {
+   "id": "tt0389557",
+   "type": "movie",
+   "name": "Black Book",
+   "poster": "https://images.metahub.space/poster/medium/tt0389557/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "Thriller",
+    "War"
+   ],
+   "description": "Shares Paul Verhoeven (writer) with RoboCop (loved), Starship Troopers (loved), Total Recall (loved).\nShares Paul Verhoeven (director) with RoboCop (loved), Starship Troopers (loved), Total Recall (loved).",
+   "runtime": "145 min"
+  },
+  {
+   "id": "tt0058777",
+   "type": "movie",
+   "name": "Zulu",
+   "poster": "https://images.metahub.space/poster/medium/tt0058777/img",
+   "posterShape": "poster",
+   "releaseInfo": "1964",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shares Patrick Magee (actor) with A Clockwork Orange (loved).\nShares Michael Caine (actor) with Children of Men (loved), Interstellar (loved), The Prestige (loved), Tenet (loved)…\nStreaming on Prime Video, FlixFling, Troma NOW, Artiflix.",
+   "runtime": "138 min"
+  },
+  {
+   "id": "tt0061578",
+   "type": "movie",
+   "name": "The Dirty Dozen",
+   "poster": "https://images.metahub.space/poster/medium/tt0061578/img",
+   "posterShape": "poster",
+   "releaseInfo": "1967",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Adventure",
+    "War"
+   ],
+   "description": "Shares Ernest Borgnine (actor) with Escape from New York (loved), Gattaca (loved), SpongeBob SquarePants (loved).\nShared genres: Action, Adventure, War.\nStreaming on Prime Video.",
+   "runtime": "149 min"
+  },
+  {
+   "id": "tt0043265",
+   "type": "movie",
+   "name": "The African Queen",
+   "poster": "https://images.metahub.space/poster/medium/tt0043265/img",
+   "posterShape": "poster",
+   "releaseInfo": "1952",
+   "imdbRating": "7.7",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Romance",
+    "War"
+   ],
+   "description": "Shares Peter Bull (actor) with Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (loved).\nShared genres: Adventure, Drama, Romance, War.",
+   "runtime": "105 min"
+  },
+  {
+   "id": "tt0023969",
+   "type": "movie",
+   "name": "Duck Soup",
+   "poster": "https://images.metahub.space/poster/medium/tt0023969/img",
+   "posterShape": "poster",
+   "releaseInfo": "1933",
+   "imdbRating": "7.7",
+   "genres": [
+    "Comedy",
+    "War"
+   ],
+   "description": "Shared genres: Comedy, War.\nStreaming on Prime Video, YouTube TV.",
+   "runtime": "68 min"
+  },
+  {
+   "id": "tt1124052",
+   "type": "movie",
+   "name": "City of Life and Death",
+   "poster": "https://images.metahub.space/poster/medium/tt1124052/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shared genres: Drama, History, War.",
+   "runtime": "132 min"
+  },
+  {
+   "id": "tt10786774",
+   "type": "movie",
+   "name": "Sam Bahadur",
+   "poster": "https://images.metahub.space/poster/medium/tt10786774/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shared genres: Drama, History, War.",
+   "runtime": "150 min"
+  },
+  {
+   "id": "tt0034167",
+   "type": "movie",
+   "name": "Sergeant York",
+   "poster": "https://images.metahub.space/poster/medium/tt0034167/img",
+   "posterShape": "poster",
+   "releaseInfo": "1941",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shared genres: Drama, History, War.",
+   "runtime": "134 min"
+  },
+  {
+   "id": "tt0056197",
+   "type": "movie",
+   "name": "The Longest Day",
+   "poster": "https://images.metahub.space/poster/medium/tt0056197/img",
+   "posterShape": "poster",
+   "releaseInfo": "1962",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shared genres: Drama, History, War.",
+   "runtime": "178 min"
+  },
+  {
+   "id": "tt3901826",
+   "type": "movie",
+   "name": "The Breadwinner",
+   "poster": "https://images.metahub.space/poster/medium/tt3901826/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.7",
+   "genres": [
+    "Animation",
+    "Drama",
+    "War"
+   ],
+   "description": "Shares Angelina Jolie (producer) with Mr. & Mrs. Smith (loved), Eternals (liked).\nShared genres: Animation, Drama, War.",
+   "runtime": "94 min"
+  },
+  {
+   "id": "tt0052080",
+   "type": "movie",
+   "name": "Ashes and Diamonds",
+   "poster": "https://images.metahub.space/poster/medium/tt0052080/img",
+   "posterShape": "poster",
+   "releaseInfo": "1958",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "Romance",
+    "War"
+   ],
+   "description": "Shared genres: Drama, Romance, War.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "103 min"
   },
   {
    "id": "tt0041996",
@@ -286,135 +1509,82 @@
    "runtime": "132 min"
   },
   {
-   "id": "tt0266425",
+   "id": "tt0054749",
    "type": "movie",
-   "name": "Conspiracy",
-   "poster": "https://images.metahub.space/poster/medium/tt0266425/img",
+   "name": "Two Women",
+   "poster": "https://images.metahub.space/poster/medium/tt0054749/img",
    "posterShape": "poster",
-   "releaseInfo": "2001",
+   "releaseInfo": "1960",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Shared genres: Drama, War.\nStreaming on JustWatch TV+.",
+   "runtime": "100 min"
+  },
+  {
+   "id": "tt4065552",
+   "type": "movie",
+   "name": "Unknown Soldier",
+   "poster": "https://images.metahub.space/poster/medium/tt4065552/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Shared genres: Drama, War.\nStreaming on Kino Film Collection.",
+   "runtime": "179 min"
+  },
+  {
+   "id": "tt0090315",
+   "type": "movie",
+   "name": "When the Wind Blows",
+   "poster": "https://images.metahub.space/poster/medium/tt0090315/img",
+   "posterShape": "poster",
+   "releaseInfo": "1986",
+   "imdbRating": "7.7",
+   "genres": [
+    "Animation",
+    "Drama",
+    "War"
+   ],
+   "description": "Shared genres: Animation, Drama, War.\nStreaming on Prime Video, Night Flight+, Eternal Family, Midnight Pulp, Bloodstream, Cineverse.",
+   "runtime": "84 min"
+  },
+  {
+   "id": "tt0416449",
+   "type": "movie",
+   "name": "300",
+   "poster": "https://images.metahub.space/poster/medium/tt0416449/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action",
+    "Adventure",
+    "War"
+   ],
+   "description": "Shares Zack Snyder (writer) with Man of Steel (liked), Suicide Squad (loved).\nShares Ben Waisbren (producer) with V for Vendetta (liked), 22 Jump Street (loved).\nStreaming on Paramount+, ViX.",
+   "runtime": "117 min"
+  },
+  {
+   "id": "tt0120863",
+   "type": "movie",
+   "name": "The Thin Red Line",
+   "poster": "https://images.metahub.space/poster/medium/tt0120863/img",
+   "posterShape": "poster",
+   "releaseInfo": "1998",
    "imdbRating": "7.6",
    "genres": [
     "Drama",
     "History",
-    "TV Movie",
     "War"
    ],
-   "description": "Shares Frank Doelger (producer) with Game of Thrones (loved).\nShares Stanley Tucci (actor) with Citadel (liked), Conclave (loved), The Hunger Games: Mockingjay - Part 2 (liked)…\nStreaming on HBO Max.",
-   "runtime": "96 min"
-  },
-  {
-   "id": "tt1091191",
-   "type": "movie",
-   "name": "Lone Survivor",
-   "poster": "https://images.metahub.space/poster/medium/tt1091191/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action",
-    "Drama",
-    "War"
-   ],
-   "description": "Shares Peter Berg (writer) with The Leftovers (loved), Collateral (loved).\nShares Akiva Goldsman (producer) with Fringe, Mr. & Mrs. Smith (loved).\nStreaming on Starz.",
-   "runtime": "121 min"
-  },
-  {
-   "id": "tt32547691",
-   "type": "movie",
-   "name": "Pressure",
-   "poster": "https://images.metahub.space/poster/medium/tt32547691/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "7.3",
-   "genres": [
-    "History",
-    "Thriller",
-    "War"
-   ],
-   "description": "Shares Tim Bevan (producer) with Tinker Tailor Soldier Spy (loved), O Brother, Where Art Thou? (loved)…\nShares Eric Fellner (producer) with Tinker Tailor Soldier Spy (loved), O Brother, Where Art Thou? (loved)…",
-   "runtime": "101 min"
-  },
-  {
-   "id": "tt0252480",
-   "type": "movie",
-   "name": "The Grey Zone",
-   "poster": "https://images.metahub.space/poster/medium/tt0252480/img",
-   "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "7.0",
-   "genres": [
-    "Drama",
-    "History",
-    "War"
-   ],
-   "description": "Shares Tim Blake Nelson (writer) with Watchmen, O Brother, Where Art Thou? (loved), Minority Report (loved)…\nShares Harvey Keitel (producer) with Pulp Fiction, Reservoir Dogs (loved), The Irishman…\nStreaming on Prime Video, fuboTV, Howdy.",
-   "runtime": "108 min"
-  },
-  {
-   "id": "tt19869662",
-   "type": "movie",
-   "name": "Irena's Vow",
-   "poster": "https://images.metahub.space/poster/medium/tt19869662/img",
-   "posterShape": "poster",
-   "releaseInfo": "2024",
-   "imdbRating": "6.9",
-   "genres": [
-    "Drama",
-    "History",
-    "War"
-   ],
-   "description": "Shares Jeff Sackman (producer) with American Psycho (loved).\nShared genres: Drama, History, War.\nStreaming on Netflix, Paramount+.",
-   "runtime": "121 min"
-  },
-  {
-   "id": "tt0102059",
-   "type": "movie",
-   "name": "Hot Shots!",
-   "poster": "https://images.metahub.space/poster/medium/tt0102059/img",
-   "posterShape": "poster",
-   "releaseInfo": "1991",
-   "imdbRating": "6.7",
-   "genres": [
-    "Action",
-    "Comedy",
-    "War"
-   ],
-   "description": "Shares Jim Abrahams (writer) with Airplane! (loved).\nShares Jim Abrahams (director) with Airplane! (loved).\nStreaming on Disney+, YouTube TV.",
-   "runtime": "85 min"
-  },
-  {
-   "id": "tt1566501",
-   "type": "movie",
-   "name": "For Greater Glory: The True Story of Cristiada",
-   "poster": "https://images.metahub.space/poster/medium/tt1566501/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "6.6",
-   "genres": [
-    "Action",
-    "Drama",
-    "History",
-    "War"
-   ],
-   "description": "Shares Andy Garcia (actor) with Ocean's Eleven (loved), Ocean's Twelve (loved).\nShares Oscar Isaac (actor) with BEEF, Annihilation, Ex Machina, Dune (loved), The Bourne Legacy (loved)…\nStreaming on Prime Video, Paramount+.",
-   "runtime": "145 min"
-  },
-  {
-   "id": "tt1515208",
-   "type": "movie",
-   "name": "Walking with the Enemy",
-   "poster": "https://images.metahub.space/poster/medium/tt1515208/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "6.5",
-   "genres": [
-    "Action",
-    "Drama",
-    "History",
-    "War"
-   ],
-   "description": "Shares Ben Kingsley (actor) with Shutter Island (loved), Schindler's List (loved).\nShares Burn Gorman (actor) with Pacific Rim (loved).",
-   "runtime": "124 min"
+   "description": "Shares Grant Hill (producer) with Sense8, The Matrix Reloaded (loved), The Matrix Revolutions (loved)…\nShares Miranda Otto (actor) with War of the Worlds (loved).\nStreaming on Prime Video.",
+   "runtime": "171 min"
   }
  ]
 }

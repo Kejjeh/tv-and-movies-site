@@ -17,6 +17,37 @@
    "runtime": "89 min"
   },
   {
+   "id": "tt1403865",
+   "type": "movie",
+   "name": "True Grit",
+   "poster": "https://images.metahub.space/poster/medium/tt1403865/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "7.6",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Western"
+   ],
+   "description": "Shares Joel Coen (writer) with No Country for Old Men, O Brother, Where Art Thou? (loved), The Big Lebowski…\nShares Ethan Coen (writer) with No Country for Old Men, O Brother, Where Art Thou? (loved), The Big Lebowski…\nStreaming on fuboTV, Paramount+.",
+   "runtime": "110 min"
+  },
+  {
+   "id": "tt0443680",
+   "type": "movie",
+   "name": "The Assassination of Jesse James by the Coward Robert Ford",
+   "poster": "https://images.metahub.space/poster/medium/tt0443680/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Shares Andrew Dominik (writer) with MINDHUNTER (loved).\nShares Brad Pitt (producer) with Outer Range, Se7en (loved), Inglourious Basterds (loved)…\nStreaming on Howdy.",
+   "runtime": "160 min"
+  },
+  {
    "id": "tt0082869",
    "type": "movie",
    "name": "Outland",
@@ -51,6 +82,22 @@
    "runtime": "115 min"
   },
   {
+   "id": "tt2582782",
+   "type": "movie",
+   "name": "Hell or High Water",
+   "poster": "https://images.metahub.space/poster/medium/tt2582782/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Western"
+   ],
+   "description": "Shares Taylor Sheridan (writer) with Landman, Sicario (loved), Mayor of Kingstown (loved), Lioness (liked).\nShares Gigi Pritzker (producer) with Drive (loved).\nStreaming on HBO Max.",
+   "runtime": "102 min"
+  },
+  {
    "id": "tt0105695",
    "type": "movie",
    "name": "Unforgiven",
@@ -63,6 +110,143 @@
    ],
    "description": "Shares David Webb Peoples (writer) with Blade Runner (loved), Twelve Monkeys (loved).\nShares David Valdes (producer) with Avatar: The Way of Water (loved).\nStreaming on fuboTV.",
    "runtime": "130 min"
+  },
+  {
+   "id": "tt0112817",
+   "type": "movie",
+   "name": "Dead Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0112817/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Western"
+   ],
+   "description": "Shares Johnny Depp (actor) with Murder on the Orient Express (liked), Fear and Loathing in Las Vegas (loved).\nShares Lance Henriksen (actor) with The Terminator (loved), Aliens (liked).\nStreaming on fuboTV, HBO Max, Criterion Channel.",
+   "runtime": "122 min"
+  },
+  {
+   "id": "tt0381849",
+   "type": "movie",
+   "name": "3:10 to Yuma",
+   "poster": "https://images.metahub.space/poster/medium/tt0381849/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.6",
+   "genres": [
+    "Western"
+   ],
+   "description": "Shares Stuart M. Besser (producer) with The Trial of the Chicago 7 (loved).\nShares Ryan Kavanaugh (producer) with Charlie Wilson's War (loved), Movie 43 (loved), Cowboys & Aliens (loved)…\nStreaming on Lionsgate+, Outside TV Features Amzon Channel.",
+   "runtime": "122 min"
+  },
+  {
+   "id": "tt1663202",
+   "type": "movie",
+   "name": "The Revenant",
+   "poster": "https://images.metahub.space/poster/medium/tt1663202/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.0",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Western"
+   ],
+   "description": "Shares Steve Golin (producer) with Mr. Robot (loved), True Detective (loved)…\nShares Arnon Milchan (producer) with The Lighthouse, Gone Girl (loved), Heat (loved), Fight Club…\nStreaming on HBO Max.",
+   "runtime": "157 min"
+  },
+  {
+   "id": "tt0110322",
+   "type": "movie",
+   "name": "Legends of the Fall",
+   "poster": "https://images.metahub.space/poster/medium/tt0110322/img",
+   "posterShape": "poster",
+   "releaseInfo": "1994",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Romance",
+    "War",
+    "Western"
+   ],
+   "description": "Shares Patrick Crowley (producer) with The Bourne Identity (loved), The Bourne Supremacy (loved)…\nShares Brad Pitt (actor) with Outer Range, Se7en (loved), Inglourious Basterds (loved)…\nStreaming on Prime Video.",
+   "runtime": "133 min"
+  },
+  {
+   "id": "tt0065214",
+   "type": "movie",
+   "name": "The Wild Bunch",
+   "poster": "https://images.metahub.space/poster/medium/tt0065214/img",
+   "posterShape": "poster",
+   "releaseInfo": "1969",
+   "imdbRating": "7.9",
+   "genres": [
+    "Western"
+   ],
+   "description": "Shares Walon Green (writer) with The Man in the High Castle (loved).\nShares Ernest Borgnine (actor) with Escape from New York (loved), Gattaca (loved), SpongeBob SquarePants (loved).",
+   "runtime": "145 min"
+  },
+  {
+   "id": "tt0099348",
+   "type": "movie",
+   "name": "Dances with Wolves",
+   "poster": "https://images.metahub.space/poster/medium/tt0099348/img",
+   "posterShape": "poster",
+   "releaseInfo": "1990",
+   "imdbRating": "8.0",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Western"
+   ],
+   "description": "Shares Mary McDonnell (actor) with Battlestar Galactica, Donnie Darko (loved).\nShares Kevin Costner (director) with Man of Steel (liked).\nStreaming on fuboTV, MGM+, Philo, YouTube TV.",
+   "runtime": "181 min"
+  },
+  {
+   "id": "tt0064115",
+   "type": "movie",
+   "name": "Butch Cassidy and the Sundance Kid",
+   "poster": "https://images.metahub.space/poster/medium/tt0064115/img",
+   "posterShape": "poster",
+   "releaseInfo": "1969",
+   "imdbRating": "8.0",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Western"
+   ],
+   "description": "Shares Katharine Ross (actor) with Donnie Darko (loved).\nShares Cloris Leachman (actor) with The Iron Giant (loved).\nStreaming on A&E Crime Central.",
+   "runtime": "111 min"
+  },
+  {
+   "id": "tt0068762",
+   "type": "movie",
+   "name": "Jeremiah Johnson",
+   "poster": "https://images.metahub.space/poster/medium/tt0068762/img",
+   "posterShape": "poster",
+   "releaseInfo": "1972",
+   "imdbRating": "7.6",
+   "genres": [
+    "Western"
+   ],
+   "description": "Shares Sydney Pollack (director) with Michael Clayton (loved).\nShares Robert Redford (actor) with Captain America: The Winter Soldier (liked).\nStreaming on fuboTV, Howdy.",
+   "runtime": "108 min"
+  },
+  {
+   "id": "tt0047136",
+   "type": "movie",
+   "name": "Johnny Guitar",
+   "poster": "https://images.metahub.space/poster/medium/tt0047136/img",
+   "posterShape": "poster",
+   "releaseInfo": "1954",
+   "imdbRating": "7.6",
+   "genres": [
+    "Western"
+   ],
+   "description": "Shares Sterling Hayden (actor) with Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (loved).\nShares Ernest Borgnine (actor) with Escape from New York (loved), Gattaca (loved), SpongeBob SquarePants (loved).",
+   "runtime": "110 min"
   },
   {
    "id": "tt0064116",
@@ -78,6 +262,68 @@
    ],
    "description": "Shares Jason Robards (actor) with Magnolia (loved).\nShares Keenan Wynn (actor) with Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (loved).\nStreaming on fuboTV, MGM+, Philo.",
    "runtime": "166 min"
+  },
+  {
+   "id": "tt0044706",
+   "type": "movie",
+   "name": "High Noon",
+   "poster": "https://images.metahub.space/poster/medium/tt0044706/img",
+   "posterShape": "poster",
+   "releaseInfo": "1952",
+   "imdbRating": "7.9",
+   "genres": [
+    "Western"
+   ],
+   "description": "Shares Lloyd Bridges (actor) with Airplane! (loved).\nShared genres: Western.\nStreaming on MGM+.",
+   "runtime": "85 min"
+  },
+  {
+   "id": "tt0047849",
+   "type": "movie",
+   "name": "Bad Day at Black Rock",
+   "poster": "https://images.metahub.space/poster/medium/tt0047849/img",
+   "posterShape": "poster",
+   "releaseInfo": "1955",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller",
+    "Western"
+   ],
+   "description": "Shares Ernest Borgnine (actor) with Escape from New York (loved), Gattaca (loved), SpongeBob SquarePants (loved).\nShared genres: Crime, Drama, Mystery, Thriller, Western.\nStreaming on TCM.",
+   "runtime": "81 min"
+  },
+  {
+   "id": "tt0051411",
+   "type": "movie",
+   "name": "The Big Country",
+   "poster": "https://images.metahub.space/poster/medium/tt0051411/img",
+   "posterShape": "poster",
+   "releaseInfo": "1958",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Romance",
+    "Western"
+   ],
+   "description": "Shares Carroll Baker (actor) with The Game (loved).\nShared genres: Drama, Romance, Western.\nStreaming on Prime Video, fuboTV, MGM+, Philo.",
+   "runtime": "167 min"
+  },
+  {
+   "id": "tt0075213",
+   "type": "movie",
+   "name": "The Shootist",
+   "poster": "https://images.metahub.space/poster/medium/tt0075213/img",
+   "posterShape": "poster",
+   "releaseInfo": "1976",
+   "imdbRating": "7.6",
+   "genres": [
+    "Western"
+   ],
+   "description": "Shares Ron Howard (actor) with Cowboys & Aliens (loved).\nShared genres: Western.\nStreaming on Paramount+, AMC+, MGM+.",
+   "runtime": "100 min"
   },
   {
    "id": "tt0060196",
@@ -108,6 +354,149 @@
    "runtime": "132 min"
   },
   {
+   "id": "tt0061619",
+   "type": "movie",
+   "name": "El Dorado",
+   "poster": "https://images.metahub.space/poster/medium/tt0061619/img",
+   "posterShape": "poster",
+   "releaseInfo": "1966",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Shares Ed Asner (actor) with Too Big to Fail (loved).\nShared genres: Drama, Western.\nStreaming on fuboTV, MGM+, Philo.",
+   "runtime": "126 min"
+  },
+  {
+   "id": "tt0049261",
+   "type": "movie",
+   "name": "Giant",
+   "poster": "https://images.metahub.space/poster/medium/tt0049261/img",
+   "posterShape": "poster",
+   "releaseInfo": "1956",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Shares Carroll Baker (actor) with The Game (loved).\nShared genres: Drama, Western.",
+   "runtime": "201 min"
+  },
+  {
+   "id": "tt0067411",
+   "type": "movie",
+   "name": "McCabe & Mrs. Miller",
+   "poster": "https://images.metahub.space/poster/medium/tt0067411/img",
+   "posterShape": "poster",
+   "releaseInfo": "1971",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Shares Keith Carradine (actor) with Cowboys & Aliens (loved).\nShared genres: Drama, Western.",
+   "runtime": "120 min"
+  },
+  {
+   "id": "tt1692190",
+   "type": "movie",
+   "name": "El Infierno",
+   "poster": "https://images.metahub.space/poster/medium/tt1692190/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime",
+    "Drama",
+    "Western"
+   ],
+   "description": "Shares Damián Alcázar (actor) with Narcos.\nShared genres: Action, Comedy, Crime, Drama, Western.\nStreaming on Prime Video, fuboTV, Howdy.",
+   "runtime": "148 min"
+  },
+  {
+   "id": "tt0031225",
+   "type": "movie",
+   "name": "Destry Rides Again",
+   "poster": "https://images.metahub.space/poster/medium/tt0031225/img",
+   "posterShape": "poster",
+   "releaseInfo": "1939",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Western"
+   ],
+   "description": "Shared genres: Comedy, Western.",
+   "runtime": "94 min"
+  },
+  {
+   "id": "tt0065988",
+   "type": "movie",
+   "name": "Little Big Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0065988/img",
+   "posterShape": "poster",
+   "releaseInfo": "1970",
+   "imdbRating": "7.5",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Western"
+   ],
+   "description": "Shared genres: Adventure, Comedy, Drama, Western.\nStreaming on fuboTV, MGM+, Philo.",
+   "runtime": "139 min"
+  },
+  {
+   "id": "tt0050086",
+   "type": "movie",
+   "name": "3:10 to Yuma",
+   "poster": "https://images.metahub.space/poster/medium/tt0050086/img",
+   "posterShape": "poster",
+   "releaseInfo": "1957",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Thriller",
+    "Western"
+   ],
+   "description": "Shared genres: Drama, Thriller, Western.\nStreaming on Sony Pictures Core.",
+   "runtime": "92 min"
+  },
+  {
+   "id": "tt0054047",
+   "type": "movie",
+   "name": "The Magnificent Seven",
+   "poster": "https://images.metahub.space/poster/medium/tt0054047/img",
+   "posterShape": "poster",
+   "releaseInfo": "1960",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Drama",
+    "Western"
+   ],
+   "description": "Shared genres: Action, Drama, Western.\nStreaming on fuboTV, MGM+, Philo, AMC+, YouTube TV, IndieFlix Shorts.",
+   "runtime": "128 min"
+  },
+  {
+   "id": "tt0040724",
+   "type": "movie",
+   "name": "Red River",
+   "poster": "https://images.metahub.space/poster/medium/tt0040724/img",
+   "posterShape": "poster",
+   "releaseInfo": "1948",
+   "imdbRating": "7.7",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Western"
+   ],
+   "description": "Shared genres: Adventure, Drama, Western.\nStreaming on Prime Video, fuboTV, MGM+, Philo.",
+   "runtime": "133 min"
+  },
+  {
    "id": "tt0040897",
    "type": "movie",
    "name": "The Treasure of the Sierra Madre",
@@ -122,6 +511,221 @@
    ],
    "description": "Shared genres: Adventure, Drama, Western.",
    "runtime": "126 min"
+  },
+  {
+   "id": "tt0058461",
+   "type": "movie",
+   "name": "A Fistful of Dollars",
+   "poster": "https://images.metahub.space/poster/medium/tt0058461/img",
+   "posterShape": "poster",
+   "releaseInfo": "1964",
+   "imdbRating": "7.9",
+   "genres": [
+    "Western"
+   ],
+   "description": "Shared genres: Western.\nStreaming on fuboTV, MGM+, Philo, AMC+.",
+   "runtime": "99 min"
+  },
+  {
+   "id": "tt0067140",
+   "type": "movie",
+   "name": "Duck, You Sucker",
+   "poster": "https://images.metahub.space/poster/medium/tt0067140/img",
+   "posterShape": "poster",
+   "releaseInfo": "1971",
+   "imdbRating": "7.5",
+   "genres": [
+    "Western"
+   ],
+   "description": "Shared genres: Western.\nStreaming on MGM+.",
+   "runtime": "157 min"
+  },
+  {
+   "id": "tt0038762",
+   "type": "movie",
+   "name": "My Darling Clementine",
+   "poster": "https://images.metahub.space/poster/medium/tt0038762/img",
+   "posterShape": "poster",
+   "releaseInfo": "1946",
+   "imdbRating": "7.7",
+   "genres": [
+    "Western"
+   ],
+   "description": "Shared genres: Western.",
+   "runtime": "97 min"
+  },
+  {
+   "id": "tt0031971",
+   "type": "movie",
+   "name": "Stagecoach",
+   "poster": "https://images.metahub.space/poster/medium/tt0031971/img",
+   "posterShape": "poster",
+   "releaseInfo": "1939",
+   "imdbRating": "7.8",
+   "genres": [
+    "Western"
+   ],
+   "description": "Shared genres: Western.\nStreaming on Prime Video, fuboTV, HBO Max, Philo, Criterion Channel, Fandor, Starz, Dove.",
+   "runtime": "96 min"
+  },
+  {
+   "id": "tt0042531",
+   "type": "movie",
+   "name": "The Gunfighter",
+   "poster": "https://images.metahub.space/poster/medium/tt0042531/img",
+   "posterShape": "poster",
+   "releaseInfo": "1950",
+   "imdbRating": "7.7",
+   "genres": [
+    "Western"
+   ],
+   "description": "Shared genres: Western.\nStreaming on fuboTV.",
+   "runtime": "85 min"
+  },
+  {
+   "id": "tt0056217",
+   "type": "movie",
+   "name": "The Man Who Shot Liberty Valance",
+   "poster": "https://images.metahub.space/poster/medium/tt0056217/img",
+   "posterShape": "poster",
+   "releaseInfo": "1962",
+   "imdbRating": "8.1",
+   "genres": [
+    "Western"
+   ],
+   "description": "Shared genres: Western.\nStreaming on AMC+.",
+   "runtime": "123 min"
+  },
+  {
+   "id": "tt0075029",
+   "type": "movie",
+   "name": "The Outlaw Josey Wales",
+   "poster": "https://images.metahub.space/poster/medium/tt0075029/img",
+   "posterShape": "poster",
+   "releaseInfo": "1976",
+   "imdbRating": "7.8",
+   "genres": [
+    "Western"
+   ],
+   "description": "Shared genres: Western.",
+   "runtime": "135 min"
+  },
+  {
+   "id": "tt0036244",
+   "type": "movie",
+   "name": "The Ox-Bow Incident",
+   "poster": "https://images.metahub.space/poster/medium/tt0036244/img",
+   "posterShape": "poster",
+   "releaseInfo": "1943",
+   "imdbRating": "8.0",
+   "genres": [
+    "Western"
+   ],
+   "description": "Shared genres: Western.",
+   "runtime": "76 min"
+  },
+  {
+   "id": "tt0049730",
+   "type": "movie",
+   "name": "The Searchers",
+   "poster": "https://images.metahub.space/poster/medium/tt0049730/img",
+   "posterShape": "poster",
+   "releaseInfo": "1956",
+   "imdbRating": "7.8",
+   "genres": [
+    "Western"
+   ],
+   "description": "Shared genres: Western.\nStreaming on YouTube TV.",
+   "runtime": "119 min"
+  },
+  {
+   "id": "tt0043137",
+   "type": "movie",
+   "name": "Winchester '73",
+   "poster": "https://images.metahub.space/poster/medium/tt0043137/img",
+   "posterShape": "poster",
+   "releaseInfo": "1950",
+   "imdbRating": "7.6",
+   "genres": [
+    "Western"
+   ],
+   "description": "Shared genres: Western.",
+   "runtime": "92 min"
+  },
+  {
+   "id": "tt0057163",
+   "type": "movie",
+   "name": "Hud",
+   "poster": "https://images.metahub.space/poster/medium/tt0057163/img",
+   "posterShape": "poster",
+   "releaseInfo": "1963",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Shared genres: Drama, Western.",
+   "runtime": "112 min"
+  },
+  {
+   "id": "tt0056195",
+   "type": "movie",
+   "name": "Lonely are the Brave",
+   "poster": "https://images.metahub.space/poster/medium/tt0056195/img",
+   "posterShape": "poster",
+   "releaseInfo": "1962",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Shared genres: Drama, Western.",
+   "runtime": "107 min"
+  },
+  {
+   "id": "tt0053221",
+   "type": "movie",
+   "name": "Rio Bravo",
+   "poster": "https://images.metahub.space/poster/medium/tt0053221/img",
+   "posterShape": "poster",
+   "releaseInfo": "1959",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Shared genres: Drama, Western.\nStreaming on fuboTV.",
+   "runtime": "141 min"
+  },
+  {
+   "id": "tt0046303",
+   "type": "movie",
+   "name": "Shane",
+   "poster": "https://images.metahub.space/poster/medium/tt0046303/img",
+   "posterShape": "poster",
+   "releaseInfo": "1953",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Shared genres: Drama, Western.\nStreaming on fuboTV, MGM+, Paramount+, Philo.",
+   "runtime": "118 min"
+  },
+  {
+   "id": "tt0063032",
+   "type": "movie",
+   "name": "The Great Silence",
+   "poster": "https://images.metahub.space/poster/medium/tt0063032/img",
+   "posterShape": "poster",
+   "releaseInfo": "1968",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Shared genres: Drama, Western.\nStreaming on MUBI, Film Movement+.",
+   "runtime": "107 min"
   }
  ]
 }
