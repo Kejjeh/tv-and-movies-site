@@ -77,7 +77,9 @@ const state = {
   // "Driven by" tabs (web/driven-by.js): which tie to a loved/liked title the
   // picks must have. ?by=writer opens a tab.
   drive: DrivenBy.facetFromQuery(location.search),
-  driveRank: "score", // "score" | "tie": within a tab, overall order or that tie's strength
+  driveRank: "score", // "score" | "tie" | "boost": within a tab, overall order, that tie's
+                      // strength, or score + (boost - 1) x tie
+  driveBoost: DrivenBy.DEFAULT_BOOST,
   driveFav: null,     // "tmdb_id|kind" of a loved/liked title the picks must tie to
   drivePerson: null,  // a person id, on a people tab
 };
@@ -812,7 +814,13 @@ function driveHtml(rec) {
   if (state.drive !== "all") {
     const line = DrivenBy.facetLine(d, state.drive, NARR_LABELS());
     const f = DrivenBy.facetById(state.drive);
-    if (line) html += `<p class="rec-tie"><span class="rec-connect-label">${escapeHtml(f.label)}</span> ${escapeHtml(line)}</p>`;
+    const tie = d.facets[state.drive];
+    const pts = tie && DrivenBy.BOOSTABLE.includes(state.drive)
+      ? ` <span class="rec-tie-pts">tie +${(tie.strength * 100).toFixed(1)}` +
+        (state.driveRank === "boost"
+          ? ` \u00b7 boosted ${Math.round(DrivenBy.boosted(d, rec.score, state.drive, state.driveBoost) * 100)}` : "") +
+        `</span>` : "";
+    if (line) html += `<p class="rec-tie"><span class="rec-connect-label">${escapeHtml(f.label)}</span> ${escapeHtml(line)}${pts}</p>`;
   }
   return html;
 }
@@ -840,7 +848,14 @@ function renderDriveTabs(analyzed) {
     bits.push(`<span class="drive-hint">${escapeHtml(facet.hint)}.</span>`);
     bits.push(`<span class="drive-rank" role="group" aria-label="Order">Order: ` +
       `<button type="button" class="chip${state.driveRank === "score" ? " active" : ""}" data-rank="score">best overall</button>` +
-      `<button type="button" class="chip${state.driveRank === "tie" ? " active" : ""}" data-rank="tie">strongest ${escapeHtml(facet.noun)} tie</button></span>`);
+      `<button type="button" class="chip${state.driveRank === "tie" ? " active" : ""}" data-rank="tie">strongest ${escapeHtml(facet.noun)} tie</button>` +
+      (DrivenBy.BOOSTABLE.includes(facet.id)
+        ? `<button type="button" class="chip${state.driveRank === "boost" ? " active" : ""}" data-rank="boost"` +
+          ` title="Score plus this tie counted ${state.driveBoost} times instead of once">boost ${escapeHtml(facet.noun)}</button>` +
+          (state.driveRank === "boost" ? `<span class="drive-boost" role="group" aria-label="Boost">` +
+            DrivenBy.BOOSTS.map(k => `<button type="button" class="chip${k === state.driveBoost ? " active" : ""}" data-boost="${k}">${k}\u00d7</button>`).join("") +
+            `</span>` : "")
+        : "") + `</span>`);
   }
   bits.push(`<label class="drive-fav">Connected to <select id="drive-fav"><option value="">any loved or liked title</option>` +
     favs.slice(0, 80).map(f => `<option value="${escapeHtml(f.key)}"${f.key === state.driveFav ? " selected" : ""}>` +
@@ -876,6 +891,8 @@ function bindDriveControls() {
     render();
   });
   sub.addEventListener("click", e => {
+    const k = e.target.closest("[data-boost]");
+    if (k) { state.driveBoost = Number(k.dataset.boost); render(); return; }
     const r = e.target.closest("[data-rank]");
     if (r) { state.driveRank = r.dataset.rank; render(); return; }
     const p = e.target.closest("[data-person]");
@@ -963,7 +980,7 @@ function render() {
   const analyzed = recs.map(rec => ({ rec, drive: DrivenBy.analyze(rec, favIdx, params) }));
   for (const a of analyzed) a.rec.drive = a.drive;
   const shown = driving ? DrivenBy.filterByFacet(analyzed, state.drive, {
-    rankBy: state.driveRank, fav: state.driveFav, person: state.drivePerson,
+    rankBy: state.driveRank, boost: state.driveBoost, fav: state.driveFav, person: state.drivePerson,
   }).map(a => a.rec) : recs;
   renderDriveTabs(driving ? analyzed : null);
   const top = shown.slice(0, state.topN);

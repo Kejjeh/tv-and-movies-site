@@ -19,7 +19,10 @@
  *   franchise — same TMDb collection as a loved/liked title (not scored).
  *
  * Within a tab the picks keep their overall order by default, or can be
- * ranked by the strength of that one tie (rankBy). Two narrowers sit on top:
+ * ranked by the strength of that one tie (rankBy "tie"), or by a blend of
+ * the two (rankBy "boost"): score + (boost - 1) x tie, i.e. that tie's points
+ * counted `boost` times instead of once. Boost only makes sense where the tie
+ * is in score points (BOOSTABLE: people, tone, story, genre). Two narrowers sit on top:
  * a loved/liked title ("Connected to") and, on a people tab, one person.
  * Presentation only: scoring is unchanged.
  *
@@ -32,6 +35,9 @@
   const MIN_THEMES = 2;
   const NEUTRAL = 0.5;
   const ROLES = ["creator", "writer", "director", "producer", "actor"];
+  const BOOSTABLE = [...ROLES, "tone", "story", "genre"];
+  const BOOSTS = [2, 5, 20];
+  const DEFAULT_BOOST = 5;
 
   const FACETS = [
     { id: "all", label: "All picks" },
@@ -203,7 +209,9 @@
 
   /* Keep the picks a tab shows, in order.
    *   analyzed: [{rec, drive}] best score first.
-   *   opts.rankBy: "score" (default) or "tie" (that tab's strength, then score).
+   *   opts.rankBy: "score" (default), "tie" (that tab's strength, then score)
+   *     or "boost" (score + (opts.boost - 1) x tie; tabs not in BOOSTABLE
+   *     keep score order).
    *   opts.fav: "tmdb_id|kind" of a loved/liked title the pick must tie to.
    *   opts.person: a person id the pick must share in the tab's role. */
   function filterByFacet(analyzed, facetId, opts) {
@@ -215,11 +223,22 @@
     if (o.person != null && ROLES.includes(facetId)) {
       out = out.filter(a => a.drive.facets[facetId].people.some(p => p.id === o.person));
     }
-    if (o.rankBy === "tie") {
+    if (o.rankBy === "boost" && BOOSTABLE.includes(facetId)) {
+      const k = (Number(o.boost) || DEFAULT_BOOST) - 1;
+      const v = a => a.rec.score + k * a.drive.facets[facetId].strength;
+      out.sort((a, b) => v(b) - v(a) || b.rec.score - a.rec.score);
+    } else if (o.rankBy === "tie") {
       out.sort((a, b) => b.drive.facets[facetId].strength - a.drive.facets[facetId].strength ||
         b.rec.score - a.rec.score);
     }
     return out;
+  }
+
+  // The boosted score a card shows on the Boost order.
+  function boosted(drive, score, facetId, boost) {
+    const f = drive.facets[facetId];
+    if (!f || !BOOSTABLE.includes(facetId)) return score;
+    return score + ((Number(boost) || DEFAULT_BOOST) - 1) * f.strength;
   }
 
   // How many picks each tab would show (with the same narrowers).
@@ -310,7 +329,7 @@
   }
 
   const API = {
-    FACETS, ROLES, MIN_THEMES,
+    FACETS, ROLES, MIN_THEMES, BOOSTABLE, BOOSTS, DEFAULT_BOOST, boosted,
     buildFavIndex, analyze, facetById, facetFromQuery, filterByFacet, counts,
     favCounts, topPeople, key,
     connection, facetLine,

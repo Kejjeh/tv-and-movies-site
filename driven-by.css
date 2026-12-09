@@ -54,3 +54,5 @@
   margin-right: 0.3rem;
 }
 .rec-tie .rec-connect-label { color: var(--accent); }
+.drive-boost { display: inline-flex; gap: 0.25rem; margin-left: 0.25rem; }
+.rec-tie-pts { color: var(--text); font-variant-numeric: tabular-nums; white-space: nowrap; }
