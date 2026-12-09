@@ -112,21 +112,6 @@
    "runtime": "2 seasons, 14 episodes"
   },
   {
-   "id": "tt5191110",
-   "type": "series",
-   "name": "Berlin Station",
-   "poster": "https://images.metahub.space/poster/medium/tt5191110/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "7.6",
-   "genres": [
-    "Action & Adventure",
-    "Drama"
-   ],
-   "description": "Tone match: paranoid.\nNarrative match: conspiracy-destroys-you, system-grinds-you-down, tradecraft.",
-   "runtime": "3 seasons, 29 episodes"
-  },
-  {
    "id": "tt7949218",
    "type": "series",
    "name": "See",
@@ -141,6 +126,21 @@
    ],
    "description": "Tone match: dystopian.\nNarrative match: regular-people-stepping-up, world-as-character.\nStreaming on Apple TV.",
    "runtime": "3 seasons, 24 episodes"
+  },
+  {
+   "id": "tt5191110",
+   "type": "series",
+   "name": "Berlin Station",
+   "poster": "https://images.metahub.space/poster/medium/tt5191110/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action & Adventure",
+    "Drama"
+   ],
+   "description": "Tone match: paranoid.\nNarrative match: conspiracy-destroys-you, system-grinds-you-down, tradecraft.",
+   "runtime": "3 seasons, 29 episodes"
   },
   {
    "id": "tt0160904",
@@ -853,6 +853,22 @@
    "runtime": "3 seasons, 39 episodes"
   },
   {
+   "id": "tt0423731",
+   "type": "series",
+   "name": "Samurai Champloo",
+   "poster": "https://images.metahub.space/poster/medium/tt0423731/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Tone match: animation-dark.\nNarrative match: found-family, world-as-character.\nStreaming on Crunchyroll.",
+   "runtime": "1 season, 26 episodes"
+  },
+  {
    "id": "tt2654580",
    "type": "series",
    "name": "Almost Human",
@@ -868,22 +884,6 @@
    ],
    "description": "Shares Alison Schapker (writer) with Westworld (loved), Fringe, Altered Carbon, Lost (started).\nShares Naren Shankar (writer) with The Expanse (loved), For All Mankind, The Outer Limits.",
    "runtime": "1 season, 13 episodes"
-  },
-  {
-   "id": "tt0423731",
-   "type": "series",
-   "name": "Samurai Champloo",
-   "poster": "https://images.metahub.space/poster/medium/tt0423731/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy"
-   ],
-   "description": "Tone match: animation-dark.\nNarrative match: found-family, world-as-character.\nStreaming on Crunchyroll.",
-   "runtime": "1 season, 26 episodes"
   },
   {
    "id": "tt10580064",
@@ -1128,6 +1128,22 @@
    "runtime": "Miniseries, 8 episodes"
   },
   {
+   "id": "tt3489184",
+   "type": "series",
+   "name": "Constantine",
+   "poster": "https://images.metahub.space/poster/medium/tt3489184/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares David S. Goyer (creator) with FlashForward, Foundation, Murderbot, The Sandman, The Dark Knight (loved)…\nShares David S. Goyer (writer) with FlashForward, Foundation, Murderbot, The Sandman, The Dark Knight (loved)…",
+   "runtime": "1 season, 13 episodes"
+  },
+  {
    "id": "tt5774002",
    "type": "series",
    "name": "Jupiter's Legacy",
@@ -1143,22 +1159,6 @@
    ],
    "description": "Shares Mark Millar (writer) with Kingsman: The Secret Service (loved).\nShares Kate Barnow (writer) with House of Cards (loved).\nStreaming on Netflix.",
    "runtime": "1 season, 8 episodes"
-  },
-  {
-   "id": "tt3489184",
-   "type": "series",
-   "name": "Constantine",
-   "poster": "https://images.metahub.space/poster/medium/tt3489184/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares David S. Goyer (creator) with FlashForward, Foundation, Murderbot, The Sandman, The Dark Knight (loved)…\nShares David S. Goyer (writer) with FlashForward, Foundation, Murderbot, The Sandman, The Dark Knight (loved)…",
-   "runtime": "1 season, 13 episodes"
   },
   {
    "id": "tt13622776",
@@ -1416,22 +1416,6 @@
    "runtime": "1 season, 8 episodes"
   },
   {
-   "id": "tt1600194",
-   "type": "series",
-   "name": "Hawaii Five-0",
-   "poster": "https://images.metahub.space/poster/medium/tt1600194/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "7.4",
-   "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Shares Alex Kurtzman (creator) with Fringe, The Man Who Fell to Earth (loved), Cowboys & Aliens (loved)…\nShares Roberto Orci (creator) with Fringe, Cowboys & Aliens (loved), Now You See Me (loved).\nStreaming on Netflix, Paramount+.",
-   "runtime": "10 seasons, 240 episodes"
-  },
-  {
    "id": "tt16969708",
    "type": "series",
    "name": "Scott Pilgrim Takes Off",
@@ -1449,6 +1433,22 @@
    "runtime": "1 season, 8 episodes"
   },
   {
+   "id": "tt1600194",
+   "type": "series",
+   "name": "Hawaii Five-0",
+   "poster": "https://images.metahub.space/poster/medium/tt1600194/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "7.4",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Alex Kurtzman (creator) with Fringe, The Man Who Fell to Earth (loved), Cowboys & Aliens (loved)…\nShares Roberto Orci (creator) with Fringe, Cowboys & Aliens (loved), Now You See Me (loved), Star Trek (liked).\nStreaming on Netflix, Paramount+.",
+   "runtime": "10 seasons, 240 episodes"
+  },
+  {
    "id": "tt2006374",
    "type": "series",
    "name": "Copper",
@@ -1462,6 +1462,24 @@
    ],
    "description": "Shares Kari Skogland (director) with The Handmaid's Tale, The Americans, House of Cards (loved).\nShares Deborah Chow (director) with The Man in the High Castle (loved), Mr. Robot (loved), Better Call Saul, Snowfall…\nStreaming on Philo, AMC+, Spectrum On Demand.",
    "runtime": "2 seasons, 23 episodes"
+  },
+  {
+   "id": "tt1734135",
+   "type": "series",
+   "name": "Trollhunters: Tales of Arcadia",
+   "poster": "https://images.metahub.space/poster/medium/tt1734135/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Guillermo del Toro (creator) with Pacific Rim (loved).\nShares Guillermo del Toro (writer) with Pacific Rim (loved).\nStreaming on Netflix.",
+   "runtime": "3 seasons, 52 episodes"
   },
   {
    "id": "tt0976192",
@@ -1528,24 +1546,6 @@
    "runtime": "3 seasons, 24 episodes"
   },
   {
-   "id": "tt1734135",
-   "type": "series",
-   "name": "Trollhunters: Tales of Arcadia",
-   "poster": "https://images.metahub.space/poster/medium/tt1734135/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy",
-    "Family",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Guillermo del Toro (creator) with Pacific Rim (loved).\nShares Guillermo del Toro (writer) with Pacific Rim (loved).\nStreaming on Netflix.",
-   "runtime": "3 seasons, 52 episodes"
-  },
-  {
    "id": "tt5164196",
    "type": "series",
    "name": "Lethal Weapon",
@@ -1563,6 +1563,22 @@
    "runtime": "3 seasons, 55 episodes"
   },
   {
+   "id": "tt13616990",
+   "type": "series",
+   "name": "Chainsaw Man",
+   "poster": "https://images.metahub.space/poster/medium/tt13616990/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: animation-dark.\nShares Hiroshi Seko (writer) with JUJUTSU KAISEN, Attack on Titan.\nStreaming on Hulu, Crunchyroll.",
+   "runtime": "1 season, 12 episodes"
+  },
+  {
    "id": "tt1132290",
    "type": "series",
    "name": "Warehouse 13",
@@ -1578,22 +1594,6 @@
    ],
    "description": "Shares Jane Espenson (creator) with Battlestar Galactica, Fallout, Foundation, Game of Thrones (loved)…\nShares Jane Espenson (writer) with Battlestar Galactica, Fallout, Foundation, Game of Thrones (loved)…",
    "runtime": "5 seasons, 64 episodes"
-  },
-  {
-   "id": "tt13616990",
-   "type": "series",
-   "name": "Chainsaw Man",
-   "poster": "https://images.metahub.space/poster/medium/tt13616990/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: animation-dark.\nShares Hiroshi Seko (writer) with JUJUTSU KAISEN, Attack on Titan.\nStreaming on Hulu, Crunchyroll.",
-   "runtime": "1 season, 12 episodes"
   },
   {
    "id": "tt11000902",

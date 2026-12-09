@@ -62,23 +62,6 @@
    "runtime": "130 min"
   },
   {
-   "id": "tt0408306",
-   "type": "movie",
-   "name": "Munich",
-   "poster": "https://images.metahub.space/poster/medium/tt0408306/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action",
-    "Drama",
-    "History",
-    "Thriller"
-   ],
-   "description": "Tone match: paranoid.\nNarrative match: complicity-by-inaction, conspiracy-destroys-you, moral-injury (+1 more).\nStreaming on Peacock, Peacock Premium+.",
-   "runtime": "164 min"
-  },
-  {
    "id": "tt0460829",
    "type": "movie",
    "name": "Inland Empire",
@@ -95,6 +78,23 @@
    ],
    "description": "Tone match: surreal.\nNarrative match: dread-without-horror, ego-dissolution, gaslit-reality (+4 more).\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "180 min"
+  },
+  {
+   "id": "tt0408306",
+   "type": "movie",
+   "name": "Munich",
+   "poster": "https://images.metahub.space/poster/medium/tt0408306/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Drama",
+    "History",
+    "Thriller"
+   ],
+   "description": "Tone match: paranoid.\nNarrative match: complicity-by-inaction, conspiracy-destroys-you, moral-injury (+1 more).\nStreaming on Peacock, Peacock Premium+.",
+   "runtime": "164 min"
   },
   {
    "id": "tt0414993",
@@ -288,6 +288,22 @@
    "runtime": "126 min"
   },
   {
+   "id": "tt0138704",
+   "type": "movie",
+   "name": "Pi",
+   "poster": "https://images.metahub.space/poster/medium/tt0138704/img",
+   "posterShape": "poster",
+   "releaseInfo": "1998",
+   "imdbRating": "7.3",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Tone match: paranoid, surreal.\nNarrative match: conspiracy-destroys-you, dread-without-horror, ego-dissolution (+7 more).\nStreaming on JustWatch TV+.",
+   "runtime": "84 min"
+  },
+  {
    "id": "tt0074860",
    "type": "movie",
    "name": "Marathon Man",
@@ -366,22 +382,6 @@
    ],
    "description": "Shares Wes Anderson (writer) with The Grand Budapest Hotel (loved), The French Dispatch of the Liberty…\nShares Roman Coppola (writer) with The French Dispatch of the Liberty, Kansas Evening Sun (loved), Asteroid City (loved).",
    "runtime": "94 min"
-  },
-  {
-   "id": "tt0138704",
-   "type": "movie",
-   "name": "Pi",
-   "poster": "https://images.metahub.space/poster/medium/tt0138704/img",
-   "posterShape": "poster",
-   "releaseInfo": "1998",
-   "imdbRating": "7.3",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Tone match: paranoid, surreal.\nNarrative match: conspiracy-destroys-you, dread-without-horror, ego-dissolution (+7 more).\nStreaming on JustWatch TV+.",
-   "runtime": "84 min"
   },
   {
    "id": "tt0074119",
@@ -522,7 +522,7 @@
     "Action",
     "Drama"
    ],
-   "description": "Shares Christopher McQuarrie (writer) with Edge of Tomorrow (loved), The Usual Suspects (loved), Reacher (liked).\nShares Ehren Kruger (writer) with F1 (loved).\nStreaming on Netflix, Paramount+, YouTube TV.",
+   "description": "Shares Christopher McQuarrie (writer) with Edge of Tomorrow (loved), The Usual Suspects (loved), Reacher (liked)…\nShares Ehren Kruger (writer) with F1 (loved).\nStreaming on Netflix, Paramount+, YouTube TV.",
    "runtime": "131 min"
   },
   {
@@ -555,6 +555,21 @@
    ],
    "description": "Shares Akiva Goldsman (writer) with Fringe, Mr. & Mrs. Smith (loved).\nShares Brian Grazer (producer) with American Gangster (loved), 24 (loved), Cowboys & Aliens (loved).",
    "runtime": "136 min"
+  },
+  {
+   "id": "tt1024648",
+   "type": "movie",
+   "name": "Argo",
+   "poster": "https://images.metahub.space/poster/medium/tt1024648/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shares Chris Terrio (writer) with Star Wars: The Rise of Skywalker, Zack Snyder's Justice League (loved).\nShares Ben Affleck (director) with Gone Girl (loved), The Town (loved), The Accountant (loved), Animals (loved)…\nStreaming on fuboTV, Paramount+.",
+   "runtime": "120 min"
   },
   {
    "id": "tt2980516",
@@ -632,21 +647,6 @@
    "runtime": "141 min"
   },
   {
-   "id": "tt0443680",
-   "type": "movie",
-   "name": "The Assassination of Jesse James by the Coward Robert Ford",
-   "poster": "https://images.metahub.space/poster/medium/tt0443680/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "Western"
-   ],
-   "description": "Shares Andrew Dominik (writer) with MINDHUNTER (loved).\nShares Brad Pitt (producer) with Outer Range, Se7en (loved), Inglourious Basterds (loved)…\nStreaming on Howdy.",
-   "runtime": "160 min"
-  },
-  {
    "id": "tt0120689",
    "type": "movie",
    "name": "The Green Mile",
@@ -661,6 +661,21 @@
    ],
    "description": "Shares Frank Darabont (writer) with Stranger Things, Collateral (loved).\nShares David Valdes (producer) with Avatar: The Way of Water (loved).",
    "runtime": "189 min"
+  },
+  {
+   "id": "tt0443680",
+   "type": "movie",
+   "name": "The Assassination of Jesse James by the Coward Robert Ford",
+   "poster": "https://images.metahub.space/poster/medium/tt0443680/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Shares Andrew Dominik (writer) with MINDHUNTER (loved).\nShares Brad Pitt (producer) with Outer Range, Se7en (loved), Inglourious Basterds (loved)…\nStreaming on Howdy.",
+   "runtime": "160 min"
   },
   {
    "id": "tt5027774",
@@ -759,21 +774,6 @@
    "runtime": "93 min"
   },
   {
-   "id": "tt1024648",
-   "type": "movie",
-   "name": "Argo",
-   "poster": "https://images.metahub.space/poster/medium/tt1024648/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "7.7",
-   "genres": [
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Shares Ben Affleck (director) with Gone Girl (loved), The Town (loved), The Accountant (loved), Animals (loved).\nShares Ben Affleck (producer) with Gone Girl (loved), The Town (loved), The Accountant (loved), Animals (loved).\nStreaming on fuboTV, Paramount+.",
-   "runtime": "120 min"
-  },
-  {
    "id": "tt0452623",
    "type": "movie",
    "name": "Gone Baby Gone",
@@ -786,7 +786,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Shares Ben Affleck (writer) with Gone Girl (loved), The Town (loved), The Accountant (loved), Animals (loved).\nShares Dennis Lehane (writer) with The Wire (loved), Shutter Island (loved).\nStreaming on fuboTV, Paramount+.",
+   "description": "Shares Ben Affleck (writer) with Gone Girl (loved), The Town (loved), The Accountant (loved), Animals (loved)…\nShares Dennis Lehane (writer) with The Wire (loved), Shutter Island (loved).\nStreaming on fuboTV, Paramount+.",
    "runtime": "113 min"
   },
   {
@@ -973,22 +973,6 @@
    "runtime": "144 min"
   },
   {
-   "id": "tt0328107",
-   "type": "movie",
-   "name": "Man on Fire",
-   "poster": "https://images.metahub.space/poster/medium/tt0328107/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "7.7",
-   "genres": [
-    "Action",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Shares Brian Helgeland (writer) with Legend (loved).\nShares Arnon Milchan (producer) with The Lighthouse, Gone Girl (loved), Heat (loved), Fight Club…\nStreaming on YouTube TV, Starz.",
-   "runtime": "146 min"
-  },
-  {
    "id": "tt3783958",
    "type": "movie",
    "name": "La La Land",
@@ -1003,6 +987,22 @@
    ],
    "description": "Shares Damien Chazelle (writer) with Whiplash (loved), Babylon (loved).\nShares Gary Gilbert (producer) with Counterpart (loved).",
    "runtime": "129 min"
+  },
+  {
+   "id": "tt0328107",
+   "type": "movie",
+   "name": "Man on Fire",
+   "poster": "https://images.metahub.space/poster/medium/tt0328107/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shares Brian Helgeland (writer) with Legend (loved).\nShares Arnon Milchan (producer) with The Lighthouse, Gone Girl (loved), Heat (loved), Fight Club…\nStreaming on YouTube TV, Starz.",
+   "runtime": "146 min"
   },
   {
    "id": "tt0414387",
@@ -1107,7 +1107,7 @@
    "genres": [
     "Drama"
    ],
-   "description": "Shares Ben Affleck (writer) with Gone Girl (loved), The Town (loved), The Accountant (loved), Animals (loved).\nShares Matt Damon (writer) with Oppenheimer (loved), The Departed (loved), The Martian (loved)…\nStreaming on Prime Video, Paramount+.",
+   "description": "Shares Ben Affleck (writer) with Gone Girl (loved), The Town (loved), The Accountant (loved), Animals (loved)…\nShares Matt Damon (writer) with Oppenheimer (loved), The Departed (loved), The Martian (loved)…\nStreaming on Prime Video, Paramount+.",
    "runtime": "127 min"
   },
   {
@@ -1156,22 +1156,6 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt5537002",
-   "type": "movie",
-   "name": "Killers of the Flower Moon",
-   "poster": "https://images.metahub.space/poster/medium/tt5537002/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.5",
-   "genres": [
-    "Crime",
-    "Drama",
-    "History"
-   ],
-   "description": "Shares Eric Roth (writer) with House of Cards (loved), The Curious Case of Benjamin Button (loved), Dune (loved).\nShares Martin Scorsese (writer) with Uncut Gems, GoodFellas (loved), Casino (loved), The Departed (loved)…\nStreaming on Apple TV.",
-   "runtime": "206 min"
-  },
-  {
    "id": "tt31450459",
    "type": "movie",
    "name": "Digger",
@@ -1186,23 +1170,6 @@
    ],
    "description": "Shares Jez Butterworth (writer) with MobLand, Edge of Tomorrow (loved), Spectre (loved), The Agency (loved).\nShares Tom Cruise (producer) with Edge of Tomorrow (loved), Minority Report (loved), Magnolia (loved)…",
    "runtime": "129 min"
-  },
-  {
-   "id": "tt0068638",
-   "type": "movie",
-   "name": "The Getaway",
-   "poster": "https://images.metahub.space/poster/medium/tt0068638/img",
-   "posterShape": "poster",
-   "releaseInfo": "1972",
-   "imdbRating": "7.3",
-   "genres": [
-    "Action",
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Tone match: antihero.\nShares Walter Hill (writer) with Prometheus (loved), Alien (loved), Aliens (liked).\nStreaming on YouTube TV.",
-   "runtime": "123 min"
   },
   {
    "id": "tt0169858",
@@ -1221,6 +1188,39 @@
    ],
    "description": "Tone match: animation-dark, cerebral, surreal.\nShares Hideaki Anno (writer) with Neon Genesis Evangelion.\nStreaming on Netflix, Criterion Channel.",
    "runtime": "87 min"
+  },
+  {
+   "id": "tt5537002",
+   "type": "movie",
+   "name": "Killers of the Flower Moon",
+   "poster": "https://images.metahub.space/poster/medium/tt5537002/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.5",
+   "genres": [
+    "Crime",
+    "Drama",
+    "History"
+   ],
+   "description": "Shares Eric Roth (writer) with House of Cards (loved), The Curious Case of Benjamin Button (loved), Dune (loved).\nShares Martin Scorsese (writer) with Uncut Gems, GoodFellas (loved), Casino (loved), The Departed (loved)…\nStreaming on Apple TV.",
+   "runtime": "206 min"
+  },
+  {
+   "id": "tt0068638",
+   "type": "movie",
+   "name": "The Getaway",
+   "poster": "https://images.metahub.space/poster/medium/tt0068638/img",
+   "posterShape": "poster",
+   "releaseInfo": "1972",
+   "imdbRating": "7.3",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Tone match: antihero.\nShares Walter Hill (writer) with Prometheus (loved), Alien (loved), Aliens (liked).\nStreaming on YouTube TV.",
+   "runtime": "123 min"
   },
   {
    "id": "tt1179933",
@@ -1423,6 +1423,20 @@
    "runtime": "168 min"
   },
   {
+   "id": "tt2334649",
+   "type": "movie",
+   "name": "Fruitvale Station",
+   "poster": "https://images.metahub.space/poster/medium/tt2334649/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Shares Ryan Coogler (writer) with Judas and the Black Messiah (loved), Sinners (loved).\nShares Forest Whitaker (producer) with Arrival, Sorry to Bother You (loved), Rogue One: A Star Wars Story (loved).\nStreaming on Starz, MovieSphere+.",
+   "runtime": "85 min"
+  },
+  {
    "id": "tt1306980",
    "type": "movie",
    "name": "50/50",
@@ -1545,22 +1559,6 @@
    ],
    "description": "Shares Tom Ford (writer) with Nocturnal Animals (loved).\nShares Chris Weitz (producer) with Murderbot, Mr. & Mrs. Smith (loved), The Creator (loved)…\nStreaming on Prime Video, Britbox, Lionsgate+, Howdy.",
    "runtime": "100 min"
-  },
-  {
-   "id": "tt0203009",
-   "type": "movie",
-   "name": "Moulin Rouge!",
-   "poster": "https://images.metahub.space/poster/medium/tt0203009/img",
-   "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "Music",
-    "Romance"
-   ],
-   "description": "Shares Baz Luhrmann (writer) with The Great Gatsby (loved).\nShares Craig Pearce (writer) with The Great Gatsby (loved).",
-   "runtime": "128 min"
   }
  ]
 }

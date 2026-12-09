@@ -161,21 +161,6 @@
    "runtime": "Miniseries, 7 episodes"
   },
   {
-   "id": "tt8912384",
-   "type": "series",
-   "name": "Perpetual Grace LTD",
-   "poster": "https://images.metahub.space/poster/medium/tt8912384/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "7.6",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: surreal.\nNarrative match: nihilist-comedy.",
-   "runtime": "1 season, 10 episodes"
-  },
-  {
    "id": "tt0098936",
    "type": "series",
    "name": "Twin Peaks",
@@ -189,6 +174,21 @@
    ],
    "description": "Tone match: surreal.\nNarrative match: dread-without-horror, found-family, gaslit-reality (+5 more).\nStreaming on Paramount+, MUBI.",
    "runtime": "3 seasons, 48 episodes"
+  },
+  {
+   "id": "tt8912384",
+   "type": "series",
+   "name": "Perpetual Grace LTD",
+   "poster": "https://images.metahub.space/poster/medium/tt8912384/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Tone match: surreal.\nNarrative match: nihilist-comedy.",
+   "runtime": "1 season, 10 episodes"
   },
   {
    "id": "tt4635282",
@@ -345,6 +345,20 @@
    "runtime": "1 season, 10 episodes"
   },
   {
+   "id": "tt4574708",
+   "type": "series",
+   "name": "W/ Bob & David",
+   "poster": "https://images.metahub.space/poster/medium/tt4574708/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.3",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Tone match: surreal.\nShares David Cross (creator) with Eternal Sunshine of the Spotless Mind (loved), President Curtis (started).\nStreaming on Netflix.",
+   "runtime": "1 season, 5 episodes"
+  },
+  {
    "id": "tt2674806",
    "type": "series",
    "name": "Inside No. 9",
@@ -361,20 +375,6 @@
    ],
    "description": "Tone match: surreal.\nNarrative match: dread-without-horror, emotionally-brutal-comedy, nihilist-comedy (+1 more).",
    "runtime": "9 seasons, 53 episodes"
-  },
-  {
-   "id": "tt4574708",
-   "type": "series",
-   "name": "W/ Bob & David",
-   "poster": "https://images.metahub.space/poster/medium/tt4574708/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "7.3",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Tone match: surreal.\nShares David Cross (creator) with Eternal Sunshine of the Spotless Mind (loved), President Curtis (started).\nStreaming on Netflix.",
-   "runtime": "1 season, 5 episodes"
   },
   {
    "id": "tt19244304",
@@ -713,7 +713,7 @@
     "Kids",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Tone match: surreal.\nShares Stephen Root (actor) with Barry (loved), No Country for Old Men, Get Out (loved), Widow's Bay (loved).",
+   "description": "Tone match: surreal.\nShares Stephen Root (actor) with Barry (loved), No Country for Old Men, Get Out (loved), Widow's Bay (loved)…",
    "runtime": "4 seasons, 102 episodes"
   },
   {

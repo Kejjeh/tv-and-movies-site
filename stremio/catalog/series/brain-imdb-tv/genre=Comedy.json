@@ -1392,21 +1392,6 @@
    "runtime": "4 seasons, 28 episodes"
   },
   {
-   "id": "tt9522300",
-   "type": "series",
-   "name": "Kaguya-sama: Love Is War",
-   "poster": "https://images.metahub.space/poster/medium/tt9522300/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.5",
-   "genres": [
-    "Animation",
-    "Comedy"
-   ],
-   "description": "Shares Takayuki Kikuchi (director) with Solo Leveling (loved).\nShares Makoto Furukawa (actor) with Lazarus, Solo Leveling (loved), One-Punch Man (started).\nStreaming on Crunchyroll.",
-   "runtime": "3 seasons, 37 episodes"
-  },
-  {
    "id": "tt0149460",
    "type": "series",
    "name": "Futurama",
@@ -1421,6 +1406,21 @@
    ],
    "description": "Shares Lew Morton (writer) with Silicon Valley (loved).\nShares Ron Weiner (writer) with Silicon Valley (loved).\nStreaming on Disney+, Hulu, fuboTV, YouTube TV, FXNow.",
    "runtime": "11 seasons, 164 episodes"
+  },
+  {
+   "id": "tt9522300",
+   "type": "series",
+   "name": "Kaguya-sama: Love Is War",
+   "poster": "https://images.metahub.space/poster/medium/tt9522300/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.5",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Shares Takayuki Kikuchi (director) with Solo Leveling (loved).\nShares Makoto Furukawa (actor) with Lazarus, Solo Leveling (loved), One-Punch Man (started).\nStreaming on Crunchyroll.",
+   "runtime": "3 seasons, 37 episodes"
   },
   {
    "id": "tt0487831",

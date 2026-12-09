@@ -147,4 +147,13 @@ SUMMARY:Treasure Island (movie)
 DESCRIPTION:Directed by Ridley Scott\, who you follow
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:radar-movie-1712303@tv-and-movies-brain
+DTSTAMP:20271209T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:24 Jump Street (movie)
+DESCRIPTION:Next in the Jump Street Collection\, which you've partly seen
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

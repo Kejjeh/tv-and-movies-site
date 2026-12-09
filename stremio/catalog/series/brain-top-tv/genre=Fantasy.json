@@ -333,22 +333,6 @@
    "runtime": "4 seasons, 424 episodes"
   },
   {
-   "id": "tt9327706",
-   "type": "series",
-   "name": "Calls",
-   "poster": "https://images.metahub.space/poster/medium/tt9327706/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "7.7",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: cerebral.\nNarrative match: puzzle-box.\nStreaming on Apple TV.",
-   "runtime": "Miniseries, 9 episodes"
-  },
-  {
    "id": "tt1954347",
    "type": "series",
    "name": "Continuum",
@@ -363,6 +347,22 @@
    ],
    "description": "Tone match: cerebral.\nNarrative match: conspiracy-destroys-you, puzzle-box, revolution-last-resort (+2 more).\nStreaming on Prime Video, Peacock, Peacock Premium+, Shout! Factory, Howdy.",
    "runtime": "4 seasons, 42 episodes"
+  },
+  {
+   "id": "tt9327706",
+   "type": "series",
+   "name": "Calls",
+   "poster": "https://images.metahub.space/poster/medium/tt9327706/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Tone match: cerebral.\nNarrative match: puzzle-box.\nStreaming on Apple TV.",
+   "runtime": "Miniseries, 9 episodes"
   },
   {
    "id": "tt8694364",
@@ -915,6 +915,21 @@
    "runtime": "13 seasons, 153 episodes"
   },
   {
+   "id": "tt2592094",
+   "type": "series",
+   "name": "Believe",
+   "poster": "https://images.metahub.space/poster/medium/tt2592094/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "7.0",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Alfonso Cuarón (creator) with Children of Men (loved), Gravity (liked).\nShares Mark Friedman (creator) with Severance (loved).\nStreaming on fuboTV.",
+   "runtime": "1 season, 13 episodes"
+  },
+  {
    "id": "tt1462059",
    "type": "series",
    "name": "Falling Skies",
@@ -994,21 +1009,6 @@
    ],
    "description": "Tone match: animation-dark, dystopian.\nNarrative match: civilization-is-a-story, empires-decline, revolution-last-resort.",
    "runtime": "4 seasons, 110 episodes"
-  },
-  {
-   "id": "tt2592094",
-   "type": "series",
-   "name": "Believe",
-   "poster": "https://images.metahub.space/poster/medium/tt2592094/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "7.0",
-   "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Alfonso Cuarón (creator) with Children of Men (loved), Gravity (liked).\nShares Mark Friedman (creator) with Severance (loved).\nStreaming on fuboTV.",
-   "runtime": "1 season, 13 episodes"
   },
   {
    "id": "tt5511582",
@@ -1221,7 +1221,7 @@
     "Kids",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Tone match: surreal.\nShares Stephen Root (actor) with Barry (loved), No Country for Old Men, Get Out (loved), Widow's Bay (loved).",
+   "description": "Tone match: surreal.\nShares Stephen Root (actor) with Barry (loved), No Country for Old Men, Get Out (loved), Widow's Bay (loved)…",
    "runtime": "4 seasons, 102 episodes"
   },
   {
@@ -1353,20 +1353,20 @@
    "runtime": "2 seasons, 31 episodes"
   },
   {
-   "id": "tt2647544",
+   "id": "tt3489184",
    "type": "series",
-   "name": "Sleepy Hollow",
-   "poster": "https://images.metahub.space/poster/medium/tt2647544/img",
+   "name": "Constantine",
+   "poster": "https://images.metahub.space/poster/medium/tt3489184/img",
    "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "7.3",
+   "releaseInfo": "2014",
+   "imdbRating": "7.5",
    "genres": [
+    "Action & Adventure",
     "Drama",
-    "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Shares Alex Kurtzman (creator) with Fringe, The Man Who Fell to Earth (loved), Cowboys & Aliens (loved)…\nShares Roberto Orci (creator) with Fringe, Cowboys & Aliens (loved), Now You See Me (loved).\nStreaming on Disney+, Hulu.",
-   "runtime": "4 seasons, 62 episodes"
+   "description": "Shares David S. Goyer (creator) with FlashForward, Foundation, Murderbot, The Sandman, The Dark Knight (loved)…\nShares David S. Goyer (writer) with FlashForward, Foundation, Murderbot, The Sandman, The Dark Knight (loved)…",
+   "runtime": "1 season, 13 episodes"
   },
   {
    "id": "tt5774002",
@@ -1386,20 +1386,20 @@
    "runtime": "1 season, 8 episodes"
   },
   {
-   "id": "tt3489184",
+   "id": "tt2647544",
    "type": "series",
-   "name": "Constantine",
-   "poster": "https://images.metahub.space/poster/medium/tt3489184/img",
+   "name": "Sleepy Hollow",
+   "poster": "https://images.metahub.space/poster/medium/tt2647544/img",
    "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "7.5",
+   "releaseInfo": "2013",
+   "imdbRating": "7.3",
    "genres": [
-    "Action & Adventure",
     "Drama",
+    "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Shares David S. Goyer (creator) with FlashForward, Foundation, Murderbot, The Sandman, The Dark Knight (loved)…\nShares David S. Goyer (writer) with FlashForward, Foundation, Murderbot, The Sandman, The Dark Knight (loved)…",
-   "runtime": "1 season, 13 episodes"
+   "description": "Shares Alex Kurtzman (creator) with Fringe, The Man Who Fell to Earth (loved), Cowboys & Aliens (loved)…\nShares Roberto Orci (creator) with Fringe, Cowboys & Aliens (loved), Now You See Me (loved), Star Trek (liked).\nStreaming on Disney+, Hulu.",
+   "runtime": "4 seasons, 62 episodes"
   },
   {
    "id": "tt2618986",

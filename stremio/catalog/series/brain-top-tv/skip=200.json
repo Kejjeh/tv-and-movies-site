@@ -1,6 +1,21 @@
 {
  "metas": [
   {
+   "id": "tt2406376",
+   "type": "series",
+   "name": "The Bridge",
+   "poster": "https://images.metahub.space/poster/medium/tt2406376/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Evan Wright (writer) with The Man in the High Castle (loved), Homeland.\nShares Patrick Somerville (writer) with The Leftovers (loved), 24 (loved).\nStreaming on Prime Video, Hulu, Philo, AMC+, Mhz Choice, AcornTV, Sundance Now, Spectrum On Demand, Acorn TV.",
+   "runtime": "2 seasons, 26 episodes"
+  },
+  {
    "id": "tt2628232",
    "type": "series",
    "name": "Penny Dreadful",
@@ -152,6 +167,22 @@
    "runtime": "3 seasons, 39 episodes"
   },
   {
+   "id": "tt0423731",
+   "type": "series",
+   "name": "Samurai Champloo",
+   "poster": "https://images.metahub.space/poster/medium/tt0423731/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Tone match: animation-dark.\nNarrative match: found-family, world-as-character.\nStreaming on Crunchyroll.",
+   "runtime": "1 season, 26 episodes"
+  },
+  {
    "id": "tt2654580",
    "type": "series",
    "name": "Almost Human",
@@ -167,22 +198,6 @@
    ],
    "description": "Shares Alison Schapker (writer) with Westworld (loved), Fringe, Altered Carbon, Lost (started).\nShares Naren Shankar (writer) with The Expanse (loved), For All Mankind, The Outer Limits.",
    "runtime": "1 season, 13 episodes"
-  },
-  {
-   "id": "tt0423731",
-   "type": "series",
-   "name": "Samurai Champloo",
-   "poster": "https://images.metahub.space/poster/medium/tt0423731/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy"
-   ],
-   "description": "Tone match: animation-dark.\nNarrative match: found-family, world-as-character.\nStreaming on Crunchyroll.",
-   "runtime": "1 season, 26 episodes"
   },
   {
    "id": "tt0421030",
@@ -229,22 +244,6 @@
    "runtime": "3 seasons, 36 episodes"
   },
   {
-   "id": "tt30460310",
-   "type": "series",
-   "name": "Spider-Noir",
-   "poster": "https://images.metahub.space/poster/medium/tt30460310/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "7.6",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Shares Oren Uziel (creator) with 22 Jump Street (loved).\nShares Oren Uziel (writer) with 22 Jump Street (loved).\nStreaming on Prime Video.",
-   "runtime": "1 season, 8 episodes"
-  },
-  {
    "id": "tt0805661",
    "type": "series",
    "name": "The Black Donnellys",
@@ -258,6 +257,21 @@
    ],
    "description": "Shares Paul Haggis (creator) with Casino Royale (loved).\nShares Paul Haggis (writer) with Casino Royale (loved).",
    "runtime": "Miniseries, 13 episodes"
+  },
+  {
+   "id": "tt10580064",
+   "type": "series",
+   "name": "Most Dangerous Game",
+   "poster": "https://images.metahub.space/poster/medium/tt10580064/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "6.6",
+   "genres": [
+    "Action & Adventure",
+    "Drama"
+   ],
+   "description": "Shares Nick Santora (creator) with Prison Break (loved), The Sopranos (started), Reacher (liked).\nShares Nick Santora (writer) with Prison Break (loved), The Sopranos (started), Reacher (liked).",
+   "runtime": "2 seasons, 27 episodes"
   },
   {
    "id": "tt10155688",
@@ -276,21 +290,6 @@
    "runtime": "Miniseries, 7 episodes"
   },
   {
-   "id": "tt10580064",
-   "type": "series",
-   "name": "Most Dangerous Game",
-   "poster": "https://images.metahub.space/poster/medium/tt10580064/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "6.6",
-   "genres": [
-    "Action & Adventure",
-    "Drama"
-   ],
-   "description": "Shares Nick Santora (creator) with Prison Break (loved), The Sopranos (started), Reacher (liked).\nShares Nick Santora (writer) with Prison Break (loved), The Sopranos (started), Reacher (liked).",
-   "runtime": "2 seasons, 27 episodes"
-  },
-  {
    "id": "tt0083505",
    "type": "series",
    "name": "The Young Ones",
@@ -303,6 +302,20 @@
    ],
    "description": "Tone match: surreal.\nShared genres: Comedy.",
    "runtime": "2 seasons, 12 episodes"
+  },
+  {
+   "id": "tt15320362",
+   "type": "series",
+   "name": "All the Light We Cannot See",
+   "poster": "https://images.metahub.space/poster/medium/tt15320362/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Shares Josh McLaglen (producer) with Avatar (loved), Deadpool & Wolverine (loved), X-Men: Days of Future Past (liked).\nShares Shawn Levy (director) with Arrival, Stranger Things, Deadpool & Wolverine (loved), Backrooms (loved).\nStreaming on Netflix.",
+   "runtime": "Miniseries, 4 episodes"
   },
   {
    "id": "tt0810788",
@@ -321,18 +334,19 @@
    "runtime": "7 seasons, 111 episodes"
   },
   {
-   "id": "tt15320362",
+   "id": "tt2891574",
    "type": "series",
-   "name": "All the Light We Cannot See",
-   "poster": "https://images.metahub.space/poster/medium/tt15320362/img",
+   "name": "Ballers",
+   "poster": "https://images.metahub.space/poster/medium/tt2891574/img",
    "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.5",
+   "releaseInfo": "2015",
+   "imdbRating": "7.6",
    "genres": [
+    "Comedy",
     "Drama"
    ],
-   "description": "Shares Josh McLaglen (producer) with Avatar (loved), Deadpool & Wolverine (loved), X-Men: Days of Future Past (liked).\nShares Shawn Levy (director) with Arrival, Stranger Things, Deadpool & Wolverine (loved), Backrooms (loved).\nStreaming on Netflix.",
-   "runtime": "Miniseries, 4 episodes"
+   "description": "Shares Stephen Levinson (creator) with Prisoners (loved).\nShares Stephen Levinson (writer) with Prisoners (loved).\nStreaming on HBO Max.",
+   "runtime": "5 seasons, 47 episodes"
   },
   {
    "id": "tt3514324",
@@ -527,18 +541,19 @@
    "runtime": "7 seasons, 122 episodes"
   },
   {
-   "id": "tt5620076",
+   "id": "tt5640558",
    "type": "series",
-   "name": "Chance",
-   "poster": "https://images.metahub.space/poster/medium/tt5620076/img",
+   "name": "Claws",
+   "poster": "https://images.metahub.space/poster/medium/tt5640558/img",
    "posterShape": "poster",
-   "releaseInfo": "2016",
+   "releaseInfo": "2017",
    "imdbRating": "7.5",
    "genres": [
+    "Comedy",
     "Drama"
    ],
-   "description": "Shares Hugh Laurie (producer) with The Night Manager, House (loved).\nShares Andrew Bernstein (director) with Foundation, The Americans, The Diplomat, Mad Men, Ozark, The West Wing (loved)…\nStreaming on Hulu.",
-   "runtime": "2 seasons, 20 episodes"
+   "description": "Shares Rick Cleveland (writer) with The Man in the High Castle (loved), Mad Men, House of Cards (loved)…\nShares Sam Forman (writer) with House of Cards (loved).\nStreaming on Hulu.",
+   "runtime": "4 seasons, 40 episodes"
   },
   {
    "id": "tt0120570",
@@ -556,6 +571,20 @@
    "runtime": "Miniseries, 12 episodes"
   },
   {
+   "id": "tt5620076",
+   "type": "series",
+   "name": "Chance",
+   "poster": "https://images.metahub.space/poster/medium/tt5620076/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Shares Hugh Laurie (producer) with The Night Manager, House (loved).\nShares Andrew Bernstein (director) with Foundation, The Americans, The Diplomat, Mad Men, Ozark, The West Wing (loved)…\nStreaming on Hulu.",
+   "runtime": "2 seasons, 20 episodes"
+  },
+  {
    "id": "tt0220880",
    "type": "series",
    "name": "Courage the Cowardly Dog",
@@ -570,7 +599,7 @@
     "Kids",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Tone match: surreal.\nShares Stephen Root (actor) with Barry (loved), No Country for Old Men, Get Out (loved), Widow's Bay (loved).",
+   "description": "Tone match: surreal.\nShares Stephen Root (actor) with Barry (loved), No Country for Old Men, Get Out (loved), Widow's Bay (loved)…",
    "runtime": "4 seasons, 102 episodes"
   },
   {
@@ -606,21 +635,6 @@
    "runtime": "Miniseries, 7 episodes"
   },
   {
-   "id": "tt1124373",
-   "type": "series",
-   "name": "Sons of Anarchy",
-   "poster": "https://images.metahub.space/poster/medium/tt1124373/img",
-   "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "8.5",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Shares Dave Erickson (writer) with Mayor of Kingstown (loved).\nShares Regina Corrado (writer) with Mayor of Kingstown (loved).\nStreaming on Disney+, Hulu.",
-   "runtime": "7 seasons, 92 episodes"
-  },
-  {
    "id": "tt4635276",
    "type": "series",
    "name": "Master of None",
@@ -634,6 +648,21 @@
    ],
    "description": "Shares Alan Yang (creator) with The Good Place (loved).\nShares Alan Yang (writer) with The Good Place (loved).\nStreaming on Netflix.",
    "runtime": "3 seasons, 25 episodes"
+  },
+  {
+   "id": "tt1124373",
+   "type": "series",
+   "name": "Sons of Anarchy",
+   "poster": "https://images.metahub.space/poster/medium/tt1124373/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "8.5",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Dave Erickson (writer) with Mayor of Kingstown (loved).\nShares Regina Corrado (writer) with Mayor of Kingstown (loved).\nStreaming on Disney+, Hulu.",
+   "runtime": "7 seasons, 92 episodes"
   },
   {
    "id": "tt0092455",
@@ -698,21 +727,6 @@
    "runtime": "2 seasons, 22 episodes"
   },
   {
-   "id": "tt2891574",
-   "type": "series",
-   "name": "Ballers",
-   "poster": "https://images.metahub.space/poster/medium/tt2891574/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "7.6",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Shares Stephen Levinson (creator) with Prisoners (loved).\nShares Stephen Levinson (writer) with Prisoners (loved).\nStreaming on HBO Max.",
-   "runtime": "5 seasons, 47 episodes"
-  },
-  {
    "id": "tt1699748",
    "type": "series",
    "name": "Hell on Wheels",
@@ -756,20 +770,6 @@
    ],
    "description": "Shares Jane Espenson (writer) with Battlestar Galactica, Fallout, Foundation, Game of Thrones (loved)…\nShares Edward Ricourt (writer) with Now You See Me (loved).\nStreaming on Disney+.",
    "runtime": "3 seasons, 39 episodes"
-  },
-  {
-   "id": "tt9244556",
-   "type": "series",
-   "name": "Mrs. America",
-   "poster": "https://images.metahub.space/poster/medium/tt9244556/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "7.8",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Shares Dahvi Waller (creator) with Mad Men, Halt and Catch Fire (loved).\nShares Dahvi Waller (writer) with Mad Men, Halt and Catch Fire (loved).\nStreaming on Hulu.",
-   "runtime": "Miniseries, 9 episodes"
   }
  ]
 }

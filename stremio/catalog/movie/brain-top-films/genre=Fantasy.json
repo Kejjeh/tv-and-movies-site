@@ -151,22 +151,6 @@
    "runtime": "102 min"
   },
   {
-   "id": "tt12361974",
-   "type": "movie",
-   "name": "Zack Snyder's Justice League",
-   "poster": "https://images.metahub.space/poster/medium/tt12361974/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "7.9",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "description": "Shares Zack Snyder (writer) with Man of Steel (liked), Suicide Squad (loved).\nShares Charles Roven (producer) with 12 Monkeys (loved), Oppenheimer (loved), The Dark Knight (loved)…\nStreaming on HBO Max.",
-   "runtime": "242 min"
-  },
-  {
    "id": "tt0120689",
    "type": "movie",
    "name": "The Green Mile",
@@ -398,6 +382,23 @@
    "runtime": "125 min"
   },
   {
+   "id": "tt26743210",
+   "type": "movie",
+   "name": "How to Train Your Dragon",
+   "poster": "https://images.metahub.space/poster/medium/tt26743210/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Family",
+    "Fantasy"
+   ],
+   "description": "Shares Doug Davison (producer) with The Departed (loved).\nShares Roy Lee (producer) with The Departed (loved).\nStreaming on Netflix.",
+   "runtime": "125 min"
+  },
+  {
    "id": "tt0455326",
    "type": "movie",
    "name": "Aqua Teen Hunger Force Colon Movie Film for Theaters",
@@ -434,21 +435,20 @@
    "runtime": "113 min"
   },
   {
-   "id": "tt26743210",
+   "id": "tt1170358",
    "type": "movie",
-   "name": "How to Train Your Dragon",
-   "poster": "https://images.metahub.space/poster/medium/tt26743210/img",
+   "name": "The Hobbit: The Desolation of Smaug",
+   "poster": "https://images.metahub.space/poster/medium/tt1170358/img",
    "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "7.7",
+   "releaseInfo": "2013",
+   "imdbRating": "7.8",
    "genres": [
     "Action",
     "Adventure",
-    "Family",
     "Fantasy"
    ],
-   "description": "Shares Doug Davison (producer) with The Departed (loved).\nShares Roy Lee (producer) with The Departed (loved).\nStreaming on Netflix.",
-   "runtime": "125 min"
+   "description": "Shares Guillermo del Toro (writer) with Pacific Rim (loved).\nShares Toby Emmerich (producer) with Barbie (loved), The Butterfly Effect (loved), Black Adam, Game Night (loved)…\nStreaming on HBO Max.",
+   "runtime": "161 min"
   },
   {
    "id": "tt0082198",
@@ -465,22 +465,6 @@
    ],
    "description": "Shares Dino De Laurentiis (producer) with Dune (loved).\nShares Raffaella De Laurentiis (producer) with Dune (loved).\nStreaming on Netflix, YouTube TV.",
    "runtime": "130 min"
-  },
-  {
-   "id": "tt1170358",
-   "type": "movie",
-   "name": "The Hobbit: The Desolation of Smaug",
-   "poster": "https://images.metahub.space/poster/medium/tt1170358/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "description": "Shares Guillermo del Toro (writer) with Pacific Rim (loved).\nShares Toby Emmerich (producer) with Barbie (loved), The Butterfly Effect (loved), Black Adam, Game Night (loved)…\nStreaming on HBO Max.",
-   "runtime": "161 min"
   },
   {
    "id": "tt0096438",
@@ -609,22 +593,6 @@
    "runtime": "161 min"
   },
   {
-   "id": "tt0120737",
-   "type": "movie",
-   "name": "The Lord of the Rings: The Fellowship of the Ring",
-   "poster": "https://images.metahub.space/poster/medium/tt0120737/img",
-   "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "8.9",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "description": "Shares Barrie M. Osborne (producer) with The Matrix (loved), The Great Gatsby (loved).\nShares Bob Weinstein (producer) with Inglourious Basterds (loved), Django Unchained (loved), Pulp Fiction…\nStreaming on HBO Max, YouTube TV.",
-   "runtime": "179 min"
-  },
-  {
    "id": "tt0382932",
    "type": "movie",
    "name": "Ratatouille",
@@ -640,6 +608,22 @@
    ],
    "description": "Shares Brad Bird (writer) with The Iron Giant (loved).\nShares Andrew Stanton (producer) with Tales from the Loop, Legion (loved), For All Mankind, Better Call Saul…\nStreaming on Disney+.",
    "runtime": "111 min"
+  },
+  {
+   "id": "tt0120737",
+   "type": "movie",
+   "name": "The Lord of the Rings: The Fellowship of the Ring",
+   "poster": "https://images.metahub.space/poster/medium/tt0120737/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "8.9",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "description": "Shares Barrie M. Osborne (producer) with The Matrix (loved), The Great Gatsby (loved).\nShares Bob Weinstein (producer) with Inglourious Basterds (loved), Django Unchained (loved), Pulp Fiction…\nStreaming on HBO Max, YouTube TV.",
+   "runtime": "179 min"
   },
   {
    "id": "tt0167261",
@@ -817,6 +801,22 @@
    "runtime": "93 min"
   },
   {
+   "id": "tt0876563",
+   "type": "movie",
+   "name": "Ponyo",
+   "poster": "https://images.metahub.space/poster/medium/tt0876563/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "7.6",
+   "genres": [
+    "Animation",
+    "Family",
+    "Fantasy"
+   ],
+   "description": "Shares Hayao Miyazaki (writer) with Howl's Moving Castle (loved).\nShares Hayao Miyazaki (director) with Howl's Moving Castle (loved).\nStreaming on HBO Max.",
+   "runtime": "100 min"
+  },
+  {
    "id": "tt11112140",
    "type": "movie",
    "name": "How to Train Your Dragon: Homecoming",
@@ -832,22 +832,6 @@
    ],
    "description": "Shares Jay Baruchel (actor) with This Is the End (loved), Tropic Thunder (loved), How to Train Your Dragon (liked).\nShares Christopher Mintz-Plasse (actor) with Superbad (loved), Neighbors (loved), How to Train Your Dragon (liked).\nStreaming on Hulu.",
    "runtime": "22 min"
-  },
-  {
-   "id": "tt0876563",
-   "type": "movie",
-   "name": "Ponyo",
-   "poster": "https://images.metahub.space/poster/medium/tt0876563/img",
-   "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "7.6",
-   "genres": [
-    "Animation",
-    "Family",
-    "Fantasy"
-   ],
-   "description": "Shares Hayao Miyazaki (writer) with Howl's Moving Castle (loved).\nShares Hayao Miyazaki (director) with Howl's Moving Castle (loved).\nStreaming on HBO Max.",
-   "runtime": "100 min"
   },
   {
    "id": "tt0110148",
@@ -960,7 +944,7 @@
     "Crime",
     "Fantasy"
    ],
-   "description": "Shares Michael Uslan (producer) with The Dark Knight (loved), The Dark Knight Rises (loved), Joker (loved).\nShares Benjamin Melniker (producer) with The Dark Knight (loved), The Dark Knight Rises (loved).\nStreaming on HBO Max, Cinemax.",
+   "description": "Shares Michael Uslan (producer) with The Dark Knight (loved), The Dark Knight Rises (loved), Joker (loved)…\nShares Benjamin Melniker (producer) with The Dark Knight (loved), The Dark Knight Rises (loved)…\nStreaming on HBO Max, Cinemax.",
    "runtime": "126 min"
   },
   {
@@ -980,6 +964,22 @@
    ],
    "description": "Shares Jenny Slate (writer) with Everything Everywhere All at Once (loved).\nShares Caroline Kaplan (producer) with Sorry to Bother You (loved).",
    "runtime": "90 min"
+  },
+  {
+   "id": "tt0903624",
+   "type": "movie",
+   "name": "The Hobbit: An Unexpected Journey",
+   "poster": "https://images.metahub.space/poster/medium/tt0903624/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "description": "Shares Guillermo del Toro (writer) with Pacific Rim (loved).\nShares Toby Emmerich (producer) with Barbie (loved), The Butterfly Effect (loved), Black Adam, Game Night (loved)…\nStreaming on HBO Max.",
+   "runtime": "169 min"
   },
   {
    "id": "tt0092067",
@@ -1015,22 +1015,6 @@
    ],
    "description": "Shares Bob Persichetti (writer) with Spider-Man: Into the Spider-Verse (loved)…\nShares Albert Brooks (actor) with Drive (loved).\nStreaming on fuboTV, Paramount+.",
    "runtime": "106 min"
-  },
-  {
-   "id": "tt0903624",
-   "type": "movie",
-   "name": "The Hobbit: An Unexpected Journey",
-   "poster": "https://images.metahub.space/poster/medium/tt0903624/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "description": "Shares Guillermo del Toro (writer) with Pacific Rim (loved).\nShares Toby Emmerich (producer) with Barbie (loved), The Butterfly Effect (loved), Black Adam, Game Night (loved)…\nStreaming on HBO Max.",
-   "runtime": "169 min"
   },
   {
    "id": "tt32820897",
@@ -1211,6 +1195,23 @@
    "runtime": "138 min"
   },
   {
+   "id": "tt29552248",
+   "type": "movie",
+   "name": "Swapped",
+   "poster": "https://images.metahub.space/poster/medium/tt29552248/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "7.2",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Family",
+    "Fantasy"
+   ],
+   "description": "Shares Dana Goldberg (producer) with Foundation, Altered Carbon, Annihilation, World War Z (loved)…\nShares David Ellison (producer) with Foundation, Altered Carbon, Annihilation, World War Z (loved)…\nStreaming on Netflix.",
+   "runtime": "102 min"
+  },
+  {
    "id": "tt12415546",
    "type": "movie",
    "name": "Attack on Titan: Chronicle",
@@ -1362,23 +1363,6 @@
    "runtime": "105 min"
   },
   {
-   "id": "tt29552248",
-   "type": "movie",
-   "name": "Swapped",
-   "poster": "https://images.metahub.space/poster/medium/tt29552248/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "7.2",
-   "genres": [
-    "Adventure",
-    "Animation",
-    "Family",
-    "Fantasy"
-   ],
-   "description": "Shares Dana Goldberg (producer) with Foundation, Altered Carbon, Annihilation, World War Z (loved)…\nShares David Ellison (producer) with Foundation, Altered Carbon, Annihilation, World War Z (loved)…\nStreaming on Netflix.",
-   "runtime": "102 min"
-  },
-  {
    "id": "tt0109506",
    "type": "movie",
    "name": "The Crow",
@@ -1393,6 +1377,23 @@
    ],
    "description": "Shares Edward R. Pressman (producer) with American Psycho (loved), Thank You for Smoking (loved).\nShares Michael Wincott (actor) with Nope (loved).\nStreaming on Paramount+.",
    "runtime": "102 min"
+  },
+  {
+   "id": "tt11107074",
+   "type": "movie",
+   "name": "My Hero Academia: Heroes Rising",
+   "poster": "https://images.metahub.space/poster/medium/tt11107074/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Fantasy"
+   ],
+   "description": "Shares Minami Ichikawa (producer) with Godzilla Minus One (loved), Godzilla Minus Zero (loved).\nShares Taichi Ueda (producer) with Godzilla Minus Zero (loved).\nStreaming on Netflix, Crunchyroll.",
+   "runtime": "104 min"
   },
   {
    "id": "tt1865505",
@@ -1490,6 +1491,23 @@
    "runtime": "105 min"
   },
   {
+   "id": "tt3029558",
+   "type": "movie",
+   "name": "Rurouni Kenshin Part II: Kyoto Inferno",
+   "poster": "https://images.metahub.space/poster/medium/tt3029558/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy"
+   ],
+   "description": "Shares Munetaka Aoki (actor) with Godzilla Minus One (loved).\nShares Min Tanaka (actor) with Godzilla Minus Zero (loved).\nStreaming on Netflix.",
+   "runtime": "138 min"
+  },
+  {
    "id": "tt0097351",
    "type": "movie",
    "name": "Field of Dreams",
@@ -1518,7 +1536,7 @@
     "Fantasy",
     "Romance"
    ],
-   "description": "Shares Minami Ichikawa (producer) with Godzilla Minus One (loved).\nShares Chieko Baisho (actor) with Howl's Moving Castle (loved).\nStreaming on HBO Max.",
+   "description": "Shares Minami Ichikawa (producer) with Godzilla Minus One (loved), Godzilla Minus Zero (loved).\nShares Chieko Baisho (actor) with Howl's Moving Castle (loved).\nStreaming on HBO Max.",
    "runtime": "112 min"
   },
   {
@@ -1535,8 +1553,24 @@
     "Animation",
     "Fantasy"
    ],
-   "description": "Shares Minami Ichikawa (producer) with Godzilla Minus One (loved).\nShares Keiji Ota (producer) with JUJUTSU KAISEN.\nStreaming on Netflix, Crunchyroll.",
+   "description": "Shares Minami Ichikawa (producer) with Godzilla Minus One (loved), Godzilla Minus Zero (loved).\nShares Keiji Ota (producer) with JUJUTSU KAISEN.\nStreaming on Netflix, Crunchyroll.",
    "runtime": "96 min"
+  },
+  {
+   "id": "tt3029556",
+   "type": "movie",
+   "name": "Rurouni Kenshin Part III: The Legend Ends",
+   "poster": "https://images.metahub.space/poster/medium/tt3029556/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "description": "Shares Munetaka Aoki (actor) with Godzilla Minus One (loved).\nShares Min Tanaka (actor) with Godzilla Minus Zero (loved).\nStreaming on Netflix.",
+   "runtime": "135 min"
   },
   {
    "id": "tt4272866",
@@ -1554,25 +1588,8 @@
     "Family",
     "Fantasy"
    ],
-   "description": "Shares Minami Ichikawa (producer) with Godzilla Minus One (loved).\nShares Yo Oizumi (actor) with Howl's Moving Castle (loved).\nStreaming on HBO Max, Crunchyroll.",
+   "description": "Shares Minami Ichikawa (producer) with Godzilla Minus One (loved), Godzilla Minus Zero (loved).\nShares Yo Oizumi (actor) with Howl's Moving Castle (loved).\nStreaming on HBO Max, Crunchyroll.",
    "runtime": "119 min"
-  },
-  {
-   "id": "tt11107074",
-   "type": "movie",
-   "name": "My Hero Academia: Heroes Rising",
-   "poster": "https://images.metahub.space/poster/medium/tt11107074/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Animation",
-    "Fantasy"
-   ],
-   "description": "Shares Minami Ichikawa (producer) with Godzilla Minus One (loved).\nShares Keiji Ota (producer) with JUJUTSU KAISEN.\nStreaming on Netflix, Crunchyroll.",
-   "runtime": "104 min"
   },
   {
    "id": "tt0107048",
@@ -1623,23 +1640,6 @@
    ],
    "description": "Shares Masanori Miyake (producer) with Solo Leveling (loved).\nShares Koki Uchiyama (actor) with Devilman Crybaby.",
    "runtime": "45 min"
-  },
-  {
-   "id": "tt3029558",
-   "type": "movie",
-   "name": "Rurouni Kenshin Part II: Kyoto Inferno",
-   "poster": "https://images.metahub.space/poster/medium/tt3029558/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama",
-    "Fantasy"
-   ],
-   "description": "Shares Munetaka Aoki (actor) with Godzilla Minus One (loved).\nShares Ryunosuke Kamiki (actor) with Godzilla Minus One (loved), Howl's Moving Castle (loved).\nStreaming on Netflix.",
-   "runtime": "138 min"
   }
  ]
 }

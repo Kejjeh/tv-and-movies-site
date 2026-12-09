@@ -1063,23 +1063,6 @@
    "runtime": "2 seasons, 26 episodes"
   },
   {
-   "id": "tt0976192",
-   "type": "series",
-   "name": "The Spectacular Spider-Man",
-   "poster": "https://images.metahub.space/poster/medium/tt0976192/img",
-   "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Family",
-    "Kids"
-   ],
-   "description": "Shares Stan Lee (creator) with Legion (loved), Spider-Man: Into the Spider-Verse (loved), Iron Man (loved)…\nShares Steve Ditko (creator) with Doctor Strange (loved), Spider-Man: No Way Home (liked)…",
-   "runtime": "2 seasons, 26 episodes"
-  },
-  {
    "id": "tt1734135",
    "type": "series",
    "name": "Trollhunters: Tales of Arcadia",
@@ -1096,6 +1079,23 @@
    ],
    "description": "Shares Guillermo del Toro (creator) with Pacific Rim (loved).\nShares Guillermo del Toro (writer) with Pacific Rim (loved).\nStreaming on Netflix.",
    "runtime": "3 seasons, 52 episodes"
+  },
+  {
+   "id": "tt0976192",
+   "type": "series",
+   "name": "The Spectacular Spider-Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0976192/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Family",
+    "Kids"
+   ],
+   "description": "Shares Stan Lee (creator) with Legion (loved), Spider-Man: Into the Spider-Verse (loved), Iron Man (loved)…\nShares Steve Ditko (creator) with Doctor Strange (loved), Spider-Man: No Way Home (liked)…",
+   "runtime": "2 seasons, 26 episodes"
   },
   {
    "id": "tt4189022",
@@ -1245,22 +1245,6 @@
    "runtime": "1 season, 20 episodes"
   },
   {
-   "id": "tt6473300",
-   "type": "series",
-   "name": "Mirzapur",
-   "poster": "https://images.metahub.space/poster/medium/tt6473300/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Shares Pankaj Tripathi (actor) with Extraction (liked).\nShared genres: Action & Adventure, Crime, Drama.\nStreaming on Prime Video.",
-   "runtime": "3 seasons, 29 episodes"
-  },
-  {
    "id": "tt34809853",
    "type": "series",
    "name": "Teach You a Lesson",
@@ -1275,6 +1259,22 @@
    ],
    "description": "Shared genres: Action & Adventure, Comedy, Drama.\nStreaming on Netflix.",
    "runtime": "Miniseries, 10 episodes"
+  },
+  {
+   "id": "tt6473300",
+   "type": "series",
+   "name": "Mirzapur",
+   "poster": "https://images.metahub.space/poster/medium/tt6473300/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Pankaj Tripathi (actor) with Extraction (liked).\nShared genres: Action & Adventure, Crime, Drama.\nStreaming on Prime Video.",
+   "runtime": "3 seasons, 29 episodes"
   },
   {
    "id": "tt24640580",
@@ -1631,7 +1631,7 @@
     "Family",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Shares Stephen Root (actor) with Barry (loved), No Country for Old Men, Get Out (loved), Widow's Bay (loved).\nShares Keith David (actor) with Nope (loved), Mr. & Mrs. Smith (loved), The Nice Guys (loved)…\nStreaming on Disney+.",
+   "description": "Shares Stephen Root (actor) with Barry (loved), No Country for Old Men, Get Out (loved), Widow's Bay (loved)…\nShares Keith David (actor) with Nope (loved), Mr. & Mrs. Smith (loved), The Nice Guys (loved)…\nStreaming on Disney+.",
    "runtime": "3 seasons, 106 episodes"
   }
  ]

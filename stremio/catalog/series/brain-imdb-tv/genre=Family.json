@@ -400,23 +400,6 @@
    "runtime": "6 seasons, 240 episodes"
   },
   {
-   "id": "tt0976192",
-   "type": "series",
-   "name": "The Spectacular Spider-Man",
-   "poster": "https://images.metahub.space/poster/medium/tt0976192/img",
-   "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Family",
-    "Kids"
-   ],
-   "description": "Shares Stan Lee (creator) with Legion (loved), Spider-Man: Into the Spider-Verse (loved), Iron Man (loved)…\nShares Steve Ditko (creator) with Doctor Strange (loved), Spider-Man: No Way Home (liked)…",
-   "runtime": "2 seasons, 26 episodes"
-  },
-  {
    "id": "tt1734135",
    "type": "series",
    "name": "Trollhunters: Tales of Arcadia",
@@ -433,6 +416,23 @@
    ],
    "description": "Shares Guillermo del Toro (creator) with Pacific Rim (loved).\nShares Guillermo del Toro (writer) with Pacific Rim (loved).\nStreaming on Netflix.",
    "runtime": "3 seasons, 52 episodes"
+  },
+  {
+   "id": "tt0976192",
+   "type": "series",
+   "name": "The Spectacular Spider-Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0976192/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Family",
+    "Kids"
+   ],
+   "description": "Shares Stan Lee (creator) with Legion (loved), Spider-Man: Into the Spider-Verse (loved), Iron Man (loved)…\nShares Steve Ditko (creator) with Doctor Strange (loved), Spider-Man: No Way Home (liked)…",
+   "runtime": "2 seasons, 26 episodes"
   },
   {
    "id": "tt6905542",
@@ -592,7 +592,7 @@
     "Kids",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Tone match: surreal.\nShares Stephen Root (actor) with Barry (loved), No Country for Old Men, Get Out (loved), Widow's Bay (loved).",
+   "description": "Tone match: surreal.\nShares Stephen Root (actor) with Barry (loved), No Country for Old Men, Get Out (loved), Widow's Bay (loved)…",
    "runtime": "4 seasons, 102 episodes"
   },
   {
@@ -659,7 +659,7 @@
     "Family",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Shares Stephen Root (actor) with Barry (loved), No Country for Old Men, Get Out (loved), Widow's Bay (loved).\nShares Keith David (actor) with Nope (loved), Mr. & Mrs. Smith (loved), The Nice Guys (loved)…\nStreaming on Disney+.",
+   "description": "Shares Stephen Root (actor) with Barry (loved), No Country for Old Men, Get Out (loved), Widow's Bay (loved)…\nShares Keith David (actor) with Nope (loved), Mr. & Mrs. Smith (loved), The Nice Guys (loved)…\nStreaming on Disney+.",
    "runtime": "3 seasons, 106 episodes"
   },
   {
@@ -789,7 +789,7 @@
     "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Shares Grey DeLisle (actor) with INVINCIBLE, The Legend of Vox Machina (loved), Sausage Party: Foodtopia (liked).\nShares Gary Cole (actor) with Pineapple Express (loved).\nStreaming on Netflix.",
+   "description": "Shares Grey DeLisle (actor) with INVINCIBLE, The Legend of Vox Machina (loved), Sausage Party: Foodtopia (liked).\nShares Gary Cole (actor) with Pineapple Express (loved), Office Space (loved).\nStreaming on Netflix.",
    "runtime": "2 seasons, 52 episodes"
   },
   {
@@ -891,7 +891,7 @@
     "Animation",
     "Kids"
    ],
-   "description": "Shares Alex Kurtzman (creator) with Fringe, The Man Who Fell to Earth (loved), Cowboys & Aliens (loved)…\nShares Roberto Orci (creator) with Fringe, Cowboys & Aliens (loved), Now You See Me (loved).\nStreaming on Prime Video.",
+   "description": "Shares Alex Kurtzman (creator) with Fringe, The Man Who Fell to Earth (loved), Cowboys & Aliens (loved)…\nShares Roberto Orci (creator) with Fringe, Cowboys & Aliens (loved), Now You See Me (loved), Star Trek (liked).\nStreaming on Prime Video.",
    "runtime": "3 seasons, 65 episodes"
   },
   {

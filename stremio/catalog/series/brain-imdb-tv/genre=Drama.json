@@ -1290,21 +1290,6 @@
    "runtime": "Miniseries, 4 episodes"
   },
   {
-   "id": "tt5421602",
-   "type": "series",
-   "name": "Anne with an E",
-   "poster": "https://images.metahub.space/poster/medium/tt5421602/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "8.6",
-   "genres": [
-    "Drama",
-    "Family"
-   ],
-   "description": "Shares Jane Maggs (writer) with The Man Who Fell to Earth (loved).\nShares Helen Shaver (director) with Westworld (loved), Travelers, The Outer Limits, Person of Interest (loved).\nStreaming on Netflix.",
-   "runtime": "3 seasons, 27 episodes"
-  },
-  {
    "id": "tt9174558",
    "type": "series",
    "name": "Dopesick",
@@ -1318,6 +1303,21 @@
    ],
    "description": "Shares Michael Keaton (producer) with The Other Guys (loved), Spider-Man: Homecoming (liked).\nShares Danny Strong (creator) with The Hunger Games: Mockingjay - Part 2 (liked).\nStreaming on Disney+, Hulu.",
    "runtime": "Miniseries, 8 episodes"
+  },
+  {
+   "id": "tt5421602",
+   "type": "series",
+   "name": "Anne with an E",
+   "poster": "https://images.metahub.space/poster/medium/tt5421602/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama",
+    "Family"
+   ],
+   "description": "Shares Jane Maggs (writer) with The Man Who Fell to Earth (loved).\nShares Helen Shaver (director) with Westworld (loved), Travelers, The Outer Limits, Person of Interest (loved).\nStreaming on Netflix.",
+   "runtime": "3 seasons, 27 episodes"
   },
   {
    "id": "tt13111040",

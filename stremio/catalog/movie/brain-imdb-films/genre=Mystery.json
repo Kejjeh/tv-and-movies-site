@@ -94,7 +94,7 @@
     "Mystery",
     "Science Fiction"
    ],
-   "description": "Tone match: animation-dark.\nShares Michael Uslan (producer) with The Dark Knight (loved), The Dark Knight Rises (loved), Joker (loved).",
+   "description": "Tone match: animation-dark.\nShares Michael Uslan (producer) with The Dark Knight (loved), The Dark Knight Rises (loved), Joker (loved)…",
    "runtime": "78 min"
   },
   {
@@ -497,22 +497,6 @@
    "runtime": "138 min"
   },
   {
-   "id": "tt4934950",
-   "type": "movie",
-   "name": "Talvar",
-   "poster": "https://images.metahub.space/poster/medium/tt4934950/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Shared genres: Drama, Mystery, Thriller.\nStreaming on Netflix.",
-   "runtime": "132 min"
-  },
-  {
    "id": "tt0083922",
    "type": "movie",
    "name": "Fanny and Alexander",
@@ -543,6 +527,22 @@
    ],
    "description": "Shared genres: Drama, Fantasy, Mystery.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "96 min"
+  },
+  {
+   "id": "tt4934950",
+   "type": "movie",
+   "name": "Talvar",
+   "poster": "https://images.metahub.space/poster/medium/tt4934950/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Shared genres: Drama, Mystery, Thriller.\nStreaming on Netflix.",
+   "runtime": "132 min"
   },
   {
    "id": "tt0111495",
@@ -868,6 +868,22 @@
    "runtime": "167 min"
   },
   {
+   "id": "tt0025878",
+   "type": "movie",
+   "name": "The Thin Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0025878/img",
+   "posterShape": "poster",
+   "releaseInfo": "1934",
+   "imdbRating": "7.9",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Mystery"
+   ],
+   "description": "Shared genres: Comedy, Crime, Mystery.",
+   "runtime": "91 min"
+  },
+  {
    "id": "tt2882328",
    "type": "movie",
    "name": "Ugly",
@@ -883,22 +899,6 @@
    ],
    "description": "Shared genres: Crime, Drama, Mystery, Thriller.",
    "runtime": "128 min"
-  },
-  {
-   "id": "tt0025878",
-   "type": "movie",
-   "name": "The Thin Man",
-   "poster": "https://images.metahub.space/poster/medium/tt0025878/img",
-   "posterShape": "poster",
-   "releaseInfo": "1934",
-   "imdbRating": "7.9",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Mystery"
-   ],
-   "description": "Shared genres: Comedy, Crime, Mystery.",
-   "runtime": "91 min"
   },
   {
    "id": "tt0069293",
@@ -963,22 +963,6 @@
    "runtime": "111 min"
   },
   {
-   "id": "tt1877830",
-   "type": "movie",
-   "name": "The Batman",
-   "poster": "https://images.metahub.space/poster/medium/tt1877830/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "7.8",
-   "genres": [
-    "Crime",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Shares Matt Reeves (writer) with Tales from the Loop, Cloverfield (loved), Dawn of the Planet of the Apes (loved).\nShares Peter Craig (writer) with The Town (loved), The Hunger Games: Mockingjay - Part 2 (liked).\nStreaming on HBO Max.",
-   "runtime": "177 min"
-  },
-  {
    "id": "tt1568346",
    "type": "movie",
    "name": "The Girl with the Dragon Tattoo",
@@ -1041,7 +1025,7 @@
     "Crime",
     "Mystery"
    ],
-   "description": "Shares Michael Uslan (producer) with The Dark Knight (loved), The Dark Knight Rises (loved), Joker (loved).\nShares Benjamin Melniker (producer) with The Dark Knight (loved), The Dark Knight Rises (loved).\nStreaming on HBO Max.",
+   "description": "Shares Michael Uslan (producer) with The Dark Knight (loved), The Dark Knight Rises (loved), Joker (loved)…\nShares Benjamin Melniker (producer) with The Dark Knight (loved), The Dark Knight Rises (loved)…\nStreaming on HBO Max.",
    "runtime": "77 min"
   },
   {
@@ -1074,7 +1058,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Shares Minami Ichikawa (producer) with Godzilla Minus One (loved).\nShares Kenji Yamada (producer) with Godzilla Minus One (loved).\nStreaming on Prime Video, MUBI.",
+   "description": "Shares Minami Ichikawa (producer) with Godzilla Minus One (loved), Godzilla Minus Zero (loved).\nShares Kenji Yamada (producer) with Godzilla Minus One (loved).\nStreaming on Prime Video, MUBI.",
    "runtime": "125 min"
   },
   {
@@ -1400,6 +1384,21 @@
    "runtime": "96 min"
   },
   {
+   "id": "tt0055018",
+   "type": "movie",
+   "name": "The Innocents",
+   "poster": "https://images.metahub.space/poster/medium/tt0055018/img",
+   "posterShape": "poster",
+   "releaseInfo": "1961",
+   "imdbRating": "7.7",
+   "genres": [
+    "Horror",
+    "Mystery"
+   ],
+   "description": "Shared genres: Horror, Mystery.",
+   "runtime": "100 min"
+  },
+  {
    "id": "tt0036342",
    "type": "movie",
    "name": "Shadow of a Doubt",
@@ -1446,21 +1445,6 @@
    ],
    "description": "Shared genres: Drama, Mystery, Romance.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "144 min"
-  },
-  {
-   "id": "tt0055018",
-   "type": "movie",
-   "name": "The Innocents",
-   "poster": "https://images.metahub.space/poster/medium/tt0055018/img",
-   "posterShape": "poster",
-   "releaseInfo": "1961",
-   "imdbRating": "7.7",
-   "genres": [
-    "Horror",
-    "Mystery"
-   ],
-   "description": "Shared genres: Horror, Mystery.",
-   "runtime": "100 min"
   },
   {
    "id": "tt36616410",
@@ -1521,7 +1505,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Shares Ben Affleck (writer) with Gone Girl (loved), The Town (loved), The Accountant (loved), Animals (loved).\nShares Dennis Lehane (writer) with The Wire (loved), Shutter Island (loved).\nStreaming on fuboTV, Paramount+.",
+   "description": "Shares Ben Affleck (writer) with Gone Girl (loved), The Town (loved), The Accountant (loved), Animals (loved)…\nShares Dennis Lehane (writer) with The Wire (loved), Shutter Island (loved).\nStreaming on fuboTV, Paramount+.",
    "runtime": "113 min"
   },
   {
@@ -1605,6 +1589,22 @@
    ],
    "description": "Shares Niv Fichman (producer) with Enemy (loved).\nShares Samuel L. Jackson (actor) with Django Unchained (loved), Pulp Fiction, The Hateful Eight (loved)…\nStreaming on Philo, Starz.",
    "runtime": "130 min"
+  },
+  {
+   "id": "tt7668870",
+   "type": "movie",
+   "name": "Searching",
+   "poster": "https://images.metahub.space/poster/medium/tt7668870/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Shares Sev Ohanian (writer) with Judas and the Black Messiah (loved), Sinners (loved).\nShares Sev Ohanian (producer) with Judas and the Black Messiah (loved), Sinners (loved).",
+   "runtime": "102 min"
   }
  ]
 }

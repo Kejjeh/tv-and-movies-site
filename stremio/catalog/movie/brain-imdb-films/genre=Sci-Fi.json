@@ -62,7 +62,7 @@
     "Mystery",
     "Science Fiction"
    ],
-   "description": "Tone match: animation-dark.\nShares Michael Uslan (producer) with The Dark Knight (loved), The Dark Knight Rises (loved), Joker (loved).",
+   "description": "Tone match: animation-dark.\nShares Michael Uslan (producer) with The Dark Knight (loved), The Dark Knight Rises (loved), Joker (loved)…",
    "runtime": "78 min"
   },
   {
@@ -144,6 +144,22 @@
    "runtime": "148 min"
   },
   {
+   "id": "tt2820466",
+   "type": "movie",
+   "name": "Justice League: The Flashpoint Paradox",
+   "poster": "https://images.metahub.space/poster/medium/tt2820466/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Animation",
+    "Science Fiction"
+   ],
+   "description": "Tone match: animation-dark.\nShares Jay Oliva (director) with Man of Steel (liked), Ant-Man (liked), Deadpool (loved).\nStreaming on HBO Max.",
+   "runtime": "81 min"
+  },
+  {
    "id": "tt0169858",
    "type": "movie",
    "name": "Neon Genesis Evangelion: The End of Evangelion",
@@ -160,22 +176,6 @@
    ],
    "description": "Tone match: animation-dark, cerebral, surreal.\nShares Hideaki Anno (writer) with Neon Genesis Evangelion.\nStreaming on Netflix, Criterion Channel.",
    "runtime": "87 min"
-  },
-  {
-   "id": "tt2820466",
-   "type": "movie",
-   "name": "Justice League: The Flashpoint Paradox",
-   "poster": "https://images.metahub.space/poster/medium/tt2820466/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.1",
-   "genres": [
-    "Action",
-    "Animation",
-    "Science Fiction"
-   ],
-   "description": "Tone match: animation-dark.\nShares Jay Oliva (director) with Man of Steel (liked), Ant-Man (liked), Deadpool (loved).\nStreaming on HBO Max.",
-   "runtime": "81 min"
   },
   {
    "id": "tt29623480",
@@ -324,22 +324,6 @@
    "runtime": "112 min"
   },
   {
-   "id": "tt0796366",
-   "type": "movie",
-   "name": "Star Trek",
-   "poster": "https://images.metahub.space/poster/medium/tt0796366/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "7.9",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Science Fiction"
-   ],
-   "description": "Shares Alex Kurtzman (writer) with Fringe, The Man Who Fell to Earth (loved), Cowboys & Aliens (loved)…\nShares Roberto Orci (writer) with Fringe, Cowboys & Aliens (loved), Now You See Me (loved).\nStreaming on Paramount+.",
-   "runtime": "127 min"
-  },
-  {
    "id": "tt1798709",
    "type": "movie",
    "name": "Her",
@@ -452,22 +436,6 @@
    ],
    "description": "Shared genres: Drama, Mystery, Science Fiction.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "167 min"
-  },
-  {
-   "id": "tt34384661",
-   "type": "movie",
-   "name": "Godzilla Minus Zero",
-   "poster": "https://images.metahub.space/poster/medium/tt34384661/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action",
-    "Horror",
-    "Science Fiction"
-   ],
-   "description": "Shares Takashi Yamazaki (writer) with Godzilla Minus One (loved).\nShares Takashi Yamazaki (director) with Godzilla Minus One (loved).",
-   "runtime": "135 min"
   },
   {
    "id": "tt0088846",
@@ -616,6 +584,21 @@
    "runtime": "115 min"
   },
   {
+   "id": "tt0063350",
+   "type": "movie",
+   "name": "Night of the Living Dead",
+   "poster": "https://images.metahub.space/poster/medium/tt0063350/img",
+   "posterShape": "poster",
+   "releaseInfo": "1968",
+   "imdbRating": "7.8",
+   "genres": [
+    "Horror",
+    "Science Fiction"
+   ],
+   "description": "Shared genres: Horror, Science Fiction.\nStreaming on fuboTV, HBO Max, JustWatch TV+, MGM+, Peacock, Brew, AMC+, Criterion Channel, Night Flight+, Shudder, Starz, Screambox, FlixFling, TCM, Peacock Premium+, Midnight Pulp, Bloodstream, Sony Pictures Core.",
+   "runtime": "96 min"
+  },
+  {
    "id": "tt0091341",
    "type": "movie",
    "name": "Kin-dza-dza!",
@@ -649,21 +632,6 @@
    "runtime": "68 min"
   },
   {
-   "id": "tt0063350",
-   "type": "movie",
-   "name": "Night of the Living Dead",
-   "poster": "https://images.metahub.space/poster/medium/tt0063350/img",
-   "posterShape": "poster",
-   "releaseInfo": "1968",
-   "imdbRating": "7.8",
-   "genres": [
-    "Horror",
-    "Science Fiction"
-   ],
-   "description": "Shared genres: Horror, Science Fiction.\nStreaming on fuboTV, HBO Max, JustWatch TV+, MGM+, Peacock, Brew, AMC+, Criterion Channel, Night Flight+, Shudder, Starz, Screambox, FlixFling, TCM, Peacock Premium+, Midnight Pulp, Bloodstream, Sony Pictures Core.",
-   "runtime": "96 min"
-  },
-  {
    "id": "tt0061065",
    "type": "movie",
    "name": "The Face of Another",
@@ -691,7 +659,7 @@
     "Adventure",
     "Science Fiction"
    ],
-   "description": "Shares Alex Kurtzman (writer) with Fringe, The Man Who Fell to Earth (loved), Cowboys & Aliens (loved)…\nShares Roberto Orci (writer) with Fringe, Cowboys & Aliens (loved), Now You See Me (loved).\nStreaming on Paramount+.",
+   "description": "Shares Alex Kurtzman (writer) with Fringe, The Man Who Fell to Earth (loved), Cowboys & Aliens (loved)…\nShares Roberto Orci (writer) with Fringe, Cowboys & Aliens (loved), Now You See Me (loved), Star Trek (liked).\nStreaming on Paramount+.",
    "runtime": "132 min"
   },
   {
@@ -803,7 +771,7 @@
     "Adventure",
     "Science Fiction"
    ],
-   "description": "Shares Leonard Nimoy (actor) with Fringe.\nShared genres: Action, Adventure, Science Fiction.\nStreaming on fuboTV, Paramount+, MGM+.",
+   "description": "Shares Leonard Nimoy (actor) with Fringe, Star Trek (liked).\nShared genres: Action, Adventure, Science Fiction.\nStreaming on fuboTV, Paramount+, MGM+.",
    "runtime": "113 min"
   },
   {
@@ -870,22 +838,6 @@
    "runtime": "179 min"
   },
   {
-   "id": "tt7961060",
-   "type": "movie",
-   "name": "Dragon Ball Super: Broly",
-   "poster": "https://images.metahub.space/poster/medium/tt7961060/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "7.7",
-   "genres": [
-    "Action",
-    "Animation",
-    "Science Fiction"
-   ],
-   "description": "Shares Koichi Yamadera (actor) with Cowboy Bebop (started).\nShared genres: Action, Animation, Science Fiction.\nStreaming on Disney+, Hulu, Crunchyroll.",
-   "runtime": "101 min"
-  },
-  {
    "id": "tt0021884",
    "type": "movie",
    "name": "Frankenstein",
@@ -900,6 +852,22 @@
    ],
    "description": "Shared genres: Drama, Horror, Science Fiction.",
    "runtime": "70 min"
+  },
+  {
+   "id": "tt7961060",
+   "type": "movie",
+   "name": "Dragon Ball Super: Broly",
+   "poster": "https://images.metahub.space/poster/medium/tt7961060/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Animation",
+    "Science Fiction"
+   ],
+   "description": "Shares Koichi Yamadera (actor) with Cowboy Bebop (started).\nShared genres: Action, Animation, Science Fiction.\nStreaming on Disney+, Hulu, Crunchyroll.",
+   "runtime": "101 min"
   },
   {
    "id": "tt1318514",
@@ -1096,6 +1064,21 @@
    "runtime": "107 min"
   },
   {
+   "id": "tt0024184",
+   "type": "movie",
+   "name": "The Invisible Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0024184/img",
+   "posterShape": "poster",
+   "releaseInfo": "1933",
+   "imdbRating": "7.6",
+   "genres": [
+    "Horror",
+    "Science Fiction"
+   ],
+   "description": "Shared genres: Horror, Science Fiction.\nStreaming on IndieFlix, IndieFlix Shorts.",
+   "runtime": "71 min"
+  },
+  {
    "id": "tt35522483",
    "type": "movie",
    "name": "Nirvanna the Band the Show the Movie",
@@ -1110,21 +1093,6 @@
    ],
    "description": "Shared genres: Adventure, Comedy, Science Fiction.\nStreaming on Hulu.",
    "runtime": "100 min"
-  },
-  {
-   "id": "tt0024184",
-   "type": "movie",
-   "name": "The Invisible Man",
-   "poster": "https://images.metahub.space/poster/medium/tt0024184/img",
-   "posterShape": "poster",
-   "releaseInfo": "1933",
-   "imdbRating": "7.6",
-   "genres": [
-    "Horror",
-    "Science Fiction"
-   ],
-   "description": "Shared genres: Horror, Science Fiction.\nStreaming on IndieFlix, IndieFlix Shorts.",
-   "runtime": "71 min"
   },
   {
    "id": "tt0022835",
@@ -1611,6 +1579,38 @@
    ],
    "description": "Tone match: cerebral, dystopian, paranoid.\nShares James Cameron (writer) with The Terminator (loved), Terminator 2: Judgment Day (loved), Avatar (loved)…\nStreaming on Prime Video, Disney+, Hulu, Criterion Channel.",
    "runtime": "145 min"
+  },
+  {
+   "id": "tt1179933",
+   "type": "movie",
+   "name": "10 Cloverfield Lane",
+   "poster": "https://images.metahub.space/poster/medium/tt1179933/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.2",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Shares Damien Chazelle (writer) with Whiplash (loved), Babylon (loved).\nShares J.J. Abrams (producer) with Westworld (loved), Fringe, Person of Interest (loved), Lovecraft Country (loved)…",
+   "runtime": "104 min"
+  },
+  {
+   "id": "tt0066769",
+   "type": "movie",
+   "name": "The Andromeda Strain",
+   "poster": "https://images.metahub.space/poster/medium/tt0066769/img",
+   "posterShape": "poster",
+   "releaseInfo": "1971",
+   "imdbRating": "7.2",
+   "genres": [
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Tone match: cerebral, paranoid.\nShared genres: Science Fiction, Thriller.",
+   "runtime": "131 min"
   }
  ]
 }
