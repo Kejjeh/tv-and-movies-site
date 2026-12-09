@@ -618,7 +618,7 @@
     const can = !!(s.rater && s.rater.canWrite && s.rater.canWrite());
     const buttons = [];
     const paint = cur => {
-      for (const b of buttons) b.setAttribute("aria-pressed", String(b.dataset.word === (cur || "")));
+      for (const b of buttons) if (b.dataset.word) b.setAttribute("aria-pressed", String(b.dataset.word === cur));
     };
     const choose = async word => {
       const before = o.current;
