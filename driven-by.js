@@ -36,7 +36,7 @@
   const NEUTRAL = 0.5;
   const ROLES = ["creator", "writer", "director", "producer", "actor"];
   const BOOSTABLE = [...ROLES, "tone", "story", "genre"];
-  const BOOSTS = [2, 5, 20];
+  const BOOSTS = [2, 5, 10];
   const DEFAULT_BOOST = 5;
 
   const FACETS = [
