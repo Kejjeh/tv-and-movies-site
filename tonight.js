@@ -29,7 +29,7 @@
   let writes = null, user = null;
   const st = {
     rotation: [], feedback: new Map(), manual: [],
-    trakt: { episodes: [], movies: [], unmapped: [] }, traktError: null,
+    trakt: { episodes: [], movies: [], unmapped: [], showTitles: {} }, traktError: null,
     shows: new Map(), showErrors: [],
     checkin: undefined,          // undefined: not asked yet tonight; null: skipped
     pick: { energy: null, want: null }, shortOnly: false,
@@ -42,7 +42,10 @@
     el.hidden = !msg; el.textContent = msg || ""; el.className = `t-status ${kind || ""}`;
   };
   const epLabel = e => `S${e.season}E${e.episode}`;
-  const showName = id => (st.shows.get(id) || {}).name || (st.rotation.find(r => r.tmdbId === id) || {}).name || `Show ${id}`;
+  // Rotation shows have TMDb's name; any other watched show takes Trakt's
+  // title, then the brain's. The bare id is a last resort.
+  const showName = id => (st.shows.get(id) || {}).name || (st.rotation.find(r => r.tmdbId === id) || {}).name
+    || (st.trakt.showTitles || {})[id] || (BY_KEY.get(`${id}|tv`) || {}).name || `Show ${id}`;
   const localStore = {
     get(k) { try { return JSON.parse(global.localStorage.getItem(k)); } catch (_) { return null; } },
     set(k, v) { try { global.localStorage.setItem(k, JSON.stringify(v)); } catch (_) {} },
@@ -167,7 +170,7 @@
     const banner = [];
     if (!global.TRAKT_CLIENT_ID || !global.TRAKT_USER) banner.push("Trakt isn't connected yet, so only “Mark watched” taps count as watched.");
     if (st.traktError) banner.push(st.traktError);
-    if (st.trakt.truncated) banner.push("Trakt history is longer than this page reads (2,000 episodes), so a show last watched before then may restart too early. Remove and re-add it with its “Next up” episode.");
+    if (st.trakt.truncated) banner.push(`Trakt history is longer than this page reads (${(Src.MAX_TRAKT_PAGES * Src.TRAKT_PAGE).toLocaleString()} plays), so a show last watched before then may restart too early. Remove and re-add it with its “Next up” episode.`);
     if (st.trakt.unmapped.length) banner.push(`${st.trakt.unmapped.length} Trakt episode(s) couldn't be matched to a TMDb show and were left out.`);
     if (st.showErrors.length) banner.push(`Couldn't load episodes for: ${st.showErrors.join("; ")}`);
     if (banner.length && $("t-status").hidden) status(banner.join(" "), st.traktError ? "error" : "note");

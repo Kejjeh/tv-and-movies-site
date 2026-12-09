@@ -24,9 +24,15 @@
   const TMDB_API = "https://api.themoviedb.org/3";
   // The whole history, not a recent window: a show paused for months (or an
   // airing show between seasons) still needs its last episode to know where
-  // you are. 20 pages x 100 = 2,000 episodes; past that `truncated` says so.
-  const MAX_TRAKT_PAGES = 20;
-  const TRAKT_PAGE = 100;
+  // you are. Measured 2026-12-09: Trakt caps `limit` at 250 (asking for more
+  // returns 250), the owner's history was 5,224 plays = 21 pages, and the
+  // browser can read X-Pagination-Page-Count. So: page 1, then every other
+  // page TRAKT_PARALLEL at a time. MAX_TRAKT_PAGES is only a runaway guard
+  // (100,000 plays, well inside the 500 GETs / 5 min limit); past it
+  // `truncated` says so rather than going quiet.
+  const MAX_TRAKT_PAGES = 400;
+  const TRAKT_PAGE = 250;
+  const TRAKT_PARALLEL = 4;
 
   /* ---- Trakt ---- */
   function traktHistoryUrl(user, page) {
@@ -38,11 +44,14 @@
 
   // Episodes keyed by the SHOW's TMDb id (what the rotation stores). An item
   // Trakt can't map to TMDb is listed in `unmapped`, never guessed at.
+  // `showTitles` maps each show's TMDb id to Trakt's title, so a watched
+  // show that isn't in the rotation (or the brain) still shows its name.
   function normalizeTraktHistory(items) {
-    const episodes = [], movies = [], unmapped = [];
+    const episodes = [], movies = [], unmapped = [], showTitles = {};
     for (const it of items || []) {
       if (it.type === "episode" && it.episode && it.show) {
         const id = it.show.ids && it.show.ids.tmdb;
+        if (id && it.show.title && !showTitles[id]) showTitles[id] = it.show.title;
         if (id) episodes.push({ tmdbId: id, season: it.episode.season, episode: it.episode.number,
                                 watchedAt: it.watched_at, source: "trakt" });
         else unmapped.push({ title: it.show.title, season: it.episode.season, episode: it.episode.number });
@@ -50,14 +59,12 @@
         movies.push({ tmdbId: it.movie.ids.tmdb, watchedAt: it.watched_at });
       }
     }
-    return { episodes, movies, unmapped };
+    return { episodes, movies, unmapped, showTitles };
   }
 
   async function fetchTraktHistory({ clientId, user, fetch }) {
     const f = fetch || global.fetch;
-    const all = [];
-    let page = 1, more = true;
-    for (; more && page <= MAX_TRAKT_PAGES; page++) {
+    async function getPage(page) {
       const r = await f(traktHistoryUrl(user, page), {
         headers: { "Content-Type": "application/json", "trakt-api-version": "2", "trakt-api-key": clientId },
       });
@@ -70,13 +77,34 @@
         throw new Error(`Couldn't read Trakt history: ${why} (HTTP ${r.status}).`);
       }
       const rows = await r.json();
-      all.push(...rows);
-      // Trust the page count (Trakt exposes it to browsers today); if it is
-      // ever missing, a full page means there may be another.
-      const count = Number(r.headers.get("X-Pagination-Page-Count"));
-      more = count ? page < count : rows.length >= TRAKT_PAGE;
+      if (!Array.isArray(rows)) throw new Error(`Couldn't read Trakt history: page ${page} wasn't a list.`);
+      return { rows, count: Number(r.headers.get("X-Pagination-Page-Count")) || 0 };
     }
-    return { ...normalizeTraktHistory(all), truncated: more };
+
+    const first = await getPage(1);
+    const pages = [first.rows];
+    let more;
+    if (first.count) {
+      // The page count is known: fetch the rest a few at a time, kept in
+      // page order (newest first — allWatches relies on it).
+      const last = Math.min(first.count, MAX_TRAKT_PAGES);
+      for (let p = 2; p <= last; p += TRAKT_PARALLEL) {
+        const batch = [];
+        for (let q = p; q < p + TRAKT_PARALLEL && q <= last; q++) batch.push(getPage(q));
+        for (const res of await Promise.all(batch)) pages.push(res.rows);
+      }
+      more = first.count > MAX_TRAKT_PAGES;
+    } else {
+      // No page count: a full page means there may be another.
+      let rows = first.rows, page = 1;
+      more = rows.length >= TRAKT_PAGE;
+      while (more && page < MAX_TRAKT_PAGES) {
+        rows = (await getPage(++page)).rows;
+        pages.push(rows);
+        more = rows.length >= TRAKT_PAGE;
+      }
+    }
+    return { ...normalizeTraktHistory(pages.flat()), truncated: more };
   }
 
   /* ---- TMDb ---- */
@@ -138,7 +166,7 @@
     };
   }
 
-  const API = { traktHistoryUrl, normalizeTraktHistory, fetchTraktHistory,
+  const API = { MAX_TRAKT_PAGES, TRAKT_PAGE, traktHistoryUrl, normalizeTraktHistory, fetchTraktHistory,
                 normalizeTmdbShow, normalizeTmdbSeason, seasonsToLoad, loadShowEpisodes, showFor };
   global.TonightSources = API;
   if (typeof module !== "undefined" && module.exports) module.exports = API;
