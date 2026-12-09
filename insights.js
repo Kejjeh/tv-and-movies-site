@@ -37,6 +37,7 @@ async function init() {
   renderHeatmap();
   bindHeatmapControls();
   renderContrarian();
+  if (window.PeopleRated) PeopleRated.mountPeopleRated(document.getElementById("section-people-rated"), DATA);
 }
 
 /* Map narrative id -> human label. Falls back to the raw id. */
