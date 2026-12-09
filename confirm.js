@@ -65,6 +65,7 @@
       const data = await r.json();
       state.titles = data.titles || [];
     } catch (_) { state.titles = []; }
+    if (window.CardGlue) window.CardGlue.setTitles(() => state.titles);
     for (const t of state.titles) {
       state.knownKeys.add(key(t.tmdb_id, t.kind));
       if (t.seen) state.seenKeys.add(key(t.tmdb_id, t.kind));
@@ -97,7 +98,10 @@
          * user can see it. Dropping the card on the queueAdd alone hid a
          * title whose rating the server had rejected. */
         onReplay: (ops, err) => {
+          if (window.CardGlue) window.CardGlue.replay(ops, err);   // the card's own maps
           if (err || !ops || !ops.length) return;
+          // A person rating has no card in the deck.
+          if (ops.every(o => /^(set|clear)PersonRating$/.test(o.op))) return;
           // The outbox is shared per account, so this tab can replay an
           // un-rate made on another page. A clear is not a confirm decision:
           // it must not take the title's card out of the deck.
@@ -107,9 +111,21 @@
           showTab(state.activeTab);
         },
       });
+      // The family card rates through this page's outbox (family-rater.js).
+      // A title rated from a card leaves the deck like one rated here.
+      if (window.CardGlue && window.FamilyRater) {
+        window.CardGlue.pageRater({ submit: ops => writes.submit(ops), isLoggedIn: () => state.loggedIn });
+        document.addEventListener("famcard:rated", e => {
+          const m = /^(movie|tv):(\d+)$/.exec((e.detail && e.detail.key) || "");
+          if (!m || !e.detail.value) return;
+          markHandled(key(Number(m[2]), m[1]));
+          showTab(state.activeTab);
+        });
+      }
       sb.auth.onAuthStateChange(() => { refreshAuthUI(); reloadOverlay(); });
       await reloadOverlay();
     } catch (e) { console.warn("status init failed:", e); }
+    if (window.CardGlue) window.CardGlue.setRater(null);   // no-op once pageRater ran
     await refreshAuthUI();
   }
 
@@ -322,6 +338,7 @@
           tmdb_id: c.id, kind, name: c.name || c.title || "?",
           year: Number((c.first_air_date || c.release_date || "").slice(0, 4)) || null,
           sub: `${a.name} (${a.role} you follow) · TMDb ${(c.vote_average || 0).toFixed(1)}`,
+          subPerson: { id: a.id, name: a.name },   // the card links this name to their card
           _pop: c.popularity || 0,
         });
       }
@@ -608,6 +625,15 @@
   // One confirm card with status + skip buttons. Shared by the deck and the
   // quick-add search so both render identically and the same click handler
   // (onDeckClick) rates them.
+  // Family card (card-glue.js): names that open a title's or a person's card.
+  function famTitle(c, html) { return window.CardGlue ? window.CardGlue.forTitle(c, html) : html; }
+  function subHtml(c) {
+    const p = c.subPerson;
+    const text = escapeHtml(c.sub);
+    if (!p || !window.CardGlue || !c.sub.startsWith(p.name)) return text;
+    return window.CardGlue.personLink(p.id, escapeHtml(p.name)) + escapeHtml(c.sub.slice(p.name.length));
+  }
+
   function confirmCardEl(c) {
     const fmtYear = window.formatYear || (y => (y ? ` (${y})` : ""));
     const card = document.createElement("article");
@@ -616,8 +642,8 @@
     card.innerHTML =
       (window.Posters ? window.Posters.slotHtml(c.tmdb_id, c.kind, { extraClass: "confirm-poster", name: c.name }) : "") +
       `<div class="confirm-body">` +
-      `<h3>${escapeHtml(c.name)}${fmtYear(c.year)}<span class="kind">${escapeHtml(window.titleCase(c.kind))}</span></h3>` +
-      (c.sub ? `<div class="confirm-sub">${escapeHtml(c.sub)}</div>` : "") +
+      `<h3>${famTitle(c, escapeHtml(c.name))}${fmtYear(c.year)}<span class="kind">${escapeHtml(window.titleCase(c.kind))}</span></h3>` +
+      (c.sub ? `<div class="confirm-sub">${subHtml(c)}</div>` : "") +
       (c.tone ? toneActionsHtml(c) :
       `<div class="status-actions" data-tmdb="${c.tmdb_id}" data-kind="${escapeHtml(c.kind)}" data-name="${escapeHtml(c.name)}">` +
       `<span class="status-actions-label">Seen it?</span>` +

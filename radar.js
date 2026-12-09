@@ -43,6 +43,8 @@
 
   const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g,
     c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  // The name opens the family card when card-glue.js is on the page.
+  const nameHtml = i => (global.CardGlue ? global.CardGlue.forTitle(i, esc(i.name)) : esc(i.name));
 
   // calendarUrl: the webcal:// address of calendar.ics (scripts/build_calendar.py),
   // which carries these dates plus your rotation's episodes.
@@ -54,7 +56,7 @@
       groups.map(g => `<h3 class="radar-when">${esc(g.label)}</h3><ul class="radar-list">` +
         g.items.map(i => `<li class="radar-item">` +
           `<span class="radar-date">${esc(whenText(i))}</span>` +
-          `<span class="radar-body"><strong>${esc(i.name)}</strong>` +
+          `<span class="radar-body"><strong>${nameHtml(i)}</strong>` +
           `<span class="kind">${i.kind === "tv" ? "TV" : "Movie"}</span>` +
           `<span class="radar-why">${esc((i.why || []).join(" · "))}</span></span></li>`).join("") +
         `</ul>`).join("");

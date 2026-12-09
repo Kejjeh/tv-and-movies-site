@@ -79,7 +79,8 @@
       const t = p.title;
       const year = t.year ? ` (${esc(t.year)})` : "";
       const kind = t.kind === "movie" ? "Film" : "TV";
-      return `<li><span class="ml-name">${esc(t.name)}${year}</span>` +
+      const name = global.CardGlue ? global.CardGlue.forTitle(t, esc(t.name)) : esc(t.name);
+      return `<li><span class="ml-name">${name}${year}</span>` +
         `<span class="kind">${kind}</span>` +
         `<span class="ml-score" title="score ${p.score.toFixed(3)}">${Math.round(p.score * 100)}</span>` +
         reasonHtml(p.topReason) + `</li>`;

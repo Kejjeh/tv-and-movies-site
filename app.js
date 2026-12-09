@@ -21,6 +21,10 @@ const STATUS_AFFINITY_FALLBACK = {
 };
 
 let DATA = null;
+// Family card (card-glue.js): a title's name that opens its card.
+const famT = (t, html) => (window.CardGlue ? CardGlue.forTitle(t, html) : html);
+// Person ratings ("person:ID" -> word) for the family card, filled from Supabase.
+const PERSON_MAP = new Map();
 // "tmdb_id|kind" keys marked not-seen in the confirm queue; More like this
 // leaves them out. Empty until loaded (StatusStore.loadSkips never throws).
 let SKIPS = new Set();
@@ -97,6 +101,7 @@ async function load() {
   RAW_TITLES = DATA.titles;
   POSTERS = window.Posters ? Posters.forPage(DATA.titles) : null;
   await initStatuses();   // merge stored statuses over the shipped titles
+  if (window.CardGlue) CardGlue.setTitles(() => DATA.titles);
   buildLaneChips();
   buildMoodChips();
   buildThemeChips();
@@ -168,6 +173,7 @@ async function initStatuses() {
       // back. Its rating was taken off screen when it failed, so put it back,
       // but only once the WHOLE write landed (applyReplay checks `err`).
       onReplay: (ops, err) => {
+        StatusEdit.applyPersonReplay(PERSON_MAP, ops, err);
         if (StatusEdit.applyReplay(STATUS_MAP, ops, err)) {
           DATA.titles = StatusStore.applyStatuses(RAW_TITLES, STATUS_MAP);
           render();
@@ -183,6 +189,18 @@ async function initStatuses() {
     DATA.titles = StatusStore.applyStatuses(RAW_TITLES, STATUS_MAP);
   } catch (e) {
     console.warn("status load failed:", e);
+  }
+  // The family card rates through this page's outbox and status map, so a
+  // rating from a card shows on the page at once (family-rater.js). Set up
+  // even when the statuses didn't load: the card then says it can't save.
+  if (window.CardGlue && window.FamilyRater) {
+    const known = new Set(RAW_TITLES.map(t => `${t.kind}:${t.tmdb_id}`));
+    CardGlue.setRater(FamilyRater.create(Object.assign(statusEditDeps(), {
+      personMap: PERSON_MAP,
+      isKnown: key => known.has(key),   // a title outside data.json is queued first
+    })));
+    // Not awaited: the page renders without waiting on person ratings.
+    StatusStore.loadPersonRatings().then(m => { for (const [k, v] of m) PERSON_MAP.set(k, v); });
   }
   await refreshAuthUI();
 }
@@ -519,7 +537,7 @@ function renderArrivals(profile, params) {
   el.innerHTML = `<h2 class="arrivals-h">New on ${escapeHtml(QuickFilters.servicesLabel())}</h2>` +
     `<ul class="arrivals-list">${ranked.map(({ t }) => {
       const a = QuickFilters.newOnMyServices(t)[0];
-      return `<li><strong>${escapeHtml(t.name)}</strong>${t.year ? ` (${t.year})` : ""}` +
+      return `<li><strong>${famT(t, escapeHtml(t.name))}</strong>${t.year ? ` (${t.year})` : ""}` +
         ` <span class="kind">${t.kind === "tv" ? "TV" : "Movie"}</span>` +
         ` <span class="arrivals-when">since ${fmt(a.date)}</span></li>`;
     }).join("")}</ul>`;
@@ -738,7 +756,7 @@ function renderContinue() {
       const year = t.year ? ` (${t.year})` : "";
       const kindBadge = t.kind === "movie" ? '<span class="kind">movie</span>' : "";
       return `<article class="continue-card">` + posterSlot(t) +
-        `<div class="continue-body"><h4>${escapeHtml(t.name)}${year}${kindBadge}</h4>` +
+        `<div class="continue-body"><h4>${famT(t, escapeHtml(t.name))}${year}${kindBadge}</h4>` +
         `<div class="status-actions" data-tmdb="${t.tmdb_id}" data-kind="${escapeHtml(t.kind)}">` +
         `<span class="status-actions-label">Update:</span>` +
         STATUS_CHOICES.map(([s, label]) =>
@@ -795,24 +813,31 @@ function setQueryParam(name, value) {
 
 const NARR_LABELS = () => new Map((DATA.narratives || []).map(n => [n.id, n.label]));
 
+// Names in the Connects-to and tie lines open the family card.
+const DRIVE_FMT = {
+  text: s => escapeHtml(s),
+  title: (t, html) => famT(t, html),
+  person: (p, html) => (window.CardGlue ? CardGlue.personLink(p.id, html) : html),
+};
+
 function driveHtml(rec) {
   const d = rec.drive;
   if (!d) return "";
-  const conn = DrivenBy.connection(d, 2);
+  const conn = DrivenBy.connection(d, 2, DRIVE_FMT);
   let html = "";
   if (conn.length) {
     const parts = conn.map(c => {
-      const name = `<strong>${escapeHtml(c.title.name)}</strong>`;
+      const name = `<strong>${famT(c.title, escapeHtml(c.title.name))}</strong>`;
       if (c.via) {
         const what = c.via === "story" ? "story" : c.via === "tone" ? "tone" : "themes";
-        return `closest in ${what} to ${name} (${c.status})${c.why ? `: ${escapeHtml(c.why)}` : ""}`;
+        return `closest in ${what} to ${name} (${c.status})${c.why ? `: ${c.why}` : ""}`;
       }
-      return `${c.status} ${name}${c.why ? `: ${escapeHtml(c.why)}` : ""}`;
+      return `${c.status} ${name}${c.why ? `: ${c.why}` : ""}`;
     });
     html += `<p class="rec-connect"><span class="rec-connect-label">Connects to</span> ${parts.join(" \u00b7 ")}</p>`;
   }
   if (state.drive !== "all") {
-    const line = DrivenBy.facetLine(d, state.drive, NARR_LABELS());
+    const line = DrivenBy.facetLine(d, state.drive, NARR_LABELS(), DRIVE_FMT);
     const f = DrivenBy.facetById(state.drive);
     const tie = d.facets[state.drive];
     const pts = tie && DrivenBy.BOOSTABLE.includes(state.drive)
@@ -820,7 +845,7 @@ function driveHtml(rec) {
         (state.driveRank === "boost"
           ? ` \u00b7 boosted ${Math.round(DrivenBy.boosted(d, rec.score, state.drive, state.driveBoost) * 100)}` : "") +
         `</span>` : "";
-    if (line) html += `<p class="rec-tie"><span class="rec-connect-label">${escapeHtml(f.label)}</span> ${escapeHtml(line)}${pts}</p>`;
+    if (line) html += `<p class="rec-tie"><span class="rec-connect-label">${escapeHtml(f.label)}</span> ${line}${pts}</p>`;
   }
   return html;
 }
@@ -950,6 +975,8 @@ function render() {
   const params = scoringParams();
   const profile = buildProfile(seen, STATUS_AFFINITY);  // derive the seen-graph once, not per candidate
   renderArrivals(profile, params);
+  // The family card shows the brain score of an unseen title (no mood).
+  if (window.CardGlue) CardGlue.setScoreOf(t => (t && !t.seen ? scoreCandidate(t, profile, [], params).score : null));
   const together = state.mode === "together";
   renderTogetherPanel();
   const match = together ? partnerMatch() : null;
@@ -1056,7 +1083,7 @@ function render() {
         <span class="rank">${hero ? (facet ? `Top pick \u00b7 ${escapeHtml(facet.label)}` : "Number one for you") : `No. ${i + 1}`}</span>
         ${hero ? "" : match}
       </div>
-      <h3>${escapeHtml(t.name)}${statusBadge}${antiBadge}</h3>
+      <h3>${famT(t, escapeHtml(t.name))}${statusBadge}${antiBadge}</h3>
       <div class="meta">${meta}</div>
       ${isAnti ? "" : driveHtml(rec)}
       <div class="rec-score">${hero ? match : ""}${anatomyHtml(parts)}</div>
@@ -1126,7 +1153,7 @@ function renderDecide(top) {
     el.innerHTML = `<article class="decide-card">` + posterSlot(t, true) +
       `<div class="decide-body">` +
       `<p class="decide-label">Tonight, watch</p>` +
-      `<h3>${escapeHtml(t.name)}</h3>` +
+      `<h3>${famT(t, escapeHtml(t.name))}</h3>` +
       `<div class="meta">${meta} \u00b7 No. ${rank} on your list \u00b7 ` +
       `<span class="match">${Math.round(rec.score * 100)} <small>score</small></span></div>` +
       `<ul class="reasons">${(rec.reasons || []).slice(0, REASONS_SHOWN).map(reasonLi).join("")}</ul>` +

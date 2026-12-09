@@ -46,6 +46,9 @@
   // title, then the brain's. The bare id is a last resort.
   const showName = id => (st.shows.get(id) || {}).name || (st.rotation.find(r => r.tmdbId === id) || {}).name
     || (st.trakt.showTitles || {})[id] || (BY_KEY.get(`${id}|tv`) || {}).name || `Show ${id}`;
+  // Family card (card-glue.js): a name that opens the title's card.
+  const famTv = (id, html) => (global.CardGlue ? global.CardGlue.titleLink("tv", id, html) : html);
+  const famFilm = (id, html) => (global.CardGlue ? global.CardGlue.titleLink("movie", id, html) : html);
   const localStore = {
     get(k) { try { return JSON.parse(global.localStorage.getItem(k)); } catch (_) { return null; } },
     set(k, v) { try { global.localStorage.setItem(k, JSON.stringify(v)); } catch (_) {} },
@@ -95,6 +98,7 @@
     const r = await fetch("data.json");
     DATA = await r.json();
     BY_KEY = new Map(DATA.titles.map(t => [`${t.tmdb_id}|${t.kind}`, t]));
+    if (global.CardGlue) global.CardGlue.setTitles(() => DATA.titles);
     POSTERS = global.Posters ? global.Posters.forPage(DATA.titles) : null;
     // The brain's own ranking, as on the home page: films for the film card,
     // shows for "fill a free slot".
@@ -197,7 +201,7 @@
     el.innerHTML = `<h2>Since last time</h2>` + toRate.map(w => {
       const k = Core.epKey(w.tmdbId, w.season, w.episode);
       return `<article class="t-rate-row" data-key="${esc(k)}">
-        <div><strong>${esc(w.name || showName(w.tmdbId))}</strong> ${epLabel(w)}
+        <div><strong>${famTv(w.tmdbId, esc(w.name || showName(w.tmdbId)))}</strong> ${epLabel(w)}
           <span class="t-dim">${new Date(w.watchedAt).toLocaleString([], { weekday: "short", hour: "numeric", minute: "2-digit" })}</span></div>
         <div class="t-verdicts">
           <button class="chip" data-verdict="hit">Hit</button>
@@ -235,7 +239,7 @@
     const cardHtml = L.cards.map((c, i) => `
       <article class="t-card${i === 0 ? " t-top" : ""}">
         ${posterSlot(c.tmdbId, "tv", c.name)}
-        <h3>${esc(c.name)}${c.double ? ' <span class="t-badge">double</span>' : ""}</h3>
+        <h3>${famTv(c.tmdbId, esc(c.name))}${c.double ? ' <span class="t-badge">double</span>' : ""}</h3>
         <div class="t-ep">${epLabel(c.next)}${c.next.name ? ` · “${esc(c.next.name)}”` : ""}${c.next.runtime ? ` · ${c.next.runtime} min` : ""}</div>
         <ul class="t-reasons">${c.reasons.map(r => `<li>${esc(r)}</li>`).join("")}</ul>
         ${c.warnings.map(w => `<p class="t-warn">⚠ ${esc(w)}</p>`).join("")}
@@ -247,7 +251,7 @@
     const filmBrain = f ? BY_KEY.get(`${f.tmdbId}|movie`) : null;
     const film = f ? `<article class="t-card t-film">
         ${posterSlot(f.tmdbId, "movie", f.name)}
-        <h3>${esc(f.name)}${filmBrain && filmBrain.year ? ` (${filmBrain.year})` : ""}</h3>
+        <h3>${famFilm(f.tmdbId, esc(f.name))}${filmBrain && filmBrain.year ? ` (${filmBrain.year})` : ""}</h3>
         <div class="t-ep">Film night instead?${filmBrain && filmBrain.imdb_rating ? ` · IMDb ${filmBrain.imdb_rating}` : ""}</div>
         <div class="t-fam" data-fam="movie:${f.tmdbId}"></div>
       </article>` : "";
@@ -306,7 +310,7 @@
   function renderSuggestions(sugs) {
     const el = $("t-suggest");
     el.hidden = sugs.length === 0;
-    el.innerHTML = sugs.map(s => `<p class="t-sug">Pause <strong>${esc(showName(s.tmdbId))}</strong>? (${esc(s.reason)})
+    el.innerHTML = sugs.map(s => `<p class="t-sug">Pause <strong>${famTv(s.tmdbId, esc(showName(s.tmdbId)))}</strong>? (${esc(s.reason)})
       <button class="auth-btn" data-pause="${s.tmdbId}">Pause it</button></p>`).join("");
   }
 
@@ -315,7 +319,7 @@
     const inRot = new Set(st.rotation.map(r => r.tmdbId));
     const rows = st.rotation.map(r => `
       <li class="t-rot${r.paused ? " t-paused" : ""}" data-id="${r.tmdbId}">
-        <span>${esc(r.name || showName(r.tmdbId))}</span>
+        <span>${famTv(r.tmdbId, esc(r.name || showName(r.tmdbId)))}</span>
         <select data-pace aria-label="Episodes a week">${[1, 2, 3].map(n =>
           `<option value="${n}"${r.pace === n ? " selected" : ""}>${n}/week</option>`).join("")}</select>
         <button class="auth-btn" data-toggle>${r.paused ? "Resume" : "Pause"}</button>
@@ -331,7 +335,7 @@
       <div class="t-fill">
         <h3>Fill your rotation</h3>
         <p class="t-dim">${active ? `${active} active; the plan is ${global.RotationPicks.PLANNED}.` : `Nothing in rotation yet; the plan is ${global.RotationPicks.PLANNED} shows.`} These fit best:</p>
-        <ul>${fill.map(p => `<li><strong>${esc(p.t.name)}</strong> <span class="t-dim">${esc(p.why)}</span>
+        <ul>${fill.map(p => `<li><strong>${famTv(p.t.tmdb_id, esc(p.t.name))}</strong> <span class="t-dim">${esc(p.why)}</span>
           <button class="auth-btn" data-add="${p.t.tmdb_id}">Add</button><div class="t-fam" data-fam="tv:${Number(p.t.tmdb_id)}"></div></li>`).join("")}</ul>
         ${fill.length > 1 ? `<button class="auth-btn" id="t-fill-all" data-ids="${fill.map(p => p.t.tmdb_id).join(",")}">Add all ${fill.length}</button>` : ""}
       </div>` : "";
@@ -507,10 +511,16 @@
     writes = global.WriteQueue.createWriteQueue({
       transport: S.writeTransport(),
       onChange: s => global.renderOutbox($("outbox"), s, writes, labelFor),
+      // A replayed rating made from the family card lands in the card's maps.
+      onReplay: (ops, err) => { if (global.CardGlue) global.CardGlue.replay(ops, err); },
     });
     // Schedule, never await, inside this callback: supabase-js holds its auth
     // lock while the callback runs, so an auth call awaited here waits on
     // itself and the page hangs blank for a signed-in owner.
+    // The family card rates through this page's outbox (family-rater.js).
+    if (global.CardGlue && global.FamilyRater) {
+      global.CardGlue.pageRater({ submit: ops => writes.submit(ops), isLoggedIn: () => !!user });
+    }
     sb.auth.onAuthStateChange(() => { setTimeout(() => { refreshAuth().then(reloadAll); }, 0); });
     await refreshAuth();
     await reloadAll();

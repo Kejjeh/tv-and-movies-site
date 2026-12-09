@@ -286,22 +286,29 @@
    * facetLine(): what puts the pick in the tab you're on. */
   const statusWord = t => (t.status === "loved" ? "loved" : "liked");
 
-  function connection(drive, max) {
+  // Optional formatter for the two text builders below, so a page can turn
+  // names into links: text(s) escapes plain text, title(t, s) and person(p, s)
+  // wrap an already-formatted name. The default returns plain text.
+  const PLAIN = { text: s => s, title: (t, s) => s, person: (p, s) => s };
+  const fmtOf = fmt => (fmt ? { ...PLAIN, ...fmt } : PLAIN);
+
+  function connection(drive, max, fmt) {
+    const F = fmtOf(fmt);
     const n = max || 2;
     return drive.links.slice(0, n).map(l => {
       const why = [];
-      if (l.franchise) why.push(typeof l.franchise === "string" ? `same series (${l.franchise})` : "same series");
+      if (l.franchise) why.push(F.text(typeof l.franchise === "string" ? `same series (${l.franchise})` : "same series"));
       // One entry per person, their roles on the pick joined.
       const byPerson = new Map();
       for (const p of l.people) {
-        const e = byPerson.get(p.id) || { name: p.name, roles: [] };
+        const e = byPerson.get(p.id) || { id: p.id, name: p.name, roles: [] };
         if (!e.roles.includes(p.role)) e.roles.push(p.role);
         byPerson.set(p.id, e);
       }
       const ppl = [...byPerson.values()];
-      for (const p of ppl.slice(0, 3)) why.push(`${p.name} (${p.roles.join(", ")})`);
-      if (ppl.length > 3) why.push(`+${ppl.length - 3} more`);
-      if (!why.length && l.tags && l.tags.length) why.push(l.tags.slice(0, 3).join(", "));
+      for (const p of ppl.slice(0, 3)) why.push(`${F.person(p, F.text(p.name))}${F.text(` (${p.roles.join(", ")})`)}`);
+      if (ppl.length > 3) why.push(F.text(`+${ppl.length - 3} more`));
+      if (!why.length && l.tags && l.tags.length) why.push(F.text(l.tags.slice(0, 3).join(", ")));
       return { title: l.title, status: statusWord(l.title), why: why.join(", "), via: l.via || null };
     });
   }
@@ -310,22 +317,24 @@
     return tags.map(t => (labels && labels.get(t)) || t);
   }
 
-  function facetLine(drive, facetId, narrativeLabels) {
+  function facetLine(drive, facetId, narrativeLabels, fmt) {
+    const F = fmtOf(fmt);
+    const T = t => F.title(t, F.text(t.name));
     const f = drive.facets[facetId];
     if (!f) return null;
     if (ROLES.includes(facetId)) {
       return f.people.slice(0, 2).map(p => {
-        const ts = p.titles.slice(0, 2).map(x => `${x.title.name} (${statusWord(x.title)}${x.role !== p.role ? `, ${x.role}` : ""})`);
-        const more = p.titles.length > 2 ? ` +${p.titles.length - 2} more` : "";
-        return `${p.name}, also on ${ts.join(" and ")}${more}`;
-      }).join("; ") + (f.people.length > 2 ? `; +${f.people.length - 2} more` : "");
+        const ts = p.titles.slice(0, 2).map(x => `${T(x.title)}${F.text(` (${statusWord(x.title)}${x.role !== p.role ? `, ${x.role}` : ""})`)}`);
+        const more = p.titles.length > 2 ? F.text(` +${p.titles.length - 2} more`) : "";
+        return `${F.person(p, F.text(p.name))}${F.text(", also on ")}${ts.join(F.text(" and "))}${more}`;
+      }).join(F.text("; ")) + (f.people.length > 2 ? F.text(`; +${f.people.length - 2} more`) : "");
     }
     if (facetId === "franchise") {
-      return `${f.name || "Same series"}: you ${statusWord(f.titles[0])} ${f.titles.slice(0, 2).map(t => t.name).join(" and ")}`;
+      return `${F.text(`${f.name || "Same series"}: you ${statusWord(f.titles[0])} `)}${f.titles.slice(0, 2).map(T).join(F.text(" and "))}`;
     }
     const tags = facetId === "story" ? labelTags(f.tags, narrativeLabels) : f.tags;
-    const best = f.best ? ` (most like ${f.best.title.name}, ${statusWord(f.best.title)})` : "";
-    return `${tags.slice(0, 4).join(", ")}${tags.length > 4 ? ` +${tags.length - 4}` : ""}${best}`;
+    const best = f.best ? `${F.text(" (most like ")}${T(f.best.title)}${F.text(`, ${statusWord(f.best.title)})`)}` : "";
+    return F.text(`${tags.slice(0, 4).join(", ")}${tags.length > 4 ? ` +${tags.length - 4}` : ""}`) + best;
   }
 
   const API = {

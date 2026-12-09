@@ -13,6 +13,9 @@ const DECADES = [
 ];
 
 let DATA = null;
+// Family card (card-glue.js): names that open a title's or a person's card.
+const famT = (t, html) => (window.CardGlue ? CardGlue.forTitle(t, html) : html);
+const famP = (id, html) => (window.CardGlue ? CardGlue.personLink(id, html) : html);
 let FILMOGRAPHIES = null;
 const heatmapState = { scope: "seen" };
 
@@ -20,6 +23,9 @@ async function init() {
   try {
     const resp = await fetch("data.json");
     DATA = await resp.json();
+    if (window.CardGlue) CardGlue.setTitles(() => DATA.titles);
+    // No outbox on this page: the family card rates through one of its own.
+    if (window.CardGlue) CardGlue.useStandalone();
   } catch (e) {
     document.getElementById("subtitle").textContent = "Failed to load data.json";
     return;
@@ -102,7 +108,7 @@ function renderAuteurs() {
       .map(r => `<span class="role-badge">${escapeHtml(r)}</span>`)
       .join("");
     const chips = recent
-      .map(t => `<span class="title-chip">${escapeHtml(t.name)}${t.year ? ` (${t.year})` : ""}</span>`)
+      .map(t => `<span class="title-chip">${famT(t, escapeHtml(t.name))}${t.year ? ` (${t.year})` : ""}</span>`)
       .join("");
 
     // Top 3 narratives across seen-appearance titles.
@@ -122,7 +128,7 @@ function renderAuteurs() {
     const card = document.createElement("article");
     card.className = "auteur-card";
     card.innerHTML = `
-      <h3 class="auteur-name">${escapeHtml(a.name)}</h3>
+      <h3 class="auteur-name">${famP(a.id, escapeHtml(a.name))}</h3>
       <div class="auteur-roles">${roleBadges}</div>
       <p class="auteur-count">Appears in <strong>${a.titles.length}</strong> of your loved titles</p>
       ${narrBlock}
@@ -242,7 +248,7 @@ function renderCritique() {
       const low = withRating.slice().sort((a, b) => a.imdb_rating - b.imdb_rating)[0];
       cards.push(critiqueCard(
         "Critical floor and ceiling",
-        `Highest-rated love: <strong>${escapeHtml(high.name)}</strong> (${high.imdb_rating.toFixed(1)}). Lowest-rated love: <strong>${escapeHtml(low.name)}</strong> (${low.imdb_rating.toFixed(1)}) &mdash; your most contrarian pick.`
+        `Highest-rated love: <strong>${famT(high, escapeHtml(high.name))}</strong> (${high.imdb_rating.toFixed(1)}). Lowest-rated love: <strong>${famT(low, escapeHtml(low.name))}</strong> (${low.imdb_rating.toFixed(1)}) &mdash; your most contrarian pick.`
       ));
     }
   }
@@ -367,14 +373,14 @@ function renderFilmography() {
       const yr = f.year ? `(${f.year})` : "";
       const meta = `<span class="missing-meta"><span class="imdb-y">${(f.vote_average || 0).toFixed(1)}</span>` +
                    ` · ${(f.vote_count || 0).toLocaleString()} votes${f.role ? ` · ${escapeHtml(f.role)}` : ""}</span>`;
-      return `<li><span>${escapeHtml(f.name)} ${yr}</span><br>${meta}</li>`;
+      return `<li><span>${famT(f, escapeHtml(f.name))} ${yr}</span><br>${meta}</li>`;
     };
 
     const card = document.createElement("article");
     card.className = "filmo-card";
     card.innerHTML = `
       <div class="filmo-head">
-        <h3>${escapeHtml(p.name)}</h3>
+        <h3>${famP(p.id, escapeHtml(p.name))}</h3>
         <span class="filmo-pct">${pct}%</span>
       </div>
       <div class="auteur-roles">${roleBadges}</div>
@@ -509,7 +515,7 @@ function renderContrarianRow(t) {
     .map(tn => `<span class="tone-pill">${escapeHtml(tn)}</span>`)
     .join("");
   return `<li>
-    <span class="c-title">${escapeHtml(t.name)}${yr}</span>
+    <span class="c-title">${famT(t, escapeHtml(t.name))}${yr}</span>
     <div class="c-meta"><span class="imdb-y">IMDb ${t.imdb_rating.toFixed(1)}</span> · ${escapeHtml(t.kind)}</div>
     ${tones ? `<div class="c-tones">${tones}</div>` : ""}
   </li>`;

@@ -39,6 +39,9 @@ const state = {
 async function load() {
   const r = await fetch("data.json");
   state.data = await r.json();
+  if (window.CardGlue) CardGlue.setTitles(() => state.data.titles);
+  // No outbox on this page: the family card rates through one of its own.
+  if (window.CardGlue) CardGlue.useStandalone();
   // peopleIndex (seen) comes from the shared taste profile (taste-profile.js).
   state.peopleIndex = buildProfile(state.data.titles).peopleIndex;
   setSubtitle();
@@ -417,7 +420,18 @@ function render() {
 
 const TITLE_HEADERS = ["Tones", "Genres", "People", "Connected titles"];
 
+// The panel heading opens the family card for what it shows (card-glue.js).
+function tagHeading(kind, id) {
+  const el = document.getElementById("d-title");
+  el.removeAttribute("data-fam-title");
+  el.removeAttribute("data-fam-person");
+  if (!window.CardGlue || kind == null) return;
+  if (kind === "person") CardGlue.tagPerson(el, id);
+  else CardGlue.tagTitle(el, kind, id);
+}
+
 function resetPanelHeaders() {
+  tagHeading(null);
   const headers = document.querySelectorAll("#details h4");
   for (let i = 0; i < headers.length; i++) {
     headers[i].textContent = TITLE_HEADERS[i] || "";
@@ -445,6 +459,7 @@ function showDetails(nodeId) {
   state.selectedId = nodeId;
   const t = node._payload;
   document.getElementById("d-title").textContent = `${t.name}${t.year ? ` (${t.year})` : ""}`;
+  tagHeading(t.kind, t.tmdb_id);
   const metaBits = [t.kind];
   if (t.imdb_rating) metaBits.push(`IMDb ${t.imdb_rating}`);
   if (t.loved) metaBits.push("★ loved");
@@ -456,7 +471,8 @@ function showDetails(nodeId) {
   peopleUl.innerHTML = "";
   for (const p of t.people) {
     const li = document.createElement("li");
-    li.innerHTML = `${escapeHtml(p.name)} <span class="role">${escapeHtml(p.role)}</span>`;
+    const pname = window.CardGlue ? CardGlue.personLink(p.id, escapeHtml(p.name)) : escapeHtml(p.name);
+    li.innerHTML = `${pname} <span class="role">${escapeHtml(p.role)}</span>`;
     peopleUl.appendChild(li);
   }
 
@@ -567,6 +583,7 @@ function showPerson(personId) {
     .join(", ");
 
   document.getElementById("d-title").textContent = p.name;
+  tagHeading("person", p.id);
   document.getElementById("d-meta").textContent = `${p.titles.length} appearance${p.titles.length === 1 ? "" : "s"} · ${roleSummary}`;
   document.getElementById("d-tones").textContent = "—";
   document.getElementById("d-genres").textContent = "—";

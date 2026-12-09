@@ -31,6 +31,7 @@
     const lead = it.drivers && it.drivers.length ? it.drivers[0] : null;
     return {
       name: it.name, year: it.year ?? null,
+      key: { tmdb_id: it.tmdb_id, kind: it.kind },   // for the family card
       kind: it.kind === "movie" ? "Film" : "TV",
       status: STATUS[it.status] || it.status,
       pct: `${ordinal(Math.round(it.percentile))} percentile`,
@@ -71,7 +72,7 @@
   function listHtml(title, blurb, s) {
     const body = s.empty
       ? `<p class="col-blurb">${esc(s.empty)}</p>`
-      : `<ol class="contrarian-list">${s.rows.map(r => `<li><span class="c-title">${esc(r.name)}</span>
+      : `<ol class="contrarian-list">${s.rows.map(r => `<li><span class="c-title">${global.CardGlue && r.key ? global.CardGlue.forTitle(r.key, esc(r.name)) : esc(r.name)}</span>
           <span class="c-meta">${r.year ? `${esc(r.year)} · ` : ""}${esc(r.kind)} · ${esc(r.status)}</span><br>
           <span class="c-meta">${esc(r.pct)} · led by ${esc(r.lead)}</span></li>`).join("")}</ol>`;
     return `<div class="contrarian-col"><h3>${esc(title)}</h3><p class="col-blurb">${esc(blurb)}</p>${body}</div>`;

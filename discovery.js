@@ -25,6 +25,8 @@ const state = {
 };
 
 async function init() {
+  // No outbox on this page: the family card rates through one of its own.
+  if (window.CardGlue) CardGlue.useStandalone();
   const res = await fetch("discovery.json");
   if (!res.ok) {
     document.getElementById("subtitle").textContent =
@@ -188,6 +190,10 @@ function renderGraph(works) {
     state.network.setOptions({ physics: { enabled: false } });
     state.network.fit();      // no animation — would re-trigger resize ticks
   };
+  // A click on a node opens that title's family card (node ids are "movie:550").
+  state.network.on("click", params => {
+    if (params.nodes.length && window.FamilyCard) FamilyCard.open(String(params.nodes[0]));
+  });
   state.network.once("stabilizationIterationsDone", freeze);
   state.network.once("stabilized", freeze);
 }
@@ -202,13 +208,13 @@ function renderList(works) {
       <tbody>
         ${works.slice(0, 500).map(w => `
           <tr>
-            <td class="title-cell">${escapeHtml(w.name)}</td>
+            <td class="title-cell">${famT(w, escapeHtml(w.name))}</td>
             <td>${w.year ?? ""}</td>
             <td>${w.kind}</td>
             <td><span class="status-badge status-${w.status}">${w.status}</span></td>
             <td>${w.people_count} · weight ${w.creative_weight}</td>
             <td><span class="imdb">${(w.vote_average || 0).toFixed(1)}</span> <small>(${w.vote_count || 0})</small></td>
-            <td class="credits">${w.credits.slice(0, 5).map(c => `${escapeHtml(c.person_name)} (${c.role})`).join(", ")}</td>
+            <td class="credits">${w.credits.slice(0, 5).map(c => `${famP(c.person_id, escapeHtml(c.person_name))} (${escapeHtml(c.role)})`).join(", ")}</td>
           </tr>
         `).join("")}
       </tbody>
@@ -217,6 +223,10 @@ function renderList(works) {
   `;
   document.getElementById("discovery-list").innerHTML = html;
 }
+
+// Family card (card-glue.js): names that open a title's or a person's card.
+function famT(w, html) { return window.CardGlue ? CardGlue.forTitle(w, html) : html; }
+function famP(id, html) { return window.CardGlue ? CardGlue.personLink(id, html) : html; }
 
 function nodeId(w) { return `${w.kind}:${w.tmdb_id}`; }
 function tooltip(w) {
