@@ -158,6 +158,9 @@
     // Tone tab: one tone_votes row per title AND mood (key `id|kind|tone`), so
     // re-answering a mood supersedes, and two moods of one title never do.
     ["setToneVote", "tone"],
+    // Family card: one person_ratings row per person (key `person:<id>`), so
+    // rating then clearing before either is sent is one delete.
+    ["setPersonRating", "person"], ["clearPersonRating", "person"],
   ]);
 
   const BUSY_MSG = "this account is already open in another tab — make changes there";

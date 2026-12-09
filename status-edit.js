@@ -232,6 +232,39 @@
     return String(err.message || err);
   }
 
+  /* Person ratings (the family card's "Rate them"). The same optimistic edit,
+   * outbox and rollback as a title's status, on the page's person map
+   * (Map "person:<id>" -> word; null = cleared). deps as for markStatus, plus
+   * personMap. */
+  function personDeps(deps) {
+    return Object.assign({}, deps, { statusMap: deps.personMap });
+  }
+
+  function markPersonRating(deps, personId, name, rating) {
+    const key = `person:${personId}`;
+    return edit(personDeps(deps), key, rating,
+      { op: "setPersonRating", args: { personId, name, rating } }, ratingWords(rating));
+  }
+
+  function clearPersonRating(deps, personId) {
+    const key = `person:${personId}`;
+    if (deps.isLoggedIn() && !deps.personMap.get(key)) return Promise.resolve({ ok: false, reason: "nothing" });
+    return edit(personDeps(deps), key, null, { op: "clearPersonRating", args: { personId } }, CLEAR_WORDS);
+  }
+
+  // applyReplay's twin for person ratings: a whole write that landed decides
+  // the person's rating on this page.
+  function applyPersonReplay(personMap, ops, err) {
+    if (err || !ops) return false;
+    let landed = null;
+    for (const op of Array.isArray(ops) ? ops : [ops]) {
+      if (op && (op.op === "setPersonRating" || op.op === "clearPersonRating") && op.args) landed = op;
+    }
+    if (!landed) return false;
+    personMap.set(landed.key, landed.op === "clearPersonRating" ? null : landed.args.rating);
+    return true;
+  }
+
   /* A WRITE the outbox sent with nobody waiting on it — a dead letter the
    * user retried, work restored from a previous page load, or one that went
    * out by itself when the connection came back. Its submit() promise
@@ -304,7 +337,10 @@
     return statusMap;
   }
 
-  const API = { markStatus, clearStatus, mergeServerStatuses, applyReplay };
+  const API = {
+    markStatus, clearStatus, mergeServerStatuses, applyReplay,
+    markPersonRating, clearPersonRating, applyPersonReplay,
+  };
   global.StatusEdit = API;
   if (typeof module !== "undefined" && module.exports) module.exports = API;
 })(typeof globalThis !== "undefined" ? globalThis : this);

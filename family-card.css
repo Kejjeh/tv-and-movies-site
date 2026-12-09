@@ -1,0 +1,76 @@
+/* family-card.css: the pop-up title and person card (docs/family-card.js).
+ *
+ * Canonical copy: Kejjeh/screen-family docs/family-card.css, copied
+ * byte-identical into each member like family.css, whose --fam-* tokens it
+ * uses (with fallbacks, so it reads right on a page without family.css).
+ */
+[data-fam-title], [data-fam-person] { cursor: pointer; }
+[data-fam-title]:focus-visible, [data-fam-person]:focus-visible {
+  outline: 2px solid var(--fam-accent, #e8ff59); outline-offset: 2px; border-radius: 3px;
+}
+
+.famcard {
+  width: min(40rem, calc(100vw - 1.5rem)); max-height: calc(100vh - 3rem); padding: 0; overflow: auto;
+  background: var(--fam-surface, #131317); color: var(--fam-text, #f4f2ec);
+  border: 1px solid var(--fam-border-strong, #34343d); border-radius: 14px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+  font: 0.92rem/1.5 var(--fam-body, system-ui, sans-serif);
+}
+.famcard::backdrop { background: rgba(0, 0, 0, 0.6); }
+.famcard-bar {
+  position: sticky; top: 0; z-index: 1; display: flex; justify-content: space-between; align-items: center;
+  padding: 0.4rem 0.6rem; background: var(--fam-surface, #131317); border-bottom: 1px solid var(--fam-border, #24242b);
+}
+.famcard-back, .famcard-close, .famcard-more {
+  background: transparent; color: var(--fam-dim, #a3a39b); border: 0; font: inherit; cursor: pointer; padding: 0.2rem 0.5rem;
+}
+.famcard-close { margin-left: auto; font-size: 1.4rem; line-height: 1; }
+.famcard-back:hover, .famcard-close:hover, .famcard-more:hover { color: var(--fam-text, #f4f2ec); }
+.famcard-body { padding: 1rem 1.2rem 1.2rem; }
+.famcard-head { display: flex; gap: 1rem; align-items: flex-start; }
+.famcard-poster { width: 7.5rem; flex: none; border-radius: 8px; background: var(--fam-surface-2, #1b1b21); }
+.famcard-photo { width: 6.5rem; }
+.famcard-headtext { min-width: 0; }
+.famcard-name { margin: 0 0 0.2rem; font: 700 1.35rem/1.2 var(--fam-display, system-ui, sans-serif); }
+.famcard-meta { margin: 0; color: var(--fam-dim, #a3a39b); font-size: 0.84rem; }
+.famcard-facts { display: flex; flex-wrap: wrap; gap: 0.3rem 0.4rem; margin-top: 0.55rem; }
+.famcard-fact {
+  border: 1px solid var(--fam-border-strong, #34343d); border-radius: 999px; padding: 0.05rem 0.6rem; font-size: 0.8rem;
+}
+.famcard-fact-you, .famcard-fact-score { color: var(--fam-accent, #e8ff59); border-color: var(--fam-accent, #e8ff59); }
+.famcard-tagline { margin: 0.9rem 0 0; font-style: italic; color: var(--fam-dim, #a3a39b); }
+.famcard-desc { margin: 0.6rem 0 0; white-space: pre-line; }
+.famcard-more { padding: 0; margin-top: 0.2rem; text-decoration: underline; }
+.famcard-people { margin-top: 0.8rem; }
+.famcard-row { margin: 0.3rem 0 0; }
+.famcard-rowlabel { color: var(--fam-dim, #a3a39b); font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
+h3.famcard-rowlabel { margin: 1rem 0 0.3rem; }
+.famcard-link {
+  background: none; border: 0; padding: 0; font: inherit; color: var(--fam-text, #f4f2ec); cursor: pointer;
+  text-decoration: underline; text-decoration-color: var(--fam-border-strong, #34343d); text-underline-offset: 3px;
+}
+.famcard-link:hover { color: var(--fam-accent, #e8ff59); text-decoration-color: currentColor; }
+.famcard-link[data-rated="loved"], .famcard-link[data-rated="liked"] { color: var(--fam-accent, #e8ff59); }
+.famcard-link[data-rated="disliked"], .famcard-link[data-rated="hated"] { color: var(--fam-dim, #a3a39b); text-decoration: line-through; }
+.famcard-dim { color: var(--fam-dim, #a3a39b); font-size: 0.84rem; }
+.famcard-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.15rem; }
+.famcard-rate { margin-top: 1.1rem; padding-top: 0.9rem; border-top: 1px solid var(--fam-border, #24242b); }
+.famcard-rate-btns { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.4rem; }
+.famcard-rate-btn {
+  background: transparent; color: var(--fam-text, #f4f2ec); border: 1px solid var(--fam-border-strong, #34343d);
+  border-radius: 999px; padding: 0.35rem 0.85rem; font: inherit; font-size: 0.85rem; cursor: pointer;
+}
+.famcard-rate-btn:hover:not(:disabled) { border-color: var(--fam-text, #f4f2ec); }
+.famcard-rate-btn[aria-pressed="true"] { background: var(--fam-accent, #e8ff59); color: var(--fam-accent-ink, #0a0a0c); border-color: var(--fam-accent, #e8ff59); }
+.famcard-rate-btn:disabled { opacity: 0.45; cursor: default; }
+.famcard-rate-clear { color: var(--fam-dim, #a3a39b); }
+.famcard-note { margin: 0.4rem 0 0; color: var(--fam-dim, #a3a39b); font-size: 0.84rem; min-height: 1.2em; }
+.famcard-note a { color: var(--fam-accent, #e8ff59); }
+.famcard-error { color: #ff8a7a; }
+.famcard-links { display: flex; gap: 1rem; margin-top: 0.9rem; font-size: 0.84rem; }
+.famcard-ext { color: var(--fam-dim, #a3a39b); }
+.famcard-ext:hover { color: var(--fam-text, #f4f2ec); }
+@media (max-width: 560px) {
+  .famcard { width: 100vw; max-width: 100vw; max-height: 100vh; height: 100vh; border-radius: 0; margin: 0; }
+  .famcard-poster { width: 5.5rem; }
+}

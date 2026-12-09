@@ -120,13 +120,13 @@
       const people = (t.people || [])
         .map(p => {
           const hit = matched.has(p.name) ? " hit" : "";
-          return `<span class="cred${hit}">${global.escapeHtml(p.name)} ` +
+          return `<span class="cred${hit}" data-fam-person="${Number(p.id)}">${global.escapeHtml(p.name)} ` +
             `<em>${global.titleCase(p.role)}</em></span>`;
         }).join("");
       const card = document.createElement("article");
       card.className = "search-result";
       card.innerHTML = posterSlot(t.tmdb_id, t.kind, undefined, t.name) +
-        `<h3>${highlight(t.name, query)}${fmtYear(t.year)}` +
+        `<h3><span data-fam-title="${t.kind}:${Number(t.tmdb_id)}">${highlight(t.name, query)}</span>${fmtYear(t.year)}` +
         `<span class="kind">${global.titleCase(t.kind)}</span>${statusBadge(t)}</h3>` +
         `<div class="creds">${people}</div>` +
         statusActions(t, !!(clearable && clearable(t))) +
@@ -232,7 +232,7 @@
       card.className = "search-result";
       const known = global.Posters ? global.Posters.tmdbPoster(r.posterPath) : null;
       card.innerHTML = posterSlot(r.tmdb_id, r.kind, known, r.name) +
-        `<h3>${global.escapeHtml(r.name)}${fmtYear(r.year)}` +
+        `<h3><span data-fam-title="${global.escapeHtml(r.kind)}:${Number(r.tmdb_id)}">${global.escapeHtml(r.name)}</span>${fmtYear(r.year)}` +
         `<span class="kind">${global.titleCase(r.kind)}</span>${badge}</h3>${via}${overview}${add}`;
       container.appendChild(card);
     }
@@ -283,6 +283,7 @@
     const RAW_TITLES = titles;
     const RAW_BY_KEY = new Map(RAW_TITLES.map(t => [`${t.tmdb_id}|${t.kind}`, t]));
     let statusMap = new Map();
+    const personMap = new Map();   // "person:<id>" -> word (the family card)
     let loggedIn = false;
     let writes = null;      // the durable outbox (web/write-queue.js)
 
@@ -397,6 +398,7 @@
     }
 
     async function initStatuses() {
+      mountCard();   // before any network: a card opens even while ratings load
       if (!global.StatusStore || !global.SUPABASE_URL) return;
       try {
         const sb = StatusStore.init(global.SUPABASE_URL, global.SUPABASE_ANON_KEY);
@@ -406,6 +408,7 @@
           // See app.js: a write sent with nobody waiting on it goes back on
           // screen, because its failure already took it off.
           onReplay: (ops, err) => {
+            StatusEdit.applyPersonReplay(personMap, ops, err);
             if (StatusEdit.applyReplay(statusMap, ops, err)) {
               titles = StatusStore.applyStatuses(RAW_TITLES, statusMap);
               run();
@@ -419,6 +422,7 @@
         titles = StatusStore.applyStatuses(RAW_TITLES, statusMap);
         knownKeys.clear();
         for (const t of titles) knownKeys.add(`${t.tmdb_id}|${t.kind}`);
+        for (const [k, v] of await StatusStore.loadPersonRatings()) personMap.set(k, v);
       } catch (e) { console.warn("status load failed:", e); }
       await refreshAuthUI();
     }
@@ -432,6 +436,17 @@
         titles = StatusStore.applyStatuses(RAW_TITLES, statusMap);
         run();
       } catch (_) {}
+    }
+
+    // The family card (web/family-card.js): every tagged title and name on
+    // this page opens it; its buttons rate through this page's outbox.
+    function mountCard() {
+      if (!global.FamilyCard || !global.FamilyRater || !global.StatusStore) return;
+      const rater = FamilyRater.create(Object.assign(statusEditDeps(), {
+        personMap,
+        isKnown: key => knownKeys.has(key.replace(/^(movie|tv):(\d+)$/, "$2|$1")),
+      }));
+      FamilyCard.mount(document, { tmdbKey: global.TMDB_API_KEY, rater, titles: () => titles });
     }
 
     // Glue only — see app.js's copy and web/status-edit.js.

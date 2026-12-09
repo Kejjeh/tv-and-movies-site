@@ -230,6 +230,51 @@
     catch (_) { return new Map(); }
   }
 
+  // ---- Person ratings (the family card; supabase/person_ratings.sql) ----
+  // One row per TMDb person, the same five words as a title's status. Keys
+  // on the page are "person:<id>", the family card's key. Refused here, like
+  // a bad tone vote, with 22023 so the outbox dead-letters it at once.
+  const PERSON_RATINGS = ["loved", "liked", "ok", "disliked", "hated"];
+
+  function personKey(personId) { return `person:${personId}`; }
+
+  function personIdOf(a) {
+    const id = Number(a.personId);
+    if (!Number.isInteger(id) || id <= 0) {
+      throw Object.assign(new Error(`bad person id: ${a.personId}`), { code: "22023" });
+    }
+    return id;
+  }
+
+  function personRatingRow(a) {
+    const id = personIdOf(a);
+    if (!PERSON_RATINGS.includes(a.rating)) {
+      throw Object.assign(new Error(`unknown rating: ${a.rating}`), { code: "22023" });
+    }
+    return { person_id: id, name: a.name == null ? null : String(a.name), rating: a.rating,
+             rated_at: new Date().toISOString() };
+  }
+
+  // Map "person:<id>" -> rating word. Rows with a word the page doesn't know
+  // are left out rather than shown as something else.
+  function personRatingsFromRows(rows) {
+    const m = new Map();
+    for (const r of rows) if (PERSON_RATINGS.includes(r.rating)) m.set(personKey(r.person_id), r.rating);
+    return m;
+  }
+
+  // Resilient to the table not existing yet (before person_ratings.sql is
+  // run): no ratings, not a broken page.
+  async function loadPersonRatings() {
+    try { return personRatingsFromRows(await loadAllRows("person_ratings", "person_id,rating")); }
+    catch (_) { return new Map(); }
+  }
+
+  async function clearPersonRating(a) {
+    const { error } = await client.from("person_ratings").delete().match({ person_id: personIdOf(a) });
+    if (error) throw error;
+  }
+
   // Queue a universe title for the reconcile job to ingest into brain.db.
   //
   // ignoreDuplicates (ON CONFLICT DO NOTHING) rather than a merging upsert:
@@ -327,6 +372,9 @@
       markSkipped: a => markSkipped(a.tmdbId, a.kind),
       // Not exported on its own: the outbox is the one way to send a vote.
       setToneVote: a => upsert("tone_votes", toneVoteRow(a)),
+      // The family card's "Rate them": one person_ratings row per person.
+      setPersonRating: a => upsert("person_ratings", personRatingRow(a)),
+      clearPersonRating,
       // Tonight (tonight.js). In the shared transport so any page's outbox can
       // replay one left over from a Tonight session.
       rateEpisode, setRotation, removeRotation, logCheckin, markWatched,
@@ -338,6 +386,7 @@
     init, loadStatuses, setStatus, clearStatus, queueAdd, triggerReconcile,
     markSkipped, loadSkips, dataStamp, isDataCurrent,
     loadToneVotes, toneVoteRow, toneVotesFromRows,
+    PERSON_RATINGS, personKey, personRatingRow, personRatingsFromRows, loadPersonRatings,
     signIn, signOut, currentUser,
     // Tonight: reads and the pure row mappers. Its writes are deliberately NOT
     // exported — they exist only inside writeTransport(), so the outbox is the
