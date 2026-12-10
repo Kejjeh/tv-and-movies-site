@@ -78,7 +78,33 @@
       for (const x of t.themes || []) push(theme, x, t);
       if (t.collection_id != null) push(coll, t.collection_id, t);
     }
-    return { favs, people, tone, story, genre, theme, coll };
+    // Speed only (analyze runs on every pick at every render): byFav as a
+    // number per fav title (equal titles share one), and each person's
+    // credits already in byFav order with their distinct titles.
+    const rank = new Map();
+    const order = favs.slice().sort(byFav);
+    order.forEach((t, i) => rank.set(t, i > 0 && byFav(order[i - 1], t) === 0 ? rank.get(order[i - 1]) : i));
+    const peopleSorted = new Map();
+    for (const [id, srcs] of people) {
+      const sorted = srcs.slice().sort((a, b) => byFav(a.title, b.title));
+      const titles = [];
+      const done = new Set();
+      for (const s of sorted) {
+        const k = key(s.title);
+        if (done.has(k)) continue;
+        done.add(k);
+        titles.push({ title: s.title, role: s.role });
+      }
+      peopleSorted.set(id, { top: sorted[0], titles });
+    }
+    return { favs, people, tone, story, genre, theme, coll, rank, peopleSorted, memo: new Map() };
+  }
+
+  // byFav through the index's precomputed ranks when it has them.
+  function favCmp(idx, a, b) {
+    const r = idx && idx.rank;
+    if (r && r.has(a) && r.has(b)) return r.get(a) - r.get(b);
+    return byFav(a, b);
   }
 
   // The best-rated fav titles first (loved before liked), then by name.
@@ -87,20 +113,33 @@
   }
 
   // The fav title sharing the most of `tags` (via tagMap), with those tags.
-  function bestTagTitle(tags, tagMap) {
+  // Hits are keyed by title object (a fav list holds each title once).
+  // Many picks share the same tags in the same order, so the answer is
+  // memoised on the index per tag map (read-only: callers never change it).
+  function bestTagTitle(tags, tagMap, idx) {
+    if (!idx || !idx.memo) return bestTagTitleOnce(tags, tagMap, idx);
+    let m = idx.memo.get(tagMap);
+    if (!m) { m = new Map(); idx.memo.set(tagMap, m); }
+    const sig = tags.join("\u0001");
+    if (m.has(sig)) return m.get(sig);
+    const best = bestTagTitleOnce(tags, tagMap, idx);
+    m.set(sig, best);
+    return best;
+  }
+
+  function bestTagTitleOnce(tags, tagMap, idx) {
     const hits = new Map();
     for (const tag of tags) {
       for (const t of tagMap.get(tag) || []) {
-        const k = key(t);
-        let h = hits.get(k);
-        if (!h) { h = { title: t, tags: [] }; hits.set(k, h); }
+        let h = hits.get(t);
+        if (!h) { h = { title: t, tags: [] }; hits.set(t, h); }
         if (!h.tags.includes(tag)) h.tags.push(tag);
       }
     }
     let best = null;
     for (const h of hits.values()) {
       if (!best || h.tags.length > best.tags.length ||
-          (h.tags.length === best.tags.length && byFav(h.title, best.title) < 0)) best = h;
+          (h.tags.length === best.tags.length && favCmp(idx, h.title, best.title) < 0)) best = h;
     }
     return best;
   }
@@ -126,19 +165,23 @@
       const srcs = idx.people.get(p.id);
       if (!srcs || !srcs.length || !FACET_IDS.has(p.role === "showrunner" ? "creator" : p.role)) continue;
       const role = p.role === "showrunner" ? "creator" : p.role;
-      const top = srcs.slice().sort((a, b) => byFav(a.title, b.title))[0];
+      const pre = idx.peopleSorted && idx.peopleSorted.get(p.id);
+      const top = pre ? pre.top : srcs.slice().sort((a, b) => byFav(a.title, b.title))[0];
       const mult = sm[top.title.status] != null ? sm[top.title.status] : 1.0;
       const contrib = totalW > 0 ? roleWeight(rw, p.role) * mult / totalW / loved * w.people_overlap : 0;
       let f = facets[role];
       if (!f) { f = facets[role] = { strength: 0, people: [] }; }
       f.strength += contrib;
       // Each distinct fav title this person is on, with what they did there.
-      const titles = [];
-      const done = new Set();
-      for (const s of srcs.slice().sort((a, b) => byFav(a.title, b.title))) {
-        if (done.has(key(s.title))) continue;
-        done.add(key(s.title));
-        titles.push({ title: s.title, role: s.role });
+      let titles = pre ? pre.titles.map(x => ({ title: x.title, role: x.role })) : null;
+      if (!titles) {
+        titles = [];
+        const done = new Set();
+        for (const s of srcs.slice().sort((a, b) => byFav(a.title, b.title))) {
+          if (done.has(key(s.title))) continue;
+          done.add(key(s.title));
+          titles.push({ title: s.title, role: s.role });
+        }
       }
       f.people.push({ id: p.id, name: p.name, role, contrib, titles });
       for (const { title, role: theirRole } of titles) {
@@ -163,12 +206,12 @@
       const shared = (tags || []).filter(x => map.has(x));
       const lift = (w[dim] || 0) * ((b[dim] != null ? b[dim] : NEUTRAL) - NEUTRAL);
       if (!shared.length || lift <= 0.0005) continue;
-      const best = bestTagTitle(shared, map);
+      const best = bestTagTitle(shared, map, idx);
       facets[id] = { strength: lift, tags: shared, best };
     }
 
     // Themes: the fav title sharing the most; counts at MIN_THEMES.
-    const bestTheme = bestTagTitle((cand.themes || []).filter(x => idx.theme.has(x)), idx.theme);
+    const bestTheme = bestTagTitle((cand.themes || []).filter(x => idx.theme.has(x)), idx.theme, idx);
     if (bestTheme && bestTheme.tags.length >= MIN_THEMES) {
       facets.theme = { strength: bestTheme.tags.length, tags: bestTheme.tags, best: bestTheme };
     }

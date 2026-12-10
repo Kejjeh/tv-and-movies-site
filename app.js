@@ -934,6 +934,24 @@ function bindDriveControls() {
   });
 }
 
+/* DrivenBy.analyze for every pick is most of a render's time, and most
+   renders (a filter chip, a tab) change neither your ratings nor the mood,
+   so a pick's result is kept until one of those (or the params) changes. */
+const DRIVE_CACHE = { sig: null, idx: null, byTitle: new WeakMap() };
+function driveAnalyze(recs, seen, mood, params) {
+  const sig = [seen.map(t => `${t.tmdb_id}|${t.kind}|${t.status}`).join(","), [...mood].sort().join(","), JSON.stringify(params.weights), JSON.stringify(params.role_weights), JSON.stringify(params.status_multipliers)].join("#");
+  if (sig !== DRIVE_CACHE.sig) {
+    DRIVE_CACHE.sig = sig;
+    DRIVE_CACHE.idx = DrivenBy.buildFavIndex(seen);
+    DRIVE_CACHE.byTitle = new WeakMap();
+  }
+  return recs.map(rec => {
+    let drive = DRIVE_CACHE.byTitle.get(rec.title);
+    if (!drive) { drive = DrivenBy.analyze(rec, DRIVE_CACHE.idx, params); DRIVE_CACHE.byTitle.set(rec.title, drive); }
+    return { rec, drive };
+  });
+}
+
 function render() {
   if (!DATA) return;
   syncPressed();
@@ -1003,8 +1021,7 @@ function render() {
   // Driven by: each pick's ties to your loved/liked titles, then the tab.
   // Blind spots have no ties worth filtering on, so the tabs hide there.
   const driving = state.mode !== "anti";
-  const favIdx = DrivenBy.buildFavIndex(seen);
-  const analyzed = recs.map(rec => ({ rec, drive: DrivenBy.analyze(rec, favIdx, params) }));
+  const analyzed = driveAnalyze(recs, seen, mood, params);
   for (const a of analyzed) a.rec.drive = a.drive;
   const shown = driving ? DrivenBy.filterByFacet(analyzed, state.drive, {
     rankBy: state.driveRank, boost: state.driveBoost, fav: state.driveFav, person: state.drivePerson,
