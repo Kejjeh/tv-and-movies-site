@@ -48,6 +48,22 @@
    "runtime": "178 min"
   },
   {
+   "id": "tt0102926",
+   "type": "movie",
+   "name": "The Silence of the Lambs",
+   "poster": "https://images.metahub.space/poster/medium/tt0102926/img",
+   "posterShape": "poster",
+   "releaseInfo": "1991",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shares Jonathan Demme (director) with Adaptation. (loved).\nShares Ron Bozman (producer) with Succession (loved).\nStreaming on fuboTV, MGM+, Philo.",
+   "runtime": "119 min"
+  },
+  {
    "id": "tt0054215",
    "type": "movie",
    "name": "Psycho",
@@ -91,7 +107,7 @@
     "Horror",
     "Thriller"
    ],
-   "description": "Tone match: surreal.\nShares Stanley Kubrick (writer) with 2001: A Space Odyssey (loved)…\nStreaming on Philo, Shudder.",
+   "description": "Shares Stanley Kubrick (writer) with 2001: A Space Odyssey (loved)…\nShares Stanley Kubrick (director) with 2001: A Space Odyssey (loved)…\nStreaming on Philo, Shudder.",
    "runtime": "144 min"
   },
   {
@@ -476,21 +492,6 @@
    "runtime": "132 min"
   },
   {
-   "id": "tt38651971",
-   "type": "movie",
-   "name": "Gondhal",
-   "poster": "https://images.metahub.space/poster/medium/tt38651971/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "8.2",
-   "genres": [
-    "Fantasy",
-    "Thriller"
-   ],
-   "description": "Shared genres: Fantasy, Thriller.",
-   "runtime": "120 min"
-  },
-  {
    "id": "tt1954470",
    "type": "movie",
    "name": "Gangs of Wasseypur - Part 1",
@@ -505,6 +506,21 @@
    ],
    "description": "Shares Pankaj Tripathi (actor) with Extraction (liked).\nShared genres: Action, Crime, Thriller.",
    "runtime": "160 min"
+  },
+  {
+   "id": "tt38651971",
+   "type": "movie",
+   "name": "Gondhal",
+   "poster": "https://images.metahub.space/poster/medium/tt38651971/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "8.2",
+   "genres": [
+    "Fantasy",
+    "Thriller"
+   ],
+   "description": "Shared genres: Fantasy, Thriller.",
+   "runtime": "120 min"
   },
   {
    "id": "tt10698680",
@@ -1293,23 +1309,8 @@
     "Crime",
     "Thriller"
    ],
-   "description": "Tone match: antihero.\nShares Quentin Tarantino (writer) with Inglourious Basterds (loved), Once Upon a Time... in Hollywood (loved)…\nStreaming on Disney+, YouTube TV, MovieSphere+.",
+   "description": "Shares Quentin Tarantino (writer) with Inglourious Basterds (loved), Once Upon a Time... in Hollywood (loved)…\nShares Quentin Tarantino (director) with Inglourious Basterds (loved), Once Upon a Time... in Hollywood (loved)…\nStreaming on Disney+, YouTube TV, MovieSphere+.",
    "runtime": "136 min"
-  },
-  {
-   "id": "tt0156887",
-   "type": "movie",
-   "name": "Perfect Blue",
-   "poster": "https://images.metahub.space/poster/medium/tt0156887/img",
-   "posterShape": "poster",
-   "releaseInfo": "1998",
-   "imdbRating": "8.0",
-   "genres": [
-    "Animation",
-    "Thriller"
-   ],
-   "description": "Tone match: animation-dark, surreal.\nNarrative match: body-as-prison, dread-without-horror, ego-dissolution (+3 more).\nStreaming on HBO Max.",
-   "runtime": "82 min"
   },
   {
    "id": "tt0401792",
@@ -1325,23 +1326,6 @@
    ],
    "description": "Shares Bob Weinstein (producer) with Inglourious Basterds (loved), Django Unchained (loved), Pulp Fiction…\nShares Harvey Weinstein (producer) with Inglourious Basterds (loved), Django Unchained (loved), Pulp Fiction…\nStreaming on MGM+.",
    "runtime": "124 min"
-  },
-  {
-   "id": "tt0010323",
-   "type": "movie",
-   "name": "The Cabinet of Dr. Caligari",
-   "poster": "https://images.metahub.space/poster/medium/tt0010323/img",
-   "posterShape": "poster",
-   "releaseInfo": "1920",
-   "imdbRating": "8.0",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Horror",
-    "Thriller"
-   ],
-   "description": "Tone match: surreal.\nShared genres: Crime, Drama, Horror, Thriller.\nStreaming on fuboTV, Philo, Fandor, Screambox, Eternal Family, Shudder, Kino Film Collection, Midnight Pulp, Bloodstream, Artiflix, Cineverse.",
-   "runtime": "76 min"
   },
   {
    "id": "tt0276919",
@@ -1580,6 +1564,22 @@
    ],
    "description": "Shared genres: Action, Crime, Thriller.\nStreaming on Hulu.",
    "runtime": "163 min"
+  },
+  {
+   "id": "tt27542289",
+   "type": "movie",
+   "name": "Por Thozhil",
+   "poster": "https://images.metahub.space/poster/medium/tt27542289/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "description": "Shared genres: Action, Crime, Thriller.",
+   "runtime": "148 min"
   }
  ]
 }

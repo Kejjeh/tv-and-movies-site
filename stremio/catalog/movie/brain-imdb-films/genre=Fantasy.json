@@ -99,23 +99,6 @@
    "runtime": "116 min"
   },
   {
-   "id": "tt0245429",
-   "type": "movie",
-   "name": "Spirited Away",
-   "poster": "https://images.metahub.space/poster/medium/tt0245429/img",
-   "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "8.6",
-   "genres": [
-    "Adventure",
-    "Animation",
-    "Family",
-    "Fantasy"
-   ],
-   "description": "Tone match: surreal.\nShares Hayao Miyazaki (writer) with Howl's Moving Castle (loved).\nStreaming on HBO Max.",
-   "runtime": "125 min"
-  },
-  {
    "id": "tt0120689",
    "type": "movie",
    "name": "The Green Mile",
@@ -130,6 +113,23 @@
    ],
    "description": "Shares Frank Darabont (writer) with Stranger Things, Collateral (loved).\nShares David Valdes (producer) with Avatar: The Way of Water (loved).",
    "runtime": "189 min"
+  },
+  {
+   "id": "tt0245429",
+   "type": "movie",
+   "name": "Spirited Away",
+   "poster": "https://images.metahub.space/poster/medium/tt0245429/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "8.6",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Family",
+    "Fantasy"
+   ],
+   "description": "Shares Hayao Miyazaki (writer) with Howl's Moving Castle (loved).\nShares Hayao Miyazaki (director) with Howl's Moving Castle (loved).\nStreaming on HBO Max.",
+   "runtime": "125 min"
   },
   {
    "id": "tt0271383",
@@ -230,23 +230,6 @@
    "runtime": "153 min"
   },
   {
-   "id": "tt30472557",
-   "type": "movie",
-   "name": "Chainsaw Man - The Movie: Reze Arc",
-   "poster": "https://images.metahub.space/poster/medium/tt30472557/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action",
-    "Animation",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Tone match: animation-dark.\nShares Reina Ueda (actor) with Solo Leveling (loved).\nStreaming on Crunchyroll.",
-   "runtime": "100 min"
-  },
-  {
    "id": "tt0119698",
    "type": "movie",
    "name": "Princess Mononoke",
@@ -294,6 +277,23 @@
    ],
    "description": "Shares Yasuko Kobayashi (writer) with Death Note, Attack on Titan.\nShares Hajime Isayama (writer) with Attack on Titan.",
    "runtime": "122 min"
+  },
+  {
+   "id": "tt30472557",
+   "type": "movie",
+   "name": "Chainsaw Man - The Movie: Reze Arc",
+   "poster": "https://images.metahub.space/poster/medium/tt30472557/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action",
+    "Animation",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Shares Reina Ueda (actor) with Solo Leveling (loved).\nShares Hiroshi Seko (writer) with JUJUTSU KAISEN, Attack on Titan.\nStreaming on Crunchyroll.",
+   "runtime": "100 min"
   },
   {
    "id": "tt9881586",
@@ -442,39 +442,6 @@
    "runtime": "113 min"
   },
   {
-   "id": "tt0169858",
-   "type": "movie",
-   "name": "Neon Genesis Evangelion: The End of Evangelion",
-   "poster": "https://images.metahub.space/poster/medium/tt0169858/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "8.1",
-   "genres": [
-    "Action",
-    "Animation",
-    "Drama",
-    "Fantasy",
-    "Science Fiction"
-   ],
-   "description": "Tone match: animation-dark, cerebral, surreal.\nShares Hideaki Anno (writer) with Neon Genesis Evangelion.\nStreaming on Netflix, Criterion Channel.",
-   "runtime": "87 min"
-  },
-  {
-   "id": "tt0050976",
-   "type": "movie",
-   "name": "The Seventh Seal",
-   "poster": "https://images.metahub.space/poster/medium/tt0050976/img",
-   "posterShape": "poster",
-   "releaseInfo": "1957",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama",
-    "Fantasy"
-   ],
-   "description": "Tone match: cerebral.\nShares Max von Sydow (actor) with Minority Report (loved), Shutter Island (loved).\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "96 min"
-  },
-  {
    "id": "tt0325980",
    "type": "movie",
    "name": "Pirates of the Caribbean: The Curse of the Black Pearl",
@@ -570,6 +537,39 @@
    ],
    "description": "Shares Andrew Stanton (writer) with Tales from the Loop, Legion (loved), For All Mankind, Better Call Saul…\nShares Andrew Stanton (producer) with Tales from the Loop, Legion (loved), For All Mankind, Better Call Saul…\nStreaming on Disney+.",
    "runtime": "92 min"
+  },
+  {
+   "id": "tt0169858",
+   "type": "movie",
+   "name": "Neon Genesis Evangelion: The End of Evangelion",
+   "poster": "https://images.metahub.space/poster/medium/tt0169858/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Animation",
+    "Drama",
+    "Fantasy",
+    "Science Fiction"
+   ],
+   "description": "Shares Hideaki Anno (writer) with Neon Genesis Evangelion.\nShares Mitsuhisa Ishikawa (producer) with Attack on Titan.\nStreaming on Netflix, Criterion Channel.",
+   "runtime": "87 min"
+  },
+  {
+   "id": "tt0050976",
+   "type": "movie",
+   "name": "The Seventh Seal",
+   "poster": "https://images.metahub.space/poster/medium/tt0050976/img",
+   "posterShape": "poster",
+   "releaseInfo": "1957",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "Fantasy"
+   ],
+   "description": "Shares Max von Sydow (actor) with Minority Report (loved), Shutter Island (loved).\nShared genres: Drama, Fantasy.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "96 min"
   },
   {
    "id": "tt2140203",
@@ -986,22 +986,6 @@
    "runtime": "90 min"
   },
   {
-   "id": "tt0093191",
-   "type": "movie",
-   "name": "Wings of Desire",
-   "poster": "https://images.metahub.space/poster/medium/tt0093191/img",
-   "posterShape": "poster",
-   "releaseInfo": "1987",
-   "imdbRating": "7.9",
-   "genres": [
-    "Drama",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Shares Bruno Ganz (actor) with Downfall (loved).\nShared genres: Drama, Fantasy, Romance.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "128 min"
-  },
-  {
    "id": "tt2358913",
    "type": "movie",
    "name": "Berserk: The Golden Age Arc III - The Advent",
@@ -1018,6 +1002,22 @@
    ],
    "description": "Shares Ichiro Okouchi (writer) with Devilman Crybaby.\nShares Takahiro Sakurai (actor) with JUJUTSU KAISEN.",
    "runtime": "110 min"
+  },
+  {
+   "id": "tt0093191",
+   "type": "movie",
+   "name": "Wings of Desire",
+   "poster": "https://images.metahub.space/poster/medium/tt0093191/img",
+   "posterShape": "poster",
+   "releaseInfo": "1987",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Shares Bruno Ganz (actor) with Downfall (loved).\nShared genres: Drama, Fantasy, Romance.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "128 min"
   },
   {
    "id": "tt0107688",
@@ -1148,22 +1148,6 @@
    "runtime": "93 min"
   },
   {
-   "id": "tt2194499",
-   "type": "movie",
-   "name": "About Time",
-   "poster": "https://images.metahub.space/poster/medium/tt2194499/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "7.8",
-   "genres": [
-    "Drama",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Tone match: cerebral.\nShares Tim Bevan (producer) with Tinker Tailor Soldier Spy (loved), O Brother, Where Art Thou? (loved)…\nStreaming on Netflix.",
-   "runtime": "123 min"
-  },
-  {
    "id": "tt1646971",
    "type": "movie",
    "name": "How to Train Your Dragon 2",
@@ -1198,6 +1182,22 @@
    "runtime": "117 min"
   },
   {
+   "id": "tt2194499",
+   "type": "movie",
+   "name": "About Time",
+   "poster": "https://images.metahub.space/poster/medium/tt2194499/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Shares Tim Bevan (producer) with Tinker Tailor Soldier Spy (loved), O Brother, Where Art Thou? (loved)…\nShares Eric Fellner (producer) with Tinker Tailor Soldier Spy (loved), O Brother, Where Art Thou? (loved)…\nStreaming on Netflix.",
+   "runtime": "123 min"
+  },
+  {
    "id": "tt1170358",
    "type": "movie",
    "name": "The Hobbit: The Desolation of Smaug",
@@ -1212,23 +1212,6 @@
    ],
    "description": "Shares Guillermo del Toro (writer) with Pacific Rim (loved).\nShares Toby Emmerich (producer) with Barbie (loved), The Butterfly Effect (loved), Black Adam, Game Night (loved)…\nStreaming on HBO Max.",
    "runtime": "161 min"
-  },
-  {
-   "id": "tt11079148",
-   "type": "movie",
-   "name": "Justice League Dark: Apokolips War",
-   "poster": "https://images.metahub.space/poster/medium/tt11079148/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Animation",
-    "Fantasy"
-   ],
-   "description": "Tone match: animation-dark.\nShares Tony Todd (actor) with The Man from Earth (loved).\nStreaming on HBO Max.",
-   "runtime": "90 min"
   },
   {
    "id": "tt0097814",
@@ -1358,6 +1341,23 @@
    ],
    "description": "Shares Masanori Miyake (producer) with Solo Leveling (loved).\nShares Koki Uchiyama (actor) with Devilman Crybaby.",
    "runtime": "45 min"
+  },
+  {
+   "id": "tt11079148",
+   "type": "movie",
+   "name": "Justice League Dark: Apokolips War",
+   "poster": "https://images.metahub.space/poster/medium/tt11079148/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Fantasy"
+   ],
+   "description": "Shares Tony Todd (actor) with The Man from Earth (loved).\nShares Rebecca Romijn (actor) with X-Men (liked).\nStreaming on HBO Max.",
+   "runtime": "90 min"
   },
   {
    "id": "tt0104940",
@@ -1523,25 +1523,6 @@
    "runtime": "45 min"
   },
   {
-   "id": "tt0452039",
-   "type": "movie",
-   "name": "Mind Game",
-   "poster": "https://images.metahub.space/poster/medium/tt0452039/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "7.7",
-   "genres": [
-    "Adventure",
-    "Animation",
-    "Comedy",
-    "Drama",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Tone match: animation-dark, surreal.\nNarrative match: ego-dissolution, gaslit-reality, simulation (+1 more).\nStreaming on HBO Max.",
-   "runtime": "103 min"
-  },
-  {
    "id": "tt1490017",
    "type": "movie",
    "name": "The Lego Movie",
@@ -1637,6 +1618,22 @@
    ],
    "description": "Shares David Heyman (producer) with Once Upon a Time... in Hollywood (loved), Barbie (loved), Gravity (liked)…\nShares Brendan Gleeson (actor) with Edge of Tomorrow (loved), 28 Days Later (loved), In Bruges (loved)…\nStreaming on HBO Max, YouTube TV.",
    "runtime": "157 min"
+  },
+  {
+   "id": "tt0104652",
+   "type": "movie",
+   "name": "Porco Rosso",
+   "poster": "https://images.metahub.space/poster/medium/tt0104652/img",
+   "posterShape": "poster",
+   "releaseInfo": "1992",
+   "imdbRating": "7.7",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Fantasy"
+   ],
+   "description": "Shares Hayao Miyazaki (writer) with Howl's Moving Castle (loved).\nShares Hayao Miyazaki (director) with Howl's Moving Castle (loved).\nStreaming on HBO Max.",
+   "runtime": "93 min"
   }
  ]
 }

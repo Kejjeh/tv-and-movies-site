@@ -62,7 +62,7 @@
     "Mystery",
     "Science Fiction"
    ],
-   "description": "Tone match: animation-dark.\nShares Michael Uslan (producer) with The Dark Knight (loved), The Dark Knight Rises (loved), Joker (loved)…",
+   "description": "Shares Michael Uslan (producer) with The Dark Knight (loved), The Dark Knight Rises (loved), Joker (loved)…\nShares Benjamin Melniker (producer) with The Dark Knight (loved), The Dark Knight Rises (loved)…",
    "runtime": "78 min"
   },
   {
@@ -144,40 +144,6 @@
    "runtime": "148 min"
   },
   {
-   "id": "tt2820466",
-   "type": "movie",
-   "name": "Justice League: The Flashpoint Paradox",
-   "poster": "https://images.metahub.space/poster/medium/tt2820466/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.1",
-   "genres": [
-    "Action",
-    "Animation",
-    "Science Fiction"
-   ],
-   "description": "Tone match: animation-dark.\nShares Jay Oliva (director) with Man of Steel (liked), Ant-Man (liked), Deadpool (loved).\nStreaming on HBO Max.",
-   "runtime": "81 min"
-  },
-  {
-   "id": "tt0169858",
-   "type": "movie",
-   "name": "Neon Genesis Evangelion: The End of Evangelion",
-   "poster": "https://images.metahub.space/poster/medium/tt0169858/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "8.1",
-   "genres": [
-    "Action",
-    "Animation",
-    "Drama",
-    "Fantasy",
-    "Science Fiction"
-   ],
-   "description": "Tone match: animation-dark, cerebral, surreal.\nShares Hideaki Anno (writer) with Neon Genesis Evangelion.\nStreaming on Netflix, Criterion Channel.",
-   "runtime": "87 min"
-  },
-  {
    "id": "tt29623480",
    "type": "movie",
    "name": "The Wild Robot",
@@ -195,20 +161,38 @@
    "runtime": "102 min"
   },
   {
-   "id": "tt0000417",
+   "id": "tt2820466",
    "type": "movie",
-   "name": "A Trip to the Moon",
-   "poster": "https://images.metahub.space/poster/medium/tt0000417/img",
+   "name": "Justice League: The Flashpoint Paradox",
+   "poster": "https://images.metahub.space/poster/medium/tt2820466/img",
    "posterShape": "poster",
-   "releaseInfo": "1902",
+   "releaseInfo": "2013",
    "imdbRating": "8.1",
    "genres": [
-    "Adventure",
-    "Comedy",
+    "Action",
+    "Animation",
     "Science Fiction"
    ],
-   "description": "Tone match: surreal.\nShared genres: Adventure, Comedy, Science Fiction.\nStreaming on HBO Max, Artiflix.",
-   "runtime": "15 min"
+   "description": "Shares Jay Oliva (director) with Man of Steel (liked), Ant-Man (liked), Deadpool (loved).\nShares Geoff Johns (producer) with Black Adam, Suicide Squad (loved).\nStreaming on HBO Max.",
+   "runtime": "81 min"
+  },
+  {
+   "id": "tt0169858",
+   "type": "movie",
+   "name": "Neon Genesis Evangelion: The End of Evangelion",
+   "poster": "https://images.metahub.space/poster/medium/tt0169858/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Animation",
+    "Drama",
+    "Fantasy",
+    "Science Fiction"
+   ],
+   "description": "Shares Hideaki Anno (writer) with Neon Genesis Evangelion.\nShares Mitsuhisa Ishikawa (producer) with Attack on Titan.\nStreaming on Netflix, Criterion Channel.",
+   "runtime": "87 min"
   },
   {
    "id": "tt4983780",
@@ -225,6 +209,22 @@
    ],
    "description": "Shared genres: Action, Science Fiction, Thriller.\nStreaming on Prime Video.",
    "runtime": "147 min"
+  },
+  {
+   "id": "tt0000417",
+   "type": "movie",
+   "name": "A Trip to the Moon",
+   "poster": "https://images.metahub.space/poster/medium/tt0000417/img",
+   "posterShape": "poster",
+   "releaseInfo": "1902",
+   "imdbRating": "8.1",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Science Fiction"
+   ],
+   "description": "Shared genres: Adventure, Comedy, Science Fiction.\nStreaming on HBO Max, Artiflix.",
+   "runtime": "15 min"
   },
   {
    "id": "tt2338151",
@@ -256,39 +256,8 @@
     "Drama",
     "Science Fiction"
    ],
-   "description": "Tone match: animation-dark, cerebral, surreal.\nShares Hideaki Anno (writer) with Neon Genesis Evangelion.",
+   "description": "Shares Hideaki Anno (writer) with Neon Genesis Evangelion.\nShares Hideaki Anno (director) with Neon Genesis Evangelion.",
    "runtime": "155 min"
-  },
-  {
-   "id": "tt0079944",
-   "type": "movie",
-   "name": "Stalker",
-   "poster": "https://images.metahub.space/poster/medium/tt0079944/img",
-   "posterShape": "poster",
-   "releaseInfo": "1979",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "Science Fiction"
-   ],
-   "description": "Tone match: cerebral, surreal.\nShared genres: Drama, Science Fiction.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "162 min"
-  },
-  {
-   "id": "tt0094625",
-   "type": "movie",
-   "name": "Akira",
-   "poster": "https://images.metahub.space/poster/medium/tt0094625/img",
-   "posterShape": "poster",
-   "releaseInfo": "1988",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action",
-    "Animation",
-    "Science Fiction"
-   ],
-   "description": "Tone match: animation-dark, cerebral, dystopian.\nShared genres: Action, Animation, Science Fiction.\nStreaming on Crunchyroll.",
-   "runtime": "124 min"
   },
   {
    "id": "tt0384116",
@@ -324,6 +293,37 @@
    "runtime": "112 min"
   },
   {
+   "id": "tt0094625",
+   "type": "movie",
+   "name": "Akira",
+   "poster": "https://images.metahub.space/poster/medium/tt0094625/img",
+   "posterShape": "poster",
+   "releaseInfo": "1988",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Animation",
+    "Science Fiction"
+   ],
+   "description": "Shared genres: Action, Animation, Science Fiction.\nStreaming on Crunchyroll.",
+   "runtime": "124 min"
+  },
+  {
+   "id": "tt0079944",
+   "type": "movie",
+   "name": "Stalker",
+   "poster": "https://images.metahub.space/poster/medium/tt0079944/img",
+   "posterShape": "poster",
+   "releaseInfo": "1979",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Shared genres: Drama, Science Fiction.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "162 min"
+  },
+  {
    "id": "tt1798709",
    "type": "movie",
    "name": "Her",
@@ -338,39 +338,6 @@
    ],
    "description": "Shares Spike Jonze (writer) with Synecdoche, New York (loved), Being John Malkovich (loved), Adaptation. (loved).\nShares Daniel Lupi (producer) with There Will Be Blood, Ready Player One (liked), F1 (loved).",
    "runtime": "126 min"
-  },
-  {
-   "id": "tt0113568",
-   "type": "movie",
-   "name": "Ghost in the Shell",
-   "poster": "https://images.metahub.space/poster/medium/tt0113568/img",
-   "posterShape": "poster",
-   "releaseInfo": "1995",
-   "imdbRating": "7.9",
-   "genres": [
-    "Action",
-    "Animation",
-    "Science Fiction"
-   ],
-   "description": "Tone match: animation-dark, cerebral.\nNarrative match: body-as-prison, forbidden-knowledge, man-against-the-world (+1 more).\nStreaming on MovieSphere+, Howdy.",
-   "runtime": "83 min"
-  },
-  {
-   "id": "tt14636186",
-   "type": "movie",
-   "name": "The Venture Bros.: Radiant Is the Blood of the Baboon Heart",
-   "poster": "https://images.metahub.space/poster/medium/tt14636186/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.9",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Animation",
-    "Science Fiction"
-   ],
-   "description": "Tone match: animation-dark.\nShares Chris Prynoski (producer) with Pantheon (loved), Scavengers Reign (loved), The Mighty Nein, Love…\nStreaming on HBO Max.",
-   "runtime": "84 min"
   },
   {
    "id": "tt0083866",
@@ -389,6 +356,23 @@
    "runtime": "115 min"
   },
   {
+   "id": "tt14636186",
+   "type": "movie",
+   "name": "The Venture Bros.: Radiant Is the Blood of the Baboon Heart",
+   "poster": "https://images.metahub.space/poster/medium/tt14636186/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Science Fiction"
+   ],
+   "description": "Shares Chris Prynoski (producer) with Pantheon (loved), Scavengers Reign (loved), The Mighty Nein, Love…\nShares Ben Kalina (producer) with Pantheon (loved), Scavengers Reign (loved), The Mighty Nein, Love…\nStreaming on HBO Max.",
+   "runtime": "84 min"
+  },
+  {
    "id": "tt0860906",
    "type": "movie",
    "name": "Evangelion: 2.0 You Can (Not) Advance",
@@ -404,6 +388,22 @@
    ],
    "description": "Shares Hideaki Anno (writer) with Neon Genesis Evangelion.\nShares Hideaki Anno (director) with Neon Genesis Evangelion.\nStreaming on Prime Video.",
    "runtime": "112 min"
+  },
+  {
+   "id": "tt0113568",
+   "type": "movie",
+   "name": "Ghost in the Shell",
+   "poster": "https://images.metahub.space/poster/medium/tt0113568/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action",
+    "Animation",
+    "Science Fiction"
+   ],
+   "description": "Shares Akio Otsuka (actor) with Lazarus, Solo Leveling (loved), Howl's Moving Castle (loved).\nShares Mitsuhisa Ishikawa (producer) with Attack on Titan.\nStreaming on MovieSphere+, Howdy.",
+   "runtime": "83 min"
   },
   {
    "id": "tt4981966",
@@ -486,23 +486,6 @@
    "runtime": "108 min"
   },
   {
-   "id": "tt29474455",
-   "type": "movie",
-   "name": "South Park: Joining the Panderverse",
-   "poster": "https://images.metahub.space/poster/medium/tt29474455/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.8",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Science Fiction",
-    "TV Movie"
-   ],
-   "description": "Tone match: animation-dark.\nShares Trey Parker (writer) with Team America: World Police (liked).\nStreaming on HBO Max, Paramount+.",
-   "runtime": "49 min"
-  },
-  {
    "id": "tt0093773",
    "type": "movie",
    "name": "Predator",
@@ -534,6 +517,23 @@
    ],
    "description": "Shares Jukki Hanada (writer) with Steins;Gate.\nShares Kanji Wakabayashi (director) with Steins;Gate.",
    "runtime": "90 min"
+  },
+  {
+   "id": "tt29474455",
+   "type": "movie",
+   "name": "South Park: Joining the Panderverse",
+   "poster": "https://images.metahub.space/poster/medium/tt29474455/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.8",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Science Fiction",
+    "TV Movie"
+   ],
+   "description": "Shares Trey Parker (writer) with Team America: World Police (liked).\nShares Trey Parker (director) with Team America: World Police (liked).\nStreaming on HBO Max, Paramount+.",
+   "runtime": "49 min"
   },
   {
    "id": "tt0077402",
@@ -695,22 +695,6 @@
    "runtime": "136 min"
   },
   {
-   "id": "tt0851578",
-   "type": "movie",
-   "name": "Paprika",
-   "poster": "https://images.metahub.space/poster/medium/tt0851578/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "7.7",
-   "genres": [
-    "Animation",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Tone match: animation-dark, surreal.\nNarrative match: ego-dissolution, gaslit-reality, memory-as-weapon (+1 more).\nStreaming on Sony Pictures Core.",
-   "runtime": "90 min"
-  },
-  {
    "id": "tt14230458",
    "type": "movie",
    "name": "Poor Things",
@@ -727,22 +711,6 @@
    "runtime": "141 min"
   },
   {
-   "id": "tt0125659",
-   "type": "movie",
-   "name": "Open Your Eyes",
-   "poster": "https://images.metahub.space/poster/medium/tt0125659/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "7.7",
-   "genres": [
-    "Drama",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Tone match: cerebral, surreal.\nShares Penélope Cruz (actor) with Ferrari (loved), The Invite (liked).\nStreaming on Prime Video, HBO Max, Criterion Channel, Lionsgate+, BFI Player.",
-   "runtime": "117 min"
-  },
-  {
    "id": "tt0121766",
    "type": "movie",
    "name": "Star Wars: Episode III - Revenge of the Sith",
@@ -757,6 +725,38 @@
    ],
    "description": "Shares Natalie Portman (actor) with Annihilation, V for Vendetta (liked), Léon: The Professional (loved), Thor (liked).\nShares Samuel L. Jackson (actor) with Django Unchained (loved), Pulp Fiction, The Hateful Eight (loved)…\nStreaming on Disney+, YouTube TV.",
    "runtime": "140 min"
+  },
+  {
+   "id": "tt0851578",
+   "type": "movie",
+   "name": "Paprika",
+   "poster": "https://images.metahub.space/poster/medium/tt0851578/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "7.7",
+   "genres": [
+    "Animation",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Shares Akio Otsuka (actor) with Lazarus, Solo Leveling (loved), Howl's Moving Castle (loved).\nShares Megumi Hayashibara (actor) with Neon Genesis Evangelion, Lazarus, Cowboy Bebop (started).\nStreaming on Sony Pictures Core.",
+   "runtime": "90 min"
+  },
+  {
+   "id": "tt0125659",
+   "type": "movie",
+   "name": "Open Your Eyes",
+   "poster": "https://images.metahub.space/poster/medium/tt0125659/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Shares Penélope Cruz (actor) with Ferrari (loved), The Invite (liked).\nShared genres: Drama, Science Fiction, Thriller.\nStreaming on Prime Video, HBO Max, Criterion Channel, Lionsgate+, BFI Player.",
+   "runtime": "117 min"
   },
   {
    "id": "tt0084726",
@@ -887,21 +887,6 @@
    "runtime": "105 min"
   },
   {
-   "id": "tt0118929",
-   "type": "movie",
-   "name": "Dark City",
-   "poster": "https://images.metahub.space/poster/medium/tt0118929/img",
-   "posterShape": "poster",
-   "releaseInfo": "1998",
-   "imdbRating": "7.6",
-   "genres": [
-    "Mystery",
-    "Science Fiction"
-   ],
-   "description": "Tone match: cerebral, dystopian, surreal.\nShares David S. Goyer (writer) with FlashForward, Foundation, Murderbot, The Sandman, The Dark Knight (loved)…",
-   "runtime": "101 min"
-  },
-  {
    "id": "tt8864596",
    "type": "movie",
    "name": "Transformers One",
@@ -917,6 +902,21 @@
    ],
    "description": "Shares Steven Spielberg (producer) with Minority Report (loved), Saving Private Ryan (loved)…\nShares Bradley J. Fischer (producer) with Altered Carbon, Zodiac (loved), Shutter Island (loved).\nStreaming on Netflix, Prime Video, MGM+, Paramount+.",
    "runtime": "104 min"
+  },
+  {
+   "id": "tt0118929",
+   "type": "movie",
+   "name": "Dark City",
+   "poster": "https://images.metahub.space/poster/medium/tt0118929/img",
+   "posterShape": "poster",
+   "releaseInfo": "1998",
+   "imdbRating": "7.6",
+   "genres": [
+    "Mystery",
+    "Science Fiction"
+   ],
+   "description": "Shares David S. Goyer (writer) with FlashForward, Foundation, Murderbot, The Sandman, The Dark Knight (loved)…\nShares Dariusz Wolski (director) with Prometheus (loved), The Martian (loved).",
+   "runtime": "101 min"
   },
   {
    "id": "tt0117731",
@@ -1356,21 +1356,6 @@
    "runtime": "98 min"
   },
   {
-   "id": "tt0049223",
-   "type": "movie",
-   "name": "Forbidden Planet",
-   "poster": "https://images.metahub.space/poster/medium/tt0049223/img",
-   "posterShape": "poster",
-   "releaseInfo": "1956",
-   "imdbRating": "7.5",
-   "genres": [
-    "Adventure",
-    "Science Fiction"
-   ],
-   "description": "Shares Leslie Nielsen (actor) with Airplane! (loved).\nShared genres: Adventure, Science Fiction.",
-   "runtime": "98 min"
-  },
-  {
    "id": "tt1483797",
    "type": "movie",
    "name": "Redline",
@@ -1385,6 +1370,21 @@
    ],
    "description": "Shares Takuya Kimura (actor) with Howl's Moving Castle (loved).\nShares Yoji Enokido (writer) with Neon Genesis Evangelion.\nStreaming on MovieSphere+.",
    "runtime": "102 min"
+  },
+  {
+   "id": "tt0049223",
+   "type": "movie",
+   "name": "Forbidden Planet",
+   "poster": "https://images.metahub.space/poster/medium/tt0049223/img",
+   "posterShape": "poster",
+   "releaseInfo": "1956",
+   "imdbRating": "7.5",
+   "genres": [
+    "Adventure",
+    "Science Fiction"
+   ],
+   "description": "Shares Leslie Nielsen (actor) with Airplane! (loved).\nShared genres: Adventure, Science Fiction.",
+   "runtime": "98 min"
   },
   {
    "id": "tt0839995",
@@ -1533,6 +1533,22 @@
    "runtime": "122 min"
   },
   {
+   "id": "tt1825683",
+   "type": "movie",
+   "name": "Black Panther",
+   "poster": "https://images.metahub.space/poster/medium/tt1825683/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "7.3",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "description": "Shares Stan Lee (writer) with Legion (loved), Spider-Man: Into the Spider-Verse (loved), Iron Man (loved)…\nShares Ryan Coogler (writer) with Judas and the Black Messiah (loved), Sinners (loved).\nStreaming on Disney+.",
+   "runtime": "135 min"
+  },
+  {
    "id": "tt2884206",
    "type": "movie",
    "name": "I Origins",
@@ -1544,7 +1560,7 @@
     "Drama",
     "Science Fiction"
    ],
-   "description": "Tone match: cerebral, surreal.\nShares Cara Seymour (actor) with Adaptation. (loved).",
+   "description": "Shares Cara Seymour (actor) with Adaptation. (loved).\nShares Steven Yeun (actor) with BEEF, INVINCIBLE, Sorry to Bother You (loved), Nope (loved), Mickey 17 (loved)…",
    "runtime": "106 min"
   },
   {
@@ -1564,21 +1580,19 @@
    "runtime": "198 min"
   },
   {
-   "id": "tt0114558",
+   "id": "tt0448134",
    "type": "movie",
-   "name": "Strange Days",
-   "poster": "https://images.metahub.space/poster/medium/tt0114558/img",
+   "name": "Sunshine",
+   "poster": "https://images.metahub.space/poster/medium/tt0448134/img",
    "posterShape": "poster",
-   "releaseInfo": "1995",
+   "releaseInfo": "2007",
    "imdbRating": "7.2",
    "genres": [
-    "Crime",
-    "Drama",
     "Science Fiction",
     "Thriller"
    ],
-   "description": "Tone match: cerebral, dystopian, paranoid.\nShares James Cameron (writer) with The Terminator (loved), Terminator 2: Judgment Day (loved), Avatar (loved)…\nStreaming on Prime Video, Disney+, Hulu, Criterion Channel.",
-   "runtime": "145 min"
+   "description": "Shares Alex Garland (writer) with Devs, Annihilation, Ex Machina, Civil War (loved), Warfare (loved)…\nShares Danny Boyle (director) with 28 Years Later (loved), 28 Days Later (loved).\nStreaming on Prime Video, Disney+.",
+   "runtime": "108 min"
   },
   {
    "id": "tt1179933",
@@ -1596,21 +1610,6 @@
    ],
    "description": "Shares Damien Chazelle (writer) with Whiplash (loved), Babylon (loved).\nShares J.J. Abrams (producer) with Westworld (loved), Fringe, Person of Interest (loved), Lovecraft Country (loved)…",
    "runtime": "104 min"
-  },
-  {
-   "id": "tt0066769",
-   "type": "movie",
-   "name": "The Andromeda Strain",
-   "poster": "https://images.metahub.space/poster/medium/tt0066769/img",
-   "posterShape": "poster",
-   "releaseInfo": "1971",
-   "imdbRating": "7.2",
-   "genres": [
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Tone match: cerebral, paranoid.\nShared genres: Science Fiction, Thriller.",
-   "runtime": "131 min"
   }
  ]
 }

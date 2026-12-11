@@ -1,6 +1,21 @@
 {
  "metas": [
   {
+   "id": "tt1494191",
+   "type": "series",
+   "name": "Oliver Stone's Untold History of the United States",
+   "poster": "https://images.metahub.space/poster/medium/tt1494191/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.6",
+   "genres": [
+    "Documentary",
+    "War & Politics"
+   ],
+   "description": "Shared genres: War & Politics.\nStreaming on JustWatch TV+.",
+   "runtime": "1 season, 10 episodes"
+  },
+  {
    "id": "tt0092324",
    "type": "series",
    "name": "Blackadder the Third",
@@ -40,106 +55,6 @@
    "runtime": "1 season, 18 episodes"
   },
   {
-   "id": "tt2674806",
-   "type": "series",
-   "name": "Inside No. 9",
-   "poster": "https://images.metahub.space/poster/medium/tt2674806/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: surreal.\nNarrative match: dread-without-horror, emotionally-brutal-comedy, nihilist-comedy (+1 more).",
-   "runtime": "9 seasons, 53 episodes"
-  },
-  {
-   "id": "tt0397150",
-   "type": "series",
-   "name": "Garth Marenghi's Darkplace",
-   "poster": "https://images.metahub.space/poster/medium/tt0397150/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Comedy",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: surreal.\nNarrative match: nihilist-comedy.\nStreaming on Prime Video.",
-   "runtime": "1 season, 6 episodes"
-  },
-  {
-   "id": "tt0061287",
-   "type": "series",
-   "name": "The Prisoner",
-   "poster": "https://images.metahub.space/poster/medium/tt0061287/img",
-   "posterShape": "poster",
-   "releaseInfo": "1967",
-   "imdbRating": "8.5",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: cerebral, surreal.\nNarrative match: puzzle-box, simulation, time-as-prison.\nStreaming on Prime Video, fuboTV, Night Flight+, Shout! Factory.",
-   "runtime": "1 season, 17 episodes"
-  },
-  {
-   "id": "tt0346314",
-   "type": "series",
-   "name": "Ghost in the Shell: Stand Alone Complex",
-   "poster": "https://images.metahub.space/poster/medium/tt0346314/img",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Crime",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: animation-dark, cerebral.\nNarrative match: body-as-prison, conspiracy-destroys-you, corporate-hellscape (+2 more).\nStreaming on YouTube TV.",
-   "runtime": "2 seasons, 52 episodes"
-  },
-  {
-   "id": "tt0436992",
-   "type": "series",
-   "name": "Doctor Who",
-   "poster": "https://images.metahub.space/poster/medium/tt0436992/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: dystopian.\nNarrative match: underdog-network.\nStreaming on Philo, AMC+, Kanopy, Spectrum On Demand.",
-   "runtime": "13 seasons, 153 episodes"
-  },
-  {
-   "id": "tt0423731",
-   "type": "series",
-   "name": "Samurai Champloo",
-   "poster": "https://images.metahub.space/poster/medium/tt0423731/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy"
-   ],
-   "description": "Tone match: animation-dark.\nNarrative match: found-family, world-as-character.\nStreaming on Crunchyroll.",
-   "runtime": "1 season, 26 episodes"
-  },
-  {
    "id": "tt0120570",
    "type": "series",
    "name": "From the Earth to the Moon",
@@ -153,21 +68,6 @@
    ],
    "description": "Shares Tom Hanks (creator) with Charlie Wilson's War (loved), Saving Private Ryan (loved), Asteroid City (loved)…\nShares Brian Grazer (creator) with American Gangster (loved), 24 (loved), Cowboys & Aliens (loved).\nStreaming on HBO Max.",
    "runtime": "Miniseries, 12 episodes"
-  },
-  {
-   "id": "tt1124373",
-   "type": "series",
-   "name": "Sons of Anarchy",
-   "poster": "https://images.metahub.space/poster/medium/tt1124373/img",
-   "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "8.5",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Shares Dave Erickson (writer) with Mayor of Kingstown (loved).\nShares Regina Corrado (writer) with Mayor of Kingstown (loved).\nStreaming on Disney+, Hulu.",
-   "runtime": "7 seasons, 92 episodes"
   },
   {
    "id": "tt0278238",
@@ -186,21 +86,19 @@
    "runtime": "5 seasons, 58 episodes"
   },
   {
-   "id": "tt5897304",
+   "id": "tt1124373",
    "type": "series",
-   "name": "Mob Psycho 100",
-   "poster": "https://images.metahub.space/poster/medium/tt5897304/img",
+   "name": "Sons of Anarchy",
+   "poster": "https://images.metahub.space/poster/medium/tt1124373/img",
    "posterShape": "poster",
-   "releaseInfo": "2016",
+   "releaseInfo": "2008",
    "imdbRating": "8.5",
    "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy",
-    "Sci-Fi & Fantasy"
+    "Crime",
+    "Drama"
    ],
-   "description": "Tone match: animation-dark, surreal.\nShares Akio Otsuka (actor) with Lazarus, Solo Leveling (loved), Howl's Moving Castle (loved).\nStreaming on Netflix, Hulu, Crunchyroll.",
-   "runtime": "3 seasons, 37 episodes"
+   "description": "Shares Dave Erickson (writer) with Mayor of Kingstown (loved).\nShares Regina Corrado (writer) with Mayor of Kingstown (loved).\nStreaming on Disney+, Hulu.",
+   "runtime": "7 seasons, 92 episodes"
   },
   {
    "id": "tt1439629",
@@ -361,22 +259,6 @@
    "runtime": "6 seasons, 61 episodes"
   },
   {
-   "id": "tt0421357",
-   "type": "series",
-   "name": "Fullmetal Alchemist",
-   "poster": "https://images.metahub.space/poster/medium/tt0421357/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: animation-dark.\nShares Toshiki Inoue (writer) with Death Note.",
-   "runtime": "1 season, 51 episodes"
-  },
-  {
    "id": "tt36594331",
    "type": "series",
    "name": "Star Wars: Maul - Shadow Lord",
@@ -393,20 +275,6 @@
    "runtime": "1 season, 10 episodes"
   },
   {
-   "id": "tt0840979",
-   "type": "series",
-   "name": "The Whitest Kids U' Know",
-   "poster": "https://images.metahub.space/poster/medium/tt0840979/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Shares Debbie Demontreux (producer) with Portlandia (loved).\nShares Evan Shapiro (producer) with Portlandia (loved).\nStreaming on Prime Video, fuboTV, Shout! Factory.",
-   "runtime": "5 seasons, 60 episodes"
-  },
-  {
    "id": "tt2306299",
    "type": "series",
    "name": "Vikings",
@@ -421,6 +289,20 @@
    ],
    "description": "Shares Helen Shaver (director) with Westworld (loved), Travelers, The Outer Limits, Person of Interest (loved).\nShares Kari Skogland (director) with The Handmaid's Tale, The Americans, House of Cards (loved).\nStreaming on Netflix.",
    "runtime": "6 seasons, 89 episodes"
+  },
+  {
+   "id": "tt0840979",
+   "type": "series",
+   "name": "The Whitest Kids U' Know",
+   "poster": "https://images.metahub.space/poster/medium/tt0840979/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Shares Debbie Demontreux (producer) with Portlandia (loved).\nShares Evan Shapiro (producer) with Portlandia (loved).\nStreaming on Prime Video, fuboTV, Shout! Factory.",
+   "runtime": "5 seasons, 60 episodes"
   },
   {
    "id": "tt10802170",
@@ -559,6 +441,24 @@
    "runtime": "11 seasons, 164 episodes"
   },
   {
+   "id": "tt2674806",
+   "type": "series",
+   "name": "Inside No. 9",
+   "poster": "https://images.metahub.space/poster/medium/tt2674806/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Matt Lipsey (director) with Ted Lasso (loved).\nShares Tim Key (actor) with Mickey 17 (loved).",
+   "runtime": "9 seasons, 53 episodes"
+  },
+  {
    "id": "tt9522300",
    "type": "series",
    "name": "Kaguya-sama: Love Is War",
@@ -603,6 +503,22 @@
    "runtime": "1 season, 4 episodes"
   },
   {
+   "id": "tt0436992",
+   "type": "series",
+   "name": "Doctor Who",
+   "poster": "https://images.metahub.space/poster/medium/tt0436992/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares James Hawes (director) with Slow Horses, Black Mirror, Lanterns (loved).\nShares Jonny Campbell (director) with Westworld (loved).\nStreaming on Philo, AMC+, Kanopy, Spectrum On Demand.",
+   "runtime": "13 seasons, 153 episodes"
+  },
+  {
    "id": "tt0487831",
    "type": "series",
    "name": "The IT Crowd",
@@ -615,6 +531,20 @@
    ],
    "description": "Shares Jamie Glazebrook (producer) with Peaky Blinders.\nShares Matt Berry (actor) with Citadel (liked).\nStreaming on Prime Video, Britbox, BritBox.",
    "runtime": "4 seasons, 24 episodes"
+  },
+  {
+   "id": "tt0262985",
+   "type": "series",
+   "name": "Queer as Folk",
+   "poster": "https://images.metahub.space/poster/medium/tt0262985/img",
+   "posterShape": "poster",
+   "releaseInfo": "2000",
+   "imdbRating": "8.5",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Shares John Fawcett (director) with The Man in the High Castle (loved).\nShares Kari Skogland (director) with The Handmaid's Tale, The Americans, House of Cards (loved).\nStreaming on fuboTV, Paramount+.",
+   "runtime": "5 seasons, 83 episodes"
   },
   {
    "id": "tt0290988",
@@ -643,20 +573,6 @@
    ],
    "description": "Shares Emily Hampshire (actor) with 12 Monkeys (loved).\nShares Catherine O'Hara (actor) with The Studio (loved), The Outer Limits.\nStreaming on Hulu, fuboTV, HBO Max, Philo, YouTube TV.",
    "runtime": "6 seasons, 79 episodes"
-  },
-  {
-   "id": "tt0262985",
-   "type": "series",
-   "name": "Queer as Folk",
-   "poster": "https://images.metahub.space/poster/medium/tt0262985/img",
-   "posterShape": "poster",
-   "releaseInfo": "2000",
-   "imdbRating": "8.5",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Shares John Fawcett (director) with The Man in the High Castle (loved).\nShares Kari Skogland (director) with The Handmaid's Tale, The Americans, House of Cards (loved).\nStreaming on fuboTV, Paramount+.",
-   "runtime": "5 seasons, 83 episodes"
   },
   {
    "id": "tt6763664",
@@ -704,21 +620,6 @@
    "runtime": "1 season, 47 episodes"
   },
   {
-   "id": "tt2155025",
-   "type": "series",
-   "name": "Please Like Me",
-   "poster": "https://images.metahub.space/poster/medium/tt2155025/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Shares Jeff Skoll (producer) with Charlie Wilson's War (loved), Judas and the Black Messiah (loved).\nShares Renee Lim (actor) with The Invisible Man (liked).",
-   "runtime": "4 seasons, 32 episodes"
-  },
-  {
    "id": "tt6077448",
    "type": "series",
    "name": "Sacred Games",
@@ -735,6 +636,69 @@
    "runtime": "2 seasons, 16 episodes"
   },
   {
+   "id": "tt0423731",
+   "type": "series",
+   "name": "Samurai Champloo",
+   "poster": "https://images.metahub.space/poster/medium/tt0423731/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Shares Akio Otsuka (actor) with Lazarus, Solo Leveling (loved), Howl's Moving Castle (loved).\nShares Shinichiro Watanabe (creator) with Lazarus, Cowboy Bebop (started).\nStreaming on Crunchyroll.",
+   "runtime": "1 season, 26 episodes"
+  },
+  {
+   "id": "tt2155025",
+   "type": "series",
+   "name": "Please Like Me",
+   "poster": "https://images.metahub.space/poster/medium/tt2155025/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Jeff Skoll (producer) with Charlie Wilson's War (loved), Judas and the Black Messiah (loved).\nShares Renee Lim (actor) with The Invisible Man (liked).",
+   "runtime": "4 seasons, 32 episodes"
+  },
+  {
+   "id": "tt5897304",
+   "type": "series",
+   "name": "Mob Psycho 100",
+   "poster": "https://images.metahub.space/poster/medium/tt5897304/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Akio Otsuka (actor) with Lazarus, Solo Leveling (loved), Howl's Moving Castle (loved).\nShares Yuzuru Tachikawa (writer) with Steins;Gate, Attack on Titan.\nStreaming on Netflix, Hulu, Crunchyroll.",
+   "runtime": "3 seasons, 37 episodes"
+  },
+  {
+   "id": "tt1492966",
+   "type": "series",
+   "name": "Louie",
+   "poster": "https://images.metahub.space/poster/medium/tt1492966/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Parker Posey (actor) with The White Lotus, Mr. & Mrs. Smith (loved).\nShares Chris Rock (actor) with Fargo (started).",
+   "runtime": "5 seasons, 61 episodes"
+  },
+  {
    "id": "tt0493331",
    "type": "series",
    "name": "Barareh Nights",
@@ -748,6 +712,37 @@
    ],
    "description": "Shared genres: Comedy, Family.",
    "runtime": "1 season, 92 episodes"
+  },
+  {
+   "id": "tt0043208",
+   "type": "series",
+   "name": "I Love Lucy",
+   "poster": "https://images.metahub.space/poster/medium/tt0043208/img",
+   "posterShape": "poster",
+   "releaseInfo": "1951",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy",
+    "Family"
+   ],
+   "description": "Shared genres: Comedy, Family.\nStreaming on Paramount+.",
+   "runtime": "6 seasons, 180 episodes"
+  },
+  {
+   "id": "tt0315008",
+   "type": "series",
+   "name": "Great Teacher Onizuka",
+   "poster": "https://images.metahub.space/poster/medium/tt0315008/img",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "imdbRating": "8.5",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Hiroyuki Ishido (director) with Neon Genesis Evangelion.\nShares Tomio Yamauchi (director) with Death Note.\nStreaming on Netflix, Prime Video, Crunchyroll, Peacock, Retrocrush, Peacock Premium+, RetroCrush.",
+   "runtime": "1 season, 43 episodes"
   }
  ]
 }

@@ -18,23 +18,6 @@
    "runtime": "116 min"
   },
   {
-   "id": "tt0245429",
-   "type": "movie",
-   "name": "Spirited Away",
-   "poster": "https://images.metahub.space/poster/medium/tt0245429/img",
-   "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "8.6",
-   "genres": [
-    "Adventure",
-    "Animation",
-    "Family",
-    "Fantasy"
-   ],
-   "description": "Tone match: surreal.\nShares Hayao Miyazaki (writer) with Howl's Moving Castle (loved).\nStreaming on HBO Max.",
-   "runtime": "125 min"
-  },
-  {
    "id": "tt0432283",
    "type": "movie",
    "name": "Fantastic Mr. Fox",
@@ -68,39 +51,6 @@
    "runtime": "101 min"
   },
   {
-   "id": "tt0851578",
-   "type": "movie",
-   "name": "Paprika",
-   "poster": "https://images.metahub.space/poster/medium/tt0851578/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "7.7",
-   "genres": [
-    "Animation",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Tone match: animation-dark, surreal.\nNarrative match: ego-dissolution, gaslit-reality, memory-as-weapon (+1 more).\nStreaming on Sony Pictures Core.",
-   "runtime": "90 min"
-  },
-  {
-   "id": "tt2166834",
-   "type": "movie",
-   "name": "Batman: The Dark Knight Returns, Part 2",
-   "poster": "https://images.metahub.space/poster/medium/tt2166834/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action",
-    "Animation",
-    "Mystery",
-    "Science Fiction"
-   ],
-   "description": "Tone match: animation-dark.\nShares Michael Uslan (producer) with The Dark Knight (loved), The Dark Knight Rises (loved), Joker (loved)…",
-   "runtime": "78 min"
-  },
-  {
    "id": "tt1646971",
    "type": "movie",
    "name": "How to Train Your Dragon 2",
@@ -117,73 +67,6 @@
    ],
    "description": "Shares Cate Blanchett (actor) with The Curious Case of Benjamin Button (loved), Don't Look Up (loved)…\nShares Jay Baruchel (actor) with This Is the End (loved), Tropic Thunder (loved), How to Train Your Dragon (liked).\nStreaming on Paramount+, Peacock, Peacock Premium+.",
    "runtime": "102 min"
-  },
-  {
-   "id": "tt0452039",
-   "type": "movie",
-   "name": "Mind Game",
-   "poster": "https://images.metahub.space/poster/medium/tt0452039/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "7.7",
-   "genres": [
-    "Adventure",
-    "Animation",
-    "Comedy",
-    "Drama",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Tone match: animation-dark, surreal.\nNarrative match: ego-dissolution, gaslit-reality, simulation (+1 more).\nStreaming on HBO Max.",
-   "runtime": "103 min"
-  },
-  {
-   "id": "tt0405296",
-   "type": "movie",
-   "name": "A Scanner Darkly",
-   "poster": "https://images.metahub.space/poster/medium/tt0405296/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "7.0",
-   "genres": [
-    "Animation",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Tone match: cerebral, dystopian, surreal.\nShares George Clooney (producer) with Michael Clayton (loved), O Brother, Where Art Thou? (loved)…",
-   "runtime": "100 min"
-  },
-  {
-   "id": "tt0113568",
-   "type": "movie",
-   "name": "Ghost in the Shell",
-   "poster": "https://images.metahub.space/poster/medium/tt0113568/img",
-   "posterShape": "poster",
-   "releaseInfo": "1995",
-   "imdbRating": "7.9",
-   "genres": [
-    "Action",
-    "Animation",
-    "Science Fiction"
-   ],
-   "description": "Tone match: animation-dark, cerebral.\nNarrative match: body-as-prison, forbidden-knowledge, man-against-the-world (+1 more).\nStreaming on MovieSphere+, Howdy.",
-   "runtime": "83 min"
-  },
-  {
-   "id": "tt2820466",
-   "type": "movie",
-   "name": "Justice League: The Flashpoint Paradox",
-   "poster": "https://images.metahub.space/poster/medium/tt2820466/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.1",
-   "genres": [
-    "Action",
-    "Animation",
-    "Science Fiction"
-   ],
-   "description": "Tone match: animation-dark.\nShares Jay Oliva (director) with Man of Steel (liked), Ant-Man (liked), Deadpool (loved).\nStreaming on HBO Max.",
-   "runtime": "81 min"
   },
   {
    "id": "tt1490017",
@@ -204,21 +87,6 @@
    "runtime": "100 min"
   },
   {
-   "id": "tt0156887",
-   "type": "movie",
-   "name": "Perfect Blue",
-   "poster": "https://images.metahub.space/poster/medium/tt0156887/img",
-   "posterShape": "poster",
-   "releaseInfo": "1998",
-   "imdbRating": "8.0",
-   "genres": [
-    "Animation",
-    "Thriller"
-   ],
-   "description": "Tone match: animation-dark, surreal.\nNarrative match: body-as-prison, dread-without-horror, ego-dissolution (+3 more).\nStreaming on HBO Max.",
-   "runtime": "82 min"
-  },
-  {
    "id": "tt1488589",
    "type": "movie",
    "name": "Guillermo del Toro's Pinocchio",
@@ -235,72 +103,21 @@
    "runtime": "117 min"
   },
   {
-   "id": "tt0169858",
+   "id": "tt0245429",
    "type": "movie",
-   "name": "Neon Genesis Evangelion: The End of Evangelion",
-   "poster": "https://images.metahub.space/poster/medium/tt0169858/img",
+   "name": "Spirited Away",
+   "poster": "https://images.metahub.space/poster/medium/tt0245429/img",
    "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "8.1",
+   "releaseInfo": "2001",
+   "imdbRating": "8.6",
    "genres": [
-    "Action",
-    "Animation",
-    "Drama",
-    "Fantasy",
-    "Science Fiction"
-   ],
-   "description": "Tone match: animation-dark, cerebral, surreal.\nShares Hideaki Anno (writer) with Neon Genesis Evangelion.\nStreaming on Netflix, Criterion Channel.",
-   "runtime": "87 min"
-  },
-  {
-   "id": "tt14636186",
-   "type": "movie",
-   "name": "The Venture Bros.: Radiant Is the Blood of the Baboon Heart",
-   "poster": "https://images.metahub.space/poster/medium/tt14636186/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.9",
-   "genres": [
-    "Action",
     "Adventure",
     "Animation",
-    "Science Fiction"
+    "Family",
+    "Fantasy"
    ],
-   "description": "Tone match: animation-dark.\nShares Chris Prynoski (producer) with Pantheon (loved), Scavengers Reign (loved), The Mighty Nein, Love…\nStreaming on HBO Max.",
-   "runtime": "84 min"
-  },
-  {
-   "id": "tt2458948",
-   "type": "movie",
-   "name": "Evangelion: 3.0+1.0 Thrice Upon a Time",
-   "poster": "https://images.metahub.space/poster/medium/tt2458948/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action",
-    "Animation",
-    "Drama",
-    "Science Fiction"
-   ],
-   "description": "Tone match: animation-dark, cerebral, surreal.\nShares Hideaki Anno (writer) with Neon Genesis Evangelion.",
-   "runtime": "155 min"
-  },
-  {
-   "id": "tt0388473",
-   "type": "movie",
-   "name": "Tokyo Godfathers",
-   "poster": "https://images.metahub.space/poster/medium/tt0388473/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "7.8",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Tone match: animation-dark.\nNarrative match: found-family, love-as-only-weapon.",
-   "runtime": "92 min"
+   "description": "Shares Hayao Miyazaki (writer) with Howl's Moving Castle (loved).\nShares Hayao Miyazaki (director) with Howl's Moving Castle (loved).\nStreaming on HBO Max.",
+   "runtime": "125 min"
   },
   {
    "id": "tt29623480",
@@ -320,20 +137,21 @@
    "runtime": "102 min"
   },
   {
-   "id": "tt0291350",
+   "id": "tt2166834",
    "type": "movie",
-   "name": "Millennium Actress",
-   "poster": "https://images.metahub.space/poster/medium/tt0291350/img",
+   "name": "Batman: The Dark Knight Returns, Part 2",
+   "poster": "https://images.metahub.space/poster/medium/tt2166834/img",
    "posterShape": "poster",
-   "releaseInfo": "2002",
-   "imdbRating": "7.8",
+   "releaseInfo": "2013",
+   "imdbRating": "8.4",
    "genres": [
+    "Action",
     "Animation",
-    "Drama",
-    "Romance"
+    "Mystery",
+    "Science Fiction"
    ],
-   "description": "Tone match: surreal.\nShares Masao Maruyama (producer) with Death Note.\nStreaming on HBO Max, Retrocrush, AsianCrush.",
-   "runtime": "87 min"
+   "description": "Shares Michael Uslan (producer) with The Dark Knight (loved), The Dark Knight Rises (loved), Joker (loved)…\nShares Benjamin Melniker (producer) with The Dark Knight (loved), The Dark Knight Rises (loved)…",
+   "runtime": "78 min"
   },
   {
    "id": "tt0317705",
@@ -351,25 +169,6 @@
    ],
    "description": "Shares Brad Bird (writer) with The Iron Giant (loved).\nShares Brad Bird (director) with The Iron Giant (loved).\nStreaming on Disney+.",
    "runtime": "115 min"
-  },
-  {
-   "id": "tt0455326",
-   "type": "movie",
-   "name": "Aqua Teen Hunger Force Colon Movie Film for Theaters",
-   "poster": "https://images.metahub.space/poster/medium/tt0455326/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "6.7",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Animation",
-    "Comedy",
-    "Fantasy",
-    "Science Fiction"
-   ],
-   "description": "Tone match: animation-dark, surreal.\nShares Fred Armisen (actor) with Portlandia (loved).",
-   "runtime": "86 min"
   },
   {
    "id": "tt0096438",
@@ -423,6 +222,22 @@
    "runtime": "126 min"
   },
   {
+   "id": "tt2820466",
+   "type": "movie",
+   "name": "Justice League: The Flashpoint Paradox",
+   "poster": "https://images.metahub.space/poster/medium/tt2820466/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Animation",
+    "Science Fiction"
+   ],
+   "description": "Shares Jay Oliva (director) with Man of Steel (liked), Ant-Man (liked), Deadpool (loved).\nShares Geoff Johns (producer) with Black Adam, Suicide Squad (loved).\nStreaming on HBO Max.",
+   "runtime": "81 min"
+  },
+  {
    "id": "tt7979580",
    "type": "movie",
    "name": "The Mitchells vs. the Machines",
@@ -454,56 +269,6 @@
    ],
    "description": "Shares Steven Spielberg (producer) with Minority Report (loved), Saving Private Ryan (loved)…\nShares Bradley J. Fischer (producer) with Altered Carbon, Zodiac (loved), Shutter Island (loved).\nStreaming on Netflix, Prime Video, MGM+, Paramount+.",
    "runtime": "104 min"
-  },
-  {
-   "id": "tt30472557",
-   "type": "movie",
-   "name": "Chainsaw Man - The Movie: Reze Arc",
-   "poster": "https://images.metahub.space/poster/medium/tt30472557/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action",
-    "Animation",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Tone match: animation-dark.\nShares Reina Ueda (actor) with Solo Leveling (loved).\nStreaming on Crunchyroll.",
-   "runtime": "100 min"
-  },
-  {
-   "id": "tt9580138",
-   "type": "movie",
-   "name": "Mortal Kombat Legends: Scorpion's Revenge",
-   "poster": "https://images.metahub.space/poster/medium/tt9580138/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "7.4",
-   "genres": [
-    "Action",
-    "Animation",
-    "Fantasy"
-   ],
-   "description": "Tone match: animation-dark.\nShares Grey DeLisle (actor) with INVINCIBLE, The Legend of Vox Machina (loved), Sausage Party: Foodtopia (liked).\nStreaming on ViX.",
-   "runtime": "80 min"
-  },
-  {
-   "id": "tt29474455",
-   "type": "movie",
-   "name": "South Park: Joining the Panderverse",
-   "poster": "https://images.metahub.space/poster/medium/tt29474455/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.8",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Science Fiction",
-    "TV Movie"
-   ],
-   "description": "Tone match: animation-dark.\nShares Trey Parker (writer) with Team America: World Police (liked).\nStreaming on HBO Max, Paramount+.",
-   "runtime": "49 min"
   },
   {
    "id": "tt1979376",
@@ -556,22 +321,6 @@
    "runtime": "100 min"
   },
   {
-   "id": "tt0978762",
-   "type": "movie",
-   "name": "Mary and Max",
-   "poster": "https://images.metahub.space/poster/medium/tt0978762/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "8.1",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Tone match: animation-dark.\nShares Philip Seymour Hoffman (actor) with Synecdoche, New York (loved), The Big Lebowski, Moneyball (loved)…\nStreaming on Philo, AMC+, Sundance Now.",
-   "runtime": "92 min"
-  },
-  {
    "id": "tt1756855",
    "type": "movie",
    "name": "Coyote vs. Acme",
@@ -587,39 +336,6 @@
    ],
    "description": "Shares James Gunn (producer) with Peacemaker, Movie 43 (loved), Avengers: Endgame (loved)…\nShares Allison Abbate (producer) with The Iron Giant (loved).",
    "runtime": "103 min"
-  },
-  {
-   "id": "tt0094625",
-   "type": "movie",
-   "name": "Akira",
-   "poster": "https://images.metahub.space/poster/medium/tt0094625/img",
-   "posterShape": "poster",
-   "releaseInfo": "1988",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action",
-    "Animation",
-    "Science Fiction"
-   ],
-   "description": "Tone match: animation-dark, cerebral, dystopian.\nShared genres: Action, Animation, Science Fiction.\nStreaming on Crunchyroll.",
-   "runtime": "124 min"
-  },
-  {
-   "id": "tt11079148",
-   "type": "movie",
-   "name": "Justice League Dark: Apokolips War",
-   "poster": "https://images.metahub.space/poster/medium/tt11079148/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Animation",
-    "Fantasy"
-   ],
-   "description": "Tone match: animation-dark.\nShares Tony Todd (actor) with The Man from Earth (loved).\nStreaming on HBO Max.",
-   "runtime": "90 min"
   },
   {
    "id": "tt0104652",
@@ -704,19 +420,19 @@
    "runtime": "86 min"
   },
   {
-   "id": "tt0808417",
+   "id": "tt0158983",
    "type": "movie",
-   "name": "Persepolis",
-   "poster": "https://images.metahub.space/poster/medium/tt0808417/img",
+   "name": "South Park: Bigger, Longer & Uncut",
+   "poster": "https://images.metahub.space/poster/medium/tt0158983/img",
    "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "8.0",
+   "releaseInfo": "1999",
+   "imdbRating": "7.7",
    "genres": [
     "Animation",
-    "Drama"
+    "Comedy"
    ],
-   "description": "Tone match: animation-dark.\nShares Kathleen Kennedy (producer) with Andor (loved), The Mandalorian, The Curious Case of Benjamin Button (loved)…",
-   "runtime": "95 min"
+   "description": "Shares Scott Rudin (producer) with Devs, Annihilation, Ex Machina, There Will Be Blood, No Country for Old Men…\nShares Isaac Hayes (actor) with Escape from New York (loved).\nStreaming on fuboTV, Paramount+.",
+   "runtime": "81 min"
   },
   {
    "id": "tt0119698",
@@ -733,21 +449,6 @@
    ],
    "description": "Shares Hayao Miyazaki (writer) with Howl's Moving Castle (loved).\nShares Hayao Miyazaki (director) with Howl's Moving Castle (loved).\nStreaming on HBO Max.",
    "runtime": "134 min"
-  },
-  {
-   "id": "tt0158983",
-   "type": "movie",
-   "name": "South Park: Bigger, Longer & Uncut",
-   "poster": "https://images.metahub.space/poster/medium/tt0158983/img",
-   "posterShape": "poster",
-   "releaseInfo": "1999",
-   "imdbRating": "7.7",
-   "genres": [
-    "Animation",
-    "Comedy"
-   ],
-   "description": "Shares Scott Rudin (producer) with Devs, Annihilation, Ex Machina, There Will Be Blood, No Country for Old Men…\nShares Isaac Hayes (actor) with Escape from New York (loved).\nStreaming on fuboTV, Paramount+.",
-   "runtime": "81 min"
   },
   {
    "id": "tt2948372",
@@ -784,6 +485,23 @@
    "runtime": "103 min"
   },
   {
+   "id": "tt0923811",
+   "type": "movie",
+   "name": "Evangelion: 1.0 You Are (Not) Alone",
+   "poster": "https://images.metahub.space/poster/medium/tt0923811/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Animation",
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Shares Akira Ishida (actor) with Solo Leveling (loved).\nShares Hideaki Anno (writer) with Neon Genesis Evangelion.",
+   "runtime": "101 min"
+  },
+  {
    "id": "tt1049413",
    "type": "movie",
    "name": "Up",
@@ -801,21 +519,21 @@
    "runtime": "96 min"
   },
   {
-   "id": "tt0923811",
+   "id": "tt14636186",
    "type": "movie",
-   "name": "Evangelion: 1.0 You Are (Not) Alone",
-   "poster": "https://images.metahub.space/poster/medium/tt0923811/img",
+   "name": "The Venture Bros.: Radiant Is the Blood of the Baboon Heart",
+   "poster": "https://images.metahub.space/poster/medium/tt14636186/img",
    "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "7.5",
+   "releaseInfo": "2023",
+   "imdbRating": "7.9",
    "genres": [
     "Action",
+    "Adventure",
     "Animation",
-    "Drama",
     "Science Fiction"
    ],
-   "description": "Shares Akira Ishida (actor) with Solo Leveling (loved).\nShares Hideaki Anno (writer) with Neon Genesis Evangelion.",
-   "runtime": "101 min"
+   "description": "Shares Chris Prynoski (producer) with Pantheon (loved), Scavengers Reign (loved), The Mighty Nein, Love…\nShares Ben Kalina (producer) with Pantheon (loved), Scavengers Reign (loved), The Mighty Nein, Love…\nStreaming on HBO Max.",
+   "runtime": "84 min"
   },
   {
    "id": "tt15339456",
@@ -836,24 +554,6 @@
    "runtime": "90 min"
   },
   {
-   "id": "tt0092067",
-   "type": "movie",
-   "name": "Castle in the Sky",
-   "poster": "https://images.metahub.space/poster/medium/tt0092067/img",
-   "posterShape": "poster",
-   "releaseInfo": "1986",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Animation",
-    "Family",
-    "Fantasy"
-   ],
-   "description": "Shares Hayao Miyazaki (writer) with Howl's Moving Castle (loved).\nShares Hayao Miyazaki (director) with Howl's Moving Castle (loved).\nStreaming on HBO Max.",
-   "runtime": "125 min"
-  },
-  {
    "id": "tt1754656",
    "type": "movie",
    "name": "The Little Prince",
@@ -871,21 +571,22 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt3262342",
+   "id": "tt0092067",
    "type": "movie",
-   "name": "Loving Vincent",
-   "poster": "https://images.metahub.space/poster/medium/tt3262342/img",
+   "name": "Castle in the Sky",
+   "poster": "https://images.metahub.space/poster/medium/tt0092067/img",
    "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "7.8",
+   "releaseInfo": "1986",
+   "imdbRating": "8.0",
    "genres": [
+    "Action",
+    "Adventure",
     "Animation",
-    "Drama",
-    "History",
-    "Mystery"
+    "Family",
+    "Fantasy"
    ],
-   "description": "Tone match: animation-dark.\nShares Jerome Flynn (actor) with John Wick: Chapter 3 - Parabellum (loved).\nStreaming on Netflix.",
-   "runtime": "95 min"
+   "description": "Shares Hayao Miyazaki (writer) with Howl's Moving Castle (loved).\nShares Hayao Miyazaki (director) with Howl's Moving Castle (loved).\nStreaming on HBO Max.",
+   "runtime": "125 min"
   },
   {
    "id": "tt0268380",
@@ -969,6 +670,22 @@
    ],
    "description": "Shares David Cross (actor) with Eternal Sunshine of the Spotless Mind (loved), President Curtis (started).\nShares Ian McShane (actor) with John Wick: Chapter 3 - Parabellum (loved), John Wick: Chapter 4 (loved).\nStreaming on Peacock, Peacock Premium+.",
    "runtime": "90 min"
+  },
+  {
+   "id": "tt0405296",
+   "type": "movie",
+   "name": "A Scanner Darkly",
+   "poster": "https://images.metahub.space/poster/medium/tt0405296/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "7.0",
+   "genres": [
+    "Animation",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Shares George Clooney (producer) with Michael Clayton (loved), O Brother, Where Art Thou? (loved)…\nShares Steven Soderbergh (producer) with Michael Clayton (loved), Ocean's Eleven (loved), Ocean's Twelve (loved).",
+   "runtime": "100 min"
   },
   {
    "id": "tt32820897",
@@ -1070,20 +787,22 @@
    "runtime": "95 min"
   },
   {
-   "id": "tt0095327",
+   "id": "tt0169858",
    "type": "movie",
-   "name": "Grave of the Fireflies",
-   "poster": "https://images.metahub.space/poster/medium/tt0095327/img",
+   "name": "Neon Genesis Evangelion: The End of Evangelion",
+   "poster": "https://images.metahub.space/poster/medium/tt0169858/img",
    "posterShape": "poster",
-   "releaseInfo": "1988",
-   "imdbRating": "8.5",
+   "releaseInfo": "1997",
+   "imdbRating": "8.1",
    "genres": [
+    "Action",
     "Animation",
     "Drama",
-    "War"
+    "Fantasy",
+    "Science Fiction"
    ],
-   "description": "Tone match: animation-dark.\nShared genres: Animation, Drama, War.\nStreaming on Netflix.",
-   "runtime": "89 min"
+   "description": "Shares Hideaki Anno (writer) with Neon Genesis Evangelion.\nShares Mitsuhisa Ishikawa (producer) with Attack on Titan.\nStreaming on Netflix, Criterion Channel.",
+   "runtime": "87 min"
   },
   {
    "id": "tt2245084",
@@ -1221,24 +940,6 @@
    "runtime": "95 min"
   },
   {
-   "id": "tt26443616",
-   "type": "movie",
-   "name": "Hoppers",
-   "poster": "https://images.metahub.space/poster/medium/tt26443616/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "7.2",
-   "genres": [
-    "Adventure",
-    "Animation",
-    "Comedy",
-    "Family",
-    "Science Fiction"
-   ],
-   "description": "Shares Kiri Hart (producer) with The Creator (loved).\nShares Dave Franco (actor) with Now You See Me (loved), 21 Jump Street (loved), Neighbors (loved).\nStreaming on Disney+.",
-   "runtime": "104 min"
-  },
-  {
    "id": "tt2096673",
    "type": "movie",
    "name": "Inside Out",
@@ -1255,6 +956,24 @@
    ],
    "description": "Shares Andrew Stanton (producer) with Tales from the Loop, Legion (loved), For All Mankind, Better Call Saul…\nShares Kyle MacLachlan (actor) with Fallout, Dune (loved), Portlandia (loved).\nStreaming on Disney+.",
    "runtime": "95 min"
+  },
+  {
+   "id": "tt26443616",
+   "type": "movie",
+   "name": "Hoppers",
+   "poster": "https://images.metahub.space/poster/medium/tt26443616/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "7.2",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Science Fiction"
+   ],
+   "description": "Shares Kiri Hart (producer) with The Creator (loved).\nShares Dave Franco (actor) with Now You See Me (loved), 21 Jump Street (loved), Neighbors (loved).\nStreaming on Disney+.",
+   "runtime": "104 min"
   },
   {
    "id": "tt0120363",
@@ -1323,6 +1042,22 @@
    "runtime": "122 min"
   },
   {
+   "id": "tt2967286",
+   "type": "movie",
+   "name": "Steins;Gate: The Movie - Load Region of Déjà Vu",
+   "poster": "https://images.metahub.space/poster/medium/tt2967286/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "7.8",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Shares Jukki Hanada (writer) with Steins;Gate.\nShares Kanji Wakabayashi (director) with Steins;Gate.",
+   "runtime": "90 min"
+  },
+  {
    "id": "tt19500164",
    "type": "movie",
    "name": "Nimona",
@@ -1340,22 +1075,6 @@
    ],
    "description": "Shares Roy Lee (producer) with The Departed (loved).\nShares Megan Ellison (producer) with Sausage Party (loved), The Ballad of Buster Scruggs…\nStreaming on Netflix.",
    "runtime": "102 min"
-  },
-  {
-   "id": "tt2967286",
-   "type": "movie",
-   "name": "Steins;Gate: The Movie - Load Region of Déjà Vu",
-   "poster": "https://images.metahub.space/poster/medium/tt2967286/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "7.8",
-   "genres": [
-    "Animation",
-    "Drama",
-    "Science Fiction"
-   ],
-   "description": "Shares Jukki Hanada (writer) with Steins;Gate.\nShares Kanji Wakabayashi (director) with Steins;Gate.",
-   "runtime": "90 min"
   },
   {
    "id": "tt0079833",
@@ -1522,6 +1241,23 @@
    "runtime": "104 min"
   },
   {
+   "id": "tt2458948",
+   "type": "movie",
+   "name": "Evangelion: 3.0+1.0 Thrice Upon a Time",
+   "poster": "https://images.metahub.space/poster/medium/tt2458948/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Animation",
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Shares Hideaki Anno (writer) with Neon Genesis Evangelion.\nShares Hideaki Anno (director) with Neon Genesis Evangelion.",
+   "runtime": "155 min"
+  },
+  {
    "id": "tt0113824",
    "type": "movie",
    "name": "Whisper of the Heart",
@@ -1621,6 +1357,23 @@
    "runtime": "100 min"
   },
   {
+   "id": "tt30472557",
+   "type": "movie",
+   "name": "Chainsaw Man - The Movie: Reze Arc",
+   "poster": "https://images.metahub.space/poster/medium/tt30472557/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action",
+    "Animation",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Shares Reina Ueda (actor) with Solo Leveling (loved).\nShares Hiroshi Seko (writer) with JUJUTSU KAISEN, Attack on Titan.\nStreaming on Crunchyroll.",
+   "runtime": "100 min"
+  },
+  {
    "id": "tt0243017",
    "type": "movie",
    "name": "Waking Life",
@@ -1635,6 +1388,22 @@
    ],
    "description": "Shares Caroline Kaplan (producer) with Sorry to Bother You (loved).\nShares Ethan Hawke (actor) with Predestination (loved), Gattaca (loved), Moon Knight (loved), Training Day (loved).\nStreaming on Disney+.",
    "runtime": "101 min"
+  },
+  {
+   "id": "tt9580138",
+   "type": "movie",
+   "name": "Mortal Kombat Legends: Scorpion's Revenge",
+   "poster": "https://images.metahub.space/poster/medium/tt9580138/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "7.4",
+   "genres": [
+    "Action",
+    "Animation",
+    "Fantasy"
+   ],
+   "description": "Shares Grey DeLisle (actor) with INVINCIBLE, The Legend of Vox Machina (loved), Sausage Party: Foodtopia (liked).\nShares Robin Atkin Downes (actor) with X-Men '97 (loved), How to Train Your Dragon (liked).\nStreaming on ViX.",
+   "runtime": "80 min"
   },
   {
    "id": "tt9426210",
@@ -1654,6 +1423,23 @@
    "runtime": "112 min"
   },
   {
+   "id": "tt29474455",
+   "type": "movie",
+   "name": "South Park: Joining the Panderverse",
+   "poster": "https://images.metahub.space/poster/medium/tt29474455/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.8",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Science Fiction",
+    "TV Movie"
+   ],
+   "description": "Shares Trey Parker (writer) with Team America: World Police (liked).\nShares Trey Parker (director) with Team America: World Police (liked).\nStreaming on HBO Max, Paramount+.",
+   "runtime": "49 min"
+  },
+  {
    "id": "tt7745068",
    "type": "movie",
    "name": "My Hero Academia: Two Heroes",
@@ -1669,6 +1455,227 @@
    ],
    "description": "Shares Minami Ichikawa (producer) with Godzilla Minus One (loved), Godzilla Minus Zero (loved).\nShares Keiji Ota (producer) with JUJUTSU KAISEN.\nStreaming on Netflix, Crunchyroll.",
    "runtime": "96 min"
+  },
+  {
+   "id": "tt0978762",
+   "type": "movie",
+   "name": "Mary and Max",
+   "poster": "https://images.metahub.space/poster/medium/tt0978762/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "8.1",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Philip Seymour Hoffman (actor) with Synecdoche, New York (loved), The Big Lebowski, Moneyball (loved)…\nShares Toni Collette (actor) with Knives Out (loved), Mickey 17 (loved).\nStreaming on Philo, AMC+, Sundance Now.",
+   "runtime": "92 min"
+  },
+  {
+   "id": "tt4272866",
+   "type": "movie",
+   "name": "The Boy and the Beast",
+   "poster": "https://images.metahub.space/poster/medium/tt4272866/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Drama",
+    "Family",
+    "Fantasy"
+   ],
+   "description": "Shares Minami Ichikawa (producer) with Godzilla Minus One (loved), Godzilla Minus Zero (loved).\nShares Yo Oizumi (actor) with Howl's Moving Castle (loved).\nStreaming on HBO Max, Crunchyroll.",
+   "runtime": "119 min"
+  },
+  {
+   "id": "tt0317219",
+   "type": "movie",
+   "name": "Cars",
+   "poster": "https://images.metahub.space/poster/medium/tt0317219/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "7.3",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family"
+   ],
+   "description": "Shares Owen Wilson (actor) with The Royal Tenenbaums (liked), Loki (loved).\nShares Tony Shalhoub (actor) with Gattaca (loved), Too Big to Fail (loved).\nStreaming on Disney+.",
+   "runtime": "117 min"
+  },
+  {
+   "id": "tt1260502",
+   "type": "movie",
+   "name": "Ghost in the Shell 2.0",
+   "poster": "https://images.metahub.space/poster/medium/tt1260502/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Animation",
+    "Crime",
+    "Science Fiction"
+   ],
+   "description": "Shares Akio Otsuka (actor) with Lazarus, Solo Leveling (loved), Howl's Moving Castle (loved).\nShares Shigeru Chiba (actor) with JUJUTSU KAISEN.",
+   "runtime": "85 min"
+  },
+  {
+   "id": "tt2388725",
+   "type": "movie",
+   "name": "Paperman",
+   "poster": "https://images.metahub.space/poster/medium/tt2388725/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.2",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Shares Kari Wahlgren (actor) with Rick and Morty, Solar Opposites (loved).\nShared genres: Animation, Comedy, Family, Fantasy, Romance.\nStreaming on Disney+.",
+   "runtime": "7 min"
+  },
+  {
+   "id": "tt0120762",
+   "type": "movie",
+   "name": "Mulan",
+   "poster": "https://images.metahub.space/poster/medium/tt0120762/img",
+   "posterShape": "poster",
+   "releaseInfo": "1998",
+   "imdbRating": "7.7",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Family"
+   ],
+   "description": "Shares BD Wong (actor) with Mr. Robot (loved), Jurassic Park (loved), Jurassic World: Fallen Kingdom.\nShares Miguel Ferrer (actor) with RoboCop (loved).\nStreaming on Disney+.",
+   "runtime": "88 min"
+  },
+  {
+   "id": "tt2061702",
+   "type": "movie",
+   "name": "Hotarubi no Mori e",
+   "poster": "https://images.metahub.space/poster/medium/tt2061702/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "7.8",
+   "genres": [
+    "Animation",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Shares Masanori Miyake (producer) with Solo Leveling (loved).\nShares Koki Uchiyama (actor) with Devilman Crybaby.",
+   "runtime": "45 min"
+  },
+  {
+   "id": "tt3521164",
+   "type": "movie",
+   "name": "Moana",
+   "poster": "https://images.metahub.space/poster/medium/tt3521164/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.6",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family"
+   ],
+   "description": "Shares Dwayne Johnson (actor) with Black Adam, The Other Guys (loved).\nShares Alan Tudyk (actor) with Firefly (started), Rogue One: A Star Wars Story (loved).\nStreaming on Disney+.",
+   "runtime": "107 min"
+  },
+  {
+   "id": "tt0084509",
+   "type": "movie",
+   "name": "The Plague Dogs",
+   "poster": "https://images.metahub.space/poster/medium/tt0084509/img",
+   "posterShape": "poster",
+   "releaseInfo": "1982",
+   "imdbRating": "7.7",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Drama"
+   ],
+   "description": "Shares Patrick Stewart (actor) with Dune (loved), X-Men: Days of Future Past (liked), X-Men (liked).\nShares John Hurt (actor) with Snowpiercer, Tinker Tailor Soldier Spy (loved), Alien (loved), V for Vendetta (liked).\nStreaming on Philo, Fandor, Shout! Factory, Cineverse.",
+   "runtime": "103 min"
+  },
+  {
+   "id": "tt4729430",
+   "type": "movie",
+   "name": "Klaus",
+   "poster": "https://images.metahub.space/poster/medium/tt4729430/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.2",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ],
+   "description": "Shares Jason Schwartzman (actor) with The French Dispatch of the Liberty, Kansas Evening Sun (loved)…\nShares J.K. Simmons (actor) with Counterpart (loved), INVINCIBLE, Whiplash (loved), Burn After Reading (loved)…\nStreaming on Netflix.",
+   "runtime": "97 min"
+  },
+  {
+   "id": "tt11079148",
+   "type": "movie",
+   "name": "Justice League Dark: Apokolips War",
+   "poster": "https://images.metahub.space/poster/medium/tt11079148/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Fantasy"
+   ],
+   "description": "Shares Tony Todd (actor) with The Man from Earth (loved).\nShares Rebecca Romijn (actor) with X-Men (liked).\nStreaming on HBO Max.",
+   "runtime": "90 min"
+  },
+  {
+   "id": "tt2380307",
+   "type": "movie",
+   "name": "Coco",
+   "poster": "https://images.metahub.space/poster/medium/tt2380307/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "8.4",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Family",
+    "Music"
+   ],
+   "description": "Shares Benjamin Bratt (actor) with Doctor Strange (loved).\nShares Alanna Ubach (actor) with President Curtis (started).\nStreaming on Disney+.",
+   "runtime": "105 min"
+  },
+  {
+   "id": "tt0455326",
+   "type": "movie",
+   "name": "Aqua Teen Hunger Force Colon Movie Film for Theaters",
+   "poster": "https://images.metahub.space/poster/medium/tt0455326/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "6.7",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Fantasy",
+    "Science Fiction"
+   ],
+   "description": "Shares Fred Armisen (actor) with Portlandia (loved).\nShares Mike Lazzo (producer) with Rick and Morty.",
+   "runtime": "86 min"
   }
  ]
 }

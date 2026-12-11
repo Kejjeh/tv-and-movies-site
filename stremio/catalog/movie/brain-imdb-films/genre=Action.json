@@ -318,7 +318,7 @@
     "Mystery",
     "Science Fiction"
    ],
-   "description": "Tone match: animation-dark.\nShares Michael Uslan (producer) with The Dark Knight (loved), The Dark Knight Rises (loved), Joker (loved)…",
+   "description": "Shares Michael Uslan (producer) with The Dark Knight (loved), The Dark Knight Rises (loved), Joker (loved)…\nShares Benjamin Melniker (producer) with The Dark Knight (loved), The Dark Knight Rises (loved)…",
    "runtime": "78 min"
   },
   {
@@ -478,39 +478,6 @@
    "runtime": "175 min"
   },
   {
-   "id": "tt0086250",
-   "type": "movie",
-   "name": "Scarface",
-   "poster": "https://images.metahub.space/poster/medium/tt0086250/img",
-   "posterShape": "poster",
-   "releaseInfo": "1983",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nShares Al Pacino (actor) with Heat (loved), The Irishman.\nStreaming on Netflix.",
-   "runtime": "170 min"
-  },
-  {
-   "id": "tt30472557",
-   "type": "movie",
-   "name": "Chainsaw Man - The Movie: Reze Arc",
-   "poster": "https://images.metahub.space/poster/medium/tt30472557/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action",
-    "Animation",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Tone match: animation-dark.\nShares Reina Ueda (actor) with Solo Leveling (loved).\nStreaming on Crunchyroll.",
-   "runtime": "100 min"
-  },
-  {
    "id": "tt32820897",
    "type": "movie",
    "name": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
@@ -525,6 +492,22 @@
    ],
    "description": "Shares Masanori Miyake (producer) with Solo Leveling (loved).\nShares Akira Ishida (actor) with Solo Leveling (loved).\nStreaming on Netflix, Prime Video, Disney+, Hulu, Crunchyroll.",
    "runtime": "156 min"
+  },
+  {
+   "id": "tt0086250",
+   "type": "movie",
+   "name": "Scarface",
+   "poster": "https://images.metahub.space/poster/medium/tt0086250/img",
+   "posterShape": "poster",
+   "releaseInfo": "1983",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Al Pacino (actor) with Heat (loved), The Irishman.\nShares F. Murray Abraham (actor) with Homeland, The Grand Budapest Hotel (loved), Moon Knight (loved).\nStreaming on Netflix.",
+   "runtime": "170 min"
   },
   {
    "id": "tt12415546",
@@ -558,6 +541,23 @@
    ],
    "description": "Shares Harrison Ford (actor) with Shrinking (loved), Blade Runner 2049, Blade Runner (loved), Cowboys & Aliens (loved).\nShares James Earl Jones (actor) with Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (loved).\nStreaming on Disney+.",
    "runtime": "132 min"
+  },
+  {
+   "id": "tt30472557",
+   "type": "movie",
+   "name": "Chainsaw Man - The Movie: Reze Arc",
+   "poster": "https://images.metahub.space/poster/medium/tt30472557/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action",
+    "Animation",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Shares Reina Ueda (actor) with Solo Leveling (loved).\nShares Hiroshi Seko (writer) with JUJUTSU KAISEN, Attack on Titan.\nStreaming on Crunchyroll.",
+   "runtime": "100 min"
   },
   {
    "id": "tt0112573",
@@ -640,21 +640,6 @@
    "runtime": "172 min"
   },
   {
-   "id": "tt0266697",
-   "type": "movie",
-   "name": "Kill Bill: Vol. 1",
-   "poster": "https://images.metahub.space/poster/medium/tt0266697/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.2",
-   "genres": [
-    "Action",
-    "Crime"
-   ],
-   "description": "Tone match: antihero.\nShares Quentin Tarantino (writer) with Inglourious Basterds (loved), Once Upon a Time... in Hollywood (loved)…\nStreaming on Disney+, YouTube TV, MovieSphere+.",
-   "runtime": "111 min"
-  },
-  {
    "id": "tt1745960",
    "type": "movie",
    "name": "Top Gun: Maverick",
@@ -668,6 +653,21 @@
    ],
    "description": "Shares Christopher McQuarrie (writer) with Edge of Tomorrow (loved), The Usual Suspects (loved), Reacher (liked)…\nShares Ehren Kruger (writer) with F1 (loved).\nStreaming on Netflix, Paramount+, YouTube TV.",
    "runtime": "131 min"
+  },
+  {
+   "id": "tt0266697",
+   "type": "movie",
+   "name": "Kill Bill: Vol. 1",
+   "poster": "https://images.metahub.space/poster/medium/tt0266697/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action",
+    "Crime"
+   ],
+   "description": "Shares Quentin Tarantino (writer) with Inglourious Basterds (loved), Once Upon a Time... in Hollywood (loved)…\nShares Quentin Tarantino (director) with Inglourious Basterds (loved), Once Upon a Time... in Hollywood (loved)…\nStreaming on Disney+, YouTube TV, MovieSphere+.",
+   "runtime": "111 min"
   },
   {
    "id": "tt0097576",
@@ -940,22 +940,6 @@
    "runtime": "153 min"
   },
   {
-   "id": "tt2820466",
-   "type": "movie",
-   "name": "Justice League: The Flashpoint Paradox",
-   "poster": "https://images.metahub.space/poster/medium/tt2820466/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.1",
-   "genres": [
-    "Action",
-    "Animation",
-    "Science Fiction"
-   ],
-   "description": "Tone match: animation-dark.\nShares Jay Oliva (director) with Man of Steel (liked), Ant-Man (liked), Deadpool (loved).\nStreaming on HBO Max.",
-   "runtime": "81 min"
-  },
-  {
    "id": "tt1979320",
    "type": "movie",
    "name": "Rush",
@@ -969,24 +953,6 @@
    ],
    "description": "Shares Brian Grazer (producer) with American Gangster (loved), 24 (loved), Cowboys & Aliens (loved).\nShares Tim Bevan (producer) with Tinker Tailor Soldier Spy (loved), O Brother, Where Art Thou? (loved)…",
    "runtime": "123 min"
-  },
-  {
-   "id": "tt0169858",
-   "type": "movie",
-   "name": "Neon Genesis Evangelion: The End of Evangelion",
-   "poster": "https://images.metahub.space/poster/medium/tt0169858/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "8.1",
-   "genres": [
-    "Action",
-    "Animation",
-    "Drama",
-    "Fantasy",
-    "Science Fiction"
-   ],
-   "description": "Tone match: animation-dark, cerebral, surreal.\nShares Hideaki Anno (writer) with Neon Genesis Evangelion.\nStreaming on Netflix, Criterion Channel.",
-   "runtime": "87 min"
   },
   {
    "id": "tt1291584",
@@ -1004,20 +970,20 @@
    "runtime": "140 min"
   },
   {
-   "id": "tt0015324",
+   "id": "tt2820466",
    "type": "movie",
-   "name": "Sherlock Jr.",
-   "poster": "https://images.metahub.space/poster/medium/tt0015324/img",
+   "name": "Justice League: The Flashpoint Paradox",
+   "poster": "https://images.metahub.space/poster/medium/tt2820466/img",
    "posterShape": "poster",
-   "releaseInfo": "1924",
+   "releaseInfo": "2013",
    "imdbRating": "8.1",
    "genres": [
     "Action",
-    "Comedy",
-    "Mystery"
+    "Animation",
+    "Science Fiction"
    ],
-   "description": "Tone match: surreal.\nShared genres: Action, Comedy, Mystery.\nStreaming on JustWatch TV+, FlixFling, TCM, IndieFlix, Kino Film Collection, IndieFlix Shorts, FILMBOX+ Now.",
-   "runtime": "45 min"
+   "description": "Shares Jay Oliva (director) with Man of Steel (liked), Ant-Man (liked), Deadpool (loved).\nShares Geoff Johns (producer) with Black Adam, Suicide Squad (loved).\nStreaming on HBO Max.",
+   "runtime": "81 min"
   },
   {
    "id": "tt0325980",
@@ -1034,6 +1000,24 @@
    ],
    "description": "Shares Jerry Bruckheimer (producer) with Black Hawk Down (loved), F1 (loved).\nShares Mike Stenson (producer) with Black Hawk Down (loved).\nStreaming on Disney+.",
    "runtime": "143 min"
+  },
+  {
+   "id": "tt0169858",
+   "type": "movie",
+   "name": "Neon Genesis Evangelion: The End of Evangelion",
+   "poster": "https://images.metahub.space/poster/medium/tt0169858/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Animation",
+    "Drama",
+    "Fantasy",
+    "Science Fiction"
+   ],
+   "description": "Shares Hideaki Anno (writer) with Neon Genesis Evangelion.\nShares Mitsuhisa Ishikawa (producer) with Attack on Titan.\nStreaming on Netflix, Criterion Channel.",
+   "runtime": "87 min"
   },
   {
    "id": "tt0073707",
@@ -1276,6 +1260,22 @@
    "runtime": "106 min"
   },
   {
+   "id": "tt0015324",
+   "type": "movie",
+   "name": "Sherlock Jr.",
+   "poster": "https://images.metahub.space/poster/medium/tt0015324/img",
+   "posterShape": "poster",
+   "releaseInfo": "1924",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Mystery"
+   ],
+   "description": "Shared genres: Action, Comedy, Mystery.\nStreaming on JustWatch TV+, FlixFling, TCM, IndieFlix, Kino Film Collection, IndieFlix Shorts, FILMBOX+ Now.",
+   "runtime": "45 min"
+  },
+  {
    "id": "tt3801314",
    "type": "movie",
    "name": "Kaththi",
@@ -1333,7 +1333,7 @@
     "Crime",
     "Thriller"
    ],
-   "description": "Tone match: antihero.\nShares Quentin Tarantino (writer) with Inglourious Basterds (loved), Once Upon a Time... in Hollywood (loved)…\nStreaming on Disney+, YouTube TV, MovieSphere+.",
+   "description": "Shares Quentin Tarantino (writer) with Inglourious Basterds (loved), Once Upon a Time... in Hollywood (loved)…\nShares Quentin Tarantino (director) with Inglourious Basterds (loved), Once Upon a Time... in Hollywood (loved)…\nStreaming on Disney+, YouTube TV, MovieSphere+.",
    "runtime": "136 min"
   },
   {
@@ -1353,23 +1353,6 @@
    "runtime": "120 min"
   },
   {
-   "id": "tt2458948",
-   "type": "movie",
-   "name": "Evangelion: 3.0+1.0 Thrice Upon a Time",
-   "poster": "https://images.metahub.space/poster/medium/tt2458948/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action",
-    "Animation",
-    "Drama",
-    "Science Fiction"
-   ],
-   "description": "Tone match: animation-dark, cerebral, surreal.\nShares Hideaki Anno (writer) with Neon Genesis Evangelion.",
-   "runtime": "155 min"
-  },
-  {
    "id": "tt0317705",
    "type": "movie",
    "name": "The Incredibles",
@@ -1385,22 +1368,6 @@
    ],
    "description": "Shares Brad Bird (writer) with The Iron Giant (loved).\nShares Brad Bird (director) with The Iron Giant (loved).\nStreaming on Disney+.",
    "runtime": "115 min"
-  },
-  {
-   "id": "tt0094625",
-   "type": "movie",
-   "name": "Akira",
-   "poster": "https://images.metahub.space/poster/medium/tt0094625/img",
-   "posterShape": "poster",
-   "releaseInfo": "1988",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action",
-    "Animation",
-    "Science Fiction"
-   ],
-   "description": "Tone match: animation-dark, cerebral, dystopian.\nShared genres: Action, Animation, Science Fiction.\nStreaming on Crunchyroll.",
-   "runtime": "124 min"
   },
   {
    "id": "tt0450259",
@@ -1435,6 +1402,23 @@
    ],
    "description": "Shares Hayao Miyazaki (writer) with Howl's Moving Castle (loved).\nShares Hayao Miyazaki (director) with Howl's Moving Castle (loved).\nStreaming on HBO Max.",
    "runtime": "125 min"
+  },
+  {
+   "id": "tt2458948",
+   "type": "movie",
+   "name": "Evangelion: 3.0+1.0 Thrice Upon a Time",
+   "poster": "https://images.metahub.space/poster/medium/tt2458948/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Animation",
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Shares Hideaki Anno (writer) with Neon Genesis Evangelion.\nShares Hideaki Anno (director) with Neon Genesis Evangelion.",
+   "runtime": "155 min"
   },
   {
    "id": "tt1555149",
@@ -1598,6 +1582,22 @@
    ],
    "description": "Shared genres: Action, Crime, Thriller.",
    "runtime": "148 min"
+  },
+  {
+   "id": "tt0366840",
+   "type": "movie",
+   "name": "Okkadu",
+   "poster": "https://images.metahub.space/poster/medium/tt0366840/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Drama",
+    "Romance"
+   ],
+   "description": "Shared genres: Action, Drama, Romance.\nStreaming on Sun Nxt.",
+   "runtime": "170 min"
   }
  ]
 }

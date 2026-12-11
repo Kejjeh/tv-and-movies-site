@@ -46,23 +46,6 @@
    "runtime": "Miniseries, 10 episodes"
   },
   {
-   "id": "tt0096633",
-   "type": "series",
-   "name": "Legend of the Galactic Heroes",
-   "poster": "https://images.metahub.space/poster/medium/tt0096633/img",
-   "posterShape": "poster",
-   "releaseInfo": "1988",
-   "imdbRating": "9.0",
-   "genres": [
-    "Animation",
-    "Drama",
-    "Sci-Fi & Fantasy",
-    "War & Politics"
-   ],
-   "description": "Tone match: animation-dark, dystopian.\nNarrative match: civilization-is-a-story, empires-decline, revolution-last-resort.",
-   "runtime": "4 seasons, 110 episodes"
-  },
-  {
    "id": "tt0098769",
    "type": "series",
    "name": "The Civil War",
@@ -92,6 +75,23 @@
    ],
    "description": "Shared genres: Crime, Drama, War & Politics.",
    "runtime": "2 seasons, 57 episodes"
+  },
+  {
+   "id": "tt0096633",
+   "type": "series",
+   "name": "Legend of the Galactic Heroes",
+   "poster": "https://images.metahub.space/poster/medium/tt0096633/img",
+   "posterShape": "poster",
+   "releaseInfo": "1988",
+   "imdbRating": "9.0",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Sci-Fi & Fantasy",
+    "War & Politics"
+   ],
+   "description": "Shared genres: Animation, Drama, Sci-Fi & Fantasy, War & Politics.",
+   "runtime": "4 seasons, 110 episodes"
   },
   {
    "id": "tt2063241",
@@ -124,23 +124,6 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
-   "id": "tt10233448",
-   "type": "series",
-   "name": "Vinland Saga",
-   "poster": "https://images.metahub.space/poster/medium/tt10233448/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.8",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Tone match: animation-dark.\nNarrative match: moral-injury, nature-reasserts-itself, power-demands-cruelty (+3 more).\nStreaming on Netflix, Prime Video, Hulu, Crunchyroll, HiDive, Hidive.",
-   "runtime": "2 seasons, 48 episodes"
-  },
-  {
    "id": "tt0074006",
    "type": "series",
    "name": "I, Claudius",
@@ -154,6 +137,23 @@
    ],
    "description": "Shares Margaret Tyzack (actor) with 2001: A Space Odyssey (loved).\nShares Derek Jacobi (actor) with Gladiator (loved), Murder on the Orient Express (liked).\nStreaming on Spectrum On Demand.",
    "runtime": "Miniseries, 12 episodes"
+  },
+  {
+   "id": "tt10233448",
+   "type": "series",
+   "name": "Vinland Saga",
+   "poster": "https://images.metahub.space/poster/medium/tt10233448/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.8",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Shares Taito Ban (actor) with Solo Leveling (loved).\nShares Hiroshi Seko (writer) with JUJUTSU KAISEN, Attack on Titan.\nStreaming on Netflix, Prime Video, Hulu, Crunchyroll, HiDive, Hidive.",
+   "runtime": "2 seasons, 48 episodes"
   },
   {
    "id": "tt0081834",
@@ -473,6 +473,22 @@
    "runtime": "Miniseries, 3 episodes"
   },
   {
+   "id": "tt0374463",
+   "type": "series",
+   "name": "The Pacific",
+   "poster": "https://images.metahub.space/poster/medium/tt0374463/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Shares Graham Yost (writer) with The Americans, Slow Horses, Silo (loved).\nShares George Pelecanos (writer) with The Wire (loved), Bosch.\nStreaming on HBO Max.",
+   "runtime": "Miniseries, 10 episodes"
+  },
+  {
    "id": "tt8694364",
    "type": "series",
    "name": "Years and Years",
@@ -485,7 +501,7 @@
     "Sci-Fi & Fantasy",
     "War & Politics"
    ],
-   "description": "Tone match: dystopian.\nNarrative match: civilization-is-a-story, complicity-by-inaction, conspiracy-destroys-you (+4 more).\nStreaming on HBO Max.",
+   "description": "Shares Simon Cellan Jones (director) with The Expanse (loved), The Diplomat.\nShares Simon Cellan Jones (producer) with The Expanse (loved), The Diplomat.\nStreaming on HBO Max.",
    "runtime": "Miniseries, 6 episodes"
   },
   {
@@ -501,24 +517,8 @@
     "Drama",
     "War & Politics"
    ],
-   "description": "Tone match: paranoid.\nNarrative match: complicity-by-inaction, moral-injury, radicalization-arc (+1 more).\nStreaming on Netflix.",
+   "description": "Shares Assaf Bernstein (director) with Warrior (loved).\nShared genres: Action & Adventure, Drama, War & Politics.\nStreaming on Netflix.",
    "runtime": "5 seasons, 59 episodes"
-  },
-  {
-   "id": "tt0374463",
-   "type": "series",
-   "name": "The Pacific",
-   "poster": "https://images.metahub.space/poster/medium/tt0374463/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Shares Graham Yost (writer) with The Americans, Slow Horses, Silo (loved).\nShares George Pelecanos (writer) with The Wire (loved), Bosch.\nStreaming on HBO Max.",
-   "runtime": "Miniseries, 10 episodes"
   },
   {
    "id": "tt13718450",
@@ -674,7 +674,7 @@
     "Drama",
     "War & Politics"
    ],
-   "description": "Tone match: paranoid.\nNarrative match: complicity-by-inaction, conspiracy-destroys-you, moral-injury (+2 more).\nStreaming on Hulu.",
+   "description": "Shares Shannon Houston (writer) with Lovecraft Country (loved).\nShares John Dahl (director) with Battlestar Galactica, For All Mankind, The Americans, Homeland, Breaking Bad…\nStreaming on Hulu.",
    "runtime": "Miniseries, 10 episodes"
   },
   {
@@ -725,22 +725,6 @@
    "runtime": "2 seasons, 12 episodes"
   },
   {
-   "id": "tt3021686",
-   "type": "series",
-   "name": "The Honourable Woman",
-   "poster": "https://images.metahub.space/poster/medium/tt3021686/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "7.9",
-   "genres": [
-    "Crime",
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Tone match: paranoid.\nNarrative match: complicity-by-inaction, conspiracy-destroys-you, tradecraft.\nStreaming on Prime Video.",
-   "runtime": "Miniseries, 8 episodes"
-  },
-  {
    "id": "tt2492296",
    "type": "series",
    "name": "Show Me a Hero",
@@ -770,6 +754,22 @@
    ],
    "description": "Shares Tom McCarthy (creator) with 2012 (loved).\nShares Tom McCarthy (writer) with 2012 (loved).",
    "runtime": "Miniseries, 7 episodes"
+  },
+  {
+   "id": "tt3021686",
+   "type": "series",
+   "name": "The Honourable Woman",
+   "poster": "https://images.metahub.space/poster/medium/tt3021686/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "7.9",
+   "genres": [
+    "Crime",
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Shares Polly Hill (producer) with The Night Manager, The Last Kingdom (loved).\nShares Maggie Gyllenhaal (actor) with The Dark Knight (loved), Donnie Darko (loved).\nStreaming on Prime Video.",
+   "runtime": "Miniseries, 8 episodes"
   },
   {
    "id": "tt6473344",
@@ -910,23 +910,6 @@
    "runtime": "1 season, 9 episodes"
   },
   {
-   "id": "tt3159736",
-   "type": "series",
-   "name": "The Game",
-   "poster": "https://images.metahub.space/poster/medium/tt3159736/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "7.7",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Tone match: paranoid.\nNarrative match: conspiracy-destroys-you, gaslit-reality, tradecraft.",
-   "runtime": "Miniseries, 6 episodes"
-  },
-  {
    "id": "tt3231564",
    "type": "series",
    "name": "Manhattan",
@@ -940,6 +923,21 @@
    ],
    "description": "Shares Mark Lafferty (writer) with Halt and Catch Fire (loved).\nShares Tom Spezialy (writer) with The Leftovers (loved), Watchmen.\nStreaming on Prime Video, AMC+, Lionsgate+, Howdy.",
    "runtime": "2 seasons, 23 episodes"
+  },
+  {
+   "id": "tt2568204",
+   "type": "series",
+   "name": "Tyrant",
+   "poster": "https://images.metahub.space/poster/medium/tt2568204/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Shares David Fury (writer) with Fringe, Homeland, Buffy the Vampire Slayer, 24 (loved), Lost (started), Hannibal (loved).\nShares Peter Noah (writer) with The Diplomat, The West Wing (loved).",
+   "runtime": "3 seasons, 32 episodes"
   },
   {
    "id": "tt5056196",
@@ -958,21 +956,6 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
-   "id": "tt2568204",
-   "type": "series",
-   "name": "Tyrant",
-   "poster": "https://images.metahub.space/poster/medium/tt2568204/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "7.7",
-   "genres": [
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Shares David Fury (writer) with Fringe, Homeland, Buffy the Vampire Slayer, 24 (loved), Lost (started), Hannibal (loved).\nShares Peter Noah (writer) with The Diplomat, The West Wing (loved).",
-   "runtime": "3 seasons, 32 episodes"
-  },
-  {
    "id": "tt2372220",
    "type": "series",
    "name": "The White Queen",
@@ -988,19 +971,21 @@
    "runtime": "Miniseries, 10 episodes"
   },
   {
-   "id": "tt4192998",
+   "id": "tt3159736",
    "type": "series",
-   "name": "Occupied",
-   "poster": "https://images.metahub.space/poster/medium/tt4192998/img",
+   "name": "The Game",
+   "poster": "https://images.metahub.space/poster/medium/tt3159736/img",
    "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "7.6",
+   "releaseInfo": "2014",
+   "imdbRating": "7.7",
    "genres": [
+    "Comedy",
+    "Crime",
     "Drama",
     "War & Politics"
    ],
-   "description": "Tone match: dystopian, paranoid.\nNarrative match: revolution-last-resort.\nStreaming on Prime Video.",
-   "runtime": "3 seasons, 24 episodes"
+   "description": "Shares Brian Cox (actor) with Succession (loved), Zodiac (loved), The Bourne Identity (loved)…\nShares Paul Ritter (actor) with Chernobyl (loved).",
+   "runtime": "Miniseries, 6 episodes"
   },
   {
    "id": "tt5830254",
@@ -1032,6 +1017,21 @@
    ],
    "description": "Shares Edgar Ramírez (actor) with The Bourne Ultimatum (loved).\nShared genres: Crime, Drama, War & Politics.",
    "runtime": "Miniseries, 3 episodes"
+  },
+  {
+   "id": "tt4192998",
+   "type": "series",
+   "name": "Occupied",
+   "poster": "https://images.metahub.space/poster/medium/tt4192998/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Shared genres: Drama, War & Politics.\nStreaming on Prime Video.",
+   "runtime": "3 seasons, 24 episodes"
   },
   {
    "id": "tt9174536",

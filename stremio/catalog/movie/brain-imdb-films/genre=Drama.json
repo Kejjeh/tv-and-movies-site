@@ -27,7 +27,7 @@
     "Crime",
     "Drama"
    ],
-   "description": "Tone match: antihero.\nShares Al Pacino (actor) with Heat (loved), The Irishman.\nStreaming on fuboTV, Paramount+.",
+   "description": "Shares Al Pacino (actor) with Heat (loved), The Irishman.\nShares Robert Duvall (actor) with Thank You for Smoking (loved), Jack Reacher (liked).\nStreaming on fuboTV, Paramount+.",
    "runtime": "175 min"
   },
   {
@@ -57,7 +57,7 @@
     "Crime",
     "Drama"
    ],
-   "description": "Tone match: antihero.\nShares Robert De Niro (actor) with GoodFellas (loved), Casino (loved), Heat (loved), The Irishman, Joker (loved).\nStreaming on fuboTV, Paramount+.",
+   "description": "Shares Robert De Niro (actor) with GoodFellas (loved), Casino (loved), Heat (loved), The Irishman, Joker (loved).\nShares Al Pacino (actor) with Heat (loved), The Irishman.\nStreaming on fuboTV, Paramount+.",
    "runtime": "202 min"
   },
   {
@@ -322,6 +322,22 @@
    ],
    "description": "Shares Frank Darabont (writer) with Stranger Things, Collateral (loved).\nShares David Valdes (producer) with Avatar: The Way of Water (loved).",
    "runtime": "189 min"
+  },
+  {
+   "id": "tt0102926",
+   "type": "movie",
+   "name": "The Silence of the Lambs",
+   "poster": "https://images.metahub.space/poster/medium/tt0102926/img",
+   "posterShape": "poster",
+   "releaseInfo": "1991",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shares Jonathan Demme (director) with Adaptation. (loved).\nShares Ron Bozman (producer) with Succession (loved).\nStreaming on fuboTV, MGM+, Philo.",
+   "runtime": "119 min"
   },
   {
    "id": "tt0073486",
@@ -645,22 +661,6 @@
    "runtime": "92 min"
   },
   {
-   "id": "tt0095327",
-   "type": "movie",
-   "name": "Grave of the Fireflies",
-   "poster": "https://images.metahub.space/poster/medium/tt0095327/img",
-   "posterShape": "poster",
-   "releaseInfo": "1988",
-   "imdbRating": "8.5",
-   "genres": [
-    "Animation",
-    "Drama",
-    "War"
-   ],
-   "description": "Tone match: animation-dark.\nShared genres: Animation, Drama, War.\nStreaming on Netflix.",
-   "runtime": "89 min"
-  },
-  {
    "id": "tt1675434",
    "type": "movie",
    "name": "The Intouchables",
@@ -943,6 +943,22 @@
    "runtime": "131 min"
   },
   {
+   "id": "tt0095327",
+   "type": "movie",
+   "name": "Grave of the Fireflies",
+   "poster": "https://images.metahub.space/poster/medium/tt0095327/img",
+   "posterShape": "poster",
+   "releaseInfo": "1988",
+   "imdbRating": "8.5",
+   "genres": [
+    "Animation",
+    "Drama",
+    "War"
+   ],
+   "description": "Shared genres: Animation, Drama, War.\nStreaming on Netflix.",
+   "runtime": "89 min"
+  },
+  {
    "id": "tt44090278",
    "type": "movie",
    "name": "Baththa",
@@ -1001,6 +1017,21 @@
    "runtime": "88 min"
   },
   {
+   "id": "tt0078788",
+   "type": "movie",
+   "name": "Apocalypse Now",
+   "poster": "https://images.metahub.space/poster/medium/tt0078788/img",
+   "posterShape": "poster",
+   "releaseInfo": "1979",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Shares Harrison Ford (actor) with Shrinking (loved), Blade Runner 2049, Blade Runner (loved), Cowboys & Aliens (loved).\nShares Laurence Fishburne (actor) with The Matrix (loved), The Matrix Reloaded (loved), The Matrix Revolutions (loved)…\nStreaming on Paramount+, Lionsgate+, Howdy.",
+   "runtime": "147 min"
+  },
+  {
    "id": "tt0405094",
    "type": "movie",
    "name": "The Lives of Others",
@@ -1048,6 +1079,20 @@
    "runtime": "106 min"
   },
   {
+   "id": "tt8267604",
+   "type": "movie",
+   "name": "Capernaum",
+   "poster": "https://images.metahub.space/poster/medium/tt8267604/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Shares Danny Glover (producer) with Sorry to Bother You (loved), The Royal Tenenbaums (liked), 2012 (loved).\nShares Candice Abela-Mikati (producer) with Under the Silver Lake (loved).",
+   "runtime": "126 min"
+  },
+  {
    "id": "tt0346336",
    "type": "movie",
    "name": "The Best of Youth",
@@ -1062,20 +1107,6 @@
    ],
    "description": "Shared genres: Drama, History, Romance.",
    "runtime": "367 min"
-  },
-  {
-   "id": "tt8267604",
-   "type": "movie",
-   "name": "Capernaum",
-   "poster": "https://images.metahub.space/poster/medium/tt8267604/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "8.4",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Shares Danny Glover (producer) with Sorry to Bother You (loved), The Royal Tenenbaums (liked), 2012 (loved).\nShares Candice Abela-Mikati (producer) with Under the Silver Lake (loved).",
-   "runtime": "126 min"
   },
   {
    "id": "tt11580854",
@@ -1446,40 +1477,8 @@
     "Crime",
     "Drama"
    ],
-   "description": "Tone match: antihero.\nShares Al Pacino (actor) with Heat (loved), The Irishman.\nStreaming on Netflix.",
+   "description": "Shares Al Pacino (actor) with Heat (loved), The Irishman.\nShares F. Murray Abraham (actor) with Homeland, The Grand Budapest Hotel (loved), Moon Knight (loved).\nStreaming on Netflix.",
    "runtime": "170 min"
-  },
-  {
-   "id": "tt0087843",
-   "type": "movie",
-   "name": "Once Upon a Time in America",
-   "poster": "https://images.metahub.space/poster/medium/tt0087843/img",
-   "posterShape": "poster",
-   "releaseInfo": "1984",
-   "imdbRating": "8.3",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nShares Arnon Milchan (producer) with The Lighthouse, Gone Girl (loved), Heat (loved), Fight Club…\nStreaming on Prime Video.",
-   "runtime": "139 min"
-  },
-  {
-   "id": "tt0091251",
-   "type": "movie",
-   "name": "Come and See",
-   "poster": "https://images.metahub.space/poster/medium/tt0091251/img",
-   "posterShape": "poster",
-   "releaseInfo": "1985",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama",
-    "History",
-    "Horror",
-    "War"
-   ],
-   "description": "Tone match: surreal.\nShared genres: Drama, History, Horror, War.\nStreaming on Criterion Channel.",
-   "runtime": "142 min"
   },
   {
    "id": "tt1255953",
@@ -1515,6 +1514,21 @@
    "runtime": "122 min"
   },
   {
+   "id": "tt0087843",
+   "type": "movie",
+   "name": "Once Upon a Time in America",
+   "poster": "https://images.metahub.space/poster/medium/tt0087843/img",
+   "posterShape": "poster",
+   "releaseInfo": "1984",
+   "imdbRating": "8.3",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Arnon Milchan (producer) with The Lighthouse, Gone Girl (loved), Heat (loved), Fight Club…\nShares Robert De Niro (actor) with GoodFellas (loved), Casino (loved), Heat (loved), The Irishman, Joker (loved).\nStreaming on Prime Video.",
+   "runtime": "139 min"
+  },
+  {
    "id": "tt8503618",
    "type": "movie",
    "name": "Hamilton",
@@ -1528,20 +1542,6 @@
    ],
    "description": "Shares Jonathan Groff (actor) with MINDHUNTER (loved), The Matrix Resurrections.\nShares Jasmine Cephas Jones (actor) with Lanterns (loved).\nStreaming on Disney+.",
    "runtime": "160 min"
-  },
-  {
-   "id": "tt2106476",
-   "type": "movie",
-   "name": "The Hunt",
-   "poster": "https://images.metahub.space/poster/medium/tt2106476/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Shares Tobias Lindholm (writer) with MINDHUNTER (loved).\nShares Mads Mikkelsen (actor) with Hannibal (loved), Casino Royale (loved), Doctor Strange (loved)…\nStreaming on Magnolia Selects.",
-   "runtime": "116 min"
   }
  ]
 }

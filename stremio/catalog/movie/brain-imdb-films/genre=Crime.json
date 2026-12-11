@@ -27,7 +27,7 @@
     "Crime",
     "Drama"
    ],
-   "description": "Tone match: antihero.\nShares Al Pacino (actor) with Heat (loved), The Irishman.\nStreaming on fuboTV, Paramount+.",
+   "description": "Shares Al Pacino (actor) with Heat (loved), The Irishman.\nShares Robert Duvall (actor) with Thank You for Smoking (loved), Jack Reacher (liked).\nStreaming on fuboTV, Paramount+.",
    "runtime": "175 min"
   },
   {
@@ -42,7 +42,7 @@
     "Crime",
     "Drama"
    ],
-   "description": "Tone match: antihero.\nShares Robert De Niro (actor) with GoodFellas (loved), Casino (loved), Heat (loved), The Irishman, Joker (loved).\nStreaming on fuboTV, Paramount+.",
+   "description": "Shares Robert De Niro (actor) with GoodFellas (loved), Casino (loved), Heat (loved), The Irishman, Joker (loved).\nShares Al Pacino (actor) with Heat (loved), The Irishman.\nStreaming on fuboTV, Paramount+.",
    "runtime": "202 min"
   },
   {
@@ -139,6 +139,22 @@
    ],
    "description": "Shares Frank Darabont (writer) with Stranger Things, Collateral (loved).\nShares David Valdes (producer) with Avatar: The Way of Water (loved).",
    "runtime": "189 min"
+  },
+  {
+   "id": "tt0102926",
+   "type": "movie",
+   "name": "The Silence of the Lambs",
+   "poster": "https://images.metahub.space/poster/medium/tt0102926/img",
+   "posterShape": "poster",
+   "releaseInfo": "1991",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Shares Jonathan Demme (director) with Adaptation. (loved).\nShares Ron Bozman (producer) with Succession (loved).\nStreaming on fuboTV, MGM+, Philo.",
+   "runtime": "119 min"
   },
   {
    "id": "tt15097216",
@@ -393,7 +409,7 @@
     "Crime",
     "Drama"
    ],
-   "description": "Tone match: antihero.\nShares Al Pacino (actor) with Heat (loved), The Irishman.\nStreaming on Netflix.",
+   "description": "Shares Al Pacino (actor) with Heat (loved), The Irishman.\nShares F. Murray Abraham (actor) with Homeland, The Grand Budapest Hotel (loved), Moon Knight (loved).\nStreaming on Netflix.",
    "runtime": "170 min"
   },
   {
@@ -408,7 +424,7 @@
     "Crime",
     "Drama"
    ],
-   "description": "Tone match: antihero.\nShares Arnon Milchan (producer) with The Lighthouse, Gone Girl (loved), Heat (loved), Fight Club…\nStreaming on Prime Video.",
+   "description": "Shares Arnon Milchan (producer) with The Lighthouse, Gone Girl (loved), Heat (loved), Fight Club…\nShares Robert De Niro (actor) with GoodFellas (loved), Casino (loved), Heat (loved), The Irishman, Joker (loved).\nStreaming on Prime Video.",
    "runtime": "139 min"
   },
   {
@@ -565,7 +581,7 @@
     "Action",
     "Crime"
    ],
-   "description": "Tone match: antihero.\nShares Quentin Tarantino (writer) with Inglourious Basterds (loved), Once Upon a Time... in Hollywood (loved)…\nStreaming on Disney+, YouTube TV, MovieSphere+.",
+   "description": "Shares Quentin Tarantino (writer) with Inglourious Basterds (loved), Once Upon a Time... in Hollywood (loved)…\nShares Quentin Tarantino (director) with Inglourious Basterds (loved), Once Upon a Time... in Hollywood (loved)…\nStreaming on Disney+, YouTube TV, MovieSphere+.",
    "runtime": "111 min"
   },
   {
@@ -580,7 +596,7 @@
     "Crime",
     "Drama"
    ],
-   "description": "Tone match: antihero.\nShares Martin Scorsese (director) with Uncut Gems, GoodFellas (loved), Casino (loved), The Departed (loved)…\nStreaming on Sony Pictures Core.",
+   "description": "Shares Martin Scorsese (director) with Uncut Gems, GoodFellas (loved), Casino (loved), The Departed (loved)…\nShares Albert Brooks (actor) with Drive (loved).\nStreaming on Sony Pictures Core.",
    "runtime": "114 min"
   },
   {
@@ -962,21 +978,6 @@
    "runtime": "82 min"
   },
   {
-   "id": "tt0120735",
-   "type": "movie",
-   "name": "Lock, Stock and Two Smoking Barrels",
-   "poster": "https://images.metahub.space/poster/medium/tt0120735/img",
-   "posterShape": "poster",
-   "releaseInfo": "1998",
-   "imdbRating": "8.1",
-   "genres": [
-    "Comedy",
-    "Crime"
-   ],
-   "description": "Tone match: antihero.\nShares Guy Ritchie (writer) with MobLand, Snatch (loved), Sherlock Holmes (loved)…",
-   "runtime": "105 min"
-  },
-  {
    "id": "tt5027774",
    "type": "movie",
    "name": "Three Billboards Outside Ebbing, Missouri",
@@ -1008,6 +1009,21 @@
    "runtime": "117 min"
   },
   {
+   "id": "tt0120735",
+   "type": "movie",
+   "name": "Lock, Stock and Two Smoking Barrels",
+   "poster": "https://images.metahub.space/poster/medium/tt0120735/img",
+   "posterShape": "poster",
+   "releaseInfo": "1998",
+   "imdbRating": "8.1",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ],
+   "description": "Shares Guy Ritchie (writer) with MobLand, Snatch (loved), Sherlock Holmes (loved)…\nShares Guy Ritchie (director) with MobLand, Snatch (loved), Sherlock Holmes (loved)…",
+   "runtime": "105 min"
+  },
+  {
    "id": "tt0117951",
    "type": "movie",
    "name": "Trainspotting",
@@ -1021,22 +1037,6 @@
    ],
    "description": "Shares Danny Boyle (director) with 28 Years Later (loved), 28 Days Later (loved).\nShares Andrew Macdonald (producer) with Devs, Annihilation, Ex Machina, Civil War (loved), Warfare (loved)…\nStreaming on Criterion Channel.",
    "runtime": "94 min"
-  },
-  {
-   "id": "tt0042876",
-   "type": "movie",
-   "name": "Rashomon",
-   "poster": "https://images.metahub.space/poster/medium/tt0042876/img",
-   "posterShape": "poster",
-   "releaseInfo": "1950",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Tone match: cerebral.\nShared genres: Crime, Drama, Mystery.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "88 min"
   },
   {
    "id": "tt0353969",
@@ -1279,6 +1279,22 @@
    "runtime": "89 min"
   },
   {
+   "id": "tt0042876",
+   "type": "movie",
+   "name": "Rashomon",
+   "poster": "https://images.metahub.space/poster/medium/tt0042876/img",
+   "posterShape": "poster",
+   "releaseInfo": "1950",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Shared genres: Crime, Drama, Mystery.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "88 min"
+  },
+  {
    "id": "tt0378194",
    "type": "movie",
    "name": "Kill Bill: Vol. 2",
@@ -1291,7 +1307,7 @@
     "Crime",
     "Thriller"
    ],
-   "description": "Tone match: antihero.\nShares Quentin Tarantino (writer) with Inglourious Basterds (loved), Once Upon a Time... in Hollywood (loved)…\nStreaming on Disney+, YouTube TV, MovieSphere+.",
+   "description": "Shares Quentin Tarantino (writer) with Inglourious Basterds (loved), Once Upon a Time... in Hollywood (loved)…\nShares Quentin Tarantino (director) with Inglourious Basterds (loved), Once Upon a Time... in Hollywood (loved)…\nStreaming on Disney+, YouTube TV, MovieSphere+.",
    "runtime": "136 min"
   },
   {
@@ -1308,23 +1324,6 @@
    ],
    "description": "Shares Bob Weinstein (producer) with Inglourious Basterds (loved), Django Unchained (loved), Pulp Fiction…\nShares Harvey Weinstein (producer) with Inglourious Basterds (loved), Django Unchained (loved), Pulp Fiction…\nStreaming on MGM+.",
    "runtime": "124 min"
-  },
-  {
-   "id": "tt0010323",
-   "type": "movie",
-   "name": "The Cabinet of Dr. Caligari",
-   "poster": "https://images.metahub.space/poster/medium/tt0010323/img",
-   "posterShape": "poster",
-   "releaseInfo": "1920",
-   "imdbRating": "8.0",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Horror",
-    "Thriller"
-   ],
-   "description": "Tone match: surreal.\nShared genres: Crime, Drama, Horror, Thriller.\nStreaming on fuboTV, Philo, Fandor, Screambox, Eternal Family, Shudder, Kino Film Collection, Midnight Pulp, Bloodstream, Artiflix, Cineverse.",
-   "runtime": "76 min"
   },
   {
    "id": "tt0276919",

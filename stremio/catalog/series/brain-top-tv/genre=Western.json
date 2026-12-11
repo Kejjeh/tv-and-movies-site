@@ -1,39 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt0348914",
-   "type": "series",
-   "name": "Deadwood",
-   "poster": "https://images.metahub.space/poster/medium/tt0348914/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "8.6",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Western"
-   ],
-   "description": "Tone match: antihero.\nNarrative match: civilization-is-a-story, empires-decline, past-wont-stay-buried (+2 more).\nStreaming on HBO Max.",
-   "runtime": "3 seasons, 36 episodes"
-  },
-  {
-   "id": "tt0805663",
-   "type": "series",
-   "name": "Jericho",
-   "poster": "https://images.metahub.space/poster/medium/tt0805663/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "7.9",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Mystery",
-    "Western"
-   ],
-   "description": "Tone match: dystopian.\nNarrative match: regular-people-stepping-up.\nStreaming on Paramount+.",
-   "runtime": "2 seasons, 29 episodes"
-  },
-  {
    "id": "tt18335752",
    "type": "series",
    "name": "1923",
@@ -77,6 +44,22 @@
    ],
    "description": "Shares Taylor Sheridan (creator) with Landman, Sicario (loved), Mayor of Kingstown (loved), Lioness (liked).\nShares Taylor Sheridan (writer) with Landman, Sicario (loved), Mayor of Kingstown (loved), Lioness (liked).\nStreaming on Paramount+.",
    "runtime": "Miniseries, 10 episodes"
+  },
+  {
+   "id": "tt0348914",
+   "type": "series",
+   "name": "Deadwood",
+   "poster": "https://images.metahub.space/poster/medium/tt0348914/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Western"
+   ],
+   "description": "Shares David Milch (creator) with True Detective (loved).\nShares W. Earl Brown (writer) with Being John Malkovich (loved).\nStreaming on HBO Max.",
+   "runtime": "3 seasons, 36 episodes"
   },
   {
    "id": "tt4236770",
@@ -170,6 +153,23 @@
    ],
    "description": "Shares Steve Buscemi (actor) with The Big Lebowski, Reservoir Dogs (loved), The Sopranos (started), Portlandia (loved)…\nShares Danny Glover (actor) with Sorry to Bother You (loved), The Royal Tenenbaums (liked), 2012 (loved).\nStreaming on Prime Video, fuboTV, Peacock, UP Faith & Family, Peacock Premium+, Shout! Factory.",
    "runtime": "Miniseries, 4 episodes"
+  },
+  {
+   "id": "tt0805663",
+   "type": "series",
+   "name": "Jericho",
+   "poster": "https://images.metahub.space/poster/medium/tt0805663/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Mystery",
+    "Western"
+   ],
+   "description": "Shares Rob Fresco (writer) with Heroes (loved).\nShares Helen Shaver (director) with Westworld (loved), Travelers, The Outer Limits, Person of Interest (loved).\nStreaming on Paramount+.",
+   "runtime": "2 seasons, 29 episodes"
   },
   {
    "id": "tt1985443",

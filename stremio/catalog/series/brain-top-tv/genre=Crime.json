@@ -1,507 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt1389371",
-   "type": "series",
-   "name": "Rubicon",
-   "poster": "https://images.metahub.space/poster/medium/tt1389371/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "7.9",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Tone match: paranoid.\nNarrative match: conspiracy-destroys-you, system-grinds-you-down, tradecraft.\nStreaming on AMC+.",
-   "runtime": "1 season, 13 episodes"
-  },
-  {
-   "id": "tt0979432",
-   "type": "series",
-   "name": "Boardwalk Empire",
-   "poster": "https://images.metahub.space/poster/medium/tt0979432/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.6",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nNarrative match: civilization-is-a-story, empires-decline, failed-fathers (+3 more).\nStreaming on HBO Max.",
-   "runtime": "5 seasons, 56 episodes"
-  },
-  {
-   "id": "tt0348914",
-   "type": "series",
-   "name": "Deadwood",
-   "poster": "https://images.metahub.space/poster/medium/tt0348914/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "8.6",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Western"
-   ],
-   "description": "Tone match: antihero.\nNarrative match: civilization-is-a-story, empires-decline, past-wont-stay-buried (+2 more).\nStreaming on HBO Max.",
-   "runtime": "3 seasons, 36 episodes"
-  },
-  {
-   "id": "tt1489428",
-   "type": "series",
-   "name": "Justified",
-   "poster": "https://images.metahub.space/poster/medium/tt1489428/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.6",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nNarrative match: empires-decline, failed-fathers, man-against-the-world (+6 more).\nStreaming on Hulu.",
-   "runtime": "6 seasons, 78 episodes"
-  },
-  {
-   "id": "tt0925266",
-   "type": "series",
-   "name": "Pushing Daisies",
-   "poster": "https://images.metahub.space/poster/medium/tt0925266/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: surreal.\nNarrative match: emotionally-brutal-comedy, found-family, love-as-only-weapon.",
-   "runtime": "2 seasons, 22 episodes"
-  },
-  {
-   "id": "tt2017109",
-   "type": "series",
-   "name": "Banshee",
-   "poster": "https://images.metahub.space/poster/medium/tt2017109/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nNarrative match: failed-fathers, man-against-the-world, masculinity-in-crisis (+5 more).\nStreaming on Spectrum On Demand, HBO Max.",
-   "runtime": "4 seasons, 38 episodes"
-  },
-  {
-   "id": "tt4998350",
-   "type": "series",
-   "name": "The Deuce",
-   "poster": "https://images.metahub.space/poster/medium/tt4998350/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nNarrative match: empires-decline, masculinity-in-crisis, power-demands-cruelty (+2 more).\nStreaming on HBO Max.",
-   "runtime": "3 seasons, 25 episodes"
-  },
-  {
-   "id": "tt0914387",
-   "type": "series",
-   "name": "Damages",
-   "poster": "https://images.metahub.space/poster/medium/tt0914387/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Tone match: antihero.\nNarrative match: corporate-hellscape, failed-fathers, obsession-that-consumes (+2 more).\nStreaming on Prime Video, Hulu.",
-   "runtime": "5 seasons, 59 episodes"
-  },
-  {
-   "id": "tt2980696",
-   "type": "series",
-   "name": "Quarry",
-   "poster": "https://images.metahub.space/poster/medium/tt2980696/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nNarrative match: man-against-the-world, masculinity-in-crisis, moral-injury (+4 more).\nStreaming on Cinemax, Spectrum On Demand.",
-   "runtime": "1 season, 8 episodes"
-  },
-  {
-   "id": "tt15435876",
-   "type": "series",
-   "name": "The Penguin",
-   "poster": "https://images.metahub.space/poster/medium/tt15435876/img",
-   "posterShape": "poster",
-   "releaseInfo": "2024",
-   "imdbRating": "8.6",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero, paranoid.\nShares Nick Towne (writer) with Preacher (loved).\nStreaming on HBO Max, Spectrum On Demand.",
-   "runtime": "Miniseries, 8 episodes"
-  },
-  {
-   "id": "tt1255913",
-   "type": "series",
-   "name": "Bored to Death",
-   "poster": "https://images.metahub.space/poster/medium/tt1255913/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "7.8",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Tone match: antihero, surreal.\nNarrative match: emotionally-brutal-comedy, masculinity-in-crisis, nihilist-comedy (+1 more).\nStreaming on HBO Max.",
-   "runtime": "3 seasons, 24 episodes"
-  },
-  {
-   "id": "tt2183404",
-   "type": "series",
-   "name": "Rectify",
-   "poster": "https://images.metahub.space/poster/medium/tt2183404/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.3",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nNarrative match: failed-fathers, masculinity-in-crisis, moral-injury (+4 more).\nStreaming on Netflix, Philo, AMC+, Spectrum On Demand.",
-   "runtime": "4 seasons, 30 episodes"
-  },
-  {
-   "id": "tt2887954",
-   "type": "series",
-   "name": "Tokyo Vice",
-   "poster": "https://images.metahub.space/poster/medium/tt2887954/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nNarrative match: empires-decline, failed-fathers, man-against-the-world (+8 more).\nStreaming on HBO Max.",
-   "runtime": "2 seasons, 18 episodes"
-  },
-  {
-   "id": "tt8001106",
-   "type": "series",
-   "name": "Giri/Haji",
-   "poster": "https://images.metahub.space/poster/medium/tt8001106/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "7.8",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: paranoid.\nNarrative match: tradecraft.\nStreaming on Netflix.",
-   "runtime": "Miniseries, 8 episodes"
-  },
-  {
-   "id": "tt0286486",
-   "type": "series",
-   "name": "The Shield",
-   "poster": "https://images.metahub.space/poster/medium/tt0286486/img",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "imdbRating": "8.7",
-   "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nNarrative match: failed-fathers, masculinity-in-crisis, power-demands-cruelty.\nStreaming on Prime Video, Hulu.",
-   "runtime": "7 seasons, 88 episodes"
-  },
-  {
-   "id": "tt0362192",
-   "type": "series",
-   "name": "State of Play",
-   "poster": "https://images.metahub.space/poster/medium/tt0362192/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.3",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Tone match: paranoid.\nNarrative match: conspiracy-destroys-you, tradecraft.",
-   "runtime": "Miniseries, 6 episodes"
-  },
-  {
-   "id": "tt7161312",
-   "type": "series",
-   "name": "Informer",
-   "poster": "https://images.metahub.space/poster/medium/tt7161312/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "7.8",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: paranoid.\nNarrative match: complicity-by-inaction, conspiracy-destroys-you, tradecraft.\nStreaming on Britbox, BritBox.",
-   "runtime": "Miniseries, 6 episodes"
-  },
-  {
-   "id": "tt3021686",
-   "type": "series",
-   "name": "The Honourable Woman",
-   "poster": "https://images.metahub.space/poster/medium/tt3021686/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "7.9",
-   "genres": [
-    "Crime",
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Tone match: paranoid.\nNarrative match: complicity-by-inaction, conspiracy-destroys-you, tradecraft.\nStreaming on Prime Video.",
-   "runtime": "Miniseries, 8 episodes"
-  },
-  {
-   "id": "tt1701920",
-   "type": "series",
-   "name": "The Shadow Line",
-   "poster": "https://images.metahub.space/poster/medium/tt1701920/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "7.9",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Tone match: paranoid.\nNarrative match: conspiracy-destroys-you, system-grinds-you-down, tradecraft.",
-   "runtime": "Miniseries, 7 episodes"
-  },
-  {
-   "id": "tt0160904",
-   "type": "series",
-   "name": "Spooks",
-   "poster": "https://images.metahub.space/poster/medium/tt0160904/img",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: paranoid.\nNarrative match: conspiracy-destroys-you, system-grinds-you-down, tradecraft.\nStreaming on Prime Video, Peacock, Britbox, BritBox, Peacock Premium+.",
-   "runtime": "10 seasons, 86 episodes"
-  },
-  {
-   "id": "tt8912384",
-   "type": "series",
-   "name": "Perpetual Grace LTD",
-   "poster": "https://images.metahub.space/poster/medium/tt8912384/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "7.6",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: surreal.\nNarrative match: nihilist-comedy.",
-   "runtime": "1 season, 10 episodes"
-  },
-  {
-   "id": "tt6510950",
-   "type": "series",
-   "name": "Condor",
-   "poster": "https://images.metahub.space/poster/medium/tt6510950/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "7.7",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: paranoid.\nNarrative match: conspiracy-destroys-you, man-against-the-world, tradecraft.\nStreaming on fuboTV, MGM+, Philo, Spectrum On Demand.",
-   "runtime": "2 seasons, 20 episodes"
-  },
-  {
-   "id": "tt16358384",
-   "type": "series",
-   "name": "Tulsa King",
-   "poster": "https://images.metahub.space/poster/medium/tt16358384/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "7.9",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nShares Taylor Sheridan (creator) with Landman, Sicario (loved), Mayor of Kingstown (loved), Lioness (liked).\nStreaming on Paramount+.",
-   "runtime": "4 seasons, 39 episodes"
-  },
-  {
-   "id": "tt2303687",
-   "type": "series",
-   "name": "Line of Duty",
-   "poster": "https://images.metahub.space/poster/medium/tt2303687/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "8.7",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Tone match: paranoid.\nNarrative match: conspiracy-destroys-you, system-grinds-you-down, tradecraft.\nStreaming on Prime Video, fuboTV, Peacock, Britbox, Acorn TV, BritBox, AcornTV, Spectrum On Demand, Peacock Premium+, Howdy.",
-   "runtime": "7 seasons, 42 episodes"
-  },
-  {
-   "id": "tt5460226",
-   "type": "series",
-   "name": "Search Party",
-   "poster": "https://images.metahub.space/poster/medium/tt5460226/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "7.6",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero, surreal.\nNarrative match: emotionally-brutal-comedy, masculinity-in-crisis, nihilist-comedy (+3 more).\nStreaming on Netflix.",
-   "runtime": "5 seasons, 50 episodes"
-  },
-  {
-   "id": "tt8332438",
-   "type": "series",
-   "name": "ZeroZeroZero",
-   "poster": "https://images.metahub.space/poster/medium/tt8332438/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: paranoid.\nNarrative match: conspiracy-destroys-you, moral-injury, perfect-crime-undone (+2 more).",
-   "runtime": "Miniseries, 8 episodes"
-  },
-  {
-   "id": "tt3159736",
-   "type": "series",
-   "name": "The Game",
-   "poster": "https://images.metahub.space/poster/medium/tt3159736/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "7.7",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Tone match: paranoid.\nNarrative match: conspiracy-destroys-you, gaslit-reality, tradecraft.",
-   "runtime": "Miniseries, 6 episodes"
-  },
-  {
-   "id": "tt31806037",
-   "type": "series",
-   "name": "Adolescence",
-   "poster": "https://images.metahub.space/poster/medium/tt31806037/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero, paranoid.\nShares Stephen Graham (creator) with The Irishman, Snatch (loved).\nStreaming on Netflix.",
-   "runtime": "Miniseries, 4 episodes"
-  },
-  {
-   "id": "tt5574490",
-   "type": "series",
-   "name": "Animal Kingdom",
-   "poster": "https://images.metahub.space/poster/medium/tt5574490/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.2",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nShares Jonathan Lisco (creator) with Halt and Catch Fire (loved).\nStreaming on Netflix, Prime Video, Xive TV Documentaries.",
-   "runtime": "6 seasons, 75 episodes"
-  },
-  {
-   "id": "tt4063800",
-   "type": "series",
-   "name": "The Bureau",
-   "poster": "https://images.metahub.space/poster/medium/tt4063800/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.7",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: paranoid.\nNarrative match: conspiracy-destroys-you, man-against-the-world, puzzle-box (+1 more).\nStreaming on Paramount+, AMC+, Spectrum On Demand.",
-   "runtime": "5 seasons, 50 episodes"
-  },
-  {
-   "id": "tt2674806",
-   "type": "series",
-   "name": "Inside No. 9",
-   "poster": "https://images.metahub.space/poster/medium/tt2674806/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: surreal.\nNarrative match: dread-without-horror, emotionally-brutal-comedy, nihilist-comedy (+1 more).",
-   "runtime": "9 seasons, 53 episodes"
-  },
-  {
-   "id": "tt14379784",
-   "type": "series",
-   "name": "The Devil's Hour",
-   "poster": "https://images.metahub.space/poster/medium/tt14379784/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "7.6",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Tone match: cerebral, paranoid.\nNarrative match: dread-without-horror, gaslit-reality, past-wont-stay-buried (+5 more).\nStreaming on Prime Video.",
-   "runtime": "3 seasons, 16 episodes"
-  },
-  {
    "id": "tt2401256",
    "type": "series",
    "name": "The Night Of",
@@ -518,51 +17,35 @@
    "runtime": "Miniseries, 8 episodes"
   },
   {
-   "id": "tt0478942",
+   "id": "tt8550800",
    "type": "series",
-   "name": "Life on Mars",
-   "poster": "https://images.metahub.space/poster/medium/tt0478942/img",
+   "name": "The Outsider",
+   "poster": "https://images.metahub.space/poster/medium/tt8550800/img",
    "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "8.4",
+   "releaseInfo": "2020",
    "genres": [
     "Crime",
     "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
+    "Mystery"
    ],
-   "description": "Tone match: cerebral.\nNarrative match: memory-as-weapon, past-wont-stay-buried, prodigal-son (+4 more).\nStreaming on Prime Video, BritBox.",
-   "runtime": "2 seasons, 16 episodes"
+   "description": "Shares Richard Price (creator) with The Wire (loved).\nShares Richard Price (writer) with The Wire (loved).\nStreaming on HBO Max.",
+   "runtime": "1 season, 10 episodes"
   },
   {
-   "id": "tt7016936",
+   "id": "tt1389371",
    "type": "series",
-   "name": "Killing Eve",
-   "poster": "https://images.metahub.space/poster/medium/tt7016936/img",
+   "name": "Rubicon",
+   "poster": "https://images.metahub.space/poster/medium/tt1389371/img",
    "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "8.0",
+   "releaseInfo": "2010",
+   "imdbRating": "7.9",
    "genres": [
     "Crime",
-    "Drama"
+    "Drama",
+    "Mystery"
    ],
-   "description": "Tone match: antihero.\nShares Phoebe Waller-Bridge (creator) with Fleabag (started), No Time to Die (loved).\nStreaming on Netflix, Britbox, Paramount+, AMC+, BritBox, Spectrum On Demand.",
-   "runtime": "4 seasons, 32 episodes"
-  },
-  {
-   "id": "tt7472896",
-   "type": "series",
-   "name": "Mr Inbetween",
-   "poster": "https://images.metahub.space/poster/medium/tt7472896/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "8.7",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero, surreal.\nNarrative match: emotionally-brutal-comedy, man-against-the-world, masculinity-in-crisis (+5 more).\nStreaming on Hulu.",
-   "runtime": "3 seasons, 26 episodes"
+   "description": "Shares Jason Horwitch (creator) with House of Cards (loved).\nShares Jason Horwitch (writer) with House of Cards (loved).\nStreaming on AMC+.",
+   "runtime": "1 season, 13 episodes"
   },
   {
    "id": "tt2492296",
@@ -581,38 +64,6 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
-   "id": "tt14164730",
-   "type": "series",
-   "name": "Dexter: New Blood",
-   "poster": "https://images.metahub.space/poster/medium/tt14164730/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.0",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nShares Bill Carraro (producer) with Blade Runner 2049, Lovecraft Country (loved), The Adjustment Bureau (loved)…\nStreaming on fuboTV, Paramount+, Spectrum On Demand.",
-   "runtime": "Miniseries, 10 episodes"
-  },
-  {
-   "id": "tt2379308",
-   "type": "series",
-   "name": "Psycho-Pass",
-   "poster": "https://images.metahub.space/poster/medium/tt2379308/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "8.1",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Crime",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: animation-dark, paranoid.\nNarrative match: body-as-prison, conspiracy-destroys-you, corporate-hellscape (+5 more).\nStreaming on Prime Video, Crunchyroll.",
-   "runtime": "3 seasons, 41 episodes"
-  },
-  {
    "id": "tt2304589",
    "type": "series",
    "name": "Defending Jacob",
@@ -629,35 +80,18 @@
    "runtime": "Miniseries, 8 episodes"
   },
   {
-   "id": "tt2049116",
+   "id": "tt15435876",
    "type": "series",
-   "name": "Gomorrah",
-   "poster": "https://images.metahub.space/poster/medium/tt2049116/img",
+   "name": "The Penguin",
+   "poster": "https://images.metahub.space/poster/medium/tt15435876/img",
    "posterShape": "poster",
-   "releaseInfo": "2014",
+   "releaseInfo": "2024",
    "imdbRating": "8.6",
    "genres": [
     "Crime",
     "Drama"
    ],
-   "description": "Tone match: antihero.\nNarrative match: empires-decline, moral-injury, power-demands-cruelty (+2 more).\nStreaming on HBO Max.",
-   "runtime": "5 seasons, 58 episodes"
-  },
-  {
-   "id": "tt26737616",
-   "type": "series",
-   "name": "PLUTO",
-   "poster": "https://images.metahub.space/poster/medium/tt26737616/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "8.1",
-   "genres": [
-    "Animation",
-    "Crime",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: animation-dark, cerebral.\nNarrative match: body-as-prison, ego-dissolution, forbidden-knowledge (+3 more).\nStreaming on Netflix.",
+   "description": "Shares Nick Towne (writer) with Preacher (loved).\nShares Breannah Gibson (writer) with Lanterns (loved).\nStreaming on HBO Max, Spectrum On Demand.",
    "runtime": "Miniseries, 8 episodes"
   },
   {
@@ -676,55 +110,35 @@
    "runtime": "3 seasons, 30 episodes"
   },
   {
-   "id": "tt0346314",
+   "id": "tt0979432",
    "type": "series",
-   "name": "Ghost in the Shell: Stand Alone Complex",
-   "poster": "https://images.metahub.space/poster/medium/tt0346314/img",
+   "name": "Boardwalk Empire",
+   "poster": "https://images.metahub.space/poster/medium/tt0979432/img",
    "posterShape": "poster",
-   "releaseInfo": "2002",
-   "imdbRating": "8.5",
+   "releaseInfo": "2010",
+   "imdbRating": "8.6",
    "genres": [
-    "Action & Adventure",
-    "Animation",
     "Crime",
-    "Sci-Fi & Fantasy"
+    "Drama"
    ],
-   "description": "Tone match: animation-dark, cerebral.\nNarrative match: body-as-prison, conspiracy-destroys-you, corporate-hellscape (+2 more).\nStreaming on YouTube TV.",
-   "runtime": "2 seasons, 52 episodes"
+   "description": "Shares Terence Winter (creator) with The Wolf of Wall Street (loved), The Sopranos (started).\nShares Dennis Lehane (writer) with The Wire (loved), Shutter Island (loved).\nStreaming on HBO Max.",
+   "runtime": "5 seasons, 56 episodes"
   },
   {
-   "id": "tt0434706",
+   "id": "tt0348914",
    "type": "series",
-   "name": "Monster",
-   "poster": "https://images.metahub.space/poster/medium/tt0434706/img",
+   "name": "Deadwood",
+   "poster": "https://images.metahub.space/poster/medium/tt0348914/img",
    "posterShape": "poster",
    "releaseInfo": "2004",
-   "imdbRating": "8.7",
-   "genres": [
-    "Animation",
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Tone match: animation-dark, cerebral.\nNarrative match: obsession-that-consumes, past-wont-stay-buried, puzzle-box (+1 more).\nStreaming on Netflix.",
-   "runtime": "1 season, 74 episodes"
-  },
-  {
-   "id": "tt18347622",
-   "type": "series",
-   "name": "Bodies",
-   "poster": "https://images.metahub.space/poster/medium/tt18347622/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.3",
+   "imdbRating": "8.6",
    "genres": [
     "Crime",
     "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
+    "Western"
    ],
-   "description": "Tone match: cerebral.\nShares Frith Tiplady (producer) with The Gentlemen (loved).\nStreaming on Netflix.",
-   "runtime": "Miniseries, 8 episodes"
+   "description": "Shares David Milch (creator) with True Detective (loved).\nShares W. Earl Brown (writer) with Being John Malkovich (loved).\nStreaming on HBO Max.",
+   "runtime": "3 seasons, 36 episodes"
   },
   {
    "id": "tt14192504",
@@ -740,24 +154,6 @@
    ],
    "description": "Shares George Pelecanos (creator) with The Wire (loved), Bosch.\nShares David Simon (creator) with The Wire (loved).\nStreaming on HBO Max.",
    "runtime": "Miniseries, 6 episodes"
-  },
-  {
-   "id": "tt12590266",
-   "type": "series",
-   "name": "Cyberpunk: Edgerunners",
-   "poster": "https://images.metahub.space/poster/medium/tt12590266/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Crime",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: animation-dark, dystopian.\nNarrative match: radicalization-arc, revolution-last-resort.\nStreaming on Netflix.",
-   "runtime": "2 seasons, 20 episodes"
   },
   {
    "id": "tt4604612",
@@ -791,51 +187,34 @@
    "runtime": "Miniseries, 4 episodes"
   },
   {
-   "id": "tt11761194",
+   "id": "tt1489428",
    "type": "series",
-   "name": "Power Book IV: Force",
-   "poster": "https://images.metahub.space/poster/medium/tt11761194/img",
+   "name": "Justified",
+   "poster": "https://images.metahub.space/poster/medium/tt1489428/img",
    "posterShape": "poster",
-   "releaseInfo": "2022",
+   "releaseInfo": "2010",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Graham Yost (creator) with The Americans, Slow Horses, Silo (loved).\nShares Graham Yost (writer) with The Americans, Slow Horses, Silo (loved).\nStreaming on Hulu.",
+   "runtime": "6 seasons, 78 episodes"
+  },
+  {
+   "id": "tt4998350",
+   "type": "series",
+   "name": "The Deuce",
+   "poster": "https://images.metahub.space/poster/medium/tt4998350/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
    "imdbRating": "8.1",
    "genres": [
     "Crime",
     "Drama"
    ],
-   "description": "Tone match: antihero.\nShares Larysa Kondracki (director) with Legion (loved), The Americans, Better Call Saul, Halt and Catch Fire (loved).\nStreaming on Philo, Starz, Spectrum On Demand.",
-   "runtime": "3 seasons, 30 episodes"
-  },
-  {
-   "id": "tt14134550",
-   "type": "series",
-   "name": "ODDTAXI",
-   "poster": "https://images.metahub.space/poster/medium/tt14134550/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.4",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Crime",
-    "Mystery"
-   ],
-   "description": "Tone match: animation-dark.\nNarrative match: emotionally-brutal-comedy, nihilist-comedy.\nStreaming on Crunchyroll.",
-   "runtime": "1 season, 13 episodes"
-  },
-  {
-   "id": "tt10732104",
-   "type": "series",
-   "name": "Power Book II: Ghost",
-   "poster": "https://images.metahub.space/poster/medium/tt10732104/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "7.5",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nShares Marisol Adler (director) with The Expanse (loved).\nStreaming on Philo, Starz, Spectrum On Demand.",
-   "runtime": "4 seasons, 40 episodes"
+   "description": "Shares George Pelecanos (creator) with The Wire (loved), Bosch.\nShares David Simon (creator) with The Wire (loved).\nStreaming on HBO Max.",
+   "runtime": "3 seasons, 25 episodes"
   },
   {
    "id": "tt33539520",
@@ -870,6 +249,21 @@
    "runtime": "1 season, 13 episodes"
   },
   {
+   "id": "tt2017109",
+   "type": "series",
+   "name": "Banshee",
+   "poster": "https://images.metahub.space/poster/medium/tt2017109/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Jonathan Tropper (creator) with Your Friends & Neighbors, Warrior (loved).\nShares Doug Jung (writer) with MINDHUNTER (loved).\nStreaming on Spectrum On Demand, HBO Max.",
+   "runtime": "4 seasons, 38 episodes"
+  },
+  {
    "id": "tt1034007",
    "type": "series",
    "name": "Alias Grace",
@@ -883,21 +277,6 @@
    ],
    "description": "Shares Sarah Polley (creator) with Mr. Nobody (loved).\nShares Sarah Polley (writer) with Mr. Nobody (loved).\nStreaming on Netflix.",
    "runtime": "Miniseries, 6 episodes"
-  },
-  {
-   "id": "tt0083466",
-   "type": "series",
-   "name": "Police Squad!",
-   "poster": "https://images.metahub.space/poster/medium/tt0083466/img",
-   "posterShape": "poster",
-   "releaseInfo": "1982",
-   "imdbRating": "8.3",
-   "genres": [
-    "Comedy",
-    "Crime"
-   ],
-   "description": "Shares Jerry Zucker (creator) with Airplane! (loved).\nShares Jim Abrahams (creator) with Airplane! (loved).\nStreaming on Netflix.",
-   "runtime": "1 season, 6 episodes"
   },
   {
    "id": "tt30460310",
@@ -930,6 +309,21 @@
    ],
    "description": "Shares Nick Santora (writer) with Prison Break (loved), The Sopranos (started), Reacher (liked).\nShares David Slack (writer) with Person of Interest (loved).\nStreaming on Disney+, Hulu.",
    "runtime": "3 seasons, 48 episodes"
+  },
+  {
+   "id": "tt0083466",
+   "type": "series",
+   "name": "Police Squad!",
+   "poster": "https://images.metahub.space/poster/medium/tt0083466/img",
+   "posterShape": "poster",
+   "releaseInfo": "1982",
+   "imdbRating": "8.3",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ],
+   "description": "Shares Jerry Zucker (creator) with Airplane! (loved).\nShares Jim Abrahams (creator) with Airplane! (loved).\nStreaming on Netflix.",
+   "runtime": "1 season, 6 episodes"
   },
   {
    "id": "tt0874936",
@@ -979,6 +373,22 @@
    "runtime": "1 season, 10 episodes"
   },
   {
+   "id": "tt0925266",
+   "type": "series",
+   "name": "Pushing Daisies",
+   "poster": "https://images.metahub.space/poster/medium/tt0925266/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Bryan Fuller (creator) with Hannibal (loved), Heroes (loved).\nShares Bryan Fuller (writer) with Hannibal (loved), Heroes (loved).",
+   "runtime": "2 seasons, 22 episodes"
+  },
+  {
    "id": "tt26670955",
    "type": "series",
    "name": "A Man on the Inside",
@@ -992,22 +402,6 @@
    ],
    "description": "Shares Michael Schur (creator) with Black Mirror, The Good Place (loved).\nShares Michael Schur (writer) with Black Mirror, The Good Place (loved).\nStreaming on Netflix.",
    "runtime": "2 seasons, 16 episodes"
-  },
-  {
-   "id": "tt3322312",
-   "type": "series",
-   "name": "Marvel's Daredevil",
-   "poster": "https://images.metahub.space/poster/medium/tt3322312/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.6",
-   "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Shares Drew Goddard (creator) with Buffy the Vampire Slayer, World War Z (loved), The Good Place (loved)…\nShares Stan Lee (writer) with Legion (loved), Spider-Man: Into the Spider-Verse (loved), Iron Man (loved)…\nStreaming on Disney+.",
-   "runtime": "3 seasons, 39 episodes"
   },
   {
    "id": "tt2654580",
@@ -1027,6 +421,22 @@
    "runtime": "1 season, 13 episodes"
   },
   {
+   "id": "tt3322312",
+   "type": "series",
+   "name": "Marvel's Daredevil",
+   "poster": "https://images.metahub.space/poster/medium/tt3322312/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Drew Goddard (creator) with Buffy the Vampire Slayer, World War Z (loved), The Good Place (loved)…\nShares Stan Lee (writer) with Legion (loved), Spider-Man: Into the Spider-Verse (loved), Iron Man (loved)…\nStreaming on Disney+.",
+   "runtime": "3 seasons, 39 episodes"
+  },
+  {
    "id": "tt0805661",
    "type": "series",
    "name": "The Black Donnellys",
@@ -1040,22 +450,6 @@
    ],
    "description": "Shares Paul Haggis (creator) with Casino Royale (loved).\nShares Paul Haggis (writer) with Casino Royale (loved).",
    "runtime": "Miniseries, 13 episodes"
-  },
-  {
-   "id": "tt10155688",
-   "type": "series",
-   "name": "Mare of Easttown",
-   "poster": "https://images.metahub.space/poster/medium/tt10155688/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Shares Kate Winslet (producer) with Eternal Sunshine of the Spotless Mind (loved), Avatar: The Way of Water (loved)…\nShares Gavin O'Connor (producer) with The Americans, The Accountant (loved).\nStreaming on HBO Max.",
-   "runtime": "Miniseries, 7 episodes"
   },
   {
    "id": "tt0810788",
@@ -1072,6 +466,22 @@
    ],
    "description": "Shares Michael Horowitz (writer) with Prison Break (loved).\nShares Lisa Joy (writer) with Westworld (loved), Fallout, The Peripheral.\nStreaming on Hulu.",
    "runtime": "7 seasons, 111 episodes"
+  },
+  {
+   "id": "tt10155688",
+   "type": "series",
+   "name": "Mare of Easttown",
+   "poster": "https://images.metahub.space/poster/medium/tt10155688/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Shares Kate Winslet (producer) with Eternal Sunshine of the Spotless Mind (loved), Avatar: The Way of Water (loved)…\nShares Gavin O'Connor (producer) with The Americans, The Accountant (loved).\nStreaming on HBO Max.",
+   "runtime": "Miniseries, 7 episodes"
   },
   {
    "id": "tt3514324",
@@ -1137,22 +547,20 @@
    "runtime": "2 seasons, 26 episodes"
   },
   {
-   "id": "tt1334722",
+   "id": "tt16358384",
    "type": "series",
-   "name": "Baccano!",
-   "poster": "https://images.metahub.space/poster/medium/tt1334722/img",
+   "name": "Tulsa King",
+   "poster": "https://images.metahub.space/poster/medium/tt16358384/img",
    "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "8.2",
+   "releaseInfo": "2022",
+   "imdbRating": "7.9",
    "genres": [
-    "Action & Adventure",
-    "Animation",
     "Comedy",
     "Crime",
-    "Mystery"
+    "Drama"
    ],
-   "description": "Tone match: animation-dark.\nNarrative match: found-family, perfect-crime-undone, underdog-network.",
-   "runtime": "1 season, 13 episodes"
+   "description": "Shares Taylor Sheridan (creator) with Landman, Sicario (loved), Mayor of Kingstown (loved), Lioness (liked).\nShares Terence Winter (writer) with The Wolf of Wall Street (loved), The Sopranos (started).\nStreaming on Paramount+.",
+   "runtime": "4 seasons, 39 episodes"
   },
   {
    "id": "tt0773262",
@@ -1249,6 +657,38 @@
    "runtime": "2 seasons, 22 episodes"
   },
   {
+   "id": "tt0914387",
+   "type": "series",
+   "name": "Damages",
+   "poster": "https://images.metahub.space/poster/medium/tt0914387/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Shares Allen Coulter (creator) with For All Mankind, House of Cards (loved), The Sopranos (started).\nShares Adam Stein (writer) with It's Always Sunny in Philadelphia (loved).\nStreaming on Prime Video, Hulu.",
+   "runtime": "5 seasons, 59 episodes"
+  },
+  {
+   "id": "tt2980696",
+   "type": "series",
+   "name": "Quarry",
+   "poster": "https://images.metahub.space/poster/medium/tt2980696/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Graham Gordy (creator) with True Detective (loved).\nShares Graham Gordy (writer) with True Detective (loved).\nStreaming on Cinemax, Spectrum On Demand.",
+   "runtime": "1 season, 8 episodes"
+  },
+  {
    "id": "tt8682948",
    "type": "series",
    "name": "The Act",
@@ -1262,6 +702,22 @@
    ],
    "description": "Shares Nick Antosca (creator) with Hannibal (loved).\nShares Nick Antosca (writer) with Hannibal (loved).\nStreaming on Hulu.",
    "runtime": "1 season, 8 episodes"
+  },
+  {
+   "id": "tt4230076",
+   "type": "series",
+   "name": "Marvel's The Defenders",
+   "poster": "https://images.metahub.space/poster/medium/tt4230076/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.2",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Stan Lee (writer) with Legion (loved), Spider-Man: Into the Spider-Verse (loved), Iron Man (loved)…\nShares Drew Goddard (writer) with Buffy the Vampire Slayer, World War Z (loved), The Good Place (loved)…\nStreaming on Disney+.",
+   "runtime": "Miniseries, 8 episodes"
   },
   {
    "id": "tt1637727",
@@ -1295,20 +751,21 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
-   "id": "tt4230076",
+   "id": "tt1255913",
    "type": "series",
-   "name": "Marvel's The Defenders",
-   "poster": "https://images.metahub.space/poster/medium/tt4230076/img",
+   "name": "Bored to Death",
+   "poster": "https://images.metahub.space/poster/medium/tt1255913/img",
    "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "7.2",
+   "releaseInfo": "2009",
+   "imdbRating": "7.8",
    "genres": [
-    "Action & Adventure",
+    "Comedy",
     "Crime",
-    "Sci-Fi & Fantasy"
+    "Drama",
+    "Mystery"
    ],
-   "description": "Shares Stan Lee (writer) with Legion (loved), Spider-Man: Into the Spider-Verse (loved), Iron Man (loved)…\nShares Drew Goddard (writer) with Buffy the Vampire Slayer, World War Z (loved), The Good Place (loved)…\nStreaming on Disney+.",
-   "runtime": "Miniseries, 8 episodes"
+   "description": "Shares Donick Cary (writer) with Silicon Valley (loved).\nShares Michael Lehmann (director) with Snowfall, The West Wing (loved).\nStreaming on HBO Max.",
+   "runtime": "3 seasons, 24 episodes"
   },
   {
    "id": "tt1625724",
@@ -1326,6 +783,21 @@
    "runtime": "5 seasons, 28 episodes"
   },
   {
+   "id": "tt14168162",
+   "type": "series",
+   "name": "Bosch: Legacy",
+   "poster": "https://images.metahub.space/poster/medium/tt14168162/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Eric Overmyer (creator) with The Man in the High Castle (loved), The Wire (loved), Bosch.\nShares Titus Welliver (writer) with Bosch, The Town (loved).\nStreaming on Prime Video.",
+   "runtime": "3 seasons, 30 episodes"
+  },
+  {
    "id": "tt31314751",
    "type": "series",
    "name": "All Her Fault",
@@ -1341,19 +813,19 @@
    "runtime": "Miniseries, 8 episodes"
   },
   {
-   "id": "tt14168162",
+   "id": "tt2183404",
    "type": "series",
-   "name": "Bosch: Legacy",
-   "poster": "https://images.metahub.space/poster/medium/tt14168162/img",
+   "name": "Rectify",
+   "poster": "https://images.metahub.space/poster/medium/tt2183404/img",
    "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "8.4",
+   "releaseInfo": "2013",
+   "imdbRating": "8.3",
    "genres": [
     "Crime",
     "Drama"
    ],
-   "description": "Shares Eric Overmyer (creator) with The Man in the High Castle (loved), The Wire (loved), Bosch.\nShares Titus Welliver (writer) with Bosch, The Town (loved).\nStreaming on Prime Video.",
-   "runtime": "3 seasons, 30 episodes"
+   "description": "Shares Graham Gordy (writer) with True Detective (loved).\nShares Mark Johnson (producer) with Breaking Bad, Better Call Saul, Halt and Catch Fire (loved)…\nStreaming on Netflix, Philo, AMC+, Spectrum On Demand.",
+   "runtime": "4 seasons, 30 episodes"
   },
   {
    "id": "tt0197182",
@@ -1466,6 +938,22 @@
    "runtime": "5 seasons, 100 episodes"
   },
   {
+   "id": "tt0286486",
+   "type": "series",
+   "name": "The Shield",
+   "poster": "https://images.metahub.space/poster/medium/tt0286486/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "8.7",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Shawn Ryan (creator) with The Night Agent (loved).\nShares Ted Griffin (writer) with Patriot, Ocean's Eleven (loved).\nStreaming on Prime Video, Hulu.",
+   "runtime": "7 seasons, 88 episodes"
+  },
+  {
    "id": "tt0118421",
    "type": "series",
    "name": "Oz",
@@ -1572,6 +1060,509 @@
    ],
    "description": "Shares Hossein Amini (creator) with Drive (loved).\nShares Hossein Amini (writer) with Drive (loved).\nStreaming on Spectrum On Demand.",
    "runtime": "1 season, 8 episodes"
+  },
+  {
+   "id": "tt8001106",
+   "type": "series",
+   "name": "Giri/Haji",
+   "poster": "https://images.metahub.space/poster/medium/tt8001106/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.8",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Jane Featherstone (producer) with Utopia (loved), Chernobyl (loved), Black Doves (liked).\nShares Julian Farino (director) with The Newsroom (loved), Black Doves (liked).\nStreaming on Netflix.",
+   "runtime": "Miniseries, 8 episodes"
+  },
+  {
+   "id": "tt1836037",
+   "type": "series",
+   "name": "Longmire",
+   "poster": "https://images.metahub.space/poster/medium/tt1836037/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.3",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Western"
+   ],
+   "description": "Shares Daniel Sackheim (director) with The Leftovers (loved), The Man in the High Castle (loved), The Americans…\nShares Kari Skogland (director) with The Handmaid's Tale, The Americans, House of Cards (loved).\nStreaming on Prime Video, Paramount+.",
+   "runtime": "6 seasons, 63 episodes"
+  },
+  {
+   "id": "tt1358522",
+   "type": "series",
+   "name": "White Collar",
+   "poster": "https://images.metahub.space/poster/medium/tt1358522/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "8.2",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Shares Mark Lafferty (writer) with Halt and Catch Fire (loved).\nShares Mark Goffman (writer) with The West Wing (loved).\nStreaming on Disney+, Hulu.",
+   "runtime": "6 seasons, 81 episodes"
+  },
+  {
+   "id": "tt2887954",
+   "type": "series",
+   "name": "Tokyo Vice",
+   "poster": "https://images.metahub.space/poster/medium/tt2887954/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Adam Stein (writer) with It's Always Sunny in Philadelphia (loved).\nShares Brad Kane (writer) with Fringe, Warrior (loved).\nStreaming on HBO Max.",
+   "runtime": "2 seasons, 18 episodes"
+  },
+  {
+   "id": "tt31806037",
+   "type": "series",
+   "name": "Adolescence",
+   "poster": "https://images.metahub.space/poster/medium/tt31806037/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Stephen Graham (creator) with The Irishman, Snatch (loved).\nShares Stephen Graham (writer) with The Irishman, Snatch (loved).\nStreaming on Netflix.",
+   "runtime": "Miniseries, 4 episodes"
+  },
+  {
+   "id": "tt26598805",
+   "type": "series",
+   "name": "Nocturne",
+   "poster": "https://images.metahub.space/poster/medium/tt26598805/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Shares John Hlavin (writer) with The Man Who Fell to Earth (loved).\nShares Allen Coulter (director) with For All Mankind, House of Cards (loved), The Sopranos (started).\nStreaming on Apple TV.",
+   "runtime": "1 season, 10 episodes"
+  },
+  {
+   "id": "tt1600194",
+   "type": "series",
+   "name": "Hawaii Five-0",
+   "poster": "https://images.metahub.space/poster/medium/tt1600194/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "7.4",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Alex Kurtzman (creator) with Fringe, The Man Who Fell to Earth (loved), Cowboys & Aliens (loved)…\nShares Roberto Orci (creator) with Fringe, Cowboys & Aliens (loved), Now You See Me (loved), Star Trek (liked).\nStreaming on Netflix, Paramount+.",
+   "runtime": "10 seasons, 240 episodes"
+  },
+  {
+   "id": "tt5574490",
+   "type": "series",
+   "name": "Animal Kingdom",
+   "poster": "https://images.metahub.space/poster/medium/tt5574490/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.2",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Jonathan Lisco (creator) with Halt and Catch Fire (loved).\nShares John Wells (writer) with The West Wing (loved), Shameless (liked).\nStreaming on Netflix, Prime Video, Xive TV Documentaries.",
+   "runtime": "6 seasons, 75 episodes"
+  },
+  {
+   "id": "tt33163756",
+   "type": "series",
+   "name": "Into the Fire: The Lost Daughter",
+   "poster": "https://images.metahub.space/poster/medium/tt33163756/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Documentary",
+    "Mystery"
+   ],
+   "description": "Shares Charlize Theron (producer) with Mad Max: Fury Road (loved), MINDHUNTER (loved), Prometheus (loved)…\nShares A.J. Dix (producer) with The Butterfly Effect (loved).\nStreaming on Netflix.",
+   "runtime": "Miniseries, 2 episodes"
+  },
+  {
+   "id": "tt1474684",
+   "type": "series",
+   "name": "Luther",
+   "poster": "https://images.metahub.space/poster/medium/tt1474684/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Shares Brian Kirk (director) with Game of Thrones (loved), Citadel (liked).\nShares Stefan Schwartz (director) with The Americans, The Boys, House (loved).\nStreaming on Hulu, HBO Max, Philo, AMC+, Britbox, Acorn TV, BritBox, AcornTV, Spectrum On Demand, WETA+.",
+   "runtime": "5 seasons, 20 episodes"
+  },
+  {
+   "id": "tt2077823",
+   "type": "series",
+   "name": "Perry Mason",
+   "poster": "https://images.metahub.space/poster/medium/tt2077823/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Shares Ron Fitzgerald (creator) with Westworld (loved).\nShares Ron Fitzgerald (writer) with Westworld (loved).\nStreaming on HBO Max.",
+   "runtime": "2 seasons, 16 episodes"
+  },
+  {
+   "id": "tt2467372",
+   "type": "series",
+   "name": "Brooklyn Nine-Nine",
+   "poster": "https://images.metahub.space/poster/medium/tt2467372/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.4",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ],
+   "description": "Shares Michael Schur (creator) with Black Mirror, The Good Place (loved).\nShares Michael Schur (writer) with Black Mirror, The Good Place (loved).\nStreaming on Netflix, Peacock, Peacock Premium+.",
+   "runtime": "8 seasons, 152 episodes"
+  },
+  {
+   "id": "tt0115270",
+   "type": "series",
+   "name": "Millennium",
+   "poster": "https://images.metahub.space/poster/medium/tt0115270/img",
+   "posterShape": "poster",
+   "releaseInfo": "1996",
+   "imdbRating": "7.9",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Walon Green (writer) with The Man in the High Castle (loved).\nShares Frank Spotnitz (writer) with The Man in the High Castle (loved).",
+   "runtime": "3 seasons, 67 episodes"
+  },
+  {
+   "id": "tt2191671",
+   "type": "series",
+   "name": "Elementary",
+   "poster": "https://images.metahub.space/poster/medium/tt2191671/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "7.9",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Shares Liz Friedman (writer) with House (loved).\nShares Mark Goffman (writer) with The West Wing (loved).\nStreaming on Prime Video, Hulu.",
+   "runtime": "7 seasons, 154 episodes"
+  },
+  {
+   "id": "tt5164196",
+   "type": "series",
+   "name": "Lethal Weapon",
+   "poster": "https://images.metahub.space/poster/medium/tt5164196/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action & Adventure",
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Shane Black (writer) with The Nice Guys (loved).\nShares Carlos Jacott (writer) with Being John Malkovich (loved).\nStreaming on Prime Video.",
+   "runtime": "3 seasons, 55 episodes"
+  },
+  {
+   "id": "tt8388390",
+   "type": "series",
+   "name": "Chucky",
+   "poster": "https://images.metahub.space/poster/medium/tt8388390/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "7.2",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Mystery"
+   ],
+   "description": "Shares Don Mancini (creator) with Hannibal (loved).\nShares Don Mancini (writer) with Hannibal (loved).\nStreaming on Prime Video, Peacock, Spectrum On Demand, Peacock Premium+.",
+   "runtime": "3 seasons, 24 episodes"
+  },
+  {
+   "id": "tt28013708",
+   "type": "series",
+   "name": "Task",
+   "poster": "https://images.metahub.space/poster/medium/tt28013708/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "7.9",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Mark Ruffalo (producer) with Eternal Sunshine of the Spotless Mind (loved), Zodiac (loved)…\nShares David Crockett (producer) with The Town (loved).\nStreaming on HBO Max, Spectrum On Demand.",
+   "runtime": "2 seasons, 7 episodes"
+  },
+  {
+   "id": "tt1551632",
+   "type": "series",
+   "name": "Rizzoli & Isles",
+   "poster": "https://images.metahub.space/poster/medium/tt1551632/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "7.7",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Shares Julie Hébert (writer) with The Man in the High Castle (loved), The West Wing (loved).\nShares Elizabeth Benjamin (writer) with The Man in the High Castle (loved).\nStreaming on Netflix, Peacock, Peacock Premium+.",
+   "runtime": "7 seasons, 105 episodes"
+  },
+  {
+   "id": "tt0439100",
+   "type": "series",
+   "name": "Weeds",
+   "poster": "https://images.metahub.space/poster/medium/tt0439100/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "7.9",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Shawn Schepps (writer) with The Terminator (loved).\nShares Ron Fitzgerald (writer) with Westworld (loved).\nStreaming on Paramount+, Lionsgate+, MovieSphere+.",
+   "runtime": "8 seasons, 102 episodes"
+  },
+  {
+   "id": "tt6040674",
+   "type": "series",
+   "name": "Waco",
+   "poster": "https://images.metahub.space/poster/medium/tt6040674/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "7.8",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Dennie Gordon (director) with 12 Monkeys (loved), Legion (loved), For All Mankind, Suits (started)…\nShares Michael Shannon (actor) with Knives Out (loved), Man of Steel (liked), Bullet Train (loved)…\nStreaming on Paramount+.",
+   "runtime": "Miniseries, 6 episodes"
+  },
+  {
+   "id": "tt0106179",
+   "type": "series",
+   "name": "The X-Files",
+   "poster": "https://images.metahub.space/poster/medium/tt0106179/img",
+   "posterShape": "poster",
+   "releaseInfo": "1993",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Gillian Anderson (writer) with Hannibal (loved), Animals (loved).\nShares Frank Spotnitz (writer) with The Man in the High Castle (loved).\nStreaming on Disney+, Hulu.",
+   "runtime": "11 seasons, 218 episodes"
+  },
+  {
+   "id": "tt5212822",
+   "type": "series",
+   "name": "Imposters",
+   "poster": "https://images.metahub.space/poster/medium/tt5212822/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Shares Paul Adelstein (creator) with Prison Break (loved), The Menu (loved).\nShares Paul Adelstein (writer) with Prison Break (loved), The Menu (loved).\nStreaming on YouTube TV.",
+   "runtime": "2 seasons, 20 episodes"
+  },
+  {
+   "id": "tt0313043",
+   "type": "series",
+   "name": "CSI: Miami",
+   "poster": "https://images.metahub.space/poster/medium/tt0313043/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "6.5",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Shares Matt Witten (writer) with House (loved).\nShares Jonathan Glassner (writer) with Prison Break (loved), The Outer Limits, Nikita (loved).\nStreaming on Hulu, Paramount+.",
+   "runtime": "10 seasons, 232 episodes"
+  },
+  {
+   "id": "tt2372162",
+   "type": "series",
+   "name": "Orange Is the New Black",
+   "poster": "https://images.metahub.space/poster/medium/tt2372162/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.0",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Liz Friedman (writer) with House (loved).\nShares Sara Hess (writer) with House (loved).\nStreaming on Netflix.",
+   "runtime": "7 seasons, 91 episodes"
+  },
+  {
+   "id": "tt9064858",
+   "type": "series",
+   "name": "Them",
+   "poster": "https://images.metahub.space/poster/medium/tt9064858/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "7.5",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Shares Dominic Orlando (writer) with MINDHUNTER (loved).\nShares Christina Ham (writer) with Westworld (loved).\nStreaming on Prime Video.",
+   "runtime": "2 seasons, 18 episodes"
+  },
+  {
+   "id": "tt1582457",
+   "type": "series",
+   "name": "The Borgias",
+   "poster": "https://images.metahub.space/poster/medium/tt1582457/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "7.9",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Jon Amiel (director) with Carnival Row, Halt and Catch Fire (loved).\nShares Kari Skogland (director) with The Handmaid's Tale, The Americans, House of Cards (loved).\nStreaming on fuboTV, Paramount+.",
+   "runtime": "3 seasons, 29 episodes"
+  },
+  {
+   "id": "tt4524056",
+   "type": "series",
+   "name": "Locked Up",
+   "poster": "https://images.metahub.space/poster/medium/tt4524056/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.8",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Álex Pina (creator) with Money Heist (loved).\nShares Esther Martínez Lobato (creator) with Money Heist (loved).\nStreaming on Netflix, Discovery+.",
+   "runtime": "4 seasons, 40 episodes"
+  },
+  {
+   "id": "tt2649356",
+   "type": "series",
+   "name": "Sharp Objects",
+   "poster": "https://images.metahub.space/poster/medium/tt2649356/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.0",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Shares Alex Metcalf (writer) with MINDHUNTER (loved).\nShares Gillian Flynn (writer) with Gone Girl (loved).\nStreaming on HBO Max.",
+   "runtime": "Miniseries, 8 episodes"
+  },
+  {
+   "id": "tt31438328",
+   "type": "series",
+   "name": "This City Is Ours",
+   "poster": "https://images.metahub.space/poster/medium/tt31438328/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "7.8",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Stephen Butchard (creator) with The Last Kingdom (loved).\nShares Stephen Butchard (writer) with The Last Kingdom (loved).\nStreaming on Philo, AMC+, Spectrum On Demand.",
+   "runtime": "2 seasons, 16 episodes"
+  },
+  {
+   "id": "tt22091076",
+   "type": "series",
+   "name": "High Potential",
+   "poster": "https://images.metahub.space/poster/medium/tt22091076/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "7.5",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Shares Drew Goddard (creator) with Buffy the Vampire Slayer, World War Z (loved), The Good Place (loved)…\nShares Drew Goddard (writer) with Buffy the Vampire Slayer, World War Z (loved), The Good Place (loved)…\nStreaming on Disney+, Hulu, fuboTV, YouTube TV.",
+   "runtime": "3 seasons, 39 episodes"
+  },
+  {
+   "id": "tt7187044",
+   "type": "series",
+   "name": "City on a Hill",
+   "poster": "https://images.metahub.space/poster/medium/tt7187044/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares P. Carter (writer) with The Leftovers (loved).\nShares Jennifer Todd (producer) with Memento, Jason Bourne (loved).",
+   "runtime": "3 seasons, 26 episodes"
+  },
+  {
+   "id": "tt0460627",
+   "type": "series",
+   "name": "Bones",
+   "poster": "https://images.metahub.space/poster/medium/tt0460627/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "7.8",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares John Francis Daley (writer) with Game Night (loved), Spider-Man: Homecoming (liked).\nShares Noah Hawley (writer) with Legion (loved), Alien: Earth, Fargo (started).\nStreaming on Prime Video, Disney+, Hulu, Peacock, Peacock Premium+.",
+   "runtime": "12 seasons, 246 episodes"
   }
  ]
 }

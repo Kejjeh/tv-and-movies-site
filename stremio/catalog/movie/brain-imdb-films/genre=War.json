@@ -16,22 +16,6 @@
    "runtime": "130 min"
   },
   {
-   "id": "tt0095327",
-   "type": "movie",
-   "name": "Grave of the Fireflies",
-   "poster": "https://images.metahub.space/poster/medium/tt0095327/img",
-   "posterShape": "poster",
-   "releaseInfo": "1988",
-   "imdbRating": "8.5",
-   "genres": [
-    "Animation",
-    "Drama",
-    "War"
-   ],
-   "description": "Tone match: animation-dark.\nShared genres: Animation, Drama, War.\nStreaming on Netflix.",
-   "runtime": "89 min"
-  },
-  {
    "id": "tt0253474",
    "type": "movie",
    "name": "The Pianist",
@@ -78,6 +62,22 @@
    "runtime": "204 min"
   },
   {
+   "id": "tt0095327",
+   "type": "movie",
+   "name": "Grave of the Fireflies",
+   "poster": "https://images.metahub.space/poster/medium/tt0095327/img",
+   "posterShape": "poster",
+   "releaseInfo": "1988",
+   "imdbRating": "8.5",
+   "genres": [
+    "Animation",
+    "Drama",
+    "War"
+   ],
+   "description": "Shared genres: Animation, Drama, War.\nStreaming on Netflix.",
+   "runtime": "89 min"
+  },
+  {
    "id": "tt0050825",
    "type": "movie",
    "name": "Paths of Glory",
@@ -93,6 +93,21 @@
    "runtime": "88 min"
   },
   {
+   "id": "tt0078788",
+   "type": "movie",
+   "name": "Apocalypse Now",
+   "poster": "https://images.metahub.space/poster/medium/tt0078788/img",
+   "posterShape": "poster",
+   "releaseInfo": "1979",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Shares Harrison Ford (actor) with Shrinking (loved), Blade Runner 2049, Blade Runner (loved), Cowboys & Aliens (loved).\nShares Laurence Fishburne (actor) with The Matrix (loved), The Matrix Reloaded (loved), The Matrix Revolutions (loved)…\nStreaming on Paramount+, Lionsgate+, Howdy.",
+   "runtime": "147 min"
+  },
+  {
    "id": "tt0032553",
    "type": "movie",
    "name": "The Great Dictator",
@@ -106,23 +121,6 @@
    ],
    "description": "Shared genres: Comedy, War.\nStreaming on Prime Video, fuboTV, HBO Max, Criterion Channel, IndieFlix Shorts.",
    "runtime": "124 min"
-  },
-  {
-   "id": "tt0091251",
-   "type": "movie",
-   "name": "Come and See",
-   "poster": "https://images.metahub.space/poster/medium/tt0091251/img",
-   "posterShape": "poster",
-   "releaseInfo": "1985",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama",
-    "History",
-    "Horror",
-    "War"
-   ],
-   "description": "Tone match: surreal.\nShared genres: Drama, History, Horror, War.\nStreaming on Criterion Channel.",
-   "runtime": "142 min"
   },
   {
    "id": "tt1255953",
@@ -205,6 +203,23 @@
    ],
    "description": "Shared genres: Drama, History, Romance, War.",
    "runtime": "422 min"
+  },
+  {
+   "id": "tt0091251",
+   "type": "movie",
+   "name": "Come and See",
+   "poster": "https://images.metahub.space/poster/medium/tt0091251/img",
+   "posterShape": "poster",
+   "releaseInfo": "1985",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama",
+    "History",
+    "Horror",
+    "War"
+   ],
+   "description": "Shared genres: Drama, History, Horror, War.\nStreaming on Criterion Channel.",
+   "runtime": "142 min"
   },
   {
    "id": "tt0050634",
@@ -1569,22 +1584,6 @@
    ],
    "description": "Shares Zack Snyder (writer) with Man of Steel (liked), Suicide Squad (loved), Zack Snyder's Justice League (loved).\nShares Ben Waisbren (producer) with V for Vendetta (liked), 22 Jump Street (loved).\nStreaming on Paramount+, ViX.",
    "runtime": "117 min"
-  },
-  {
-   "id": "tt0120863",
-   "type": "movie",
-   "name": "The Thin Red Line",
-   "poster": "https://images.metahub.space/poster/medium/tt0120863/img",
-   "posterShape": "poster",
-   "releaseInfo": "1998",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama",
-    "History",
-    "War"
-   ],
-   "description": "Shares Grant Hill (producer) with Sense8, The Matrix Reloaded (loved), The Matrix Revolutions (loved)…\nShares Miranda Otto (actor) with War of the Worlds (loved).\nStreaming on Prime Video.",
-   "runtime": "171 min"
   }
  ]
 }

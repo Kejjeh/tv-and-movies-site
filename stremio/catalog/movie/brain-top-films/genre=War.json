@@ -97,23 +97,6 @@
    "runtime": "153 min"
   },
   {
-   "id": "tt0091251",
-   "type": "movie",
-   "name": "Come and See",
-   "poster": "https://images.metahub.space/poster/medium/tt0091251/img",
-   "posterShape": "poster",
-   "releaseInfo": "1985",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama",
-    "History",
-    "Horror",
-    "War"
-   ],
-   "description": "Tone match: surreal.\nShared genres: Drama, History, Horror, War.\nStreaming on Criterion Channel.",
-   "runtime": "142 min"
-  },
-  {
    "id": "tt2119532",
    "type": "movie",
    "name": "Hacksaw Ridge",
@@ -227,22 +210,6 @@
    "runtime": "122 min"
   },
   {
-   "id": "tt32547691",
-   "type": "movie",
-   "name": "Pressure",
-   "poster": "https://images.metahub.space/poster/medium/tt32547691/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "7.3",
-   "genres": [
-    "History",
-    "Thriller",
-    "War"
-   ],
-   "description": "Shares Tim Bevan (producer) with Tinker Tailor Soldier Spy (loved), O Brother, Where Art Thou? (loved)…\nShares Eric Fellner (producer) with Tinker Tailor Soldier Spy (loved), O Brother, Where Art Thou? (loved)…\nStreaming on Netflix.",
-   "runtime": "101 min"
-  },
-  {
    "id": "tt0107007",
    "type": "movie",
    "name": "Gettysburg",
@@ -257,6 +224,22 @@
    ],
    "description": "Shares Martin Sheen (actor) with The West Wing (loved), The Departed (loved), Judas and the Black Messiah (loved)…\nShares Jeff Daniels (actor) with Looper, The Newsroom (loved), The Martian (loved).",
    "runtime": "254 min"
+  },
+  {
+   "id": "tt32547691",
+   "type": "movie",
+   "name": "Pressure",
+   "poster": "https://images.metahub.space/poster/medium/tt32547691/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "7.3",
+   "genres": [
+    "History",
+    "Thriller",
+    "War"
+   ],
+   "description": "Shares Tim Bevan (producer) with Tinker Tailor Soldier Spy (loved), O Brother, Where Art Thou? (loved)…\nShares Eric Fellner (producer) with Tinker Tailor Soldier Spy (loved), O Brother, Where Art Thou? (loved)…\nStreaming on Netflix.",
+   "runtime": "101 min"
   },
   {
    "id": "tt0887912",
@@ -481,20 +464,19 @@
    "runtime": "138 min"
   },
   {
-   "id": "tt0095327",
+   "id": "tt0078788",
    "type": "movie",
-   "name": "Grave of the Fireflies",
-   "poster": "https://images.metahub.space/poster/medium/tt0095327/img",
+   "name": "Apocalypse Now",
+   "poster": "https://images.metahub.space/poster/medium/tt0078788/img",
    "posterShape": "poster",
-   "releaseInfo": "1988",
-   "imdbRating": "8.5",
+   "releaseInfo": "1979",
+   "imdbRating": "8.4",
    "genres": [
-    "Animation",
     "Drama",
     "War"
    ],
-   "description": "Tone match: animation-dark.\nShared genres: Animation, Drama, War.\nStreaming on Netflix.",
-   "runtime": "89 min"
+   "description": "Shares Harrison Ford (actor) with Shrinking (loved), Blade Runner 2049, Blade Runner (loved), Cowboys & Aliens (loved).\nShares Laurence Fishburne (actor) with The Matrix (loved), The Matrix Reloaded (loved), The Matrix Revolutions (loved)…\nStreaming on Paramount+, Lionsgate+, Howdy.",
+   "runtime": "147 min"
   },
   {
    "id": "tt7905466",
@@ -560,21 +542,6 @@
    "runtime": "144 min"
   },
   {
-   "id": "tt0077416",
-   "type": "movie",
-   "name": "The Deer Hunter",
-   "poster": "https://images.metahub.space/poster/medium/tt0077416/img",
-   "posterShape": "poster",
-   "releaseInfo": "1978",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama",
-    "War"
-   ],
-   "description": "Shares Michael Deeley (producer) with Blade Runner (loved).\nShares Robert De Niro (actor) with GoodFellas (loved), Casino (loved), Heat (loved), The Irishman, Joker (loved).\nStreaming on Netflix.",
-   "runtime": "183 min"
-  },
-  {
    "id": "tt1255953",
    "type": "movie",
    "name": "Incendies",
@@ -589,6 +556,21 @@
    ],
    "description": "Shares Denis Villeneuve (writer) with Arrival, Blade Runner 2049, Sicario (loved), Dune (loved)…\nShares Denis Villeneuve (director) with Arrival, Blade Runner 2049, Sicario (loved), Dune (loved)…",
    "runtime": "131 min"
+  },
+  {
+   "id": "tt0077416",
+   "type": "movie",
+   "name": "The Deer Hunter",
+   "poster": "https://images.metahub.space/poster/medium/tt0077416/img",
+   "posterShape": "poster",
+   "releaseInfo": "1978",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Shares Michael Deeley (producer) with Blade Runner (loved).\nShares Robert De Niro (actor) with GoodFellas (loved), Casino (loved), Heat (loved), The Irishman, Joker (loved).\nStreaming on Netflix.",
+   "runtime": "183 min"
   },
   {
    "id": "tt0099776",
@@ -752,21 +734,6 @@
    "runtime": "138 min"
   },
   {
-   "id": "tt3455224",
-   "type": "movie",
-   "name": "Virunga",
-   "poster": "https://images.metahub.space/poster/medium/tt3455224/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "8.1",
-   "genres": [
-    "Documentary",
-    "War"
-   ],
-   "description": "Shares Leonardo DiCaprio (producer) with Inception (loved), Once Upon a Time... in Hollywood (loved)…\nShared genres: War.\nStreaming on Netflix.",
-   "runtime": "101 min"
-  },
-  {
    "id": "tt0323013",
    "type": "movie",
    "name": "Lakshya",
@@ -782,6 +749,21 @@
    ],
    "description": "Shares Om Puri (actor) with Charlie Wilson's War (loved).\nShares Amitabh Bachchan (actor) with The Great Gatsby (loved).\nStreaming on Netflix.",
    "runtime": "186 min"
+  },
+  {
+   "id": "tt3455224",
+   "type": "movie",
+   "name": "Virunga",
+   "poster": "https://images.metahub.space/poster/medium/tt3455224/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.1",
+   "genres": [
+    "Documentary",
+    "War"
+   ],
+   "description": "Shares Leonardo DiCaprio (producer) with Inception (loved), Once Upon a Time... in Hollywood (loved)…\nShared genres: War.\nStreaming on Netflix.",
+   "runtime": "101 min"
   },
   {
    "id": "tt0060934",
@@ -940,6 +922,21 @@
    "runtime": "149 min"
   },
   {
+   "id": "tt0067277",
+   "type": "movie",
+   "name": "Johnny Got His Gun",
+   "poster": "https://images.metahub.space/poster/medium/tt0067277/img",
+   "posterShape": "poster",
+   "releaseInfo": "1971",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Shares Jason Robards (actor) with Magnolia (loved).\nShares Donald Sutherland (actor) with Ad Astra, The Hunger Games: Mockingjay - Part 2 (liked), The Hunger Games (liked).\nStreaming on Prime Video.",
+   "runtime": "112 min"
+  },
+  {
    "id": "tt0066206",
    "type": "movie",
    "name": "Patton",
@@ -971,21 +968,6 @@
    ],
    "description": "Shares Miky Lee (producer) with Snowpiercer, Parasite (loved), Bugonia (loved).\nShared genres: Action, Drama, History, War.\nStreaming on Prime Video, AsianCrush, Hi-YAH, Midnight Pulp.",
    "runtime": "137 min"
-  },
-  {
-   "id": "tt0067277",
-   "type": "movie",
-   "name": "Johnny Got His Gun",
-   "poster": "https://images.metahub.space/poster/medium/tt0067277/img",
-   "posterShape": "poster",
-   "releaseInfo": "1971",
-   "imdbRating": "7.8",
-   "genres": [
-    "Drama",
-    "War"
-   ],
-   "description": "Shares Jason Robards (actor) with Magnolia (loved).\nShares Donald Sutherland (actor) with Ad Astra, The Hunger Games: Mockingjay - Part 2 (liked), The Hunger Games (liked).\nStreaming on Prime Video.",
-   "runtime": "112 min"
   },
   {
    "id": "tt0082096",
@@ -1068,6 +1050,21 @@
    "runtime": "109 min"
   },
   {
+   "id": "tt0063611",
+   "type": "movie",
+   "name": "Shame",
+   "poster": "https://images.metahub.space/poster/medium/tt0063611/img",
+   "posterShape": "poster",
+   "releaseInfo": "1968",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Shares Max von Sydow (actor) with Minority Report (loved), Shutter Island (loved).\nShared genres: Drama, War.\nStreaming on Criterion Channel.",
+   "runtime": "104 min"
+  },
+  {
    "id": "tt0112573",
    "type": "movie",
    "name": "Braveheart",
@@ -1083,21 +1080,6 @@
    ],
    "description": "Shares Brendan Gleeson (actor) with Edge of Tomorrow (loved), 28 Days Later (loved), In Bruges (loved)…\nShared genres: Action, Drama, History, War.\nStreaming on fuboTV, Paramount+.",
    "runtime": "178 min"
-  },
-  {
-   "id": "tt0063611",
-   "type": "movie",
-   "name": "Shame",
-   "poster": "https://images.metahub.space/poster/medium/tt0063611/img",
-   "posterShape": "poster",
-   "releaseInfo": "1968",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "War"
-   ],
-   "description": "Shares Max von Sydow (actor) with Minority Report (loved), Shutter Island (loved).\nShared genres: Drama, War.\nStreaming on Criterion Channel.",
-   "runtime": "104 min"
   },
   {
    "id": "tt0081059",
@@ -1165,22 +1147,6 @@
    "runtime": "105 min"
   },
   {
-   "id": "tt0108211",
-   "type": "movie",
-   "name": "Stalingrad",
-   "poster": "https://images.metahub.space/poster/medium/tt0108211/img",
-   "posterShape": "poster",
-   "releaseInfo": "1993",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "History",
-    "War"
-   ],
-   "description": "Shares Thomas Kretschmann (actor) with Downfall (loved).\nShared genres: Drama, History, War.",
-   "runtime": "134 min"
-  },
-  {
    "id": "tt0054953",
    "type": "movie",
    "name": "The Guns of Navarone",
@@ -1195,6 +1161,22 @@
    ],
    "description": "Shares Richard Harris (actor) with Gladiator (loved).\nShared genres: Adventure, Drama, War.\nStreaming on Netflix, fuboTV.",
    "runtime": "160 min"
+  },
+  {
+   "id": "tt0108211",
+   "type": "movie",
+   "name": "Stalingrad",
+   "poster": "https://images.metahub.space/poster/medium/tt0108211/img",
+   "posterShape": "poster",
+   "releaseInfo": "1993",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shares Thomas Kretschmann (actor) with Downfall (loved).\nShared genres: Drama, History, War.",
+   "runtime": "134 min"
   },
   {
    "id": "tt0046816",
@@ -1276,21 +1258,6 @@
    "runtime": "111 min"
   },
   {
-   "id": "tt24082438",
-   "type": "movie",
-   "name": "20 Days in Mariupol",
-   "poster": "https://images.metahub.space/poster/medium/tt24082438/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "8.5",
-   "genres": [
-    "Documentary",
-    "War"
-   ],
-   "description": "Shared genres: War.\nStreaming on PBS Documentaries.",
-   "runtime": "94 min"
-  },
-  {
    "id": "tt35511966",
    "type": "movie",
    "name": "LA BOLA NEGRA",
@@ -1304,6 +1271,21 @@
    ],
    "description": "Shares Penélope Cruz (actor) with Ferrari (loved), The Invite (liked).\nShares Glenn Close (actor) with Tehran.\nStreaming on Netflix.",
    "runtime": "159 min"
+  },
+  {
+   "id": "tt24082438",
+   "type": "movie",
+   "name": "20 Days in Mariupol",
+   "poster": "https://images.metahub.space/poster/medium/tt24082438/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "8.5",
+   "genres": [
+    "Documentary",
+    "War"
+   ],
+   "description": "Shared genres: War.\nStreaming on PBS Documentaries.",
+   "runtime": "94 min"
   },
   {
    "id": "tt0283509",
@@ -1591,6 +1573,22 @@
    ],
    "description": "Shared genres: Drama, History, War.\nStreaming on Darkroom.",
    "runtime": "114 min"
+  },
+  {
+   "id": "tt10786774",
+   "type": "movie",
+   "name": "Sam Bahadur",
+   "poster": "https://images.metahub.space/poster/medium/tt10786774/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shared genres: Drama, History, War.",
+   "runtime": "150 min"
   }
  ]
 }

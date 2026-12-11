@@ -7,23 +7,31 @@ X-WR-CALNAME:TV & Movies
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:radar-movie-1457866@tv-and-movies-brain
-DTSTAMP:20261125T000000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH (movie)
-DESCRIPTION:Directed by David Fincher\, who you follow · Written by Quenti
- n Tarantino\, who you follow · Next in the Once Upon a Time in... Hollywo
- od Collection\, which you've partly seen
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:radar-movie-1452168@tv-and-movies-brain
 DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Behemoth! (movie)
 DESCRIPTION:Directed by Tony Gilroy\, who you follow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-tv-270596@tv-and-movies-brain
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:The Murder of JonBenét Ramsey (TV)
+DESCRIPTION:Directed by Colin Bucksey\, who you follow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-movie-1003596@tv-and-movies-brain
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Avengers: Doomsday (movie)
+DESCRIPTION:Directed by Joe Russo\, who you follow · Next in The Avengers 
+ Collection\, which you've partly seen
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -34,16 +42,6 @@ DTEND;VALUE=DATE:20261216
 SUMMARY:Dune: Part Three (movie)
 DESCRIPTION:Directed by Denis Villeneuve\, who you follow · Next in the Du
  ne Collection\, which you've partly seen
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:radar-movie-1003596@tv-and-movies-brain
-DTSTAMP:20261216T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Avengers: Doomsday (movie)
-DESCRIPTION:Directed by Joe Russo\, who you follow · Next in The Avengers 
- Collection\, which you've partly seen
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

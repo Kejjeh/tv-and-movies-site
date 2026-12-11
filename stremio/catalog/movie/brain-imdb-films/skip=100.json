@@ -1,6 +1,20 @@
 {
  "metas": [
   {
+   "id": "tt0103767",
+   "type": "movie",
+   "name": "Baraka",
+   "poster": "https://images.metahub.space/poster/medium/tt0103767/img",
+   "posterShape": "poster",
+   "releaseInfo": "1992",
+   "imdbRating": "8.5",
+   "genres": [
+    "Documentary"
+   ],
+   "description": "Streaming on Prime Video.",
+   "runtime": "97 min"
+  },
+  {
    "id": "tt9617456",
    "type": "movie",
    "name": "For Sama",
@@ -12,38 +26,6 @@
     "Documentary"
    ],
    "runtime": "100 min"
-  },
-  {
-   "id": "tt0081505",
-   "type": "movie",
-   "name": "The Shining",
-   "poster": "https://images.metahub.space/poster/medium/tt0081505/img",
-   "posterShape": "poster",
-   "releaseInfo": "1980",
-   "imdbRating": "8.4",
-   "genres": [
-    "Horror",
-    "Thriller"
-   ],
-   "description": "Tone match: surreal.\nShares Stanley Kubrick (writer) with 2001: A Space Odyssey (loved)…\nStreaming on Philo, Shudder.",
-   "runtime": "144 min"
-  },
-  {
-   "id": "tt2166834",
-   "type": "movie",
-   "name": "Batman: The Dark Knight Returns, Part 2",
-   "poster": "https://images.metahub.space/poster/medium/tt2166834/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action",
-    "Animation",
-    "Mystery",
-    "Science Fiction"
-   ],
-   "description": "Tone match: animation-dark.\nShares Michael Uslan (producer) with The Dark Knight (loved), The Dark Knight Rises (loved), Joker (loved)…",
-   "runtime": "78 min"
   },
   {
    "id": "tt0119217",
@@ -60,6 +42,38 @@
    "runtime": "127 min"
   },
   {
+   "id": "tt0081505",
+   "type": "movie",
+   "name": "The Shining",
+   "poster": "https://images.metahub.space/poster/medium/tt0081505/img",
+   "posterShape": "poster",
+   "releaseInfo": "1980",
+   "imdbRating": "8.4",
+   "genres": [
+    "Horror",
+    "Thriller"
+   ],
+   "description": "Shares Stanley Kubrick (writer) with 2001: A Space Odyssey (loved)…\nShares Stanley Kubrick (director) with 2001: A Space Odyssey (loved)…\nStreaming on Philo, Shudder.",
+   "runtime": "144 min"
+  },
+  {
+   "id": "tt2166834",
+   "type": "movie",
+   "name": "Batman: The Dark Knight Returns, Part 2",
+   "poster": "https://images.metahub.space/poster/medium/tt2166834/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action",
+    "Animation",
+    "Mystery",
+    "Science Fiction"
+   ],
+   "description": "Shares Michael Uslan (producer) with The Dark Knight (loved), The Dark Knight Rises (loved), Joker (loved)…\nShares Benjamin Melniker (producer) with The Dark Knight (loved), The Dark Knight Rises (loved)…",
+   "runtime": "78 min"
+  },
+  {
    "id": "tt0050825",
    "type": "movie",
    "name": "Paths of Glory",
@@ -73,6 +87,21 @@
    ],
    "description": "Shares Stanley Kubrick (writer) with 2001: A Space Odyssey (loved)…\nShares Stanley Kubrick (director) with 2001: A Space Odyssey (loved)…\nStreaming on Prime Video, YouTube TV.",
    "runtime": "88 min"
+  },
+  {
+   "id": "tt0078788",
+   "type": "movie",
+   "name": "Apocalypse Now",
+   "poster": "https://images.metahub.space/poster/medium/tt0078788/img",
+   "posterShape": "poster",
+   "releaseInfo": "1979",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Shares Harrison Ford (actor) with Shrinking (loved), Blade Runner 2049, Blade Runner (loved), Cowboys & Aliens (loved).\nShares Laurence Fishburne (actor) with The Matrix (loved), The Matrix Reloaded (loved), The Matrix Revolutions (loved)…\nStreaming on Paramount+, Lionsgate+, Howdy.",
+   "runtime": "147 min"
   },
   {
    "id": "tt0082971",
@@ -228,6 +257,20 @@
    "runtime": "159 min"
   },
   {
+   "id": "tt8267604",
+   "type": "movie",
+   "name": "Capernaum",
+   "poster": "https://images.metahub.space/poster/medium/tt8267604/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Shares Danny Glover (producer) with Sorry to Bother You (loved), The Royal Tenenbaums (liked), 2012 (loved).\nShares Candice Abela-Mikati (producer) with Under the Silver Lake (loved).",
+   "runtime": "126 min"
+  },
+  {
    "id": "tt0346336",
    "type": "movie",
    "name": "The Best of Youth",
@@ -242,20 +285,6 @@
    ],
    "description": "Shared genres: Drama, History, Romance.",
    "runtime": "367 min"
-  },
-  {
-   "id": "tt8267604",
-   "type": "movie",
-   "name": "Capernaum",
-   "poster": "https://images.metahub.space/poster/medium/tt8267604/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "8.4",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Shares Danny Glover (producer) with Sorry to Bother You (loved), The Royal Tenenbaums (liked), 2012 (loved).\nShares Candice Abela-Mikati (producer) with Under the Silver Lake (loved).",
-   "runtime": "126 min"
   },
   {
    "id": "tt16492678",
@@ -746,71 +775,6 @@
    "runtime": "110 min"
   },
   {
-   "id": "tt0086250",
-   "type": "movie",
-   "name": "Scarface",
-   "poster": "https://images.metahub.space/poster/medium/tt0086250/img",
-   "posterShape": "poster",
-   "releaseInfo": "1983",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nShares Al Pacino (actor) with Heat (loved), The Irishman.\nStreaming on Netflix.",
-   "runtime": "170 min"
-  },
-  {
-   "id": "tt0087843",
-   "type": "movie",
-   "name": "Once Upon a Time in America",
-   "poster": "https://images.metahub.space/poster/medium/tt0087843/img",
-   "posterShape": "poster",
-   "releaseInfo": "1984",
-   "imdbRating": "8.3",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Tone match: antihero.\nShares Arnon Milchan (producer) with The Lighthouse, Gone Girl (loved), Heat (loved), Fight Club…\nStreaming on Prime Video.",
-   "runtime": "139 min"
-  },
-  {
-   "id": "tt0091251",
-   "type": "movie",
-   "name": "Come and See",
-   "poster": "https://images.metahub.space/poster/medium/tt0091251/img",
-   "posterShape": "poster",
-   "releaseInfo": "1985",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama",
-    "History",
-    "Horror",
-    "War"
-   ],
-   "description": "Tone match: surreal.\nShared genres: Drama, History, Horror, War.\nStreaming on Criterion Channel.",
-   "runtime": "142 min"
-  },
-  {
-   "id": "tt30472557",
-   "type": "movie",
-   "name": "Chainsaw Man - The Movie: Reze Arc",
-   "poster": "https://images.metahub.space/poster/medium/tt30472557/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action",
-    "Animation",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Tone match: animation-dark.\nShares Reina Ueda (actor) with Solo Leveling (loved).\nStreaming on Crunchyroll.",
-   "runtime": "100 min"
-  },
-  {
    "id": "tt0119698",
    "type": "movie",
    "name": "Princess Mononoke",
@@ -893,6 +857,22 @@
    "runtime": "156 min"
   },
   {
+   "id": "tt0086250",
+   "type": "movie",
+   "name": "Scarface",
+   "poster": "https://images.metahub.space/poster/medium/tt0086250/img",
+   "posterShape": "poster",
+   "releaseInfo": "1983",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Al Pacino (actor) with Heat (loved), The Irishman.\nShares F. Murray Abraham (actor) with Homeland, The Grand Budapest Hotel (loved), Moon Knight (loved).\nStreaming on Netflix.",
+   "runtime": "170 min"
+  },
+  {
    "id": "tt1255953",
    "type": "movie",
    "name": "Incendies",
@@ -941,6 +921,21 @@
    "runtime": "6 min"
   },
   {
+   "id": "tt0087843",
+   "type": "movie",
+   "name": "Once Upon a Time in America",
+   "poster": "https://images.metahub.space/poster/medium/tt0087843/img",
+   "posterShape": "poster",
+   "releaseInfo": "1984",
+   "imdbRating": "8.3",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Shares Arnon Milchan (producer) with The Lighthouse, Gone Girl (loved), Heat (loved), Fight Club…\nShares Robert De Niro (actor) with GoodFellas (loved), Casino (loved), Heat (loved), The Irishman, Joker (loved).\nStreaming on Prime Video.",
+   "runtime": "139 min"
+  },
+  {
    "id": "tt0086190",
    "type": "movie",
    "name": "Return of the Jedi",
@@ -970,6 +965,37 @@
    ],
    "description": "Shares Jonathan Groff (actor) with MINDHUNTER (loved), The Matrix Resurrections.\nShares Jasmine Cephas Jones (actor) with Lanterns (loved).\nStreaming on Disney+.",
    "runtime": "160 min"
+  },
+  {
+   "id": "tt30472557",
+   "type": "movie",
+   "name": "Chainsaw Man - The Movie: Reze Arc",
+   "poster": "https://images.metahub.space/poster/medium/tt30472557/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action",
+    "Animation",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Shares Reina Ueda (actor) with Solo Leveling (loved).\nShares Hiroshi Seko (writer) with JUJUTSU KAISEN, Attack on Titan.\nStreaming on Crunchyroll.",
+   "runtime": "100 min"
+  },
+  {
+   "id": "tt0180093",
+   "type": "movie",
+   "name": "Requiem for a Dream",
+   "poster": "https://images.metahub.space/poster/medium/tt0180093/img",
+   "posterShape": "poster",
+   "releaseInfo": "2000",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Shares Christopher McDonald (actor) with The Iron Giant (loved).\nShares Jared Leto (actor) with Blade Runner 2049, Fight Club, Mr. Nobody (loved), American Psycho (loved)…\nStreaming on Peacock, Sundance Now, Lionsgate+, Peacock Premium+, Howdy.",
+   "runtime": "102 min"
   },
   {
    "id": "tt2106476",
@@ -1017,6 +1043,21 @@
    "runtime": "228 min"
   },
   {
+   "id": "tt9098872",
+   "type": "movie",
+   "name": "The Rescue",
+   "poster": "https://images.metahub.space/poster/medium/tt9098872/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.3",
+   "genres": [
+    "Documentary",
+    "Drama"
+   ],
+   "description": "Shares Michael De Luca (producer) with The Social Network (loved), Moneyball (loved), Magnolia (loved), Shōgun (loved)…\nShares Dana Brunetti (producer) with House of Cards (loved), The Social Network (loved).\nStreaming on Disney+.",
+   "runtime": "107 min"
+  },
+  {
    "id": "tt0082096",
    "type": "movie",
    "name": "Das Boot",
@@ -1031,21 +1072,6 @@
    ],
    "description": "Shares Edward R. Pressman (producer) with American Psycho (loved), Thank You for Smoking (loved).\nShared genres: Drama, History, War.\nStreaming on fuboTV, Howdy.",
    "runtime": "150 min"
-  },
-  {
-   "id": "tt9098872",
-   "type": "movie",
-   "name": "The Rescue",
-   "poster": "https://images.metahub.space/poster/medium/tt9098872/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.3",
-   "genres": [
-    "Documentary",
-    "Drama"
-   ],
-   "description": "Shares Michael De Luca (producer) with The Social Network (loved), Moneyball (loved), Magnolia (loved), Shōgun (loved)…\nShares Dana Brunetti (producer) with House of Cards (loved), The Social Network (loved).\nStreaming on Disney+.",
-   "runtime": "107 min"
   },
   {
    "id": "tt0112573",
@@ -1192,6 +1218,23 @@
    ],
    "description": "Shared genres: Drama, History, Romance, War.",
    "runtime": "422 min"
+  },
+  {
+   "id": "tt0091251",
+   "type": "movie",
+   "name": "Come and See",
+   "poster": "https://images.metahub.space/poster/medium/tt0091251/img",
+   "posterShape": "poster",
+   "releaseInfo": "1985",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama",
+    "History",
+    "Horror",
+    "War"
+   ],
+   "description": "Shared genres: Drama, History, Horror, War.\nStreaming on Criterion Channel.",
+   "runtime": "142 min"
   },
   {
    "id": "tt9006564",
@@ -1502,51 +1545,6 @@
    ],
    "description": "Shared genres: Drama, Romance.\nStreaming on Hulu.",
    "runtime": "101 min"
-  },
-  {
-   "id": "tt0059246",
-   "type": "movie",
-   "name": "Guide",
-   "poster": "https://images.metahub.space/poster/medium/tt0059246/img",
-   "posterShape": "poster",
-   "releaseInfo": "1965",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "description": "Shared genres: Drama, Romance.",
-   "runtime": "183 min"
-  },
-  {
-   "id": "tt5312232",
-   "type": "movie",
-   "name": "Sairat",
-   "poster": "https://images.metahub.space/poster/medium/tt5312232/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "description": "Shared genres: Drama, Romance.",
-   "runtime": "170 min"
-  },
-  {
-   "id": "tt6725014",
-   "type": "movie",
-   "name": "Scenes from a Marriage",
-   "poster": "https://images.metahub.space/poster/medium/tt6725014/img",
-   "posterShape": "poster",
-   "releaseInfo": "1974",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "description": "Shared genres: Drama, Romance.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "169 min"
   }
  ]
 }

@@ -142,7 +142,7 @@
     "Family",
     "Mystery"
    ],
-   "description": "Tone match: surreal.\nShares Alex Hirsch (creator) with Spider-Man: Into the Spider-Verse (loved).\nStreaming on Disney+.",
+   "description": "Shares Alex Hirsch (creator) with Spider-Man: Into the Spider-Verse (loved).\nShares David Slack (writer) with Person of Interest (loved).\nStreaming on Disney+.",
    "runtime": "2 seasons, 40 episodes"
   },
   {
@@ -383,23 +383,6 @@
    "runtime": "2 seasons, 18 episodes"
   },
   {
-   "id": "tt1942683",
-   "type": "series",
-   "name": "The Amazing World of Gumball",
-   "poster": "https://images.metahub.space/poster/medium/tt1942683/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "8.4",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: surreal.\nShared genres: Animation, Comedy, Family, Sci-Fi & Fantasy.\nStreaming on Hulu.",
-   "runtime": "6 seasons, 240 episodes"
-  },
-  {
    "id": "tt1734135",
    "type": "series",
    "name": "Trollhunters: Tales of Arcadia",
@@ -578,22 +561,21 @@
    "runtime": "1 season, 9 episodes"
   },
   {
-   "id": "tt0220880",
+   "id": "tt1942683",
    "type": "series",
-   "name": "Courage the Cowardly Dog",
-   "poster": "https://images.metahub.space/poster/medium/tt0220880/img",
+   "name": "The Amazing World of Gumball",
+   "poster": "https://images.metahub.space/poster/medium/tt1942683/img",
    "posterShape": "poster",
-   "releaseInfo": "1999",
-   "imdbRating": "8.3",
+   "releaseInfo": "2011",
+   "imdbRating": "8.4",
    "genres": [
     "Animation",
     "Comedy",
     "Family",
-    "Kids",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Tone match: surreal.\nShares Stephen Root (actor) with Barry (loved), No Country for Old Men, Get Out (loved), Widow's Bay (loved)…",
-   "runtime": "4 seasons, 102 episodes"
+   "description": "Shared genres: Animation, Comedy, Family, Sci-Fi & Fantasy.\nStreaming on Hulu.",
+   "runtime": "6 seasons, 240 episodes"
   },
   {
    "id": "tt1626038",
@@ -678,6 +660,24 @@
    "runtime": "1 season, 13 episodes"
   },
   {
+   "id": "tt0220880",
+   "type": "series",
+   "name": "Courage the Cowardly Dog",
+   "poster": "https://images.metahub.space/poster/medium/tt0220880/img",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "imdbRating": "8.3",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Kids",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Stephen Root (actor) with Barry (loved), No Country for Old Men, Get Out (loved), Widow's Bay (loved)…\nShared genres: Animation, Comedy, Family, Sci-Fi & Fantasy.",
+   "runtime": "4 seasons, 102 episodes"
+  },
+  {
    "id": "tt4816058",
    "type": "series",
    "name": "Dragons: Race to the Edge",
@@ -743,6 +743,24 @@
    "runtime": "7 seasons, 91 episodes"
   },
   {
+   "id": "tt1660055",
+   "type": "series",
+   "name": "Scooby-Doo! Mystery Incorporated",
+   "poster": "https://images.metahub.space/poster/medium/tt1660055/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.2",
+   "genres": [
+    "Animation",
+    "Family",
+    "Kids",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Grey DeLisle (actor) with INVINCIBLE, The Legend of Vox Machina (loved), Sausage Party: Foodtopia (liked).\nShares Gary Cole (actor) with Pineapple Express (loved), Office Space (loved).\nStreaming on Netflix.",
+   "runtime": "2 seasons, 52 episodes"
+  },
+  {
    "id": "tt5014882",
    "type": "series",
    "name": "The Durrells",
@@ -773,24 +791,6 @@
    ],
    "description": "Shared genres: Comedy, Family.\nStreaming on Disney+.",
    "runtime": "3 seasons, 220 episodes"
-  },
-  {
-   "id": "tt1660055",
-   "type": "series",
-   "name": "Scooby-Doo! Mystery Incorporated",
-   "poster": "https://images.metahub.space/poster/medium/tt1660055/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.2",
-   "genres": [
-    "Animation",
-    "Family",
-    "Kids",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Grey DeLisle (actor) with INVINCIBLE, The Legend of Vox Machina (loved), Sausage Party: Foodtopia (liked).\nShares Gary Cole (actor) with Pineapple Express (loved), Office Space (loved).\nStreaming on Netflix.",
-   "runtime": "2 seasons, 52 episodes"
   },
   {
    "id": "tt1708446",
@@ -1412,23 +1412,6 @@
    "runtime": "9 seasons, 221 episodes"
   },
   {
-   "id": "tt0115082",
-   "type": "series",
-   "name": "3rd Rock from the Sun",
-   "poster": "https://images.metahub.space/poster/medium/tt0115082/img",
-   "posterShape": "poster",
-   "releaseInfo": "1996",
-   "imdbRating": "7.8",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Family",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Joe Liss (writer) with SpongeBob SquarePants (loved).\nShares Robert Berlinger (director) with The West Wing (loved).",
-   "runtime": "6 seasons, 139 episodes"
-  },
-  {
    "id": "tt0247827",
    "type": "series",
    "name": "X-Men: Evolution",
@@ -1445,6 +1428,23 @@
    ],
    "description": "Shares Avi Arad (writer) with Spider-Man: Into the Spider-Verse (loved), Iron Man (loved), The Avengers (loved)…\nShares Stan Lee (producer) with Legion (loved), Spider-Man: Into the Spider-Verse (loved), Iron Man (loved)…\nStreaming on Disney+.",
    "runtime": "4 seasons, 52 episodes"
+  },
+  {
+   "id": "tt0115082",
+   "type": "series",
+   "name": "3rd Rock from the Sun",
+   "poster": "https://images.metahub.space/poster/medium/tt0115082/img",
+   "posterShape": "poster",
+   "releaseInfo": "1996",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Joe Liss (writer) with SpongeBob SquarePants (loved).\nShares Robert Berlinger (director) with The West Wing (loved).",
+   "runtime": "6 seasons, 139 episodes"
   },
   {
    "id": "tt0112123",

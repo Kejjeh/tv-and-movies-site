@@ -272,7 +272,7 @@
     "Family",
     "Mystery"
    ],
-   "description": "Tone match: surreal.\nShares Alex Hirsch (creator) with Spider-Man: Into the Spider-Verse (loved).\nStreaming on Disney+.",
+   "description": "Shares Alex Hirsch (creator) with Spider-Man: Into the Spider-Verse (loved).\nShares David Slack (writer) with Person of Interest (loved).\nStreaming on Disney+.",
    "runtime": "2 seasons, 40 episodes"
   },
   {
@@ -330,7 +330,7 @@
    "genres": [
     "Comedy"
    ],
-   "description": "Tone match: surreal.\nShares Terry Gilliam (writer) with Twelve Monkeys (loved), Fear and Loathing in Las Vegas (loved).\nStreaming on Prime Video, fuboTV, Peacock, Peacock Premium+, Shout! Factory.",
+   "description": "Shares Terry Gilliam (writer) with Twelve Monkeys (loved), Fear and Loathing in Las Vegas (loved).\nShares Michael Palin (writer) with The Death of Stalin (loved).\nStreaming on Prime Video, fuboTV, Peacock, Peacock Premium+, Shout! Factory.",
    "runtime": "4 seasons, 45 episodes"
   },
   {
@@ -450,22 +450,6 @@
    "runtime": "4 seasons, 20 episodes"
   },
   {
-   "id": "tt1305826",
-   "type": "series",
-   "name": "Adventure Time",
-   "poster": "https://images.metahub.space/poster/medium/tt1305826/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.7",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: surreal.\nShares Kent Osborne (writer) with SpongeBob SquarePants (loved).\nStreaming on Hulu, HBO Max.",
-   "runtime": "10 seasons, 279 episodes"
-  },
-  {
    "id": "tt0459159",
    "type": "series",
    "name": "The Thick of It",
@@ -508,6 +492,22 @@
    ],
    "description": "Shares Maggie Gyllenhaal (actor) with The Dark Knight (loved), Donnie Darko (loved).\nShares Kyle MacLachlan (actor) with Fallout, Dune (loved), Portlandia (loved).\nStreaming on HBO Max.",
    "runtime": "3 seasons, 18 episodes"
+  },
+  {
+   "id": "tt1305826",
+   "type": "series",
+   "name": "Adventure Time",
+   "poster": "https://images.metahub.space/poster/medium/tt1305826/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.7",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Kent Osborne (writer) with SpongeBob SquarePants (loved).\nShares Merriwether Williams (writer) with SpongeBob SquarePants (loved).\nStreaming on Hulu, HBO Max.",
+   "runtime": "10 seasons, 279 episodes"
   },
   {
    "id": "tt5712554",
@@ -621,20 +621,6 @@
    "runtime": "2 seasons, 24 episodes"
   },
   {
-   "id": "tt1657563",
-   "type": "series",
-   "name": "Check It Out! with Dr. Steve Brule",
-   "poster": "https://images.metahub.space/poster/medium/tt1657563/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.6",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Tone match: surreal.\nShares John C. Reilly (creator) with Magnolia (loved), The Lobster (loved), Guardians of the Galaxy (liked).\nStreaming on Peacock, YouTube TV, Pure Flix, Peacock Premium+.",
-   "runtime": "4 seasons, 24 episodes"
-  },
-  {
    "id": "tt1266020",
    "type": "series",
    "name": "Parks and Recreation",
@@ -677,20 +663,18 @@
    "runtime": "5 seasons, 84 episodes"
   },
   {
-   "id": "tt1486217",
+   "id": "tt1657563",
    "type": "series",
-   "name": "Archer",
-   "poster": "https://images.metahub.space/poster/medium/tt1486217/img",
+   "name": "Check It Out! with Dr. Steve Brule",
+   "poster": "https://images.metahub.space/poster/medium/tt1657563/img",
    "posterShape": "poster",
-   "releaseInfo": "2009",
+   "releaseInfo": "2010",
    "imdbRating": "8.6",
    "genres": [
-    "Action & Adventure",
-    "Animation",
     "Comedy"
    ],
-   "description": "Tone match: animation-dark.\nShares Mehar Sethi (writer) with BoJack Horseman (loved), It's Always Sunny in Philadelphia (loved).\nStreaming on Hulu.",
-   "runtime": "14 seasons, 140 episodes"
+   "description": "Shares John C. Reilly (creator) with Magnolia (loved), The Lobster (loved), Guardians of the Galaxy (liked).\nShares John C. Reilly (writer) with Magnolia (loved), The Lobster (loved), Guardians of the Galaxy (liked).\nStreaming on Peacock, YouTube TV, Pure Flix, Peacock Premium+.",
+   "runtime": "4 seasons, 24 episodes"
   },
   {
    "id": "tt9140342",
@@ -738,20 +722,6 @@
    "runtime": "24 seasons, 372 episodes"
   },
   {
-   "id": "tt0111958",
-   "type": "series",
-   "name": "Father Ted",
-   "poster": "https://images.metahub.space/poster/medium/tt0111958/img",
-   "posterShape": "poster",
-   "releaseInfo": "1995",
-   "imdbRating": "8.6",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Shares Declan Lowney (director) with Ted Lasso (loved).\nShares Pat Shortt (actor) with The Banshees of Inisherin (loved).\nStreaming on Prime Video, Britbox, Howdy.",
-   "runtime": "3 seasons, 24 episodes"
-  },
-  {
    "id": "tt11165358",
    "type": "series",
    "name": "Adventure Time: Distant Lands",
@@ -768,6 +738,20 @@
    ],
    "description": "Shares Jack Pendarvis (writer) with SpongeBob SquarePants (loved).\nShares Charley Feldman (writer) with X-Men '97 (loved).\nStreaming on Hulu, HBO Max.",
    "runtime": "Miniseries, 4 episodes"
+  },
+  {
+   "id": "tt0111958",
+   "type": "series",
+   "name": "Father Ted",
+   "poster": "https://images.metahub.space/poster/medium/tt0111958/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Shares Declan Lowney (director) with Ted Lasso (loved).\nShares Pat Shortt (actor) with The Banshees of Inisherin (loved).\nStreaming on Prime Video, Britbox, Howdy.",
+   "runtime": "3 seasons, 24 episodes"
   },
   {
    "id": "tt4082744",
@@ -834,18 +818,20 @@
    "runtime": "3 seasons, 43 episodes"
   },
   {
-   "id": "tt0118273",
+   "id": "tt1486217",
    "type": "series",
-   "name": "Brass Eye",
-   "poster": "https://images.metahub.space/poster/medium/tt0118273/img",
+   "name": "Archer",
+   "poster": "https://images.metahub.space/poster/medium/tt1486217/img",
    "posterShape": "poster",
-   "releaseInfo": "1997",
+   "releaseInfo": "2009",
    "imdbRating": "8.6",
    "genres": [
+    "Action & Adventure",
+    "Animation",
     "Comedy"
    ],
-   "description": "Shares Gina McKee (actor) with Bodyguard.\nShares Doon Mackichan (actor) with Good Omens.",
-   "runtime": "1 season, 6 episodes"
+   "description": "Shares Mehar Sethi (writer) with BoJack Horseman (loved), It's Always Sunny in Philadelphia (loved).\nShares Kelly Galuska (writer) with BoJack Horseman (loved), The Bear (started), Widow's Bay (loved).\nStreaming on Hulu.",
+   "runtime": "14 seasons, 140 episodes"
   },
   {
    "id": "tt3895150",
@@ -862,6 +848,20 @@
    ],
    "description": "Shares Atsuhiro Iwakami (producer) with Devilman Crybaby.\nShares Takuya Matsushita (producer) with Attack on Titan.\nStreaming on Netflix, Hulu, Crunchyroll.",
    "runtime": "1 season, 22 episodes"
+  },
+  {
+   "id": "tt0118273",
+   "type": "series",
+   "name": "Brass Eye",
+   "poster": "https://images.metahub.space/poster/medium/tt0118273/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Shares Gina McKee (actor) with Bodyguard.\nShares Doon Mackichan (actor) with Good Omens.",
+   "runtime": "1 season, 6 episodes"
   },
   {
    "id": "tt10590066",
@@ -892,6 +892,23 @@
    ],
    "description": "Shared genres: Comedy, Family.",
    "runtime": "6 seasons, 190 episodes"
+  },
+  {
+   "id": "tt0417373",
+   "type": "series",
+   "name": "The Venture Bros.",
+   "poster": "https://images.metahub.space/poster/medium/tt0417373/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Juno John Lee (director) with Pantheon (loved).\nShares Keith Crofford (producer) with Rick and Morty.\nStreaming on YouTube TV.",
+   "runtime": "7 seasons, 81 episodes"
   },
   {
    "id": "tt2311418",
@@ -962,23 +979,6 @@
    ],
    "description": "Shared genres: Comedy.",
    "runtime": "2 seasons, 20 episodes"
-  },
-  {
-   "id": "tt0417373",
-   "type": "series",
-   "name": "The Venture Bros.",
-   "poster": "https://images.metahub.space/poster/medium/tt0417373/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "8.6",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Shares Juno John Lee (director) with Pantheon (loved).\nShares Keith Crofford (producer) with Rick and Morty.\nStreaming on YouTube TV.",
-   "runtime": "7 seasons, 81 episodes"
   },
   {
    "id": "tt3671754",
@@ -1120,74 +1120,6 @@
    ],
    "description": "Shared genres: Comedy, War & Politics.\nStreaming on Britbox.",
    "runtime": "2 seasons, 16 episodes"
-  },
-  {
-   "id": "tt2674806",
-   "type": "series",
-   "name": "Inside No. 9",
-   "poster": "https://images.metahub.space/poster/medium/tt2674806/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: surreal.\nNarrative match: dread-without-horror, emotionally-brutal-comedy, nihilist-comedy (+1 more).",
-   "runtime": "9 seasons, 53 episodes"
-  },
-  {
-   "id": "tt0397150",
-   "type": "series",
-   "name": "Garth Marenghi's Darkplace",
-   "poster": "https://images.metahub.space/poster/medium/tt0397150/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Comedy",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: surreal.\nNarrative match: nihilist-comedy.\nStreaming on Prime Video.",
-   "runtime": "1 season, 6 episodes"
-  },
-  {
-   "id": "tt0423731",
-   "type": "series",
-   "name": "Samurai Champloo",
-   "poster": "https://images.metahub.space/poster/medium/tt0423731/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy"
-   ],
-   "description": "Tone match: animation-dark.\nNarrative match: found-family, world-as-character.\nStreaming on Crunchyroll.",
-   "runtime": "1 season, 26 episodes"
-  },
-  {
-   "id": "tt5897304",
-   "type": "series",
-   "name": "Mob Psycho 100",
-   "poster": "https://images.metahub.space/poster/medium/tt5897304/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Tone match: animation-dark, surreal.\nShares Akio Otsuka (actor) with Lazarus, Solo Leveling (loved), Howl's Moving Castle (loved).\nStreaming on Netflix, Hulu, Crunchyroll.",
-   "runtime": "3 seasons, 37 episodes"
   },
   {
    "id": "tt1439629",
@@ -1408,6 +1340,24 @@
    "runtime": "11 seasons, 164 episodes"
   },
   {
+   "id": "tt2674806",
+   "type": "series",
+   "name": "Inside No. 9",
+   "poster": "https://images.metahub.space/poster/medium/tt2674806/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Matt Lipsey (director) with Ted Lasso (loved).\nShares Tim Key (actor) with Mickey 17 (loved).",
+   "runtime": "9 seasons, 53 episodes"
+  },
+  {
    "id": "tt9522300",
    "type": "series",
    "name": "Kaguya-sama: Love Is War",
@@ -1480,6 +1430,22 @@
    "runtime": "1 season, 16 episodes"
   },
   {
+   "id": "tt0423731",
+   "type": "series",
+   "name": "Samurai Champloo",
+   "poster": "https://images.metahub.space/poster/medium/tt0423731/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Shares Akio Otsuka (actor) with Lazarus, Solo Leveling (loved), Howl's Moving Castle (loved).\nShares Shinichiro Watanabe (creator) with Lazarus, Cowboy Bebop (started).\nStreaming on Crunchyroll.",
+   "runtime": "1 season, 26 episodes"
+  },
+  {
    "id": "tt2155025",
    "type": "series",
    "name": "Please Like Me",
@@ -1493,6 +1459,38 @@
    ],
    "description": "Shares Jeff Skoll (producer) with Charlie Wilson's War (loved), Judas and the Black Messiah (loved).\nShares Renee Lim (actor) with The Invisible Man (liked).",
    "runtime": "4 seasons, 32 episodes"
+  },
+  {
+   "id": "tt5897304",
+   "type": "series",
+   "name": "Mob Psycho 100",
+   "poster": "https://images.metahub.space/poster/medium/tt5897304/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Shares Akio Otsuka (actor) with Lazarus, Solo Leveling (loved), Howl's Moving Castle (loved).\nShares Yuzuru Tachikawa (writer) with Steins;Gate, Attack on Titan.\nStreaming on Netflix, Hulu, Crunchyroll.",
+   "runtime": "3 seasons, 37 episodes"
+  },
+  {
+   "id": "tt1492966",
+   "type": "series",
+   "name": "Louie",
+   "poster": "https://images.metahub.space/poster/medium/tt1492966/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Parker Posey (actor) with The White Lotus, Mr. & Mrs. Smith (loved).\nShares Chris Rock (actor) with Fargo (started).",
+   "runtime": "5 seasons, 61 episodes"
   },
   {
    "id": "tt0493331",

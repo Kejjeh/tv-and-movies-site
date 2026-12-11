@@ -1,38 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt0408306",
-   "type": "movie",
-   "name": "Munich",
-   "poster": "https://images.metahub.space/poster/medium/tt0408306/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action",
-    "Drama",
-    "History",
-    "Thriller"
-   ],
-   "description": "Tone match: paranoid.\nNarrative match: complicity-by-inaction, conspiracy-destroys-you, moral-injury (+1 more).\nStreaming on Peacock, Peacock Premium+.",
-   "runtime": "164 min"
-  },
-  {
-   "id": "tt0081398",
-   "type": "movie",
-   "name": "Raging Bull",
-   "poster": "https://images.metahub.space/poster/medium/tt0081398/img",
-   "posterShape": "poster",
-   "releaseInfo": "1980",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "description": "Tone match: antihero.\nShares Robert De Niro (writer) with GoodFellas (loved), Casino (loved), Heat (loved), The Irishman, Joker (loved).\nStreaming on fuboTV, MGM+, Philo.",
-   "runtime": "129 min"
-  },
-  {
    "id": "tt1950186",
    "type": "movie",
    "name": "Ford v Ferrari",
@@ -298,21 +266,19 @@
    "runtime": "153 min"
   },
   {
-   "id": "tt0091251",
+   "id": "tt0081398",
    "type": "movie",
-   "name": "Come and See",
-   "poster": "https://images.metahub.space/poster/medium/tt0091251/img",
+   "name": "Raging Bull",
+   "poster": "https://images.metahub.space/poster/medium/tt0081398/img",
    "posterShape": "poster",
-   "releaseInfo": "1985",
-   "imdbRating": "8.3",
+   "releaseInfo": "1980",
+   "imdbRating": "8.1",
    "genres": [
     "Drama",
-    "History",
-    "Horror",
-    "War"
+    "History"
    ],
-   "description": "Tone match: surreal.\nShared genres: Drama, History, Horror, War.\nStreaming on Criterion Channel.",
-   "runtime": "142 min"
+   "description": "Shares Robert De Niro (writer) with GoodFellas (loved), Casino (loved), Heat (loved), The Irishman, Joker (loved).\nShares Martin Scorsese (writer) with Uncut Gems, GoodFellas (loved), Casino (loved), The Departed (loved)…\nStreaming on fuboTV, MGM+, Philo.",
+   "runtime": "129 min"
   },
   {
    "id": "tt0245844",
@@ -393,6 +359,23 @@
    "runtime": "128 min"
   },
   {
+   "id": "tt0408306",
+   "type": "movie",
+   "name": "Munich",
+   "poster": "https://images.metahub.space/poster/medium/tt0408306/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Drama",
+    "History",
+    "Thriller"
+   ],
+   "description": "Shares Eric Roth (writer) with House of Cards (loved), The Curious Case of Benjamin Button (loved), Dune (loved).\nShares Steven Spielberg (director) with Minority Report (loved), Saving Private Ryan (loved)…\nStreaming on Peacock, Peacock Premium+.",
+   "runtime": "164 min"
+  },
+  {
    "id": "tt2119532",
    "type": "movie",
    "name": "Hacksaw Ridge",
@@ -407,21 +390,6 @@
    ],
    "description": "Shares Lawrence Bender (producer) with Inglourious Basterds (loved), Pulp Fiction, Reservoir Dogs (loved).\nShares Brian Oliver (producer) with Legend (loved).\nStreaming on Angel Studios, Lionsgate+.",
    "runtime": "139 min"
-  },
-  {
-   "id": "tt0072443",
-   "type": "movie",
-   "name": "Mirror",
-   "poster": "https://images.metahub.space/poster/medium/tt0072443/img",
-   "posterShape": "poster",
-   "releaseInfo": "1975",
-   "imdbRating": "7.9",
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "description": "Tone match: cerebral.\nShared genres: Drama, History.\nStreaming on Criterion Channel.",
-   "runtime": "107 min"
   },
   {
    "id": "tt2013293",
@@ -659,22 +627,6 @@
    "runtime": "128 min"
   },
   {
-   "id": "tt32547691",
-   "type": "movie",
-   "name": "Pressure",
-   "poster": "https://images.metahub.space/poster/medium/tt32547691/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "7.3",
-   "genres": [
-    "History",
-    "Thriller",
-    "War"
-   ],
-   "description": "Shares Tim Bevan (producer) with Tinker Tailor Soldier Spy (loved), O Brother, Where Art Thou? (loved)…\nShares Eric Fellner (producer) with Tinker Tailor Soldier Spy (loved), O Brother, Where Art Thou? (loved)…\nStreaming on Netflix.",
-   "runtime": "101 min"
-  },
-  {
    "id": "tt0107007",
    "type": "movie",
    "name": "Gettysburg",
@@ -689,6 +641,22 @@
    ],
    "description": "Shares Martin Sheen (actor) with The West Wing (loved), The Departed (loved), Judas and the Black Messiah (loved)…\nShares Jeff Daniels (actor) with Looper, The Newsroom (loved), The Martian (loved).",
    "runtime": "254 min"
+  },
+  {
+   "id": "tt32547691",
+   "type": "movie",
+   "name": "Pressure",
+   "poster": "https://images.metahub.space/poster/medium/tt32547691/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "7.3",
+   "genres": [
+    "History",
+    "Thriller",
+    "War"
+   ],
+   "description": "Shares Tim Bevan (producer) with Tinker Tailor Soldier Spy (loved), O Brother, Where Art Thou? (loved)…\nShares Eric Fellner (producer) with Tinker Tailor Soldier Spy (loved), O Brother, Where Art Thou? (loved)…\nStreaming on Netflix.",
+   "runtime": "101 min"
   },
   {
    "id": "tt0112384",
@@ -722,6 +690,21 @@
    "runtime": "107 min"
   },
   {
+   "id": "tt0083987",
+   "type": "movie",
+   "name": "Gandhi",
+   "poster": "https://images.metahub.space/poster/medium/tt0083987/img",
+   "posterShape": "poster",
+   "releaseInfo": "1982",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Shares Richard Attenborough (director) with Jurassic Park (loved).\nShares Richard Attenborough (producer) with Jurassic Park (loved).\nStreaming on Sony Pictures Core.",
+   "runtime": "192 min"
+  },
+  {
    "id": "tt0266425",
    "type": "movie",
    "name": "Conspiracy",
@@ -737,21 +720,6 @@
    ],
    "description": "Shares Frank Doelger (producer) with Game of Thrones (loved).\nShares Stanley Tucci (actor) with Citadel (liked), Conclave (loved), The Hunger Games: Mockingjay - Part 2 (liked)…\nStreaming on HBO Max.",
    "runtime": "96 min"
-  },
-  {
-   "id": "tt0083987",
-   "type": "movie",
-   "name": "Gandhi",
-   "poster": "https://images.metahub.space/poster/medium/tt0083987/img",
-   "posterShape": "poster",
-   "releaseInfo": "1982",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "description": "Shares Richard Attenborough (director) with Jurassic Park (loved).\nShares Richard Attenborough (producer) with Jurassic Park (loved).\nStreaming on Sony Pictures Core.",
-   "runtime": "192 min"
   },
   {
    "id": "tt0349825",
@@ -845,23 +813,6 @@
    "runtime": "122 min"
   },
   {
-   "id": "tt3262342",
-   "type": "movie",
-   "name": "Loving Vincent",
-   "poster": "https://images.metahub.space/poster/medium/tt3262342/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "7.8",
-   "genres": [
-    "Animation",
-    "Drama",
-    "History",
-    "Mystery"
-   ],
-   "description": "Tone match: animation-dark.\nShares Jerome Flynn (actor) with John Wick: Chapter 3 - Parabellum (loved).\nStreaming on Netflix.",
-   "runtime": "95 min"
-  },
-  {
    "id": "tt0102138",
    "type": "movie",
    "name": "JFK",
@@ -909,22 +860,6 @@
    "runtime": "113 min"
   },
   {
-   "id": "tt0914798",
-   "type": "movie",
-   "name": "The Boy in the Striped Pyjamas",
-   "poster": "https://images.metahub.space/poster/medium/tt0914798/img",
-   "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "7.7",
-   "genres": [
-    "Drama",
-    "History",
-    "War"
-   ],
-   "description": "Shares David Heyman (producer) with Once Upon a Time... in Hollywood (loved), Barbie (loved), Gravity (liked)…\nShares David Thewlis (actor) with Legend (loved).",
-   "runtime": "94 min"
-  },
-  {
    "id": "tt6966692",
    "type": "movie",
    "name": "Green Book",
@@ -939,6 +874,22 @@
    ],
    "description": "Shares Peter Farrelly (writer) with Movie 43 (loved).\nShares Peter Farrelly (director) with Movie 43 (loved).\nStreaming on Netflix.",
    "runtime": "130 min"
+  },
+  {
+   "id": "tt0914798",
+   "type": "movie",
+   "name": "The Boy in the Striped Pyjamas",
+   "poster": "https://images.metahub.space/poster/medium/tt0914798/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shares David Heyman (producer) with Once Upon a Time... in Hollywood (loved), Barbie (loved), Gravity (liked)…\nShares David Thewlis (actor) with Legend (loved).",
+   "runtime": "94 min"
   },
   {
    "id": "tt0093509",
@@ -1049,6 +1000,21 @@
    "runtime": "112 min"
   },
   {
+   "id": "tt13097932",
+   "type": "movie",
+   "name": "One Life",
+   "poster": "https://images.metahub.space/poster/medium/tt13097932/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Shares James Hawes (director) with Slow Horses, Black Mirror, Lanterns (loved).\nShares Norman Merry (producer) with The Nice Guys (loved).\nStreaming on JustWatch TV+, Wonder Project.",
+   "runtime": "109 min"
+  },
+  {
    "id": "tt0080549",
    "type": "movie",
    "name": "Coal Miner's Daughter",
@@ -1063,21 +1029,6 @@
    ],
    "description": "Shares William Sanderson (actor) with Blade Runner (loved).\nShares Beverly D'Angelo (actor) with American History X (loved).",
    "runtime": "125 min"
-  },
-  {
-   "id": "tt13097932",
-   "type": "movie",
-   "name": "One Life",
-   "poster": "https://images.metahub.space/poster/medium/tt13097932/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "description": "Shares James Hawes (director) with Slow Horses, Black Mirror, Lanterns (loved).\nShares Norman Merry (producer) with The Nice Guys (loved).\nStreaming on JustWatch TV+, Wonder Project.",
-   "runtime": "109 min"
   },
   {
    "id": "tt7905466",
@@ -1210,22 +1161,6 @@
    "runtime": "123 min"
   },
   {
-   "id": "tt0086879",
-   "type": "movie",
-   "name": "Amadeus",
-   "poster": "https://images.metahub.space/poster/medium/tt0086879/img",
-   "posterShape": "poster",
-   "releaseInfo": "1984",
-   "imdbRating": "8.4",
-   "genres": [
-    "Drama",
-    "History",
-    "Music"
-   ],
-   "description": "Shares Michael Hausman (producer) with Eternal Sunshine of the Spotless Mind (loved).\nShares F. Murray Abraham (actor) with Homeland, The Grand Budapest Hotel (loved), Moon Knight (loved).",
-   "runtime": "160 min"
-  },
-  {
    "id": "tt1276419",
    "type": "movie",
    "name": "A Royal Affair",
@@ -1240,6 +1175,22 @@
    ],
    "description": "Shares Mads Mikkelsen (actor) with Hannibal (loved), Casino Royale (loved), Doctor Strange (loved)…\nShares Harriet Walter (actor) with Silo (loved).\nStreaming on Magnolia Selects.",
    "runtime": "137 min"
+  },
+  {
+   "id": "tt0086879",
+   "type": "movie",
+   "name": "Amadeus",
+   "poster": "https://images.metahub.space/poster/medium/tt0086879/img",
+   "posterShape": "poster",
+   "releaseInfo": "1984",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "History",
+    "Music"
+   ],
+   "description": "Shares Michael Hausman (producer) with Eternal Sunshine of the Spotless Mind (loved).\nShares F. Murray Abraham (actor) with Homeland, The Grand Budapest Hotel (loved), Moon Knight (loved).",
+   "runtime": "160 min"
   },
   {
    "id": "tt0087553",
@@ -1432,6 +1383,22 @@
    "runtime": "109 min"
   },
   {
+   "id": "tt1121794",
+   "type": "movie",
+   "name": "Sword of the Stranger",
+   "poster": "https://images.metahub.space/poster/medium/tt1121794/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Animation",
+    "History"
+   ],
+   "description": "Shares Akio Otsuka (actor) with Lazarus, Solo Leveling (loved), Howl's Moving Castle (loved).\nShares Masahiko Minami (producer) with Cowboy Bebop (started).\nStreaming on Crunchyroll.",
+   "runtime": "103 min"
+  },
+  {
    "id": "tt5213534",
    "type": "movie",
    "name": "Supersonic",
@@ -1448,20 +1415,20 @@
    "runtime": "117 min"
   },
   {
-   "id": "tt1121794",
+   "id": "tt0068182",
    "type": "movie",
-   "name": "Sword of the Stranger",
-   "poster": "https://images.metahub.space/poster/medium/tt1121794/img",
+   "name": "Aguirre, the Wrath of God",
+   "poster": "https://images.metahub.space/poster/medium/tt0068182/img",
    "posterShape": "poster",
-   "releaseInfo": "2007",
+   "releaseInfo": "1972",
    "imdbRating": "7.7",
    "genres": [
-    "Action",
-    "Animation",
+    "Adventure",
+    "Drama",
     "History"
    ],
-   "description": "Shares Akio Otsuka (actor) with Lazarus, Solo Leveling (loved), Howl's Moving Castle (loved).\nShares Masahiko Minami (producer) with Cowboy Bebop (started).\nStreaming on Crunchyroll.",
-   "runtime": "103 min"
+   "description": "Shares Werner Herzog (writer) with Jack Reacher (liked).\nShares Werner Herzog (director) with Jack Reacher (liked).\nStreaming on Prime Video, fuboTV, Philo, Fandor, History Vault, Night Flight+, Cohen Media, Shout! Factory, Cineverse.",
+   "runtime": "95 min"
   },
   {
    "id": "tt6299040",
@@ -1479,22 +1446,6 @@
    ],
    "description": "Shares Om Puri (actor) with Charlie Wilson's War (loved).\nShares Amitabh Bachchan (actor) with The Great Gatsby (loved).\nStreaming on Netflix, Prime Video.",
    "runtime": "126 min"
-  },
-  {
-   "id": "tt0068182",
-   "type": "movie",
-   "name": "Aguirre, the Wrath of God",
-   "poster": "https://images.metahub.space/poster/medium/tt0068182/img",
-   "posterShape": "poster",
-   "releaseInfo": "1972",
-   "imdbRating": "7.7",
-   "genres": [
-    "Adventure",
-    "Drama",
-    "History"
-   ],
-   "description": "Shares Werner Herzog (writer) with Jack Reacher (liked).\nShares Werner Herzog (director) with Jack Reacher (liked).\nStreaming on Prime Video, fuboTV, Philo, Fandor, History Vault, Night Flight+, Cohen Media, Shout! Factory, Cineverse.",
-   "runtime": "95 min"
   },
   {
    "id": "tt0058777",
@@ -1576,6 +1527,52 @@
    ],
    "description": "Shares Quentin Tarantino (producer) with Inglourious Basterds (loved), Once Upon a Time... in Hollywood (loved)…\nShares Donnie Yen (actor) with John Wick: Chapter 4 (loved), Rogue One: A Star Wars Story (loved).",
    "runtime": "99 min"
+  },
+  {
+   "id": "tt3841424",
+   "type": "movie",
+   "name": "Land of Mine",
+   "poster": "https://images.metahub.space/poster/medium/tt3841424/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Shares Louis Hofmann (actor) with Dark (loved).\nShares Roland Møller (actor) with Citadel (liked).",
+   "runtime": "100 min"
+  },
+  {
+   "id": "tt0104797",
+   "type": "movie",
+   "name": "Malcolm X",
+   "poster": "https://images.metahub.space/poster/medium/tt0104797/img",
+   "posterShape": "poster",
+   "releaseInfo": "1992",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Shares Denzel Washington (actor) with American Gangster (loved), Training Day (loved), Flight (loved).\nShares Delroy Lindo (actor) with Sinners (loved).\nStreaming on YouTube TV, Starz.",
+   "runtime": "202 min"
+  },
+  {
+   "id": "tt31514146",
+   "type": "movie",
+   "name": "I Swear",
+   "poster": "https://images.metahub.space/poster/medium/tt31514146/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Shares Peter Mullan (actor) with Children of Men (loved).\nShares Robert Aramayo (actor) with Nocturnal Animals (loved).\nStreaming on Netflix.",
+   "runtime": "121 min"
   }
  ]
 }

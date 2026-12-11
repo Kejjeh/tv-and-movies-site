@@ -1279,21 +1279,6 @@
    "runtime": "140 min"
   },
   {
-   "id": "tt0387412",
-   "type": "movie",
-   "name": "Metallica: Some Kind of Monster",
-   "poster": "https://images.metahub.space/poster/medium/tt0387412/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "7.5",
-   "genres": [
-    "Documentary",
-    "Music"
-   ],
-   "description": "Shared genres: Music.",
-   "runtime": "140 min"
-  },
-  {
    "id": "tt6543652",
    "type": "movie",
    "name": "Cold War",
@@ -1308,6 +1293,21 @@
    ],
    "description": "Shares Daniel Battsek (producer) with The Banshees of Inisherin (loved).\nShared genres: Drama, Music, Romance.\nStreaming on Prime Video.",
    "runtime": "88 min"
+  },
+  {
+   "id": "tt0387412",
+   "type": "movie",
+   "name": "Metallica: Some Kind of Monster",
+   "poster": "https://images.metahub.space/poster/medium/tt0387412/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "7.5",
+   "genres": [
+    "Documentary",
+    "Music"
+   ],
+   "description": "Shared genres: Music.",
+   "runtime": "140 min"
   },
   {
    "id": "tt0079261",
@@ -1464,7 +1464,7 @@
     "Drama",
     "Music"
    ],
-   "description": "Tone match: antihero.\nNarrative match: emotionally-brutal-comedy, masculinity-in-crisis.",
+   "description": "Shares Joel Coen (writer) with No Country for Old Men, O Brother, Where Art Thou? (loved), The Big Lebowski…\nShares Ethan Coen (writer) with No Country for Old Men, O Brother, Where Art Thou? (loved), The Big Lebowski…",
    "runtime": "105 min"
   },
   {
